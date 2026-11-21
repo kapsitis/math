@@ -1,0 +1,444 @@
+# Priekšzināšanu marķējums svēršanas uzdevumiem (melnraksts, v0.1, 2026-11-20)
+#
+# Struktūra:
+#   programmas  - īsie vārdi "prog-validate" programmām
+#   vardnica    - vienreiz aprakstītas zināšanas un prasmes (uz tām atsaucas uzdevumi)
+#   uzdevumi    - katram uzdevumam: risinājuma soļi + priekšzināšanas trīs grupās
+#
+# Atsauču pieraksts (lauks "zina"):
+#   psk/T69.B1.SR4   sasniedzamais rezultāts programmā "psk" (prog-validate id lv.skola2030.mat1-9#T69.B1.SR4)
+#   psk/T50          viss temats (ja nav vajadzīgs konkrēts SR)
+#   std/M.6.2.3.4    standarta kods (no temata standarta matricas)
+#   topic/2.5.4.1.1  olimpiāžu temats (eliozo tematu koks; topics.csv)
+#   method/..., concept/..., model/...   ieraksti no methods.csv, solutionConcepts.csv, models.csv
+#   jauns/...        kandidāts, kura pagaidām nav nevienā klasifikatorā
+
+programmas:
+  psk: lv.skola2030.mat1-9      # Matemātika 1.-9. klasei (paraugs)
+  vsk1: lv.skola2030.mat1       # Matemātika I (vidusskola, optimālais līmenis)
+
+vardnica:
+
+  prasmes:
+    SK_ScaleModel: Nolasīt no teksta svaru modeli - kādi iznākumi svēršanai iespējami un ko katrs nozīmē
+    SK_Goal: Precīzi nolasīt mērķi - kas tieši jānoskaidro (visi objekti, viens objekts, tikai īpašība)
+    SK_GroupSizes: Izvēlēties, pa cik objektiem likt uz kausiem pirmajās svēršanās
+    SK_OutcomeToCandidates: Svēršanas iznākumu pārvērst par atlikušo iespēju (kandidātu) kopu
+    SK_CombineWeighings: Apvienot vairāku svēršanu informāciju vienā kandidātu kopā
+    SK_EnumerateCases: Sistemātiski uzskaitīt un pārlasīt atlikušos gadījumus
+    SK_Elimination: Secināt ar izslēgšanu ("ja abās svēršanās līdzsvars, tad atliek ...")
+    SK_ReferenceObjects: Izmantot objektus, par kuriem jau zināms, ka tie ir īsti (etalons)
+    SK_Symmetry: Apvienot simetriskus gadījumus ("piemēram", "nezaudējot vispārīgumu")
+    SK_CompleteAlgorithm: Pierakstīt algoritmu tā, lai nosegti visi iznākumi un nav pārsniegts svēršanu skaits
+
+  skolas:
+    psk/T38.B1.SR4:
+      temats: "5.7. Decimāldaļas"
+      klase: 5
+      teksts: Salīdzina decimāldaļas.
+    psk/T38.B2.SR1:
+      temats: "5.7. Decimāldaļas"
+      klase: 5
+      teksts: Saskaita un atņem decimāldaļas (ar 2 zīmīgajiem cipariem aiz komata) galvā.
+    psk/T68.B2.SR2:
+      temats: "A9.1. Lineāras nevienādības un to sistēmas"
+      klase: 9
+      teksts: Pārveido informāciju no viena veida citā; vārdisko informāciju "vismaz", "ne vairāk", "nepārsniedz" pārveido matemātisko simbolu valodā.
+    psk/T68.B1.SR2:
+      temats: "A9.1. Lineāras nevienādības un to sistēmas"
+      klase: 9
+      teksts: Nosaka kopu šķēlumu un apvienojumu, veido vizualizāciju.
+    psk/T69.B1.SR1:
+      temats: "A9.2. Kombinatorika un varbūtību teorija"
+      klase: 9
+      teksts: Sistematizē un strukturē informāciju, izvēloties un lietojot atbilstošus grafiskos organizatorus (tabulu, grafu, Eilera-Venna diagrammu).
+    psk/T69.B1.SR4:
+      temats: "A9.2. Kombinatorika un varbūtību teorija"
+      klase: 9
+      teksts: Uzskaita visus objektus atbilstoši nosacījumiem (secina, vai elementu secība ir svarīga).
+    psk/T69.B1.SR5:
+      temats: "A9.2. Kombinatorika un varbūtību teorija"
+      klase: 9
+      teksts: Atrisina uzdevumus, izvēloties piemērotu metodi - veicot pilno pārlasi, veidojot grafus, tabulas vai cita veida vizualizāciju.
+    psk/T16.B1.SR1:
+      temats: "2.8. Objektu grupēšana"
+      klase: 2
+      teksts: Nosauc objektu kopīgās un atšķirīgās īpašības.
+    psk/T16.B1.SR2:
+      temats: "2.8. Objektu grupēšana"
+      klase: 2
+      teksts: Izveidotai objektu grupai nosauc kopīgo īpašību.
+    psk/T50:
+      temats: "A7.1. Izteiksmes"
+      klase: 7
+      teksts: (viss temats) Lielumu apzīmēšana ar burtiem.
+    psk/T58:
+      temats: "A8.1. Pakāpe ar veselu kāpinātāju"
+      klase: 8
+      teksts: (viss temats) Pakāpes aprēķināšana, piemēram, 3^3 = 27.
+    vsk1/T19.B2.SR6:
+      temats: "19. Kopu teorijas elementi un kombinatorika"
+      klasu_grupa: "10-12"
+      teksts: Aprēķina nesakārtotu izlašu skaitu, izmantojot kombināciju skaita formulu vai spriežot.
+    std/M.6.2.3.4:
+      klasu_grupa: "4-6"
+      teksts: Pazīstamās situācijās lieto pilno pārlasi, lai pamatotu apgalvojuma patiesumu.
+    std/M.6.2.1.4:
+      klasu_grupa: "4-6"
+      teksts: Nosaka objektu ar noteiktām īpašībām eksistenci, skaitu, demonstrējot izpratni par nolieguma, vārdu "eksistē", "katrs", saikļu "un", "vai", "vai nu, vai" lietojumu.
+    std/M.6.1.1.1:
+      klasu_grupa: "4-6"
+      teksts: Lasa un veido matemātisku tekstu, demonstrējot izpratni par simbolu lietojumu, pierakstot mērus, nevienādības (to skaitā nestingrās).
+
+  olimpiazu:
+    topic/2.5.4.1.1: Svēršanas iznākumu šķirošana
+    topic/2.5.4.1.2: Svēršanas secinājumi no pretējā
+    topic/2.5.4.1.3: Objektu grupu svēršana
+    topic/2.5.4.1.4: Īsta objekta atrašana un izmantošana
+    topic/2.5.4.2.1: Svēršana ar vājāku mērķi
+    method/MTH_Algorithms: Algoritmiskās metodes (procedūra pa soļiem un tās korektuma pamatojums)
+    method/MTH_ExhaustiveAlgorithms: Pārlases algoritmi
+    method/MTH_DivideAndConquerAlgorithms: "\"Skaldi un valdi\" (dalīšana grupās)"
+    method/MTH_SymmetryWLOG: Simetrija un WLOG spriedumi
+    concept/WeighingInformation: Svēršana kā informācijas ieguve (k svēršanas atšķir ne vairāk kā 3^k situācijas)
+    concept/DecisionTree: Lēmumu (izvēļu) koks
+    model/WeighingsAndDecisionTree: Svēršanu uzdevumi un lēmumu koks
+    jauns/InsensitiveScale: Nestandarta svaru modelis (svari ar jutības slieksni)
+    jauns/NonAdaptiveWeighings: Iepriekš fiksētas (no iznākuma neatkarīgas) pirmās svēršanas
+
+uzdevumi:
+
+  # ------------------------------------------------------------------
+  - id: LOCAL.WGH.001          # pagaidu id - aizstāt ar arhīva identifikatoru
+    nosaukums: 6 monētas, 2 viltotas (+0,1 g), nejutīgi svari, 4 svēršanas
+    klase: null
+    eliozo_temati: []
+    soli:
+      S1: Svaru modelis - kausi ar vienādu monētu skaitu nosveras tikai tad, ja abas viltotās ir vienā kausā (0,1 + 0,1 = 0,2); citādi līdzsvars.
+      S2: Pirmās divas svēršanas pa trim monētām - 1,2,3 pret 4,5,6 un 1,2,4 pret 3,5,6.
+      S3: Zars "kāda svēršana nosveras" - viltotās ir divas no trim smagākā kausa monētām; trīs pārus šķir, salīdzinot divus no tiem ar īstu monētu pāri.
+      S4: Zars "abas reizes līdzsvars" - viltotās abās svēršanās bija dažādos kausos; no 15 pāriem paliek pieci.
+      S5: Atlikušos piecus pārus šķir ar svēršanām (1,5) pret (2,6) un (1,6) pret (2,5); ja abās līdzsvars, paliek (3,4).
+      S6: Pārbaude - visi iznākumi nosegti, katrā zarā ne vairāk kā 4 svēršanas.
+    prieksszinasanas:
+      tiesas_skolas:
+        - zina: psk/T38.B2.SR1
+          soli: [S1]
+          prasme: SK_ScaleModel
+          kapec: Jāaprēķina kausu masu starpības 0; 0,1; 0,2 g.
+        - zina: psk/T38.B1.SR4
+          soli: [S1]
+          prasme: SK_ScaleModel
+          kapec: Starpība jāsalīdzina ar jutības slieksni 0,2 g.
+        - zina: psk/T68.B2.SR2
+          soli: [S1]
+          prasme: SK_ScaleModel
+          kapec: Frāzes "nav mazāka par 0,2", "vismaz 0,2", "mazāka par 0,2" jāpārvērš nosacījumos par starpību.
+        - zina: psk/T69.B1.SR4
+          soli: [S3, S4]
+          prasme: SK_EnumerateCases
+          kapec: Jāuzskaita visi nesakārtotie monētu pāri, kas atbilst svēršanu iznākumiem (3 pāri no trijnieka; 5 pāri no 15).
+        - zina: psk/T69.B1.SR5
+          soli: [S4, S5]
+          prasme: SK_EnumerateCases
+          kapec: Atlikušie gadījumi jāpārlasa pilnībā, neizlaižot nevienu.
+      netiesas_skolas:
+        - zina: std/M.6.1.1.1
+          soli: [S1]
+          prasme: SK_ScaleModel
+          kapec: Nestingrās nevienādības lasīšana tekstā ir apgūta jau 4.-6. klasē, pirms temata A9.1.
+        - zina: std/M.6.2.3.4
+          soli: [S3, S4, S5]
+          prasme: SK_EnumerateCases
+          kapec: Pilnā pārlase kā pamatojuma veids pazīstama jau 4.-6. klasē, pirms temata A9.2.
+        - zina: psk/T16.B1.SR2
+          soli: [S2]
+          prasme: SK_GroupSizes
+          kapec: Monētu dalīšana grupās un grupas raksturošana ar kopīgu īpašību ("šajā trijniekā ir abas viltotās").
+        - zina: psk/T68.B1.SR2
+          soli: [S4]
+          prasme: SK_CombineWeighings
+          kapec: Divu svēršanu secinājumu apvienošana ir kandidātu kopu šķēlums.
+        - zina: psk/T69.B1.SR1
+          soli: [S4, S6]
+          prasme: SK_CompleteAlgorithm
+          kapec: Iznākumus ērti sakārtot tabulā vai kokā.
+        - zina: std/M.6.2.1.4
+          soli: [S3, S5]
+          prasme: SK_Elimination
+          kapec: Spriedumi ar "ja ..., tad", "vai nu, vai" un noliegumu, tai skaitā secinājums pēc izslēgšanas.
+        - zina: vsk1/T19.B2.SR6
+          soli: [S4]
+          prasme: SK_EnumerateCases
+          kapec: Pāru skaits C(6,2) = 15 der pašpārbaudei; risinājumam pietiek ar uzskaitījumu.
+      olimpiazu:
+        - zina: jauns/InsensitiveScale
+          soli: [S1]
+          prasme: SK_ScaleModel
+          kapec: Svari nav parastie - viena viltota monēta kausā līdzsvaru neizjauc.
+        - zina: topic/2.5.4.1.3
+          soli: [S2]
+          prasme: SK_GroupSizes
+          kapec: Uz kausiem liek monētu grupas (trijniekus, pārus), nevis atsevišķas monētas.
+        - zina: jauns/NonAdaptiveWeighings
+          soli: [S2]
+          prasme: SK_GroupSizes
+          kapec: Pirmās divas svēršanas ir noteiktas iepriekš, un secina no abu iznākumu kombinācijas.
+        - zina: topic/2.5.4.1.1
+          soli: [S3, S4]
+          prasme: SK_OutcomeToCandidates
+          kapec: Katram iznākumam jāpiekārto iespējamo viltoto pāru kopa.
+        - zina: topic/2.5.4.1.4
+          soli: [S3]
+          prasme: SK_ReferenceObjects
+          kapec: Pāris (4,5) ir zināmi īsts un kalpo par etalonu.
+        - zina: topic/2.5.4.1.2
+          soli: [S3, S5]
+          prasme: SK_Elimination
+          kapec: Līdzsvars izslēdz svērto pāri; pēdējo pāri nosaka bez svēršanas.
+        - zina: method/MTH_SymmetryWLOG
+          soli: [S3]
+          prasme: SK_Symmetry
+          kapec: Pietiek aplūkot trijnieku 1,2,3; pārējie trijnieki ir analoģiski.
+        - zina: method/MTH_ExhaustiveAlgorithms
+          soli: [S4, S5]
+          prasme: SK_EnumerateCases
+          kapec: Risinājuma kodols ir pārdomātā secībā veikta gadījumu pārlase.
+        - zina: model/WeighingsAndDecisionTree
+          soli: [S6]
+          prasme: SK_CompleteAlgorithm
+          kapec: Risinājums ir lēmumu koks, kura katrs zars beidzas ar vienu noteiktu pāri.
+
+  # ------------------------------------------------------------------
+  - id: LV.VOL.2025.11.1
+    nosaukums: 7 monētas, 2 viltotas (vieglākas), 3 svēršanas
+    klase: 11
+    sk_ari: [LV.VOL.2025.9.4]          # arhīvā tāds pats formulējums 9. klasei
+    eliozo_temati: [2.5.4.1.1, 2.5.4.1.2, 2.5.4.1.3]
+    lidziba: Arī jāatrod abas viltotās no divām; pirmā svēršana pa trim; tālāk iznākumu šķirošana un atlikušo pāru pārlase.
+    soli:
+      S1: Pirmā svēršana 3 pret 3, viena monēta malā.
+      S2: Līdzsvars - katrā kausā tieši viena viltotā; katrā trijniekā to atrod ar vienu svēršanu (a pret b, citādi c).
+      S3: Nav līdzsvara - smagākajā kausā visas īstas; vieglākajā (a,b,c) ir viena vai divas viltotās, iespējams, otra ir malā atliktā d.
+      S4: Svēršana a pret b un pēc tās trešā svēršana, kas izšķir atlikušos gadījumus.
+    prieksszinasanas:
+      tiesas_skolas:
+        - zina: psk/T69.B1.SR4
+          soli: [S3, S4]
+          prasme: SK_EnumerateCases
+          kapec: Jāuzskaita iespējamie viltoto pāri pēc nelīdzsvara (a,b), (a,c), (b,c), (a,d), (b,d), (c,d).
+        - zina: psk/T69.B1.SR5
+          soli: [S4]
+          prasme: SK_EnumerateCases
+          kapec: Pēc otrās svēršanas atlikušie gadījumi jāpārlasa pilnībā.
+      netiesas_skolas:
+        - zina: std/M.6.2.3.4
+          soli: [S3, S4]
+          prasme: SK_EnumerateCases
+          kapec: Pilnā pārlase pazīstama jau 4.-6. klasē.
+        - zina: psk/T16.B1.SR2
+          soli: [S1, S2]
+          prasme: SK_GroupSizes
+          kapec: Grupas raksturošana ar īpašību ("katrā trijniekā tieši viena viltotā").
+        - zina: std/M.6.2.1.4
+          soli: [S2, S4]
+          prasme: SK_Elimination
+          kapec: Secinājumi "vai nu abas viltotas, vai abas īstas".
+        - zina: vsk1/T19.B2.SR6
+          soli: [S1]
+          prasme: SK_GroupSizes
+          kapec: C(7,2) = 21 iespēja; noder, vērtējot, vai 3 svēršanas var pietikt.
+        - zina: psk/T58
+          soli: [S1]
+          prasme: SK_GroupSizes
+          kapec: 3^3 = 27 iznākumu kombinācijas trim svēršanām.
+      olimpiazu:
+        - zina: topic/2.5.4.1.3
+          soli: [S1]
+          prasme: SK_GroupSizes
+          kapec: Pirmajā svēršanā salīdzina trijniekus.
+        - zina: concept/WeighingInformation
+          soli: [S1]
+          prasme: SK_GroupSizes
+          kapec: 21 iespēja pret 27 iznākumiem - rezerve maza, tāpēc pirmajai svēršanai iespējas jādala samērā vienmērīgi.
+        - zina: topic/2.5.4.1.1
+          soli: [S2, S3]
+          prasme: SK_OutcomeToCandidates
+          kapec: Līdzsvars un nelīdzsvars dod dažādas kandidātu kopas.
+        - zina: method/MTH_DivideAndConquerAlgorithms
+          soli: [S2]
+          prasme: SK_OutcomeToCandidates
+          kapec: Standarta apakšuzdevums "viena vieglāka no trim ar vienu svēršanu".
+        - zina: topic/2.5.4.1.2
+          soli: [S4]
+          prasme: SK_Elimination
+          kapec: Līdzsvars a pret b nozīmē - abas viltotas vai abas īstas.
+        - zina: method/MTH_SymmetryWLOG
+          soli: [S4]
+          prasme: SK_Symmetry
+          kapec: Risinājumā "simetrijas pēc pieņemsim, ka vieglāka ir a".
+        - zina: model/WeighingsAndDecisionTree
+          soli: [S4]
+          prasme: SK_CompleteAlgorithm
+          kapec: Katram zaram jābeidzas trešajā svēršanā.
+
+  # ------------------------------------------------------------------
+  - id: LV.NOL.2019.9.2
+    nosaukums: 6 lodītes trīs krāsās (99 g un 101 g vienā krāsā), atrast vieglāko ar 2 svēršanām
+    klase: 9
+    eliozo_temati: [2.5.4.1.1, 2.5.4.1.2, 2.5.4.1.3]
+    lidziba: Divi atšķirīgi objekti starp sešiem; izšķiroša ir pirmās svēršanas izvēle un kandidātu kopas noteikšana pēc iznākuma.
+    soli:
+      S1: Struktūra - vieglā un smagā lodīte ir vienā krāsā, tātad ir trīs krāsas reiz divas lomas, kopā 6 iespējas.
+      S2: Pirmā svēršana - sarkana pret melnu (vai katrā kausā pa vienai no katras krāsas).
+      S3: Līdzsvars - abas svērtās sver 100 g, meklētā ir zaļā; salīdzina abas zaļās.
+      S4: Nav līdzsvara - vieglākā ir vai nu vieglākajā kausā esošā, vai otra smagākā kausa krāsas lodīte; salīdzina šīs divas.
+    prieksszinasanas:
+      tiesas_skolas:
+        - zina: psk/T16.B1.SR1
+          soli: [S1, S2]
+          prasme: SK_GroupSizes
+          kapec: Lodītes grupē pēc krāsas, un krāsa nosaka, kuras lodītes ir jēga salīdzināt.
+        - zina: psk/T69.B1.SR4
+          soli: [S1, S4]
+          prasme: SK_EnumerateCases
+          kapec: Jāuzskaita sešas iespējas un tās, kas paliek pēc pirmās svēršanas.
+      netiesas_skolas:
+        - zina: std/M.6.2.3.4
+          soli: [S4]
+          prasme: SK_EnumerateCases
+          kapec: Abu atlikušo gadījumu aplūkošana ir neliela pilnā pārlase.
+        - zina: std/M.6.2.1.4
+          soli: [S3, S4]
+          prasme: SK_Elimination
+          kapec: Spriedumi ar "vai nu, vai" un izslēgšanu.
+        - zina: psk/T58
+          soli: [S1]
+          prasme: SK_GroupSizes
+          kapec: 3^2 = 9 iznākumi pret 6 iespējām.
+      olimpiazu:
+        - zina: topic/2.5.4.1.3
+          soli: [S2]
+          prasme: SK_GroupSizes
+          kapec: Otrajā atrisinājumā svēršana pa trim, pa vienai no katras krāsas.
+        - zina: topic/2.5.4.1.1
+          soli: [S3, S4]
+          prasme: SK_OutcomeToCandidates
+          kapec: Katram iznākumam piekārto kandidātus uz vieglāko lodīti.
+        - zina: topic/2.5.4.1.2
+          soli: [S3]
+          prasme: SK_Elimination
+          kapec: Līdzsvars izslēdz divas krāsas uzreiz.
+        - zina: method/MTH_SymmetryWLOG
+          soli: [S4]
+          prasme: SK_Symmetry
+          kapec: Risinājumā "nezaudējot vispārīgumu, sarkanā ir smagāka nekā melnā".
+        - zina: model/WeighingsAndDecisionTree
+          soli: [S4]
+          prasme: SK_CompleteAlgorithm
+          kapec: Divu līmeņu lēmumu koks.
+
+  # ------------------------------------------------------------------
+  - id: LV.NOL.2019.10.2
+    nosaukums: 6 monētas (trīs pa 50 g, trīs pa 51 g), atrast vienu 51 g monētu ar 2 svēršanām
+    klase: 10
+    sk_ari: [LV.NOL.2013.11.3, LV.NOL.2012.11.5]   # 6 monētas, 4+2, atrast vienu vieglāko (nav marķēti)
+    eliozo_temati: [2.5.4.1.1, 2.5.4.1.3, 2.5.4.2.1]
+    lidziba: Sešas monētas, pirmā svēršana 3 pret 3, iespējamo sadalījumu uzskaitīšana; atšķirība - jāatrod tikai viena monēta.
+    soli:
+      S1: Mērķis - pietiek atrast vienu smago monētu, nevis visas trīs.
+      S2: Pirmā svēršana 3 pret 3; iespējamie sadalījumi 3+0 vai 2+1, abos kāds kauss nosveras.
+      S3: Smagākajā kausā ir vismaz divas smagās monētas; salīdzina divas no tām.
+      S4: Līdzsvars - abas smagās; nelīdzsvars - smagākā ir meklētā.
+    prieksszinasanas:
+      tiesas_skolas:
+        - zina: psk/T69.B1.SR4
+          soli: [S2]
+          prasme: SK_EnumerateCases
+          kapec: Jāuzskaita, kā trīs smagās monētas var sadalīties pa kausiem.
+      netiesas_skolas:
+        - zina: std/M.6.2.3.4
+          soli: [S2, S4]
+          prasme: SK_EnumerateCases
+          kapec: Gadījumu (A), (B) pilna aplūkošana.
+        - zina: psk/T16.B1.SR2
+          soli: [S3]
+          prasme: SK_OutcomeToCandidates
+          kapec: Grupas īpašība "šajā trijniekā ir vismaz divas smagās".
+        - zina: std/M.6.2.1.4
+          soli: [S3, S4]
+          prasme: SK_Elimination
+          kapec: Kvantors "vismaz divas" un secinājums no tā.
+      olimpiazu:
+        - zina: topic/2.5.4.2.1
+          soli: [S1]
+          prasme: SK_Goal
+          kapec: Vājāks mērķis ļauj iztikt ar divām svēršanām.
+        - zina: topic/2.5.4.1.3
+          soli: [S2]
+          prasme: SK_GroupSizes
+          kapec: Pirmajā svēršanā salīdzina trijniekus (otrajā atrisinājumā - pārus).
+        - zina: topic/2.5.4.1.1
+          soli: [S2, S4]
+          prasme: SK_OutcomeToCandidates
+          kapec: Iznākumiem piekārto iespējamos sadalījumus.
+        - zina: model/WeighingsAndDecisionTree
+          soli: [S4]
+          prasme: SK_CompleteAlgorithm
+          kapec: Katrā zarā jānorāda konkrēta 51 g monēta.
+
+  # ------------------------------------------------------------------
+  - id: LV.NOL.2020.8.5
+    nosaukums: 8 monētas - visas vienādas vai 4 + 4 ar divām masām; noskaidrot, kura iespēja, ar 2 svēršanām
+    klase: 8
+    eliozo_temati: [2.5.4.1.1, 2.5.4.1.2, 2.5.4.1.3, 2.5.4.2.1]
+    lidziba: Pirmā svēršana 3 pret 3 ar monētām malā; līdzsvara gadījumā jāuzskaita visas ar to saderīgās situācijas un jāizvēlas svēršana, kas tās izšķir.
+    soli:
+      S1: Mērķis - jānoskaidro tikai, kura no divām situācijām pastāv, nevis monētu masas.
+      S2: Pirmā svēršana 3 pret 3, divas monētas malā; nelīdzsvars uzreiz dod atbildi.
+      S3: Līdzsvars - vai nu visas sešas vienādas, vai katrā kausā divas ar masu x un viena ar masu y, un tad abām nesvērtajām masa ir y.
+      S4: Otrajā svēršanā divas viena kausa monētas aizstāj ar abām nesvērtajām; līdzsvars nozīmē, ka visas vienādas.
+    prieksszinasanas:
+      tiesas_skolas:
+        - zina: psk/T50
+          soli: [S3]
+          prasme: SK_OutcomeToCandidates
+          kapec: Nezināmās masas apzīmē ar burtiem x un y un spriež par kausu saturu.
+        - zina: psk/T69.B1.SR4
+          soli: [S3]
+          prasme: SK_EnumerateCases
+          kapec: Jāuzskaita visi ar līdzsvaru saderīgie monētu sadalījumi.
+      netiesas_skolas:
+        - zina: std/M.6.2.3.4
+          soli: [S3]
+          prasme: SK_EnumerateCases
+          kapec: Pilnā pārlase pazīstama jau 4.-6. klasē.
+        - zina: std/M.6.2.1.4
+          soli: [S1, S3]
+          prasme: SK_Goal
+          kapec: Nosacījuma "vai nu ..., vai arī ..." izpratne.
+        - zina: psk/T16.B1.SR2
+          soli: [S3]
+          prasme: SK_OutcomeToCandidates
+          kapec: Grupas raksturošana ar īpašību ("abām nesvērtajām ir masa y").
+      olimpiazu:
+        - zina: topic/2.5.4.2.1
+          soli: [S1]
+          prasme: SK_Goal
+          kapec: Jāizšķir tikai divas situācijas.
+        - zina: topic/2.5.4.1.3
+          soli: [S2, S4]
+          prasme: SK_GroupSizes
+          kapec: Trijnieku svēršana un daļēja kausa satura nomaiņa.
+        - zina: topic/2.5.4.1.1
+          soli: [S3]
+          prasme: SK_OutcomeToCandidates
+          kapec: Līdzsvaram atbilst divas dažādas situācijas.
+        - zina: topic/2.5.4.1.2
+          soli: [S3, S4]
+          prasme: SK_Elimination
+          kapec: Otrā svēršana izvēlēta tā, lai 4 + 4 gadījumā līdzsvars nebūtu iespējams.
+        - zina: model/WeighingsAndDecisionTree
+          soli: [S4]
+          prasme: SK_CompleteAlgorithm
+          kapec: Divu līmeņu lēmumu koks ar atbildi katrā zarā.

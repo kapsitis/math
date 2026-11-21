@@ -1,0 +1,866 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix eliozo: <http://www.dudajevagatve.lv/eliozo#> .
+@prefix kn: <http://www.dudajevagatve.lv/eliozo/knowledge/> .
+@prefix olp: <http://www.dudajevagatve.lv/eliozo/prereq#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eliozo:LOCAL.WGH.001 a eliozo:Problem ;
+    rdfs:label "6 monētas, 2 viltotas (+0,1 g), nejutīgi svari, 4 svēršanas"@lv ;
+    olp:hasPrerequisite <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P1>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P10>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P11>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P12>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P13>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P14>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P15>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P16>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P17>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P18>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P19>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P2>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P20>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P21>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P3>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P4>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P5>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P6>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P7>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P8>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P9> ;
+    olp:hasStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S5>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S6> .
+
+eliozo:LV.NOL.2019.10.2 a eliozo:Problem ;
+    rdfs:label "6 monētas (trīs pa 50 g, trīs pa 51 g), atrast vienu 51 g monētu ar 2 svēršanām"@lv ;
+    olp:hasPrerequisite <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P4>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P5>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P6>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P7>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P8> ;
+    olp:hasStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S4> ;
+    olp:problemGrade 10 ;
+    olp:similarityNote "Sešas monētas, pirmā svēršana 3 pret 3, iespējamo sadalījumu uzskaitīšana; atšķirība - jāatrod tikai viena monēta."@lv ;
+    rdfs:seeAlso eliozo:LV.NOL.2012.11.5,
+        eliozo:LV.NOL.2013.11.3 .
+
+eliozo:LV.NOL.2019.9.2 a eliozo:Problem ;
+    rdfs:label "6 lodītes trīs krāsās (99 g un 101 g vienā krāsā), atrast vieglāko ar 2 svēršanām"@lv ;
+    olp:hasPrerequisite <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P10>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P4>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P5>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P6>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P7>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P8>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P9> ;
+    olp:hasStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> ;
+    olp:problemGrade 9 ;
+    olp:similarityNote "Divi atšķirīgi objekti starp sešiem; izšķiroša ir pirmās svēršanas izvēle un kandidātu kopas noteikšana pēc iznākuma."@lv .
+
+eliozo:LV.NOL.2020.8.5 a eliozo:Problem ;
+    rdfs:label "8 monētas - visas vienādas vai 4 + 4 ar divām masām; noskaidrot, kura iespēja, ar 2 svēršanām"@lv ;
+    olp:hasPrerequisite <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P10>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P4>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P5>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P6>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P7>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P8>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P9> ;
+    olp:hasStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S4> ;
+    olp:problemGrade 8 ;
+    olp:similarityNote "Pirmā svēršana 3 pret 3 ar monētām malā; līdzsvara gadījumā jāuzskaita visas ar to saderīgās situācijas un jāizvēlas svēršana, kas tās izšķir."@lv .
+
+eliozo:LV.VOL.2025.11.1 a eliozo:Problem ;
+    rdfs:label "7 monētas, 2 viltotas (vieglākas), 3 svēršanas"@lv ;
+    olp:hasPrerequisite <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P10>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P11>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P12>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P13>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P14>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P4>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P5>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P6>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P7>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P8>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P9> ;
+    olp:hasStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> ;
+    olp:problemGrade 11 ;
+    olp:similarityNote "Arī jāatrod abas viltotās no divām; pirmā svēršana pa trim; tālāk iznākumu šķirošana un atlikušo pāru pārlase."@lv ;
+    rdfs:seeAlso eliozo:LV.VOL.2025.9.4 .
+
+kn:concept_DecisionTree a olp:Concept ;
+    dct:identifier "DecisionTree" ;
+    skos:prefLabel "Lēmumu (izvēļu) koks"@lv .
+
+kn:method_MTH_Algorithms a olp:Method ;
+    dct:identifier "MTH_Algorithms" ;
+    skos:prefLabel "Algoritmiskās metodes (procedūra pa soļiem un tās korektuma pamatojums)"@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P1> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T38.B2.SR1 ;
+    olp:rationale "Jāaprēķina kausu masu starpības 0; 0,1; 0,2 g."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_ScaleModel ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P10> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR1 ;
+    olp:rationale "Iznākumus ērti sakārtot tabulā vai kokā."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_CompleteAlgorithm ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S6> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P11> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.1.4 ;
+    olp:rationale "Spriedumi ar \"ja ..., tad\", \"vai nu, vai\" un noliegumu, tai skaitā secinājums pēc izslēgšanas."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S5> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P12> a olp:Prerequisite ;
+    olp:knowledge kn:vsk1_T19.B2.SR6 ;
+    olp:rationale "Pāru skaits C(6,2) = 15 der pašpārbaudei; risinājumam pietiek ar uzskaitījumu."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P13> a olp:Prerequisite ;
+    olp:knowledge kn:jauns_InsensitiveScale ;
+    olp:rationale "Svari nav parastie - viena viltota monēta kausā līdzsvaru neizjauc."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_ScaleModel ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P14> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.3 ;
+    olp:rationale "Uz kausiem liek monētu grupas (trijniekus, pārus), nevis atsevišķas monētas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P15> a olp:Prerequisite ;
+    olp:knowledge kn:jauns_NonAdaptiveWeighings ;
+    olp:rationale "Pirmās divas svēršanas ir noteiktas iepriekš, un secina no abu iznākumu kombinācijas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P16> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.1 ;
+    olp:rationale "Katram iznākumam jāpiekārto iespējamo viltoto pāru kopa."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P17> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.4 ;
+    olp:rationale "Pāris (4,5) ir zināmi īsts un kalpo par etalonu."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_ReferenceObjects ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P18> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.2 ;
+    olp:rationale "Līdzsvars izslēdz svērto pāri; pēdējo pāri nosaka bez svēršanas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S5> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P19> a olp:Prerequisite ;
+    olp:knowledge kn:method_MTH_SymmetryWLOG ;
+    olp:rationale "Pietiek aplūkot trijnieku 1,2,3; pārējie trijnieki ir analoģiski."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Symmetry ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P2> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T38.B1.SR4 ;
+    olp:rationale "Starpība jāsalīdzina ar jutības slieksni 0,2 g."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_ScaleModel ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P20> a olp:Prerequisite ;
+    olp:knowledge kn:method_MTH_ExhaustiveAlgorithms ;
+    olp:rationale "Risinājuma kodols ir pārdomātā secībā veikta gadījumu pārlase."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S5> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P21> a olp:Prerequisite ;
+    olp:knowledge kn:model_WeighingsAndDecisionTree ;
+    olp:rationale "Risinājums ir lēmumu koks, kura katrs zars beidzas ar vienu noteiktu pāri."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_CompleteAlgorithm ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S6> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P3> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T68.B2.SR2 ;
+    olp:rationale "Frāzes \"nav mazāka par 0,2\", \"vismaz 0,2\", \"mazāka par 0,2\" jāpārvērš nosacījumos par starpību."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_ScaleModel ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P4> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR4 ;
+    olp:rationale "Jāuzskaita visi nesakārtotie monētu pāri, kas atbilst svēršanu iznākumiem (3 pāri no trijnieka; 5 pāri no 15)."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P5> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR5 ;
+    olp:rationale "Atlikušie gadījumi jāpārlasa pilnībā, neizlaižot nevienu."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S5> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P6> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.1.1.1 ;
+    olp:rationale "Nestingrās nevienādības lasīšana tekstā ir apgūta jau 4.-6. klasē, pirms temata A9.1."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_ScaleModel ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P7> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.3.4 ;
+    olp:rationale "Pilnā pārlase kā pamatojuma veids pazīstama jau 4.-6. klasē, pirms temata A9.2."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4>,
+        <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S5> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P8> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T16.B1.SR2 ;
+    olp:rationale "Monētu dalīšana grupās un grupas raksturošana ar kopīgu īpašību (\"šajā trijniekā ir abas viltotās\")."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/P9> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T68.B1.SR2 ;
+    olp:rationale "Divu svēršanu secinājumu apvienošana ir kandidātu kopu šķēlums."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_CombineWeighings ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P1> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR4 ;
+    olp:rationale "Jāuzskaita, kā trīs smagās monētas var sadalīties pa kausiem."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P2> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.3.4 ;
+    olp:rationale "Gadījumu (A), (B) pilna aplūkošana."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P3> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T16.B1.SR2 ;
+    olp:rationale "Grupas īpašība \"šajā trijniekā ir vismaz divas smagās\"."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P4> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.1.4 ;
+    olp:rationale "Kvantors \"vismaz divas\" un secinājums no tā."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P5> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.2.1 ;
+    olp:rationale "Vājāks mērķis ļauj iztikt ar divām svēršanām."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Goal ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P6> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.3 ;
+    olp:rationale "Pirmajā svēršanā salīdzina trijniekus (otrajā atrisinājumā - pārus)."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P7> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.1 ;
+    olp:rationale "Iznākumiem piekārto iespējamos sadalījumus."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/P8> a olp:Prerequisite ;
+    olp:knowledge kn:model_WeighingsAndDecisionTree ;
+    olp:rationale "Katrā zarā jānorāda konkrēta 51 g monēta."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_CompleteAlgorithm ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P1> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T16.B1.SR1 ;
+    olp:rationale "Lodītes grupē pēc krāsas, un krāsa nosaka, kuras lodītes ir jēga salīdzināt."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P10> a olp:Prerequisite ;
+    olp:knowledge kn:model_WeighingsAndDecisionTree ;
+    olp:rationale "Divu līmeņu lēmumu koks."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_CompleteAlgorithm ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P2> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR4 ;
+    olp:rationale "Jāuzskaita sešas iespējas un tās, kas paliek pēc pirmās svēršanas."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P3> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.3.4 ;
+    olp:rationale "Abu atlikušo gadījumu aplūkošana ir neliela pilnā pārlase."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P4> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.1.4 ;
+    olp:rationale "Spriedumi ar \"vai nu, vai\" un izslēgšanu."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P5> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T58 ;
+    olp:rationale "3^2 = 9 iznākumi pret 6 iespējām."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P6> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.3 ;
+    olp:rationale "Otrajā atrisinājumā svēršana pa trim, pa vienai no katras krāsas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P7> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.1 ;
+    olp:rationale "Katram iznākumam piekārto kandidātus uz vieglāko lodīti."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P8> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.2 ;
+    olp:rationale "Līdzsvars izslēdz divas krāsas uzreiz."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/P9> a olp:Prerequisite ;
+    olp:knowledge kn:method_MTH_SymmetryWLOG ;
+    olp:rationale "Risinājumā \"nezaudējot vispārīgumu, sarkanā ir smagāka nekā melnā\"."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Symmetry ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P1> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T50 ;
+    olp:rationale "Nezināmās masas apzīmē ar burtiem x un y un spriež par kausu saturu."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P10> a olp:Prerequisite ;
+    olp:knowledge kn:model_WeighingsAndDecisionTree ;
+    olp:rationale "Divu līmeņu lēmumu koks ar atbildi katrā zarā."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_CompleteAlgorithm ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P2> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR4 ;
+    olp:rationale "Jāuzskaita visi ar līdzsvaru saderīgie monētu sadalījumi."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P3> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.3.4 ;
+    olp:rationale "Pilnā pārlase pazīstama jau 4.-6. klasē."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P4> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.1.4 ;
+    olp:rationale "Nosacījuma \"vai nu ..., vai arī ...\" izpratne."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_Goal ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P5> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T16.B1.SR2 ;
+    olp:rationale "Grupas raksturošana ar īpašību (\"abām nesvērtajām ir masa y\")."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P6> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.2.1 ;
+    olp:rationale "Jāizšķir tikai divas situācijas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Goal ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P7> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.3 ;
+    olp:rationale "Trijnieku svēršana un daļēja kausa satura nomaiņa."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P8> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.1 ;
+    olp:rationale "Līdzsvaram atbilst divas dažādas situācijas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/P9> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.2 ;
+    olp:rationale "Otrā svēršana izvēlēta tā, lai 4 + 4 gadījumā līdzsvars nebūtu iespējams."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P1> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR4 ;
+    olp:rationale "Jāuzskaita iespējamie viltoto pāri pēc nelīdzsvara (a,b), (a,c), (b,c), (a,d), (b,d), (c,d)."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P10> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.1 ;
+    olp:rationale "Līdzsvars un nelīdzsvars dod dažādas kandidātu kopas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S3> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P11> a olp:Prerequisite ;
+    olp:knowledge kn:method_MTH_DivideAndConquerAlgorithms ;
+    olp:rationale "Standarta apakšuzdevums \"viena vieglāka no trim ar vienu svēršanu\"."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_OutcomeToCandidates ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P12> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.2 ;
+    olp:rationale "Līdzsvars a pret b nozīmē - abas viltotas vai abas īstas."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P13> a olp:Prerequisite ;
+    olp:knowledge kn:method_MTH_SymmetryWLOG ;
+    olp:rationale "Risinājumā \"simetrijas pēc pieņemsim, ka vieglāka ir a\"."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_Symmetry ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P14> a olp:Prerequisite ;
+    olp:knowledge kn:model_WeighingsAndDecisionTree ;
+    olp:rationale "Katram zaram jābeidzas trešajā svēršanā."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_CompleteAlgorithm ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P2> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T69.B1.SR5 ;
+    olp:rationale "Pēc otrās svēršanas atlikušie gadījumi jāpārlasa pilnībā."@lv ;
+    olp:role olp:DirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P3> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.3.4 ;
+    olp:rationale "Pilnā pārlase pazīstama jau 4.-6. klasē."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_EnumerateCases ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S3>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P4> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T16.B1.SR2 ;
+    olp:rationale "Grupas raksturošana ar īpašību (\"katrā trijniekā tieši viena viltotā\")."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S1>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S2> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P5> a olp:Prerequisite ;
+    olp:knowledge kn:std_M.6.2.1.4 ;
+    olp:rationale "Secinājumi \"vai nu abas viltotas, vai abas īstas\"."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_Elimination ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S2>,
+        <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P6> a olp:Prerequisite ;
+    olp:knowledge kn:vsk1_T19.B2.SR6 ;
+    olp:rationale "C(7,2) = 21 iespēja; noder, vērtējot, vai 3 svēršanas var pietikt."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P7> a olp:Prerequisite ;
+    olp:knowledge kn:psk_T58 ;
+    olp:rationale "3^3 = 27 iznākumu kombinācijas trim svēršanām."@lv ;
+    olp:role olp:IndirectSchool ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P8> a olp:Prerequisite ;
+    olp:knowledge kn:topic_2.5.4.1.3 ;
+    olp:rationale "Pirmajā svēršanā salīdzina trijniekus."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S1> .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/P9> a olp:Prerequisite ;
+    olp:knowledge kn:concept_WeighingInformation ;
+    olp:rationale "21 iespēja pret 27 iznākumiem - rezerve maza, tāpēc pirmajai svēršanai iespējas jādala samērā vienmērīgi."@lv ;
+    olp:role olp:OlympiadSpecific ;
+    olp:supportsSkill olp:SK_GroupSizes ;
+    olp:usedInStep <http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S1> .
+
+kn:concept_WeighingInformation a olp:Concept ;
+    dct:identifier "WeighingInformation" ;
+    skos:prefLabel "Svēršana kā informācijas ieguve (k svēršanas atšķir ne vairāk kā 3^k situācijas)"@lv .
+
+kn:jauns_InsensitiveScale a olp:CandidateTopic ;
+    dct:identifier "InsensitiveScale" ;
+    skos:prefLabel "Nestandarta svaru modelis (svari ar jutības slieksni)"@lv .
+
+kn:jauns_NonAdaptiveWeighings a olp:CandidateTopic ;
+    dct:identifier "NonAdaptiveWeighings" ;
+    skos:prefLabel "Iepriekš fiksētas (no iznākuma neatkarīgas) pirmās svēršanas"@lv .
+
+kn:method_MTH_DivideAndConquerAlgorithms a olp:Method ;
+    dct:identifier "MTH_DivideAndConquerAlgorithms" ;
+    skos:prefLabel "\"Skaldi un valdi\" (dalīšana grupās)"@lv .
+
+kn:method_MTH_ExhaustiveAlgorithms a olp:Method ;
+    dct:identifier "MTH_ExhaustiveAlgorithms" ;
+    skos:prefLabel "Pārlases algoritmi"@lv .
+
+kn:psk_T16.B1.SR1 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T16.B1.SR1" ;
+    dct:source "prog-validate" ;
+    olp:grade 2 ;
+    olp:topicLabel "2.8. Objektu grupēšana"@lv ;
+    skos:definition "Nosauc objektu kopīgās un atšķirīgās īpašības."@lv .
+
+kn:psk_T38.B1.SR4 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T38.B1.SR4" ;
+    dct:source "prog-validate" ;
+    olp:grade 5 ;
+    olp:topicLabel "5.7. Decimāldaļas"@lv ;
+    skos:definition "Salīdzina decimāldaļas."@lv .
+
+kn:psk_T38.B2.SR1 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T38.B2.SR1" ;
+    dct:source "prog-validate" ;
+    olp:grade 5 ;
+    olp:topicLabel "5.7. Decimāldaļas"@lv ;
+    skos:definition "Saskaita un atņem decimāldaļas (ar 2 zīmīgajiem cipariem aiz komata) galvā."@lv .
+
+kn:psk_T50 a olp:CurriculumTopic ;
+    dct:identifier "lv.skola2030.mat1-9#T50" ;
+    dct:source "prog-validate" ;
+    olp:grade 7 ;
+    olp:topicLabel "A7.1. Izteiksmes"@lv ;
+    skos:definition "(viss temats) Lielumu apzīmēšana ar burtiem."@lv .
+
+kn:psk_T68.B1.SR2 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T68.B1.SR2" ;
+    dct:source "prog-validate" ;
+    olp:grade 9 ;
+    olp:topicLabel "A9.1. Lineāras nevienādības un to sistēmas"@lv ;
+    skos:definition "Nosaka kopu šķēlumu un apvienojumu, veido vizualizāciju."@lv .
+
+kn:psk_T68.B2.SR2 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T68.B2.SR2" ;
+    dct:source "prog-validate" ;
+    olp:grade 9 ;
+    olp:topicLabel "A9.1. Lineāras nevienādības un to sistēmas"@lv ;
+    skos:definition "Pārveido informāciju no viena veida citā; vārdisko informāciju \"vismaz\", \"ne vairāk\", \"nepārsniedz\" pārveido matemātisko simbolu valodā."@lv .
+
+kn:psk_T69.B1.SR1 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T69.B1.SR1" ;
+    dct:source "prog-validate" ;
+    olp:grade 9 ;
+    olp:topicLabel "A9.2. Kombinatorika un varbūtību teorija"@lv ;
+    skos:definition "Sistematizē un strukturē informāciju, izvēloties un lietojot atbilstošus grafiskos organizatorus (tabulu, grafu, Eilera-Venna diagrammu)."@lv .
+
+kn:std_M.6.1.1.1 a olp:StandardCode ;
+    dct:identifier "M.6.1.1.1." ;
+    olp:gradeBand "4-6" ;
+    skos:definition "Lasa un veido matemātisku tekstu, demonstrējot izpratni par simbolu lietojumu, pierakstot mērus, nevienādības (to skaitā nestingrās)."@lv .
+
+kn:topic_2.5.4.1.4 a olp:OlympiadTopic ;
+    dct:identifier "2.5.4.1.4" ;
+    skos:prefLabel "Īsta objekta atrašana un izmantošana"@lv .
+
+olp:SK_CombineWeighings a olp:Skill ;
+    skos:prefLabel "Apvienot vairāku svēršanu informāciju vienā kandidātu kopā"@lv .
+
+olp:SK_ReferenceObjects a olp:Skill ;
+    skos:prefLabel "Izmantot objektus, par kuriem jau zināms, ka tie ir īsti (etalons)"@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S1> a olp:SolutionStep ;
+    olp:stepOrder 1 ;
+    rdfs:comment "Mērķis - pietiek atrast vienu smago monētu, nevis visas trīs."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S2> a olp:SolutionStep ;
+    olp:stepOrder 2 ;
+    rdfs:comment "Pirmā svēršana 3 pret 3, divas monētas malā; nelīdzsvars uzreiz dod atbildi."@lv .
+
+kn:psk_T58 a olp:CurriculumTopic ;
+    dct:identifier "lv.skola2030.mat1-9#T58" ;
+    dct:source "prog-validate" ;
+    olp:grade 8 ;
+    olp:topicLabel "A8.1. Pakāpe ar veselu kāpinātāju"@lv ;
+    skos:definition "(viss temats) Pakāpes aprēķināšana, piemēram, 3^3 = 27."@lv .
+
+kn:psk_T69.B1.SR5 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T69.B1.SR5" ;
+    dct:source "prog-validate" ;
+    olp:grade 9 ;
+    olp:topicLabel "A9.2. Kombinatorika un varbūtību teorija"@lv ;
+    skos:definition "Atrisina uzdevumus, izvēloties piemērotu metodi - veicot pilno pārlasi, veidojot grafus, tabulas vai cita veida vizualizāciju."@lv .
+
+kn:topic_2.5.4.2.1 a olp:OlympiadTopic ;
+    dct:identifier "2.5.4.2.1" ;
+    skos:prefLabel "Svēršana ar vājāku mērķi"@lv .
+
+kn:vsk1_T19.B2.SR6 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1#T19.B2.SR6" ;
+    dct:source "prog-validate" ;
+    olp:gradeBand "10-12" ;
+    olp:topicLabel "19. Kopu teorijas elementi un kombinatorika"@lv ;
+    skos:definition "Aprēķina nesakārtotu izlašu skaitu, izmantojot kombināciju skaita formulu vai spriežot."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S6> a olp:SolutionStep ;
+    olp:stepOrder 6 ;
+    rdfs:comment "Pārbaude - visi iznākumi nosegti, katrā zarā ne vairāk kā 4 svēršanas."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S3> a olp:SolutionStep ;
+    olp:stepOrder 3 ;
+    rdfs:comment "Smagākajā kausā ir vismaz divas smagās monētas; salīdzina divas no tām."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S2> a olp:SolutionStep ;
+    olp:stepOrder 2 ;
+    rdfs:comment "Pirmā svēršana - sarkana pret melnu (vai katrā kausā pa vienai no katras krāsas)."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S1> a olp:SolutionStep ;
+    olp:stepOrder 1 ;
+    rdfs:comment "Mērķis - jānoskaidro tikai, kura no divām situācijām pastāv, nevis monētu masas."@lv .
+
+kn:method_MTH_SymmetryWLOG a olp:Method ;
+    dct:identifier "MTH_SymmetryWLOG" ;
+    skos:prefLabel "Simetrija un WLOG spriedumi"@lv .
+
+olp:SK_Goal a olp:Skill ;
+    skos:prefLabel "Precīzi nolasīt mērķi - kas tieši jānoskaidro (visi objekti, viens objekts, tikai īpašība)"@lv .
+
+olp:SK_Symmetry a olp:Skill ;
+    skos:prefLabel "Apvienot simetriskus gadījumus (\"piemēram\", \"nezaudējot vispārīgumu\")"@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S2> a olp:SolutionStep ;
+    olp:stepOrder 2 ;
+    rdfs:comment "Pirmās divas svēršanas pa trim monētām - 1,2,3 pret 4,5,6 un 1,2,4 pret 3,5,6."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S1> a olp:SolutionStep ;
+    olp:stepOrder 1 ;
+    rdfs:comment "Struktūra - vieglā un smagā lodīte ir vienā krāsā, tātad ir trīs krāsas reiz divas lomas, kopā 6 iespējas."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S3> a olp:SolutionStep ;
+    olp:stepOrder 3 ;
+    rdfs:comment "Līdzsvars - abas svērtās sver 100 g, meklētā ir zaļā; salīdzina abas zaļās."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S4> a olp:SolutionStep ;
+    olp:stepOrder 4 ;
+    rdfs:comment "Otrajā svēršanā divas viena kausa monētas aizstāj ar abām nesvērtajām; līdzsvars nozīmē, ka visas vienādas."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S3> a olp:SolutionStep ;
+    olp:stepOrder 3 ;
+    rdfs:comment "Nav līdzsvara - smagākajā kausā visas īstas; vieglākajā (a,b,c) ir viena vai divas viltotās, iespējams, otra ir malā atliktā d."@lv .
+
+kn:psk_T16.B1.SR2 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T16.B1.SR2" ;
+    dct:source "prog-validate" ;
+    olp:grade 2 ;
+    olp:topicLabel "2.8. Objektu grupēšana"@lv ;
+    skos:definition "Izveidotai objektu grupai nosauc kopīgo īpašību."@lv .
+
+kn:topic_2.5.4.1.2 a olp:OlympiadTopic ;
+    dct:identifier "2.5.4.1.2" ;
+    skos:prefLabel "Svēršanas secinājumi no pretējā"@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S2> a olp:SolutionStep ;
+    olp:stepOrder 2 ;
+    rdfs:comment "Pirmā svēršana 3 pret 3; iespējamie sadalījumi 3+0 vai 2+1, abos kāds kauss nosveras."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.10.2/S4> a olp:SolutionStep ;
+    olp:stepOrder 4 ;
+    rdfs:comment "Līdzsvars - abas smagās; nelīdzsvars - smagākā ir meklētā."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S2> a olp:SolutionStep ;
+    olp:stepOrder 2 ;
+    rdfs:comment "Līdzsvars - katrā kausā tieši viena viltotā; katrā trijniekā to atrod ar vienu svēršanu (a pret b, citādi c)."@lv .
+
+kn:model_WeighingsAndDecisionTree a olp:Model ;
+    dct:identifier "WeighingsAndDecisionTree" ;
+    skos:prefLabel "Svēršanu uzdevumi un lēmumu koks"@lv .
+
+kn:psk_T69.B1.SR4 a olp:CurriculumOutcome ;
+    dct:identifier "lv.skola2030.mat1-9#T69.B1.SR4" ;
+    dct:source "prog-validate" ;
+    olp:grade 9 ;
+    olp:topicLabel "A9.2. Kombinatorika un varbūtību teorija"@lv ;
+    skos:definition "Uzskaita visus objektus atbilstoši nosacījumiem (secina, vai elementu secība ir svarīga)."@lv .
+
+kn:std_M.6.2.1.4 a olp:StandardCode ;
+    dct:identifier "M.6.2.1.4." ;
+    olp:gradeBand "4-6" ;
+    skos:definition "Nosaka objektu ar noteiktām īpašībām eksistenci, skaitu, demonstrējot izpratni par nolieguma, vārdu \"eksistē\", \"katrs\", saikļu \"un\", \"vai\", \"vai nu, vai\" lietojumu."@lv .
+
+kn:std_M.6.2.3.4 a olp:StandardCode ;
+    dct:identifier "M.6.2.3.4." ;
+    olp:gradeBand "4-6" ;
+    skos:definition "Pazīstamās situācijās lieto pilno pārlasi, lai pamatotu apgalvojuma patiesumu."@lv .
+
+kn:topic_2.5.4.1.1 a olp:OlympiadTopic ;
+    dct:identifier "2.5.4.1.1" ;
+    skos:prefLabel "Svēršanas iznākumu šķirošana"@lv .
+
+kn:topic_2.5.4.1.3 a olp:OlympiadTopic ;
+    dct:identifier "2.5.4.1.3" ;
+    skos:prefLabel "Objektu grupu svēršana"@lv .
+
+olp:SK_ScaleModel a olp:Skill ;
+    skos:prefLabel "Nolasīt no teksta svaru modeli - kādi iznākumi svēršanai iespējami un ko katrs nozīmē"@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S1> a olp:SolutionStep ;
+    olp:stepOrder 1 ;
+    rdfs:comment "Svaru modelis - kausi ar vienādu monētu skaitu nosveras tikai tad, ja abas viltotās ir vienā kausā (0,1 + 0,1 = 0,2); citādi līdzsvars."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S5> a olp:SolutionStep ;
+    olp:stepOrder 5 ;
+    rdfs:comment "Atlikušos piecus pārus šķir ar svēršanām (1,5) pret (2,6) un (1,6) pret (2,5); ja abās līdzsvars, paliek (3,4)."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S1> a olp:SolutionStep ;
+    olp:stepOrder 1 ;
+    rdfs:comment "Pirmā svēršana 3 pret 3, viena monēta malā."@lv .
+
+olp:SK_CompleteAlgorithm a olp:Skill ;
+    skos:prefLabel "Pierakstīt algoritmu tā, lai nosegti visi iznākumi un nav pārsniegts svēršanu skaits"@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2019.9.2/S4> a olp:SolutionStep ;
+    olp:stepOrder 4 ;
+    rdfs:comment "Nav līdzsvara - vieglākā ir vai nu vieglākajā kausā esošā, vai otra smagākā kausa krāsas lodīte; salīdzina šīs divas."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S3> a olp:SolutionStep ;
+    olp:stepOrder 3 ;
+    rdfs:comment "Zars \"kāda svēršana nosveras\" - viltotās ir divas no trim smagākā kausa monētām; trīs pārus šķir, salīdzinot divus no tiem ar īstu monētu pāri."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.NOL.2020.8.5/S3> a olp:SolutionStep ;
+    olp:stepOrder 3 ;
+    rdfs:comment "Līdzsvars - vai nu visas sešas vienādas, vai katrā kausā divas ar masu x un viena ar masu y, un tad abām nesvērtajām masa ir y."@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LV.VOL.2025.11.1/S4> a olp:SolutionStep ;
+    olp:stepOrder 4 ;
+    rdfs:comment "Svēršana a pret b un pēc tās trešā svēršana, kas izšķir atlikušos gadījumus."@lv .
+
+olp:SK_Elimination a olp:Skill ;
+    skos:prefLabel "Secināt ar izslēgšanu (\"ja abās svēršanās līdzsvars, tad atliek ...\")"@lv .
+
+<http://www.dudajevagatve.lv/eliozo#LOCAL.WGH.001/S4> a olp:SolutionStep ;
+    olp:stepOrder 4 ;
+    rdfs:comment "Zars \"abas reizes līdzsvars\" - viltotās abās svēršanās bija dažādos kausos; no 15 pāriem paliek pieci."@lv .
+
+olp:SK_OutcomeToCandidates a olp:Skill ;
+    skos:prefLabel "Svēršanas iznākumu pārvērst par atlikušo iespēju (kandidātu) kopu"@lv .
+
+olp:DirectSchool a olp:Role ;
+    skos:prefLabel "Tieši izmantota skolas zināšana"@lv .
+
+olp:SK_GroupSizes a olp:Skill ;
+    skos:prefLabel "Izvēlēties, pa cik objektiem likt uz kausiem pirmajās svēršanās"@lv .
+
+olp:SK_EnumerateCases a olp:Skill ;
+    skos:prefLabel "Sistemātiski uzskaitīt un pārlasīt atlikušos gadījumus"@lv .
+
+olp:IndirectSchool a olp:Role ;
+    skos:prefLabel "Netieši izmantota skolas zināšana"@lv .
+
+olp:OlympiadSpecific a olp:Role ;
+    skos:prefLabel "Olimpiādēm specifiska zināšana"@lv .
+
