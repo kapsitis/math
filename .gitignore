@@ -79,6 +79,7 @@ sources/**/figure_previews/*
 sources/**/*.docx
 sources/skolas_tests/**/*.pdf
 problembase/LV.SOL/**/work/*
+problembase/LV.NOL/**/work/*
 
 sources/skolas_olimpiade/*.md
 !sources/skolas_olimpiade/grade10/*

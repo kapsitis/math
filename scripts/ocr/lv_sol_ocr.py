@@ -164,13 +164,17 @@ class YearJob:
         self.work = self.out / "work"
         self.pdfs = {}
         for kind in cfg["kinds"]:
-            path = archive / f"so{nn}_{kind}.pdf"
+            path = archive / f"{self.prefix}{nn}_{kind}.pdf"
             if not path.is_file():
                 raise SystemExit(f"Error: {path} not found")
             self.pdfs[kind] = Pdf(self, kind, path)
 
+    @property
+    def prefix(self):
+        return self.cfg.get("file_prefix", "so")   # so38_uzd.pdf / ro_25_uzd.pdf
+
     def __str__(self):
-        return f"{self.id_prefix} (so{self.nn})"
+        return f"{self.id_prefix} ({self.prefix}{self.nn})"
 
     def tokens(self):
         """All valid figure token prefixes -> (pdf, page)."""
@@ -192,9 +196,11 @@ class YearJob:
             return list(override)
         text = self.kind_md("uzd")
         found = []
-        for m in re.finditer(r"(?<![\d.])(\d{1,2})\.\s*klase", text):
+        rx = self.cfg.get("grade_regex", r"(?<![\d.])(\d{1,2})\.\s*klase")
+        lo, hi = self.cfg.get("grade_range", [4, 12])
+        for m in re.finditer(rx, text):
             g = int(m.group(1))
-            if 4 <= g <= 12 and g not in found:
+            if lo <= g <= hi and g not in found:
                 found.append(g)
         if not found:
             raise SystemExit(f"Error: {self}: no grade headings found; set grades_override")
@@ -312,7 +318,7 @@ def assemble_grade(llm, cfg, job: YearJob, grade, grades):
 
 def crop_token(job: YearJob, token: str, tokens: dict):
     """[[FIG token]] -> (PIL image, width in pt) or None."""
-    m = re.fullmatch(r"(so\d\d_\w+-p\d{3})-(.+)", token)
+    m = re.fullmatch(r"(.+?-p\d{3})-(.+)", token)
     if not m or m.group(1) not in tokens:
         return None
     pdf, page = tokens[m.group(1)]
@@ -395,10 +401,15 @@ def finalize(job: YearJob, grades, report: list):
 
 def finalize_problem(job, pid, block, tokens, meta, report):
     cfg = job.cfg
-    head, sep, sol = block.partition("\n## Atrisinājums")
-    if not sep:
+    # the first solution heading ("## Atrisinājums", or "## Atrisinājums-1" in LV.NOL);
+    # later headings ("## Atrisinājums-2") stay inside the solution text
+    hm = re.search(cfg.get("solution_heading_regex", r"^## Atrisinājums[ \t]*$"), block, flags=re.M)
+    if hm:
+        head, heading, sol = block[:hm.start()], hm.group(0).strip(), block[hm.end():]
+    else:
+        head, heading = block, cfg.get("solution_heading", "## Atrisinājums")
         sol = "\n\n<!-- TODO: atrisinājums nav atrasts -->\n"
-        report.append(f"  {pid}: no '## Atrisinājums' heading")
+        report.append(f"  {pid}: no '{heading}' heading")
     if "TODO: atrisinājums nav atrasts" in sol:
         report.append(f"  {pid}: no solution found")
 
@@ -429,9 +440,12 @@ def finalize_problem(job, pid, block, tokens, meta, report):
         c[0].save(job.out / name)
         return f"![]({name}){{ width={width_attr(cfg, c[1])}px }}"
     sol = FIG_RX.sub(repl, sol)
+    # figure numbers are plain text: "$25.3.$ zīm." -> "25.3. zīm."
+    caption_fix = (r"\$\s*(\d+(?:\.\s*\d+)*\.?)\s*\$(\s*(?:zīm|att))", r"\1\2")
+    head, sol = re.sub(*caption_fix, head), re.sub(*caption_fix, sol)
     head = re.sub(r"\n{3,}", "\n\n", head.rstrip()) + "\n\n"
     sol = re.sub(r"\n{3,}", "\n\n", sol.strip("\n"))
-    return f"{head}{meta}\n\n## Atrisinājums\n\n{sol.strip()}\n"
+    return f"{head}{meta}\n\n{heading}\n\n{sol.strip()}\n"
 
 
 # ---------------------------------------------------------------- main
@@ -439,13 +453,13 @@ def finalize_problem(job, pid, block, tokens, meta, report):
 STAGES = ["render", "ocr", "assemble", "figures"]
 
 
-def main():
-    ap = argparse.ArgumentParser(description="LV.SOL archive PDFs -> content_lv.md + figures")
+def main(default_config="lv_sol.yaml", description="LV.SOL archive PDFs -> content_lv.md + figures"):
+    ap = argparse.ArgumentParser(description=description)
     ap.add_argument("archive")
-    ap.add_argument("names", nargs="*", help="so38 so39 ... (or 38, 1988)")
+    ap.add_argument("names", nargs="*", help="so38 so39 ... / ro_25 ro_26 ... (or 38, 1988)")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--skip", nargs="*", default=[])
-    ap.add_argument("--config", default=str(SCRIPT_DIR / "lv_sol.yaml"))
+    ap.add_argument("--config", default=str(SCRIPT_DIR / default_config))
     ap.add_argument("--stage", choices=STAGES + ["all"], default="all")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--workers", type=int)
@@ -456,13 +470,15 @@ def main():
     rx = re.compile(cfg["file_regex"])
     available = sorted({m.group(1) for f in archive.iterdir() if (m := rx.match(f.name))})
 
+    prefix = cfg.get("file_prefix", "so")
+
     def norm(n):
-        n = str(n).lower().removeprefix("so")
+        n = str(n).lower().removeprefix(prefix).removeprefix(prefix.rstrip("_"))
         return f"{int(n) - cfg.get('year_offset', 1950):02d}" if len(n) == 4 else n
     names = available if args.all else [norm(n) for n in args.names]
     names = [n for n in names if n not in {norm(s) for s in args.skip}]
     if not names:
-        raise SystemExit("Nothing to do: give so<NN> names or --all")
+        raise SystemExit(f"Nothing to do: give {prefix}<NN> names or --all")
     jobs = [YearJob(cfg, archive, n) for n in names]
     last = STAGES.index(args.stage) if args.stage != "all" else len(STAGES) - 1
     forced = args.stage if args.force else None

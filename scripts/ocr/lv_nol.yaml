@@ -1,0 +1,176 @@
+# Latvian national olympiad, 2nd round ("rajonu olimpiāde", later "Valsts matemātikas
+# olimpiādes 2. posms"), archive sources/LV.NOL.ARCHIVE/ro_<NN>_uzd.pdf (problems) and
+# ro_<NN>_atr.pdf (solutions); ro_<NN> is the olympiad of the year 1950 + NN
+# (ro_25 -> LV.NOL.1975, ro_53 -> LV.NOL.2003). Years from 2004 on are already converted.
+#
+# Usage (from the math/ directory):
+#   python scripts/ocr/lv_nol_ocr.py sources/LV.NOL.ARCHIVE ro_25                  # one year
+#   python scripts/ocr/lv_nol_ocr.py sources/LV.NOL.ARCHIVE --all --skip ro_25     # the rest
+# Stages (--stage; default "all"): render, ocr, assemble, figures.
+# Every stage caches its results under <output_dir>/work/; --force redoes a stage.
+# The program is lv_sol_ocr.py; lv_nol_ocr.py only selects this configuration.
+
+file_prefix: 'ro_'
+file_regex: '^ro_(\d\d)_(uzd|atr)\.pdf$'   # group 1 = NN, group 2 = kind
+year_offset: 1950                           # year = 1950 + NN
+problem_id_prefix: 'LV.NOL.{year}'          # IDs: LV.NOL.1975.8.1 (= "25.21" in the PDF)
+output_dir: '{math}/problembase/LV.NOL/lv-nol-{year}'   # {math} = parent of scripts/
+output_md: content_lv.md
+kinds: [uzd, atr]                           # uzd = problems, atr = solutions
+
+# Grade headings ("8. klase") in the transcribed problems file. 1980 also has a 3rd grade.
+grade_regex: '(?m)^[#*\s$]*(\d{1,2})\.\s*\$?\s*klase\b'   # also "## $4.$ klase"
+grade_range: [3, 12]
+# grades_override: {1975: [8, 9, 10, 11]}   # if the detection fails for some year
+
+# First solution heading of every problem; further solutions are "## Atrisinājums-2", ...
+solution_heading_regex: '^## Atrisinājums(-\d+)?[ \t]*$'
+solution_heading: '## Atrisinājums-1'
+
+# The Markdown of an already converted year, shown to the model as a style example.
+example_md: '{math}/problembase/LV.NOL/lv-nol-2004/content_lv.md'
+example_chars: 4000
+
+# Placeholder between every problem statement and its solution (metadata is added later).
+metadata_block: "<small>\n\n* questionType:\n* domain:\n\n</small>\n"
+
+render:
+  dpi: 200
+  trim_padding: 12          # px of white kept around the content after trimming
+
+# Lengths are PDF points (1/72 inch); all pages are A4.
+geometry:
+  margins: {left: 25, right: 25, top: 25, bottom: 25}
+  header:                   # running titles of 2001-2003 (and a few page numbers)
+    zone: 112
+    regex: '(?i)^\s*(\d{1,3}|.*matemātikas olimpiādes.*|.*Neklātienes matemātikas skola.*)\s*$'
+    padding: 2
+  footer:                   # page numbers; "2002./2003. m.g." in 2003
+    zone: 88
+    regex: '^\s*(\d{1,3}|\d{4}\./\d{4}\.\s*m\.\s*g\.)\s*$'
+    padding: 2
+
+# Figure candidates: clusters of vector drawings and raster images (see extract_figures.py).
+figures:
+  padding: 4                # pt of extra space around every cut figure
+  max_page_fraction: 0.6    # larger candidates are ignored
+  min_image_only_height: 20 # smaller raster-only candidates are inline formulas (pt)
+  width_px_per_pt: 1.3      # Markdown width = figure width in pt * this, rounded to 50
+  min_width_px: 100
+  max_width_px: 500
+  cluster:
+    gap: 6
+    min_size: 12
+    min_items: 4
+    min_long: 40
+    min_image_side: 8
+    label_margin: 8
+    label_max_width: 45
+    ignore_text_regex: '^[\s.…]+$'
+  caption_regex: '^\s*(\d+\.)?\s*(\d+)\s*\.\s*(zīm|att)\.?\s*$'
+  marker:
+    regex: '^$'             # no problem-number markers are used here
+
+llm:
+  api_key_env: OPENAI_API_KEY
+  model_env: OPENAI_MODEL
+  model: gpt-5.5
+  image_detail: high
+  max_completion_tokens: 32000
+  workers: 6                # parallel requests
+
+prompts:
+  ocr_system: |
+    You transcribe pages of Latvian mathematics olympiad booklets into Markdown.
+    Answer with the Markdown only, no code fences, no comments.
+  ocr_page: |
+    The two images show page {page} of the file {file} ({kind_text}) of the 2nd round
+    (district round) of the Latvian mathematics olympiad of the school year {school_year}:
+    the first image is the clean page (read the text from it), the second is the same
+    page with numbered red boxes around candidate figures.
+
+    Transcribe ALL text of the page faithfully, in Latvian, in reading order:
+    * Keep headings such as "8. klase", "UZDEVUMI", "ATRISINĀJUMI" as Markdown
+      headings "## ...".
+    * Keep the problem numbers exactly as printed ("25.21.", "40.3.", "5.1.", "1." ...),
+      bold, at the start of the paragraph: **25.21.**
+    * Write every formula, number expression and variable in LaTeX between $...$
+      (display formulas between $$...$$). Write multiplication as \cdot, angles as
+      \angle, degrees as ^{\circ}, triangles as \triangle. Do not change the
+      mathematical content. Fractions, roots and systems of equations are often
+      printed in several lines: rebuild them as one LaTeX formula
+      (\frac, \sqrt, \begin{cases} ... \end{cases}).
+    * Simple tables become Markdown tables. Lists such as a), b) stay as text.
+    * Fix only obvious typos in Latvian words (missing diacritics).
+
+    Figures: in the second image candidate figures are marked with thin red boxes, each
+    with a red number tag at its top-left corner. Where a figure (drawing, diagram,
+    picture, complicated table or grid) is, write on a separate line
+        [[FIG n]]
+    with the number n of its red box, or [[FIG n+m]] if one figure is split into
+    several boxes. Ignore boxes that are not figures (parts of formulas, lines).
+    If a figure has no box (or its box covers only a part of it), write
+    [[FIG x0,y0,x1,y1]] with its bounding box in coordinates scaled to 0..1000
+    of the image width and height.
+    Do not transcribe the labels inside figures; keep the figure caption
+    (e.g. "25.1. zīm.") as a separate line after the [[FIG ...]] line. Figure numbers
+    in captions and references ("25.1. zīm.") are plain text, not LaTeX.
+  assemble_system: |
+    You turn transcribed Latvian mathematics olympiad booklets into a structured
+    Markdown problem base. Answer with the Markdown only, no code fences.
+  assemble_grade: |
+    Below are the transcriptions of the problems file ({uzd_file}) and of the
+    solutions file ({atr_file}) of the 2nd round of the Latvian mathematics olympiad
+    of the school year {school_year}. The olympiad has the grades {grades}.
+
+    Write ALL problems of grade {grade} (the section "{grade}. klase" of the problems
+    file), in their order, with their solutions. Number them 1, 2, 3, ... within the
+    grade; their IDs are {id_prefix}.{grade}.1, {id_prefix}.{grade}.2, ... In the
+    booklets the problems are numbered "<olympiad>.<k>" consecutively over all grades
+    (e.g. "25.21" is the 1st problem of the lowest grade 8 in 1975, "40.6" the 1st problem
+    of grade 6 in 1990), or "<grade>.<k>" / "<k>." within the grade (from 1998 on);
+    the solutions file uses the same numbers. Use the "klase" headings of the problems
+    file to decide which problems belong to grade {grade}.
+
+    Format of every problem (follow the example at the end):
+
+    # <lo-sample/> {id_prefix}.{grade}.<n>
+
+    <problem statement>
+
+    ## Atrisinājums-1
+
+    <solution>
+
+    Rules:
+    * Do not write the original number ("25.21.") or the grade in the text.
+    * Copy the text faithfully; keep $...$ LaTeX formulas. You may fix obvious typos and
+      broken LaTeX, but do not change the mathematics.
+    * If a problem (or its solution) has several parts a), b), c) ..., label them
+      **(A)**, **(B)**, **(C)** ... and start every part on a new paragraph (empty line
+      before it), both in the statement and in the solution.
+    * If the solutions file gives two or more different solutions of the problem
+      (e.g. "1. atrisinājums", "2. atrisinājums", "Cits atrisinājums"), put the second
+      one under the heading "## Atrisinājums-2", the third under "## Atrisinājums-3".
+      Otherwise use only "## Atrisinājums-1".
+    * Copy every [[FIG ...]] line exactly as it is (same characters) to the place
+      where the figure belongs: figures of the problems file go to the statement,
+      figures of the solutions file go to the solution. Keep figure captions
+      ("25.1. zīm.") after them. Never invent [[FIG ...]] lines.
+    * Skip the remark about the source book ("Materiāls ņemts no grāmatas ..."),
+      general instructions ("Tiek vērtēti visi uzdevumi ...") and grading notes
+      ("Īsas norādes vērtēšanai").
+    * If the solutions file has no solution for a problem, write
+      <!-- TODO: atrisinājums nav atrasts --> under "## Atrisinājums-1".
+    * If the solutions file repeats the problem statement, do not repeat it in the
+      solution.
+    * Do not write a <small> section; it is added later.
+
+    === PROBLEMS FILE ({uzd_file}) ===
+    {uzd_md}
+
+    === SOLUTIONS FILE ({atr_file}) ===
+    {atr_md}
+
+    === EXAMPLE OF THE OUTPUT FORMAT (another year) ===
+    {example}
