@@ -640,10 +640,9 @@ rūķīšiem?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: TruthTellersAndLiars, FiniteSequenceArrangement, OptimumProofStructure, CaseAnalysis
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: high
@@ -690,10 +689,9 @@ Vai to var izdarīt?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, FiniteSequenceArrangement, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
 * _mistakesFit: low
@@ -792,10 +790,9 @@ kvadrāts. Pierādi, ka $BDFH$ arī ir kvadrāts!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Polygon, QuadrilateralFamilies, TriangleCongruence, TriangleAngleSum
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, TriangleAngleSum, ParallelogramProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -867,10 +864,9 @@ pieejami tikai:
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DivisionWithRemainder, LinearEquation, CaseAnalysis, Invariant
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -934,10 +930,9 @@ turnīra noslēgumā ir visvairāk punktu.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, FiniteSet, RationalNumbers, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, AveragingArgumentForExistenceOfElement
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -1012,10 +1007,9 @@ vienlaicīgi gan $AB$, gan $CD$ viduspunkts!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Alg
 * _hasSolutionConcept: PointLineSegmentRay, QuadraticFunction, CoordinatePlane, ParallelogramProperties, ProofByContradiction
 * _readingDifficulty: high
-* _domain: Geom,Alg
 * _hasReasoningMethod: ProofByContradiction, ParallelogramProperties, SlopesOnCoordinatePlane
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, ConflatingPropertyAndCriterion, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -1185,10 +1179,9 @@ nevar, izpildot tikai atļautos gājienus?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: LatticeGrid, Coloring, Invariant
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium

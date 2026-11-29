@@ -347,10 +347,9 @@ Pierādīt, ka $(x-y)(z-t)>0$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: ProofByContradiction, CaseAnalysis, BinaryRelation
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, ProofByContradictionInAlgebra
 * _hasReasoningMistake: CaseAnalysisIncomplete, CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
 * _mistakesFit: medium
@@ -382,10 +381,9 @@ ir $180^{\circ}$.)
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, TriangleAngleSum, TriangleCongruence, ParallelPerpendicular
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: AngleChasing, CongruentTriangles, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -469,10 +467,9 @@ un $FF_{1} \perp BC$. Pierādīt, ka $GG_{1} \perp CD$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Polygon, Triangle, TriangleSpecialLines, TriangleCongruence, ParallelPerpendicular
 * _readingDifficulty: high
-* _domain: Geom
 * _hasReasoningMethod: IsoscelesTriangleProperties
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -500,10 +497,9 @@ diplomātus, kas savā starpā sazinoties lieto visas $3$ valodas.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, Coloring, Triangle
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, RuleOfSumDisjointCases
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -541,10 +537,9 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, VietasFormulas, PolynomialAndRoots
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: VietasFormulas, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
 * _mistakesFit: medium
@@ -576,10 +571,9 @@ nogriežņu $AB,\ BD,\ DC,\ CA$ viduspunkti. Pierādīt, ka $XZ \perp YT$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, CircleAndDisk, QuadrilateralFamilies, ParallelPerpendicular
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ParallelogramProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
 * _mistakesFit: medium
@@ -643,10 +637,9 @@ garumu.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: DissectionIntoCongruent, Invariant
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CountingByDoubleCounting, AreaCounting
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -737,10 +730,9 @@ $x^{2}+p_{1}x+q_{1}=0$ un $x^{2}+p_{2}x+q_{2}=0$ arī eksistē atrisinājums.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, ProofByContradiction, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: ProofByContradictionInAlgebra
 * _hasReasoningMistake: CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
 * _mistakesFit: medium
@@ -768,10 +760,9 @@ vienas cilts rūķīši, attālums starp kuriem ir vai nu $a$, vai $b$.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Geom
 * _hasSolutionConcept: PositiveIntegers, EvenOddParity, ProofByContradiction, PigeonholePrinciple
 * _readingDifficulty: high
-* _domain: Comb,NT
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption
 * _mistakesFit: medium
@@ -804,10 +795,9 @@ $EM \perp BC$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: CircleAndDisk, Triangle, TriangleSpecialLines, ParallelPerpendicular
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, UnstatedDirectionAssumption
 * _mistakesFit: medium
@@ -840,10 +830,9 @@ rūķīšus.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, FiniteSet, ProofByContradiction
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium

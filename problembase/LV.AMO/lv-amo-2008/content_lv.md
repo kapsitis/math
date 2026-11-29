@@ -410,10 +410,9 @@ $670 \leq n \leq 1339$.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Tree, FiniteSet, Invariant, ExistenceVsUniversal
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExtremalElementArgument, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -444,10 +443,9 @@ trijstūrī $ACE$ visas malas vienādas savā starpā.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleCongruence, Angle, Polygon
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnstatedDirectionAssumption, WrongAngleDecomposition
 * _mistakesFit: high
@@ -479,10 +477,9 @@ lai nevienam trijstūrim ar trim sarkanām virsotnēm visas malas nebūtu vienā
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Coloring, Triangle, FiniteSet, Invariant
 * _readingDifficulty: high
-* _domain: Comb,Geom
 * _hasReasoningMethod: ConstructiveExampleForExistence, PigeonholePrincipleGeneralized
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, DoubleCountingTheSameObject
 * _mistakesFit: medium
@@ -515,10 +512,9 @@ Pierādīt, ka $x_{1}+x_{2}=x_{3}+x_{4}$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, VietasFormulas, ProofByContradiction
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, VietasFormulas
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete
 * _mistakesFit: medium
@@ -542,10 +538,9 @@ Dots, ka $\frac{a}{b}=\frac{b}{c}=\frac{c}{a}$. Pierādīt, ka $a=b=c$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, EquationSystem
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: RootLossByDivisionByExpression, UnjustifiedCancellationOrCombination
 * _mistakesFit: medium
@@ -613,10 +608,9 @@ Pierādīt, ka $AD=BD$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: PointLineSegmentRay, Angle, TriangleCongruence, Triangle
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, IsoscelesTriangleProperties, AuxiliaryLines
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -649,10 +643,9 @@ turnīra noslēgumā ir visvairāk punktu.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, OptimumProofStructure, RationalNumbers
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, AveragingArgumentForExistenceOfElement
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -719,10 +712,9 @@ grafiki?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticFunction, FunctionConcept, FunctionComposition, CoordinatePlane
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: ParameterizedInvariantValue, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -748,10 +740,9 @@ Pierādīt, ka $MX \perp NY$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, Angle
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: AngleAtCenterAndCircumference, TriangleAngleSum, AngleChasing
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
 * _mistakesFit: medium
@@ -832,10 +823,9 @@ mala pieder
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: LatticeGrid, ParityInvariant, ProofByContradiction, Invariant
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium

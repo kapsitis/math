@@ -409,10 +409,9 @@ var beigties šo skaitļu reizinājums?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PositiveIntegers, PrimeFactorization, DivisibilityRelation, DigitRepresentation, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: PrimeFactorization, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -445,10 +444,9 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, Angle, TriangleCongruence
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -480,10 +478,9 @@ palikusi tikai viena dzīva būtne. Kas tā ir?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: ParityInvariant, Invariant, ProofByContradiction
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: high
@@ -528,10 +525,9 @@ tie abi ir tukši). Kādu lielāko konfekšu daudzumu var apēst?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, Invariant, OptimumProofStructure, CaseAnalysis
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: high
@@ -567,10 +563,9 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, VietasFormulas, VariableExpression
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: VietasFormulas, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
 * _mistakesFit: medium
@@ -597,10 +592,9 @@ risināts, ja katri divi bērni kopā risināja vismaz vienu no tiem?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, OptimumProofStructure, FiniteSet
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, DoubleCountingTheSameObject
 * _mistakesFit: medium
@@ -683,10 +677,9 @@ punkts $M$, ka $\sphericalangle KMB=\sphericalangle BAC$. Pierādīt, ka $KM=AL$
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, ParallelPerpendicular, TriangleCongruence, Angle
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, AuxiliaryLines, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnjustifiedAuxiliaryLineExists, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -722,10 +715,9 @@ Vai tas var gadīties, ja sākotnēji melnas ir $33$ rūtiņas?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Coloring, LatticeGrid, Invariant
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -804,10 +796,9 @@ rūķīšus.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSet, SetIntersection, ExistenceVsUniversal, ProofByContradiction
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ExtremalElementArgument, PigeonholePrincipleBasic, ContradictionForImpossibility
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -845,10 +836,9 @@ punktos $M$, $K$ un $N$. Pierādīt, ka $\sphericalangle BMN=\sphericalangle BMK
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, CircleAndDisk, ParallelPerpendicular, Polygon, Angle
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ParallelLinesAngleProperties, AngleAtCenterAndCircumference, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, UnstatedDirectionAssumption, WrongAngleDecomposition
 * _mistakesFit: medium
@@ -886,10 +876,9 @@ $f(x)+f(x+1)+f(x+2)=0$ arī ir divas saknes.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, QuadraticFunction, PolynomialAndRoots, FunctionConcept
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: CaseAnalysisIncomplete, WrongDirectionOfInequalityChain
 * _mistakesFit: medium

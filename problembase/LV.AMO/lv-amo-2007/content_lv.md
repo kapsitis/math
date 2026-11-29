@@ -454,10 +454,9 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleCongruence, Angle
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -529,10 +528,9 @@ citu.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, PigeonholePrinciple
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts
 * _mistakesFit: medium
@@ -560,10 +558,9 @@ starpība?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: FiniteSequenceArrangement, LinearInequality, OptimumProofStructure
 * _readingDifficulty: high
-* _domain: Alg
 * _hasReasoningMethod: NumericalEstimation, IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, ConcreteToGeneralLeap
 * _mistakesFit: medium
@@ -604,10 +601,9 @@ Pierādīt, ka $x_{1}+x_{2}=x_{3}+x_{4}$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, VietasFormulas, VariableExpression
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, VietasFormulas
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: low
@@ -634,10 +630,9 @@ Aprēķināt **(A)** $\sphericalangle MCB$, **(B)** $\sphericalangle MBC$.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, Angle, TriangleSpecialLines, TriangleCongruence
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, CongruentTriangles, AuxiliaryLines, PerpendicularBisector, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence
 * _mistakesFit: high
@@ -724,10 +719,9 @@ Dzintars savā starpā nesazinās un nespiego, ko dara skatītājs.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DigitRepresentation, PigeonholePrinciple, FiniteSet
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -766,10 +760,9 @@ figūriņas sākuma pozīciju.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: ChessboardColoring, LatticeGrid, Invariant, OptimumProofStructure
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -847,10 +840,9 @@ punktos $M,\ K$ un $N$. Pierādīt, ka $\sphericalangle BMN=\sphericalangle BMK$
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, CircleAndDisk, ParallelPerpendicular, QuadrilateralFamilies, InscribedCentralAngle
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: AngleAtCenterAndCircumference, ParallelLinesAngleProperties, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, UnstatedDirectionAssumption, WrongAngleDecomposition
 * _mistakesFit: medium
@@ -928,10 +920,9 @@ ja **(A)** $n=8$, **(B)** $n=9$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, ParityInvariant, WalkPathCycle
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -971,10 +962,9 @@ monētu daudzums var vienlaicīgi atrasties ar ģerboni uz augšu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: ParityInvariant, Invariant, OptimumProofStructure
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: high

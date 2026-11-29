@@ -364,10 +364,9 @@ būt, ka ne $x$, ne $y$ nesatur savā pierakstā nevienu ciparu $0$?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeFactorization, DivisibilityRelation, DigitRepresentation, LastDigit
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: PrimeFactorization, DivisibilityRules, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityDirection, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -573,10 +572,9 @@ gadīties, ka
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, VietasFormulas, ExistenceVsUniversal, Counterexample
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: VietasFormulas
 * _hasReasoningMistake: ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -607,10 +605,9 @@ turnīra noslēgumā ir visvairāk punktu.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, OptimumProofStructure, RationalNumbers
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, AveragingArgumentForExistenceOfElement, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -641,10 +638,9 @@ bisektrise.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: PointLineSegmentRay, Angle, TriangleSpecialLines, TriangleCongruence
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, AuxiliaryLines, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -731,10 +727,9 @@ vietā uz riņķa līnijas atrastos blakus (vienalga kādā secībā).
 * questionType:A:
 * questionType:B:
 * questionType:C:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, OrderedPair, OptimumProofStructure, PigeonholePrinciple
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, DoubleCountingTheSameObject
 * _mistakesFit: medium
@@ -771,10 +766,9 @@ grafiki?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticFunction, FunctionConcept, FunctionComposition, CoordinatePlane
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: ParameterizedInvariantValue, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: ConcreteToGeneralLeap
 * _mistakesFit: low
@@ -799,10 +793,9 @@ $a+b+c=0$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: PositiveAndNegative, AbsoluteValue, SquareOfSumIdentity
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities, UseTrivialInequalitiesAndAddThem
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: medium
@@ -838,10 +831,9 @@ paralēls $t$ arī tad, ja tas atrodas uz $t$)
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: PointLineSegmentRay, ParallelPerpendicular, Translation, Invariant, ExistenceVsUniversal
 * _readingDifficulty: high
-* _domain: Geom
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim, ConcludingFromZeroOrEdgeCase
 * _mistakesFit: medium
@@ -914,10 +906,9 @@ citādi), un mainīt krāsu uz pretējo visās šīs figūras rūtiņās. Vai, a
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Coloring, ChessboardColoring, LatticeGrid, Invariant
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
