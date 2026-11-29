@@ -159,11 +159,14 @@ $$
 
 # <lo-sample/> LV.SOL.1999.8.2
 
-Kvadrāts sastāv no $4 \times 4$ rūtiņām (skat. 3. zīm.).
+Kvadrāts sastāv no $4 \times 4$ rūtiņām (skat. 3. zīm.). 
 
-![](LV.SOL.1999.8.2.png){ width=100px }
+![3.zīm.](LV.SOL.1999.8.2.png){ width=100px }
 
-3. zīm.
+Uz kvadrāta augšējās malas rūtiņu virsotnēs atzīmēti punkti $C,D,E,F$, 
+bet uz apakšējās malas punkti $A,B$ kā attēlots zīmējumā.
+Atrast leņķu summu: $\angle ACB+\angle ADB+\angle AEB+\angle AFB$. 
+
 
 <small>
    
@@ -176,9 +179,7 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām (skat. 3. zīm.).
 
 Skat. 11. zīm.
 
-![](LV.SOL.1999.8.2A.png){ width=100px }
-
-11. zīm.
+![11.zīm.](LV.SOL.1999.8.2A.png){ width=100px }
 
 No paralelogramu īpašībām seko
 

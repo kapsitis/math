@@ -82,11 +82,9 @@ $1 = 3 + 3 - 5$; $(-1) = 3 + 3 + 3 - 5 - 5$. Tātad var pārvietoties par $1$ st
 
 Kādā salā dzīvo $100$ cilvēku. Daži no viņiem vienmēr runā patiesību, citi vienmēr melo. Katram mājās paslēpts zelta, sudraba vai vara naudas pods (tieši viens!). Katram cilvēkam uzdeva $3$ jautājumus:
 
-**(A)** vai Tev mājās ir zelta nauda?
-
-**(B)** vai Tev mājās ir sudraba nauda?
-
-**(C)** vai Tev mājās ir vara nauda?
+a. Vai Tev mājās ir zelta nauda?  
+b. Vai Tev mājās ir sudraba nauda?  
+c. Vai Tev mājās ir vara nauda?
 
 Uz pirmo jautājumu "jā" atbildēja $70$, uz otro - $60$, uz trešo - $50$ salinieku. Cik salā meļu?
 

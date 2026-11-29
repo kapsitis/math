@@ -609,38 +609,37 @@ To summa ir mazāka par $\frac{\pi n^2}{4}$, no kurienes arī izriet pierādām�
 
 Naturālu skaitļu virkni $(a_n)$ definē šādi:
 
-**(A)** $a_1$ -- patvaļīgs naturāls skaitlis,
-
-**(B)** $a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\ldots$.
+1. $a_1$ -- patvaļīgs naturāls skaitlis,
+2. $a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\ldots$.
 
 Pierādīt, ka šajā virknē
 
-**(C)** bezgalīgi daudzi locekļi nedalās ar $3$,
-
-**(D)** bezgalīgi daudzi locekļi dalās ar $3$.
+**(A)** bezgalīgi daudzi locekļi nedalās ar $3$,
+**(B)** bezgalīgi daudzi locekļi dalās ar $3$.
 
 <small>
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
 ## Atrisinājums-1
 
-**(C)** Pieņemsim, ka virknē ir tikai galīgs skaits locekļu, kas nedalās ar $3$. Tad eksistē pēdējais loceklis $a_m$, kas nedalās ar $3$.
-
+**(A)** Pieņemsim, ka virknē ir tikai galīgs skaits locekļu, kas nedalās ar $3$. Tad eksistē pēdējais loceklis $a_m$, kas nedalās ar $3$.
 Bet tad $a_{m+2}=a_{m+1}+2^{a_{m+1}}$ nedalās ar $3$, jo $a_{m+1}$ dalās ar $3$, bet $2^{a_{m+1}}$ nedalās ar $3$.
-
 Iegūta pretruna, kas pierāda, ka virknē ir bezgalīgi daudz locekļu, kas nedalās ar $3$.
 
-**(D)** Aplūkosim divus gadījumus:
+**(B)** Aplūkosim divus gadījumus:
 
-**(A)** $a_1$ ir pāra skaitlis; tad arī visi virknes locekļi ir pāra skaitļi.
-
+1) $a_1$ ir pāra skaitlis; tad arī visi virknes locekļi ir pāra skaitļi.
 Ievērosim, ka $2^{2k}=4^k\equiv 1^k\equiv 1 \pmod{3}$. Tātad $a_{m+1}\equiv a_m+1 \pmod{3}$; virknes locekļi pēc kārtas pieņems vērtības $0$, $1$, $2$ pēc moduļa $3$; tas nozīmē, ka katrs trešais loceklis dalīsies ar $3$.
 
-**(B)** $a_1$ ir nepāra skaitlis; tad arī visi virknes locekļi ir nepāra skaitļi. Šajā gadījumā $2^{2k+1}=2\cdot 4^k\equiv 2\cdot 1^k\equiv 2 \pmod{3}$, un virknes locekļi pēc moduļa $3$ mainīsies šādi: $0$, $2$, $1$, $0$, $\ldots$. Arī šajā gadījumā katrs trešais virknes loceklis dalīsies ar $3$.
+2) $a_1$ ir nepāra skaitlis; tad arī visi virknes locekļi ir nepāra skaitļi. Šajā gadījumā $2^{2k+1}=2\cdot 4^k\equiv 2\cdot 1^k\equiv 2 \pmod{3}$, un virknes locekļi pēc moduļa $3$ mainīsies šādi: $0$, $2$, $1$, $0$, $\ldots$. Arī šajā gadījumā katrs trešais virknes loceklis dalīsies ar $3$.
 
 Apgalvojums pierādīts.
 

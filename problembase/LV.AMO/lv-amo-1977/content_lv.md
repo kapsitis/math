@@ -249,18 +249,28 @@ Pavisam kopā ir $7 \cdot 8^4 \cdot 13$ šādi skaitļi.
 
 # <lo-sample/> LV.AMO.1977.9.2
 
-Skat. $4.8.$ uzd.
+Dots šaurs leņķis. Starp tā malām doti divi punkti. Izmantojot cirkuli un lineālu, konstruēt vienādsānu trijstūri, kura pamats atrodas uz vienas leņķa malas, virsotne pieder pie otras leņķa malas, bet katrs no diviem dotajiem punktiem pieder pie savas trijstūra sānu malas.
 
 <small>
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1977.8.3
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
 ## Atrisinājums-1
 
-Skat. $4.8.$ uzdevuma atrisinājumu.
+Dots leņķis $\angle KOL=\alpha$ un punkti $N$ un $M$. Konstruēsim punktu $N_1$, kas simetrisks punktam $N$ pret taisni $OK$; $CH\perp OB$. Tad
+
+$$\angle N_1CM=2\angle OCH=2(90^{\circ}-\alpha)=180^{\circ}-2\alpha,$$
+
+un punktu $C$ atrod kā riņķa līnijas loka (tie ir punkti, no kuriem dotais nogrieznis $MN_1$ redzams dotajā leņķī $180^{\circ}-2\alpha$) un taisnes $OK$ krustpunktu. Velkot taisnes $CN$ un $CM$, atrodam to krustpunktus $A$ un $B$ ar taisni $OL$. $ABC$ ir meklētais trijstūris.
+
+![](LV.AMO.1977.8.3A.png){ width=250px }
 
 
 # <lo-sample/> LV.AMO.1977.9.3
@@ -387,18 +397,27 @@ Funkcija $f$ ir periodiska ar periodu $2\pi$; funkcija $g$ nav periodiska.
 
 # <lo-sample/> LV.AMO.1977.10.4
 
-Skat. 4.9. uzdevumu.
+Plakne nokrāsota $3$ dažādās krāsās tā, ka katrs punkts nokrāsots vienā un tikai vienā krāsā. Pierādīt, ka šajā plaknē var atrast tādu taisnleņķa trijstūri, kura visas virsotnes ir nokrāsotas vienā un tajā pašā krāsā.
 
 <small>
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1977.8.4
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
 ## Atrisinājums-1
 
-Skat. 4.9. uzd. atrisinājumu.
+Izvēlēsimies $3$ punktus $A$, $B$, $C$, kas atrodas uz vienas taisnes un nokrāsoti vienā (teiksim $1$.) krāsā un vilksim trīs taisnes, kas iet caur šiem punktiem perpendikulāri $AB$. Ja uz kādas no šīm taisnēm atrodas punkts $D$, kas nokrāsots $1$. krāsā, tad veidojas taisnleņķa trijstūris ar $1$. krāsas virsotnēm.
+
+Pretējā gadījumā uz šīm taisnēm ir tikai $2$. un $3$. krāsas punkti. Uz vienas no šīm taisnēm (skat. $4.3$. zīm.) izvēlēsimies punktus $M$ un $N$, kas nokrāsoti vienā (teiksim $2$.) krāsā. Caur šiem punktiem vilksim taisnes paralēli $AB$; tās krusto pārējās taisnes punktos $P$, $Q$, $R$ un $S$. Ja kāds no punktiem $P$, $Q$, $R$, $S$ ir nokrāsots $2$. krāsā, tad veidojas taisnleņķa trijstūris ar $2$. krāsas virsotnēm. Pretējā gadījumā $PQR$ ir taisnleņķa trijstūris ar $3$. krāsas virsotnēm.
+
+![](LV.AMO.1977.8.4A.png){ width=200px }
+
 
 
 # <lo-sample/> LV.AMO.1977.10.5

@@ -375,18 +375,32 @@ arī dalās ar $133$. Apgalvojums pierādīts.
 
 # <lo-sample/> LV.AMO.1975.10.3
 
-Skat. 2.11. uzd.
+Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa līniju centri.
 
 <small>
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1975.9.1
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
 ## Atrisinājums-1
 
-Skat. 2.11. uzd. atrisinājumu.
+Pieņemsim, ka dotais trijstūris $ABC$ konstruēts (skat. 2.2. zīm.).
+
+![](LV.AMO.1975.9.1A.png){ width=150px }
+
+$O$ ir ievilktās riņķa līnijas centrs, $AD$ un $BE$ bisektrises. Tad
+
+$$\angle AOE=\angle ABE+\angle BAD=\angle EBC+\angle DAC=\angle EAC+\angle DAC=\angle EAO.$$
+
+Tātad $AEO$ ir vienādsānu trijstūris. No šejienes seko konstrukcijas gaita.
+
+Konstruējam apvilkto riņķa līniju un velkam bisektrisi $AO$ līdz tās krustpunktam $D$ ar riņķa līniju. Punktu $E$ konstruējam kā nogriežņa $AO$ vidusperpendikula krustpunktu ar riņķa līniju. Velkam taisni $EO$ līdz tās krustpunktam $B$ ar riņķa līniju. Līdzīgi konstruē punktu $C$.
 
 
 # <lo-sample/> LV.AMO.1975.10.4
@@ -456,34 +470,60 @@ Atbilde: $x=\pi+2\pi k,\ k \in Z;\ x=-\frac{\pi}{2}+2\pi k,\ k \in Z$.
 
 # <lo-sample/> LV.AMO.1975.11.2
 
-Skat. 2.11. uzd.
+Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa līniju centri.
 
 <small>
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1975.9.1A
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
 ## Atrisinājums-1
 
-Skat. 2.11. uzd. atrisinājumu.
+Pieņemsim, ka dotais trijstūris $ABC$ konstruēts (skat. 2.2. zīm.).
+
+![](LV.AMO.1975.9.1A.png){ width=150px }
+
+$O$ ir ievilktās riņķa līnijas centrs, $AD$ un $BE$ bisektrises. Tad
+
+$$\angle AOE=\angle ABE+\angle BAD=\angle EBC+\angle DAC=\angle EAC+\angle DAC=\angle EAO.$$
+
+Tātad $AEO$ ir vienādsānu trijstūris. No šejienes seko konstrukcijas gaita.
+
+Konstruējam apvilkto riņķa līniju un velkam bisektrisi $AO$ līdz tās krustpunktam $D$ ar riņķa līniju. Punktu $E$ konstruējam kā nogriežņa $AO$ vidusperpendikula krustpunktu ar riņķa līniju. Velkam taisni $EO$ līdz tās krustpunktam $B$ ar riņķa līniju. Līdzīgi konstruē punktu $C$.
 
 
 # <lo-sample/> LV.AMO.1975.11.3
 
-Skat. 2.17. uzd.
+Pierādīt, ka $11^{n+2} + 12^{2n+1}$ dalās ar $133$, ja $n$ ir naturāls skaitlis.
 
 <small>
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1975.10.2
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
 ## Atrisinājums-1
 
-Skat. 2.17. uzd. atrisinājumu.
+Apgalvojumu pierādīsim ar indukciju.
+
+Ja $n=0$, tad $11^2 + 12 = 133$ dalās ar $133$.
+
+Pieņemsim, ka $11^{k+2} + 12^{2k+1}$ dalās ar $133$. Tad
+
+$$11^{k+3} + 12^{2k+3} = 11\left(11^{k+2} + 12^{2k+1}\right) - 11 \cdot 12^{2k+1} + 12^{2k+3} = 11\left(11^{k+2} + 12^{2k+1}\right) + 133 \cdot 12^{2k+1}$$
+
+arī dalās ar $133$. Apgalvojums pierādīts.
 
 
 # <lo-sample/> LV.AMO.1975.11.4

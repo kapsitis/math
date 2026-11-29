@@ -1326,18 +1326,15 @@ Kvadrāts sastāv no $n \times n$ vienādām kvadrātiskām rūtiņām. Divas r�
 sauc par blakus rūtiņām, ja tām ir kopīga mala. Sākumā visas rūtiņas ir baltas.
 Ar vienu gājienu atļauts nokrāsot melnā krāsā
 
-**(A)** vienu baltu rūtiņu, ja visas tās blakus rūtiņas ir baltas,
-
-**(B)** no divām baltām rūtiņām sastāvošu taisnstūri, ja tieši divas no tam 
-blakus esošām rūtiņām jau ir melnas,
-
-**(C)** no četrām baltām rūtiņām sastāvošu kvadrātu, ja visas $8$ tam blakus 
+a. vienu baltu rūtiņu, ja visas tās blakus rūtiņas ir baltas,
+b. no divām baltām rūtiņām sastāvošu taisnstūri, ja tieši divas no tam 
+   blakus esošām rūtiņām jau ir melnas,
+c. no četrām baltām rūtiņām sastāvošu kvadrātu, ja visas $8$ tam blakus 
 esošās rūtiņas jau ir melnas.
 
 Vai var nokrāsot melnu visu kvadrātu, ja
 
-**(A)** $n=8$
-
+**(A)** $n=8$,  
 **(B)** $n=13$?
 
 <small>
@@ -1346,6 +1343,10 @@ Vai var nokrāsot melnu visu kvadrātu, ja
 * questionType:B:
 * questionType:C:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

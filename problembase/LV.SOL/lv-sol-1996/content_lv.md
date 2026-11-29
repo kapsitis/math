@@ -517,11 +517,19 @@ dalās ar $37$.
 
 # <lo-sample/> LV.SOL.1996.8.4
 
-Vienādmalu trijstūris sagriezts $25$ mazos trijstūrīšos (skat. $2.$ zīm.).
+Vienādmalu trijstūris sagriezts $25$ mazos trijstūrīšos (skat. 2.zīm.).
 
-![](LV.SOL.1996.8.4.png){ width=200px }
+![2.zīm](LV.SOL.1996.8.4.png){ width=200px }
 
-$2.$ zīm..
+Katrā trijstūrītī sēž viena muša. Kādā brīdī visas mušas vienlaicīgi paceļas
+gaisā un pēc tam atkal nolaižas tā, ka katrā trijstūrītī atkal ir tieši viena
+muša. Zināms, ka katra muša nolaidās vai nu tajā pašā trijstūrītī, kurā tā
+sēdēja sākumā, vai arī kādā blakus trijstūrītī (divus trijstūrīšus sauc par
+blakus trijstūrīšiem, ja tiem ir kopīga mala).
+
+Pierādīt, ka vismaz $5$ mušas nolaidās tajos pašos trijstūrīšos, kuros tās
+sēdēja sākumā.
+
 
 <small>
    
