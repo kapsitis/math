@@ -1,0 +1,136 @@
+# Latvian open mathematics olympiad ("Latvijas atklātā matemātikas olimpiāde"), archive
+# sources/LV.AMO.ARCHIVE/amo<N>uzd.doc (problems) and amo<N>atr.doc (solutions); amo<N> is
+# the olympiad of the calendar year 1973 + N (amo1 -> LV.AMO.1974, amo29 -> LV.AMO.2002).
+# amo25 (1998) is missing from the archive.
+#
+# Usage (from the math/ directory):
+#   python scripts/ocr/lv_amo_ocr.py sources/LV.AMO.ARCHIVE amo1               # one year
+#   python scripts/ocr/lv_amo_ocr.py sources/LV.AMO.ARCHIVE --all --skip amo1  # the rest
+# Stages (--stage; default "all"): convert, split, assemble, figures.
+
+file_regex: '^amo(\d+)(uzd|atr)\.doc$'    # group 1 = N, group 2 = kind
+year_offset: 1973                          # year = 1973 + N
+problem_id_prefix: 'LV.AMO.{year}'
+output_dir: '{math}/problembase/LV.AMO/lv-amo-{year}'
+output_md: content_lv.md
+
+# LibreOffice (doc -> docx, pdf; wmf/emf -> pdf) and Pandoc (docx -> Markdown).
+soffice: 'C:/Program Files/LibreOffice/program/soffice.exe'
+pandoc: pandoc
+
+# The Markdown of an already converted year, shown to the model as a style example.
+example_md: '{math}/problembase/LV.AMO/lv-amo-2004/content_lv.md'
+example_chars: 4000
+
+# Placeholder between every problem statement and its solution.
+metadata_block: "<small>\n\n* questionType:\n* domain:\n\n</small>\n"
+solution_heading: '## Atrisinājums-1'
+
+render:
+  page_dpi: 130             # page PNGs shown to the model next to the extracted text
+  vector_dpi: 200           # WMF/EMF drawings are rendered at this resolution
+  trim_padding: 8
+
+figures:
+  px_per_inch: 96           # Markdown width = width in the document * this, rounded to 50
+  min_width_px: 30
+  max_width_px: 550
+
+llm:
+  api_key_env: OPENAI_API_KEY
+  model_env: OPENAI_MODEL
+  model: gpt-5.5
+  image_detail: high
+  max_completion_tokens: 40000
+  workers: 6
+
+prompts:
+  assemble_system: |
+    You turn Latvian mathematics olympiad problems and solutions, converted
+    automatically from old Word documents, into a clean structured Markdown problem
+    base. Answer with the Markdown only, no code fences, no comments outside the format.
+  assemble_grade: |
+    Below is the automatic Markdown conversion (Pandoc) of the problems of grade {grade}
+    from the file {uzd_file} and of the matching part of the solutions file {atr_file}
+    of the Latvian open mathematics olympiad (Latvijas {nn}. atklātā matemātikas
+    olimpiāde) of the school year {school_year}. The images after this text are the
+    printed pages of the same documents (problems pages first, then solutions pages);
+    use them to check formulas and symbols that the conversion lost or garbled.
+
+    The problems of grade {grade} are, in this order: {labels}.
+    Their IDs are {ids}.
+    The solutions part has the same problem numbers (the original numbering may have
+    typos, e.g. a number repeated); it may also contain solutions of a neighbouring
+    problem of another grade - ignore those. Match by number and by content.
+
+    Write every problem of grade {grade} with its solution, in this format (follow the
+    example at the end):
+
+    # <lo-sample/> {id_prefix}.{grade}.<n>
+
+    <problem statement>
+
+    ## Atrisinājums-1
+
+    <solution>
+
+    Rules:
+    * Do not write the original problem number ("{sample_label}") or the grade in the text.
+    * Be a faithful transcriber, not an editor: the text and the mathematics must say
+      exactly what the printed page says. Fix only obvious typos, missing diacritics
+      and conversion damage. Do NOT rewrite, shorten or extend solutions, do NOT add
+      your own reasoning, cases or conclusions, do NOT "correct" answers or formulas
+      and do NOT rename symbols (keep \Delta if the page has Δ). If you believe the
+      printed mathematics is wrong or incomplete, keep it as printed and add a CHECK
+      note (see below).
+    * Write ALL mathematics in LaTeX between $...$: variables and point names ($p$,
+      $ABC$, $\angle ABC$), numbers inside formulas, equations, inequalities. Plain
+      numbers in running text may stay as $5$ or 5 - prefer $...$ as in the example.
+      Keep inline formulas inline, as in the source; only a formula that stands on a
+      line of its own on the page becomes a display formula, written on one line as
+      $$...$$ (an aligned system may use \begin{cases}). Use \frac, not \dfrac.
+      Write degrees as ^{\circ}, multiplication as \cdot, and clean up Pandoc artefacts:
+      p^2^ -> $p^2$, x~1~ -> $x_1$, \text{180}{^\circ} -> 180^{\circ}, \text{AOC} -> AOC,
+      \text{sin} -> \sin, \text{arctg} -> \operatorname{arctg}.
+    * The old documents used symbol fonts that the conversion often loses: an empty
+      "$$" or a strange character ("³" = \geq, "£" = \leq, "¹" = \neq, "Þ" = \Rightarrow,
+      "Û" = \Leftrightarrow, "Î" = \in, "Ð" = \angle, "^" may be \perp, "×" = \cdot,
+      "¾" = a dash, "®" = \to, "»" = \approx, "±" = \pm) must be restored; look at the
+      page images when in doubt.
+    * Parts of a problem: label them **(A)**, **(B)**, **(C)** ... (instead of a), b), c))
+      and start every part on a new paragraph, in the statement and in the solution.
+    * Several solutions ("1. atrisinājums", "2. atrisinājums") become
+      "## Atrisinājums-1", "## Atrisinājums-2"; remarks ("Piezīme") stay in the solution.
+    * Images: the text contains image markers [[IMG name]] (listed below with their size
+      in the document). A marker is either a figure (drawing, diagram, table picture) -
+      then copy the marker line exactly, on its own line, to where the figure belongs
+      (statement figures in the statement, solution figures in the solution) - or a
+      formula or symbol embedded as a picture (usually small, inside a sentence) - then
+      replace the marker by the LaTeX formula as you read it on the page image.
+      Never invent markers. Keep figure references in the text ("57. zīm.").
+    * Simple tables become Markdown tables.
+    * If the solutions part has no solution for a problem, write
+      <!-- TODO: atrisinājums nav atrasts --> under "## Atrisinājums-1". If the
+      solution is only an answer, write the answer.
+    * If a statement or solution has a MAJOR deficiency you could not repair (text
+      missing or cut off, unreadable formula, solution belongs to a different problem,
+      a figure needed but missing, a printed answer or formula that looks
+      mathematically wrong), add a line
+      <!-- CHECK: <short reason in English> -->
+      at the end of that problem's block. Do not use it for minor fixes. Short
+      sketches, hints and answer-only solutions are normal in this book: do not flag
+      a solution only because it is brief.
+    * Write a dash in text as " - " (not "--").
+    * Do not write a <small> section; it is added later.
+
+    === IMAGE MARKERS ===
+    {images}
+
+    === PROBLEMS OF GRADE {grade} ({uzd_file}) ===
+    {uzd_md}
+
+    === SOLUTIONS ({atr_file}) ===
+    {atr_md}
+
+    === EXAMPLE OF THE OUTPUT FORMAT (another year) ===
+    {example}

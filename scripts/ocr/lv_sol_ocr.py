@@ -29,6 +29,15 @@ Pipeline (all intermediate files are in <output_dir>/work/):
                placeholder before every "## Atrisinājums", content_lv.md, work/report.txt
 To fix a problem by hand, edit a file in work/ocr or work/grades and rerun the later
 stages (e.g. --stage figures), which reuse everything that is cached.
+
+Optional config keys (used by lv_vol.yaml):
+  file_name     PDF name pattern, e.g. '{nn}repol_{kind}.pdf' (default '<file_prefix><nn>_<kind>.pdf')
+  extra_parts   parts after the main olympiad with their own ID prefix (LV.VOL: the team
+                selection contest -> LV.TST.<year>.<group>.<n>); each one is assembled by one
+                request into work/grades/<name>.md and appended to content_lv.md
+  figures.grow_gap / grow_max   grow cut figures over nearby ink (labels the detector missed)
+Figures the model locates itself ([[FIG x0,y0,x1,y1]]) are snapped to the PDF vector drawings
+inside the estimate, then grown over nearby labels.
 """
 import argparse
 import concurrent.futures as cf
@@ -47,7 +56,7 @@ from PIL import Image, ImageDraw, ImageOps
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from pdf_ocr import OpenAIClient, PageRenderer, fill, strip_fences  # noqa: E402
-from extract_figures import PageAnalyzer, union  # noqa: E402
+from extract_figures import PageAnalyzer, touches, union  # noqa: E402
 
 SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
 MATH_DIR = SCRIPT_DIR.parent.parent
@@ -164,7 +173,9 @@ class YearJob:
         self.work = self.out / "work"
         self.pdfs = {}
         for kind in cfg["kinds"]:
-            path = archive / f"{self.prefix}{nn}_{kind}.pdf"
+            pattern = cfg.get("file_name")   # e.g. '{nn}repol_{kind}.pdf' (LV.VOL)
+            name = fill(pattern, nn=nn, kind=kind) if pattern else f"{self.prefix}{nn}_{kind}.pdf"
+            path = archive / name
             if not path.is_file():
                 raise SystemExit(f"Error: {path} not found")
             self.pdfs[kind] = Pdf(self, kind, path)
@@ -194,7 +205,7 @@ class YearJob:
         override = (self.cfg.get("grades_override") or {}).get(self.year)
         if override:
             return list(override)
-        text = self.kind_md("uzd")
+        text = self.main_part(self.kind_md("uzd"))
         found = []
         rx = self.cfg.get("grade_regex", r"(?<![\d.])(\d{1,2})\.\s*klase")
         lo, hi = self.cfg.get("grade_range", [4, 12])
@@ -206,7 +217,21 @@ class YearJob:
             raise SystemExit(f"Error: {self}: no grade headings found; set grades_override")
         return sorted(found)
 
+    def main_part(self, text):
+        """The problems text before an extra part (e.g. LV.VOL team selection contest)."""
+        for part in self.cfg.get("extra_parts") or []:
+            m = re.search(part["detect_regex"], text)
+            if m:
+                text = text[:m.start()]
+        return text
+
+    def extra_parts(self):
+        """Extra parts (config extra_parts) present in this year's problems file."""
+        text = self.kind_md("uzd")
+        return [p for p in self.cfg.get("extra_parts") or [] if re.search(p["detect_regex"], text)]
+
     def grade_md(self, grade):
+        """work/grades/<grade>.md, or work/grades/<name>.md for an extra part."""
         return self.work / "grades" / f"{grade}.md"
 
 
@@ -314,6 +339,19 @@ def assemble_grade(llm, cfg, job: YearJob, grade, grades):
     out.write_text(md.strip() + "\n", encoding="utf-8")
 
 
+def assemble_extra(llm, cfg, job: YearJob, part):
+    """One request for a whole extra part (e.g. the LV.VOL team selection contest)."""
+    p = cfg["prompts"]
+    user = fill(p[part["prompt"]], uzd_file=job.pdfs["uzd"].path.name,
+                atr_file=job.pdfs["atr"].path.name, school_year=job.school_year, year=job.year,
+                id_prefix=fill(part["id_prefix"], year=job.year), example=example_text(cfg))
+    user = user.replace("{uzd_md}", job.kind_md("uzd")).replace("{atr_md}", job.kind_md("atr"))
+    md = llm.ask(p["assemble_system"], user, what=f"{job} {part['name']}")
+    out = job.grade_md(part["name"])
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(md.strip() + "\n", encoding="utf-8")
+
+
 # ---------------------------------------------------------------- stage 4: figures, final Markdown
 
 def crop_token(job: YearJob, token: str, tokens: dict):
@@ -334,6 +372,23 @@ def crop_token(job: YearJob, token: str, tokens: dict):
                img.width * x1 // 1000 + 1, img.height * y1 // 1000 + 1)
         if box[2] - box[0] < 5 or box[3] - box[1] < 5:
             return None
+        snapped = snap_bbox(job, pdf, page, info, box)
+        if snapped:
+            r = snapped
+            pad = job.cfg["figures"].get("padding", 4)
+            clip, crop, s = info["clip"], info["crop"], info["scale"]
+            box = (int((r[0] - pad - clip[0]) * s - crop[0]), int((r[1] - pad - clip[1]) * s - crop[1]),
+                   int((r[2] + pad - clip[0]) * s - crop[0]) + 1,
+                   int((r[3] + pad - clip[1]) * s - crop[1]) + 1)
+            box = (max(0, box[0]), max(0, box[1]), min(img.width, box[2]), min(img.height, box[3]))
+            # labels that are not separate text lines (a row "1234  A  5678"): grow the box
+            # while there is ink closer than ~6 pt, at most 10% beyond the model's estimate
+            mx, my = (x1 - x0) * img.width // 10000, (y1 - y0) * img.height // 10000
+            limit = (img.width * x0 // 1000 - mx, img.height * y0 // 1000 - my,
+                     img.width * x1 // 1000 + mx, img.height * y1 // 1000 + my)
+            box = grow_to_whitespace(img, box, limit, gap=int(6 * s),
+                                     blocked=text_lines_px(pdf, page, info))
+            return img.crop(box), (box[2] - box[0]) / s
         part = img.crop(box)
         mask = ImageOps.invert(part.convert("L")).point(lambda v: 255 if v > 10 else 0)
         if mask.getbbox():
@@ -350,7 +405,113 @@ def crop_token(job: YearJob, token: str, tokens: dict):
     box = (int((r[0] - pad - clip[0]) * s - crop[0]), int((r[1] - pad - clip[1]) * s - crop[1]),
            int((r[2] + pad - clip[0]) * s - crop[0]) + 1, int((r[3] + pad - clip[1]) * s - crop[1]) + 1)
     box = (max(0, box[0]), max(0, box[1]), min(img.width, box[2]), min(img.height, box[3]))
+    fcfg = job.cfg["figures"]
+    if fcfg.get("grow_gap"):    # labels the detector missed (a "C" just beyond the box)
+        m = int(fcfg.get("grow_max", 15) * s)
+        box = grow_to_whitespace(img, box, (box[0] - m, box[1] - m, box[2] + m, box[3] + m),
+                                 gap=int(fcfg["grow_gap"] * s), blocked=text_lines_px(pdf, page, info))
+        return img.crop(box), (box[2] - box[0]) / s
     return img.crop(box), r[2] - r[0] + 2 * pad
+
+
+def snap_bbox(job: YearJob, pdf: Pdf, page_no, info, box_px):
+    """A figure box estimated by the model (px of the page PNG) -> the union (pt) of the
+    PDF vector drawings and raster images inside it plus their short text labels, or None
+    if there are none (e.g. a scanned page). The model's estimates are often a little off:
+    they cut off a row of the figure or include the caption and the next text line."""
+    clip, crop, s = info["clip"], info["crop"], info["scale"]
+    to_pt = lambda x, y: ((x + crop[0]) / s + clip[0], (y + crop[1]) / s + clip[1])  # noqa: E731
+    bx0, by0 = to_pt(box_px[0], box_px[1])
+    bx1, by1 = to_pt(box_px[2], box_px[3])
+    # tolerate an estimate that is too small by 10% of its size on every side
+    mx, my = 0.1 * (bx1 - bx0), 0.1 * (by1 - by0)
+    area = (bx0 - mx, by0 - my, bx1 + mx, by1 + my)
+    page = pdf.doc[page_no - 1]
+    items = [rotated(page, d["rect"]) for d in page.get_drawings()]
+    items += [rotated(page, i["bbox"]) for i in page.get_image_info()]
+    inside = [r for r in items
+              if r[0] >= area[0] and r[1] >= area[1] and r[2] <= area[2] and r[3] <= area[3]
+              and (r[2] - r[0]) + (r[3] - r[1]) > 1]
+    if not inside:
+        return None
+    u = union(inside)
+    c = job.cfg["figures"].get("cluster", {})
+    an = pdf.analyzer
+    ignore = re.compile(c.get("ignore_text_regex", r"^[\s.…]+$"))
+    labels = [rotated(page, b) for b, text in an.lines(page_no)
+              if abs(rotated(page, b)[2] - rotated(page, b)[0]) <= c.get("label_max_width", 45)
+              and not ignore.match(text) and not an.caption_rx.match(text)]
+    for _ in range(3):          # labels next to labels ("1234" above an arrow)
+        near = [b for b in labels if touches(u, b, c.get("label_margin", 8))]
+        new = union([u] + near) if near else u
+        if tuple(new) == tuple(u):
+            break
+        u = new
+    return (max(u[0], clip[0]), max(u[1], clip[1]), min(u[2], clip[2]), min(u[3], clip[3]))
+
+
+def rotated(page, r):
+    """A rect of the unrotated page (text, drawings) -> coordinates of the displayed page."""
+    if not page.rotation:
+        return tuple(r)
+    return tuple(pymupdf.Rect(r) * page.rotation_matrix)
+
+
+PROSE_RX = re.compile(r"[^\W\d_]{3,}")
+
+
+def text_lines_px(pdf: Pdf, page_no, info):
+    """Boxes (px of the page PNG) of text lines that are not figure labels: prose (two or
+    more words of 3+ letters) and figure captions."""
+    clip, crop, s = info["clip"], info["crop"], info["scale"]
+    out = []
+    page = pdf.doc[page_no - 1]
+    for b, text in pdf.analyzer.lines(page_no):
+        b = rotated(page, b)
+        if len(PROSE_RX.findall(text)) >= 2 or pdf.analyzer.caption_rx.match(text):
+            out.append((int((b[0] - clip[0]) * s - crop[0]) - 1, int((b[1] - clip[1]) * s - crop[1]) - 1,
+                        int((b[2] - clip[0]) * s - crop[0]) + 2, int((b[3] - clip[1]) * s - crop[1]) + 2))
+    return out
+
+
+def grow_to_whitespace(img, box, limit, gap, blocked=()):
+    """Move every edge of box (px) outwards while there is ink within `gap` px beyond it
+    (inside the current extent of the other axis), but not beyond `limit`. Ink inside the
+    `blocked` boxes (text lines) does not count."""
+    import numpy as np
+    ink = np.asarray(img.convert("L")) < 160
+    if blocked:
+        ink = ink.copy()
+        for bx0, by0, bx1, by1 in blocked:
+            ink[max(0, by0):max(0, by1), max(0, bx0):max(0, bx1)] = False
+    h, w = ink.shape
+    x0, y0, x1, y1 = box
+    lx0, ly0, lx1, ly1 = max(0, limit[0]), max(0, limit[1]), min(w, limit[2]), min(h, limit[3])
+    changed = True
+    while changed:
+        changed = False
+        start = max(ly0, y0 - gap)
+        band = ink[start:y0, x0:x1]                       # above
+        if y0 > ly0 and band.any():
+            y0 = max(ly0, start + int(np.argmax(band.any(axis=1))) - 2); changed = True
+        band = ink[y1:min(ly1, y1 + gap), x0:x1]          # below
+        if y1 < ly1 and band.any():
+            y1 = min(ly1, y1 + int(np.nonzero(band.any(axis=1))[0].max()) + 3); changed = True
+        start = max(lx0, x0 - gap)
+        band = ink[y0:y1, start:x0]                       # left
+        if x0 > lx0 and band.any():
+            x0 = max(lx0, start + int(np.argmax(band.any(axis=0))) - 2); changed = True
+        band = ink[y0:y1, x1:min(lx1, x1 + gap)]          # right
+        if x1 < lx1 and band.any():
+            x1 = min(lx1, x1 + int(np.nonzero(band.any(axis=0))[0].max()) + 3); changed = True
+    # the padding may reach into a text line just above or below the figure: cut it off
+    for bx0, by0, bx1, by1 in blocked:
+        if bx0 < x1 and x0 < bx1 and by0 < y1 and y0 < by1:
+            if by0 < y0 and by1 < y1:
+                y0 = by1
+            elif by1 > y1 and by0 > y0:
+                y1 = by0
+    return x0, y0, x1, y1
 
 
 def side_by_side(images, gap=30):
@@ -395,7 +556,31 @@ def finalize(job: YearJob, grades, report: list):
         report.append(line)
         for pid, block in zip(ids, blocks):
             blocks_out.append(finalize_problem(job, pid, block, tokens, meta, report))
-    md = "\n\n\n".join(b.strip() for b in blocks_out) + "\n"
+    for part in job.extra_parts():
+        prefix = fill(part["id_prefix"], year=job.year)
+        for old in job.out.glob(f"{prefix}.*.png"):
+            old.unlink()
+        f = job.grade_md(part["name"])
+        if not f.exists():
+            report.append(f"{part['name']}: MISSING {f.name}")
+            continue
+        blocks = re.split(r"(?m)^(?=# <lo-sample/>)", f.read_text(encoding="utf-8"))
+        blocks = [b for b in blocks if b.startswith("# <lo-sample/>")]
+        ids = [b.splitlines()[0].replace("# <lo-sample/>", "").strip() for b in blocks]
+        id_rx = re.compile(re.escape(prefix) + r"\.\d{1,2}(_\d{1,2})?\.\d{1,2}")
+        bad = [i for i in ids if not id_rx.fullmatch(i)]
+        dup = sorted({i for i in ids if ids.count(i) > 1})
+        groups = {}
+        for i in ids:
+            groups.setdefault(i.rsplit(".", 1)[0].removeprefix(prefix + "."), []).append(i)
+        line = f"{part['name']}: {len(blocks)} problems, groups " + ", ".join(
+            f"{g}:{len(v)}" for g, v in groups.items())
+        if bad or dup:
+            line += f"  WARNING: bad IDs {bad} duplicates {dup}"
+        report.append(line)
+        for pid, block in zip(ids, blocks):
+            blocks_out.append(finalize_problem(job, pid, block, tokens, meta, report))
+    md ="\n\n\n".join(b.strip() for b in blocks_out) + "\n"
     (job.out / cfg.get("output_md", "content_lv.md")).write_text(md, encoding="utf-8")
 
 
@@ -473,6 +658,8 @@ def main(default_config="lv_sol.yaml", description="LV.SOL archive PDFs -> conte
     prefix = cfg.get("file_prefix", "so")
 
     def norm(n):
+        if cfg.get("file_name"):          # '26repol' / '26' / '1976' -> '26'
+            n = re.search(r"\d+", str(n)).group(0)
         n = str(n).lower().removeprefix(prefix).removeprefix(prefix.rstrip("_"))
         return f"{int(n) - cfg.get('year_offset', 1950):02d}" if len(n) == 4 else n
     names = available if args.all else [norm(n) for n in args.names]
@@ -517,6 +704,11 @@ def main(default_config="lv_sol.yaml", description="LV.SOL archive PDFs -> conte
             if forced == "assemble" or not job.grade_md(g).exists():
                 tasks.append((f"{job} grade {g}",
                               lambda job=job, g=g, gs=grades: assemble_grade(llm, cfg, job, g, gs)))
+        for part in job.extra_parts():
+            log(f"{job}: extra part {part['name']}")
+            if forced == "assemble" or not job.grade_md(part["name"]).exists():
+                tasks.append((f"{job} {part['name']}",
+                              lambda job=job, part=part: assemble_extra(llm, cfg, job, part)))
     if run_parallel(tasks, workers, "Assembling grades"):
         log("Some grades failed; rerun to retry them.")
     if last == 2:

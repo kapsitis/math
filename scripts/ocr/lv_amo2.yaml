@@ -1,0 +1,207 @@
+# Latvian open mathematics olympiad, years whose sources are not in the regular .doc archive
+# (sources/LV.AMO2.ARCHIVE/). Every year lists its problem files and solution files; a file
+# is a Word document (.doc, converted with LibreOffice + Pandoc as in lv_amo.yaml) or a PDF
+# (pages transcribed by the model with figure boxes, as in lv_sol.yaml).
+#
+# Usage (from the math/ directory):
+#   python scripts/ocr/lv_amo2_ocr.py sources/LV.AMO2.ARCHIVE 1998 2026
+# Stages (--stage; default "all"): prepare, split, assemble, figures.
+
+years:
+  1998:
+    # amo25: the 5.-8. grade problems as .doc, the 9.-12. grade problems as a scanned PDF;
+    # no solutions are available
+    problems: [amo25uzd_5-8kl.doc, amo25uzd_9-12kl.pdf]
+    solutions: []
+    olympiad: 25
+    school_year: '1997./98.'
+  2026:
+    # the problems file is authoritative; the solutions file is a draft that also contains
+    # the problem statements and reviewers' comments
+    problems: [AMO2026_uzdevumi.pdf]
+    solutions: [AMO2026_atrisinajumi.pdf]
+    draft_solutions: true
+    olympiad: 53
+    school_year: '2026./2027.'      # as printed in the page footers
+    notes:                          # written to work/report.txt
+      - "Grades 6 and 12: the draft orders the problems differently (draft 6.1-6.4 = final 6.2, 6.3, 6.4, 6.1; draft 12.2/12.3 = final 12.3/12.2); the solutions were assigned by content."
+      - "7.3: the final statement adds 'laukums ir mazāks nekā 49 m^2', but the draft solution still analyses the 7x7 garden (superfluous now); the reviewers' comments on 7.3 also ask to drop the impossibility part or change the numbers."
+      - "8.5: the final statement adds 'no katra veida vismaz viens kvadrātiņš'; the draft solution does not use this condition explicitly - check that the answer still holds."
+      - "10.5: the draft names the players Biba and Boba; the output uses the final names Markuss and Tomass in the solution as well."
+      - "12.3: the draft writes the integer part as a floor bracket; the output uses [x] as in the final statement."
+      - "Figure numbers: the draft numbers figures continuously (e.g. 11.5 uses '14. att.' for the statement figure that is '4. att.' in the problems file); figure captions in the solutions follow the draft numbering."
+
+problem_id_prefix: 'LV.AMO.{year}'
+output_dir: '{math}/problembase/LV.AMO/lv-amo-{year}'
+output_md: content_lv.md
+
+soffice: 'C:/Program Files/LibreOffice/program/soffice.exe'
+pandoc: pandoc
+
+example_md: '{math}/problembase/LV.AMO/lv-amo-2004/content_lv.md'
+example_chars: 4000
+
+metadata_block: "<small>\n\n* questionType:\n* domain:\n\n</small>\n"
+solution_heading: '## Atrisinājums-1'
+# solution text of a year without solutions
+no_solution_text: 'TBD (atrisinājums nav pieejams)'
+
+render:
+  dpi: 200                  # PDF pages for the transcription (as lv_sol.yaml)
+  trim_padding: 12
+  page_dpi: 130             # .doc pages shown to the model
+  vector_dpi: 200           # WMF/EMF drawings of .doc files
+  max_side_px: 1600
+
+geometry:
+  margins: {left: 20, right: 20, top: 20, bottom: 20}
+  header: {zone: 0}
+  footer: {zone: 0}
+
+figures:
+  padding: 4
+  grow_gap: 3               # grow crops over nearby ink (labels), but cut off text lines
+  grow_max: 12
+  max_page_fraction: 0.6
+  min_image_only_height: 20
+  px_per_inch: 96
+  min_width_px: 30
+  max_width_px: 550
+  cluster:
+    gap: 6
+    min_size: 12
+    min_items: 4
+    min_long: 40
+    min_image_side: 8
+    label_margin: 8
+    label_max_width: 45
+    ignore_text_regex: '^[\s.…]+$'
+  caption_regex: '^\s*(\d+)\s*\.\s*(zīm|att)\.?\s*$'
+  marker:
+    regex: '^$'
+
+llm:
+  api_key_env: OPENAI_API_KEY
+  model_env: OPENAI_MODEL
+  model: gpt-5.5
+  image_detail: high
+  max_completion_tokens: 40000
+  workers: 6
+
+prompts:
+  ocr_system: |
+    You transcribe pages of Latvian mathematics olympiad documents into Markdown.
+    Answer with the Markdown only, no code fences, no comments.
+  ocr_page: |
+    The two images show page {page} of the file {file} ({kind_text}) of the Latvian
+    open mathematics olympiad (Atklātā matemātikas olimpiāde) of the school year
+    {school_year}: the first image is the clean page (read the text from it), the
+    second is the same page with numbered red boxes around candidate figures.
+
+    Transcribe ALL text of the page faithfully, in Latvian, in reading order:
+    * If the page has two columns or two booklet pages side by side, transcribe the
+      left one completely first.
+    * Omit running headers and footers ("Atklātā matemātikas olimpiāde" at the very top
+      or bottom of a page, "... mācību gads", page numbers), but keep the grade headings.
+    * Keep grade headings such as "5. klase" as Markdown headings "## 5. klase".
+    * Keep the problem numbers exactly as printed ("5.1.", "1." ...), bold, at the start
+      of the paragraph: **5.1.**  Keep "Atrisinājums." as printed.
+    * Write every formula, number expression and variable in LaTeX between $...$
+      (display formulas between $$...$$). Write multiplication as \cdot, angles as
+      \angle, degrees as ^{\circ}. Do not change the mathematical content.
+    * Simple tables become Markdown tables. Lists such as a), b) stay as text.
+    * Fix only obvious scanning errors in Latvian words (missing diacritics).
+    * The page may contain comments of editors or reviewers that are not part of a
+      problem or solution (suggestions, questions, names of reviewers, text in a
+      different colour or highlighted, cut off at the margin). Transcribe each such
+      comment as <!-- COMMENT: text --> where it occurs.
+
+    Figures: in the second image candidate figures are marked with thin red boxes, each
+    with a red number tag at its top-left corner. Where a figure (drawing, diagram,
+    picture, complicated table or grid) is, write on a separate line
+        [[FIG n]]
+    with the number n of its red box, or [[FIG n+m]] if one figure is split into
+    several boxes. Ignore boxes that are not figures (parts of formulas, lines).
+    If a figure has no box (or its box covers only a part of it), write
+    [[FIG x0,y0,x1,y1]] with its bounding box in coordinates scaled to 0..1000
+    of the image width and height.
+    Do not transcribe the labels inside figures; keep the figure caption
+    (e.g. "3. zīm.", "1. att.") as a separate line after the [[FIG ...]] line.
+  assemble_system: |
+    You turn transcribed Latvian mathematics olympiad problems and solutions into a
+    clean structured Markdown problem base. Answer with the Markdown only, no code
+    fences, no comments outside the format.
+  assemble_grade: |
+    Below are the transcribed problems of grade {grade} of the Latvian open mathematics
+    olympiad (Latvijas {nn}. atklātā matemātikas olimpiāde) of the year {year}
+    ({problem_files}){solution_intro}. The images after this text (if any) are the
+    printed pages of the Word documents among the sources; use them to check formulas and
+    symbols that the conversion lost or garbled.
+
+    The problems of grade {grade} are, in this order: {labels}.
+    Their IDs are {ids}.
+
+    Write every problem of grade {grade}{with_solution}, in this format (follow the
+    example at the end):
+
+    # <lo-sample/> {id_prefix}.{grade}.<n>
+
+    <problem statement>
+    {solution_format}
+    Rules:
+    * Do not write the original problem number ("{sample_label}") or the grade in the text.
+    * Be a faithful transcriber, not an editor: the text and the mathematics must say
+      exactly what the source says. Fix only obvious typos and conversion damage. Do NOT
+      add your own reasoning and do NOT "correct" answers or formulas.
+    * Write ALL mathematics in LaTeX between $...$: variables and point names ($p$,
+      $ABC$, $\angle ABC$), numbers inside formulas, equations, inequalities. Plain
+      numbers in running text may stay as $5$ or 5 - prefer $...$ as in the example.
+      Keep inline formulas inline; only a formula on a line of its own becomes a display
+      formula, written on one line as $$...$$. Use \frac, not \dfrac. Clean up Pandoc
+      artefacts: p^2^ -> $p^2$, x~1~ -> $x_1$.
+    * Parts of a problem: label them **(A)**, **(B)**, **(C)** ... (instead of a), b), c))
+      and start every part on a new paragraph, in the statement and in the solution.
+    * Figures: the text contains figure markers [[FIG ...]] and [[IMG ...]]. Copy every
+      marker that belongs to this grade exactly (same characters), on its own line, to
+      where the figure belongs; keep its caption ("1. att.", "3. zīm.") as a separate
+      line after it. Never invent markers. An [[IMG ...]] that is clearly a formula or a
+      symbol inside a sentence is replaced by its LaTeX.
+    * Simple tables become Markdown tables.
+    * Do not write a <small> section; it is added later.
+    {solution_rules}
+    === PROBLEMS OF GRADE {grade} ===
+    {uzd_md}
+    {solutions_block}
+    === EXAMPLE OF THE OUTPUT FORMAT (another year) ===
+    {example}
+  with_solution: ' with its solution'
+  solution_format: |
+
+    ## Atrisinājums-1
+
+    <solution>
+  solution_intro: ', and the matching part of a DRAFT solutions file ({solution_files})'
+  solution_rules: |
+    * The problem statements come from the problems file, which is authoritative. The
+      draft solutions file repeats the statements, sometimes with different wording or
+      numbers: never take a statement from it, and do not repeat the statement in the
+      solution.
+    * Several solutions become "## Atrisinājums-1", "## Atrisinājums-2"; remarks that
+      belong to the solution ("Piezīme") stay in the solution. Figures of the solutions
+      file go to the solution; a figure that only repeats the statement figure is left out.
+    * The draft contains comments and suggestions of editors and reviewers (marked
+      <!-- COMMENT: ... -->, or inline remarks such as "Es ieteiktu ...", "Varbūt
+      nomainīt ...", questions to colleagues, names of reviewers). Leave them out of the
+      output completely.
+    * Check every solution against the authoritative statement. If a solution is
+      missing, incomplete (e.g. a part (B) not solved, a claim not proved), solves a
+      differently worded problem (other numbers or conditions than the problems file),
+      or a reviewer comment points to a real problem, add a line
+      <!-- CHECK: <short description in English> -->
+      at the end of that problem's block. If there is no solution at all, write
+      <!-- TODO: atrisinājums nav atrasts --> under "## Atrisinājums-1".
+  no_solution_rules: |
+    * There are no solutions for this year: write only the problem statements, without
+      any "## Atrisinājums" heading.
+    * If a statement is unreadable or cut off, add a line
+      <!-- CHECK: <short description in English> --> at the end of that problem's block.

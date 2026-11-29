@@ -80,6 +80,9 @@ sources/**/*.docx
 sources/skolas_tests/**/*.pdf
 problembase/LV.SOL/**/work/*
 problembase/LV.NOL/**/work/*
+problembase/LV.VOL/**/work/*
+problembase/LV.AMO/**/work/*
+sources/LV.AMO2.ARCHIVE/AMO2026_atrisinajumi.pdf
 
 sources/skolas_olimpiade/*.md
 !sources/skolas_olimpiade/grade10/*
