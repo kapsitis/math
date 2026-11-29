@@ -11,10 +11,9 @@ dažādi.
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: RationalNumbers, PositiveIntegers, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption
 * _mistakesFit: low
@@ -104,10 +103,9 @@ otras tā, ka abas figūras pilnīgi sakrīt.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, Rotation, AxialSymmetry
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
 * _mistakesFit: medium
@@ -134,10 +132,9 @@ $$7, a, b, c, d, e, f, 9$$
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: PositiveIntegers, FiniteSequenceArrangement, EquationSystem, PeriodicSequence
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, IntroduceVariablesAndFormEquation
 * _hasReasoningMistake: ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
 * _mistakesFit: low
@@ -171,10 +168,9 @@ var uzvarēt (neatkarīgi no pretinieka gājieniem), ja sākumā konfekšu kaudz
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GamePosition, WinningLosingPositions, DivisibilityRelation, Invariant
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
 * _mistakesFit: high
@@ -217,10 +213,9 @@ $$\frac{1}{a}+\frac{1}{b}+\frac{1}{c}=\frac{4}{5}$$
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: RationalNumbers, PositiveIntegers, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption
 * _mistakesFit: low
@@ -245,22 +240,21 @@ $$\begin{aligned}
 Koru finālskatē piedalījās desmit zēnu kori, kopā $291$ dalībnieks. Katrs 
 dalībnieks dzied tieši vienā korī.
 
-**a)** Vai noteikti ir tāds koris, kurā ir tieši $20$ dalībnieki?
+**(A)** Vai noteikti ir tāds koris, kurā ir tieši $20$ dalībnieki?
 
-**b)** Vai var gadīties, ka ir tāds koris, kurā ir tieši $32$ dalībnieki?
+**(B)** Vai var gadīties, ka ir tāds koris, kurā ir tieši $32$ dalībnieki?
 
-**c)** Vai var apgalvot, ka ir tieši viens tāds koris, kurā ir vismaz $30$ 
+**(C)** Vai var apgalvot, ka ir tieši viens tāds koris, kurā ir vismaz $30$ 
 dalībnieki?
 
-**d)** Vai noteikti ir tāds koris, kurā ir vismaz $30$ dalībnieki?
+**(D)** Vai noteikti ir tāds koris, kurā ir vismaz $30$ dalībnieki?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PigeonholePrinciple, Counterexample, ProofByContradiction, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: high
@@ -272,16 +266,16 @@ dalībnieki?
 
 ## Atrisinājums-1
 
-**a)** Nē, piemēram, varētu gadīties, ka vienā korī ir tieši $30$ dalībnieki, 
+**(A)** Nē, piemēram, varētu gadīties, ka vienā korī ir tieši $30$ dalībnieki, 
 bet pārējos deviņos koros - katrā pa $29$ dalībniekiem.
 
-**b)** Jā, piemēram, vienā korī ir tieši $32$ dalībnieki, vienā - $19$ 
+**(B)** Jā, piemēram, vienā korī ir tieši $32$ dalībnieki, vienā - $19$ 
 dalībnieki, bet pārējos astoņos - pa $30$ dalībniekiem. 
 
-**c)** Nē, piemēram, varētu gadīties, ka deviņos koros ir pa $30$ dalībniekiem,
+**(C)** Nē, piemēram, varētu gadīties, ka deviņos koros ir pa $30$ dalībniekiem,
 bet pēdējā korī - $21$ dalībnieks.
 
-**d)** Jā, noteikti. Ja katrā korī būtu ne vairāk kā $29$ dalībnieki, tad 
+**(D)** Jā, noteikti. Ja katrā korī būtu ne vairāk kā $29$ dalībnieki, tad 
 pavisam kopā finālskatē būtu piedalījušies ne vairāk kā $29 \cdot 10=290$ 
 dalībnieki, bet tā ir pretruna ar doto, ka piedalījās $291$ dalībnieks. Tātad 
 noteikti ir tāds koris, kurā ir vismaz $30$ dalībnieki. (Izmantots Dirihlē 
@@ -290,8 +284,8 @@ princips.)
 
 # <lo-sample/> LV.NOL.2018.6.3
 
-Vai taisnstūri ar izmēriem $6 \times 8$ rūtiņas var pārklāt ar **a)** divām 
-3.att. dotajām figūrām un $20$ figūrām, kādas dotas 4.att.; **b)** vienu 3.att.
+Vai taisnstūri ar izmēriem $6 \times 8$ rūtiņas var pārklāt ar **(A)** divām 
+3.att. dotajām figūrām un $20$ figūrām, kādas dotas 4.att.; **(B)** vienu 3.att.
 doto figūru un $22$ figūrām, kādas dotas 4.att.? Figūras drīkst pagriezt.
 
 ![](LV.NOL.2018.6.3.png)
@@ -299,10 +293,9 @@ doto figūru un $22$ figūrām, kādas dotas 4.att.? Figūras drīkst pagriezt.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Tiling, ChessboardColoring, Invariant, Rotation
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ColoringInvariant, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, SkippingCaseAnalysis
 * _mistakesFit: high
@@ -339,10 +332,9 @@ pamato, ka citu nav!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, LastDigit, LinearEquation, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PositionalNotation, LastDigitAnalysis, CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, WrongDivisibilityRule
 * _mistakesFit: medium
@@ -398,10 +390,9 @@ var uzvarēt (neatkarīgi no pretinieka gājieniem), ja sākumā konfekšu kaudz
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: WinningLosingPositions, GamePosition, DivisionWithRemainder, Invariant, SymmetryStrategy
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: high
@@ -444,10 +435,9 @@ stāvu zemāk. Kāds mazākais logu skaits var būt šīs mājas ceturtajā stā
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: EvenOddParity, VariableExpression, LinearInequality, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, ParityOrModularArgumentForEquations
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -476,22 +466,21 @@ Līdz ar to mazākais iespējamais logu skaits $4.$ stāvā ir $49$.
 Maisiņā bija $10$ sarkanas, $10$ dzeltenas un $10$ zaļas lentes. Tautas deju 
 kolektīva astoņas meitenes katra izvēlējās vienu lenti no šī maisiņa.
 
-**a)** Vai var apgalvot, ka tieši četras meitenes izvēlējās vienādas krāsas 
+**(A)** Vai var apgalvot, ka tieši četras meitenes izvēlējās vienādas krāsas 
 lentes?
 
-**b)** Vai noteikti ir vismaz trīs meitenes, kas izvēlējās vienādas krāsas 
+**(B)** Vai noteikti ir vismaz trīs meitenes, kas izvēlējās vienādas krāsas 
 lentes?
 
-**c)** Kāds mazākais skaits lenšu būtu jāizņem no maisiņa, lai varētu apgalvot,
+**(C)** Kāds mazākais skaits lenšu būtu jāizņem no maisiņa, lai varētu apgalvot,
 ka vismaz četras no tām ir vienā krāsā?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PigeonholePrinciple, Counterexample, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, MissingConstructionPartInOptimalProblems
 * _mistakesFit: high
@@ -503,15 +492,15 @@ ka vismaz četras no tām ir vienā krāsā?
 
 ## Atrisinājums-1
 
-**a)** Nē, piemēram, varētu gadīties, ka $1$ meitene izvēlējās sarkanu lenti, 
+**(A)** Nē, piemēram, varētu gadīties, ka $1$ meitene izvēlējās sarkanu lenti, 
 $1$ meitene - dzeltenu lenti un $6$ meitenes - zaļu lenti.
 
-**b)** Jā, noteikti. Ja katras krāsas lenti būtu izvēlējušās ne vairāk kā $2$ 
+**(B)** Jā, noteikti. Ja katras krāsas lenti būtu izvēlējušās ne vairāk kā $2$ 
 meitenes, tad kopā būtu ne vairāk kā $2 \cdot 3=6$ meitenes, bet tā ir pretruna
 ar doto, ka lentes izvēlējās $8$ meitenes. Tātad noteikti ir vismaz $3$ 
 meitenes, kas izvēlējās vienas krāsas lenti. (Izmantots Dirihlē princips.)
 
-**c)** Ar deviņām (vai mazāk) lentēm nepietiktu, jo tad varētu gadīties, ka no 
+**(C)** Ar deviņām (vai mazāk) lentēm nepietiktu, jo tad varētu gadīties, ka no 
 katras krāsas ir pa $3$ lentēm (vai mazāk). Tātad, ja no maisiņa izņemtu $10$ 
 lentes, tad pēc Dirihlē principa noteikti vismaz četras no tām būtu vienā 
 krāsā.
@@ -528,10 +517,9 @@ un $\sphericalangle EFG=60^{\circ}$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Angle, ParallelPerpendicular, PointLineSegmentRay
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: ParallelLinesAngleProperties, AuxiliaryLines, AngleChasing
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
 * _mistakesFit: high
@@ -569,10 +557,9 @@ ciparus!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, DivisibilityRules, DigitRepresentation, Permutation
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation, AlgebraicManipulationForInteger
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -650,10 +637,9 @@ Pierādit, ka iekrāsotajās rūtiņās ierakstīto skaitļu summa ir $34$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: MagicConfiguration, PositiveIntegers, ArithmeticMean
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric
 * _hasReasoningMistake: DoubleCountingTheSameObject, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -684,16 +670,15 @@ $$S=\frac{1}{2}\left(D_{1}+D_{2}+R_{2}+R_{3}-K_{1}-K_{4}\right)=\frac{1}{2} \cdo
 
 # <lo-sample/> LV.NOL.2018.8.1
 
-Zināms, ka $a$ ir tāds reāls skaitlis, ka $a+\frac{1}{a}=3$. Aprēķināt **a)** 
-$a^{2}+\frac{1}{a^{2}}+2$; **b)** $a^{4}+\frac{1}{a^{4}}$
+Zināms, ka $a$ ir tāds reāls skaitlis, ka $a+\frac{1}{a}=3$. Aprēķināt **(A)** 
+$a^{2}+\frac{1}{a^{2}}+2$; **(B)** $a^{4}+\frac{1}{a^{4}}$
 
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: SquareOfSumIdentity, VariableExpression, IrrationalAndReals
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: UseStandardIdentities, SubstitutionForSimplification
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: medium
@@ -705,10 +690,10 @@ $a^{2}+\frac{1}{a^{2}}+2$; **b)** $a^{4}+\frac{1}{a^{4}}$
 
 ## Atrisinājums-1
 
-**a)** Redzams, ka 
+**(A)** Redzams, ka 
 $a^{2}+\frac{1}{a^{2}}+2=a^{2}+2 \cdot a \cdot \frac{1}{a}+\frac{1}{a^{2}}=\left(a+\frac{1}{a}\right)^{2}=3^{2}=9$.
 
-**b)** No a) gadījuma izriet, ka $a^{2}+\frac{1}{a^{2}}=7$. Līdz ar to 
+**(B)** No (A) gadījuma izriet, ka $a^{2}+\frac{1}{a^{2}}=7$. Līdz ar to 
 iegūstam, ka
 
 $$a^{4}+\frac{1}{a^{4}}=a^{4}+2 \cdot a^{2} \cdot \frac{1}{a^{2}}+\frac{1}{a^{4}}-2=\left(a^{2}+\frac{1}{a^{2}}\right)^{2}-2=49-2=47$$
@@ -719,22 +704,21 @@ $$a^{4}+\frac{1}{a^{4}}=a^{4}+2 \cdot a^{2} \cdot \frac{1}{a^{2}}+\frac{1}{a^{4}
 Maisiņā ir sarkanas, dzeltenas un zaļas lentes. Katra no meiteņu kora $29$ 
 dalībniecēm izvēlējās tieši trīs no šīm lentēm (ne obligāti dažādās krāsās).
 
-**a)** Vai noteikti ir tāds lenšu krāsu komplekts, ko izvēlējās tieši divas 
+**(A)** Vai noteikti ir tāds lenšu krāsu komplekts, ko izvēlējās tieši divas 
 meitenes?
 
-**b)** Vai noteikti ir tāds lenšu krāsu komplekts, ko izvēlējās vismaz trīs 
+**(B)** Vai noteikti ir tāds lenšu krāsu komplekts, ko izvēlējās vismaz trīs 
 meitenes?
 
-**c)** Kāds mazākais skaits no dalībniecēm jāizvēlas, lai starp tām noteikti 
+**(C)** Kāds mazākais skaits no dalībniecēm jāizvēlas, lai starp tām noteikti 
 būtu trīs meitenes, kas izvēlējās vienu un to pašu lenšu krāsu komplektu?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PigeonholePrinciple, ExhaustiveCheck, FiniteSet, Counterexample, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier, MissingConstructionPartInOptimalProblems
 * _mistakesFit: high
@@ -746,7 +730,7 @@ būtu trīs meitenes, kas izvēlējās vienu un to pašu lenšu krāsu komplektu
 
 ## Atrisinājums-1
 
-levērojam, ka iespējami $10$ dažādi lenšu krāsu komplekti:
+Ievērojam, ka iespējami $10$ dažādi lenšu krāsu komplekti:
 
 |      | Sarkana | Dzeltena | Zaļa |
 | ---- | ------- | -------- | ---- |
@@ -761,16 +745,16 @@ levērojam, ka iespējami $10$ dažādi lenšu krāsu komplekti:
 | $\mathbf{9.}$ | $0$ | $1$ | $2$ |
 | $\mathbf{10.}$ | $1$ | $1$ | $1$ |
 
-**a)** Nē, piemēram, varētu gadīties, ka pirmo komplektu izvēlas $4$ meitenes, 
+**(A)** Nē, piemēram, varētu gadīties, ka pirmo komplektu izvēlas $4$ meitenes, 
 otro komplektu - $1$ meitene, bet pārējos astoņus komplektus - pa $3$ meitenēm.
 
-**b)** Jā, noteikti. Ja katru komplektu būtu izvēlējušās ne vairāk kā $2$ 
+**(B)** Jā, noteikti. Ja katru komplektu būtu izvēlējušās ne vairāk kā $2$ 
 meitenes, tad kopā būtu ne vairāk kā $2 \cdot 10=20$ meitenes, bet tā ir 
 pretruna ar doto, ka lentas izvēlējās $29$ meitenes. Tātad noteikti ir vismaz 
 $3$ meitenes, kas izvēlējās vienu un to pašu lenšu krāsu komplektu. (Izmantots 
 Dirihlē princips.)
 
-**c)** Ja izvēlētos $20$ meitenes (vai mazāk), tad varētu gadīties, ka katru 
+**(C)** Ja izvēlētos $20$ meitenes (vai mazāk), tad varētu gadīties, ka katru 
 komplektu ir izvēlējušās $2$ meitenes (vai mazāk). Tātad, ja izvēlētos $21$ 
 meiteni, tad pēc Dirihlē principa noteikti būtu trīs meitenes, kas izvēlējās 
 vienu un to pašu lenšu krāsu komplektu.
@@ -781,15 +765,14 @@ vienu un to pašu lenšu krāsu komplektu.
 Dots trijstūris $PQR$, kurā $\sphericalangle PQR=20^{\circ}$ un 
 $\sphericalangle PRQ=40^{\circ}$. No virsotnes $P$ novilktā bisektrise krusto 
 malu $QR$ punktā $S$, nogriežņa $PS$ garums ir $2$. Par cik mala $QR$ ir garāka
-nekā $PQ$ ?
+nekā $PQ$?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, Angle, TriangleAngleSum, TriangleSpecialLines
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, PointOnSegmentConstruction, TriangleAngleSum
 * _hasReasoningMistake: UnjustifiedAuxiliaryLineExists, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -834,10 +817,9 @@ trīs skaitļu summa?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, DigitSum, DivisibilityRules, DivisibilityRelation, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules, BoundingArgument, CompleteEnumeration, ProofByContradiction
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityRule, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -891,10 +873,9 @@ Pierādīt, ka iekrāsotajās rūtiņās ierakstīto skaitļu summa ir $34$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: MagicConfiguration, PositiveIntegers, ArithmeticMean
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: low
@@ -935,10 +916,9 @@ bija maršruts?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearEquation, VariableExpression, RationalNumbers
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -971,10 +951,9 @@ vispār neko. Vai noteikti ir divi skolēni, kas pasūtīja vienu un to pašu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PigeonholePrinciple, CountingProductRule, FiniteSet
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: PigeonholePrincipleBasic, RuleOfProductIndependentChoices
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier
 * _mistakesFit: medium
@@ -1011,10 +990,9 @@ Pierādīt, ka punkts $F$ ir $BC$ viduspunkts!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: TriangleCongruence, TriangleSpecialLines, PointLineSegmentRay, QuadrilateralFamilies
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, PointOnSegmentConstruction, PerpendicularBisector
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnjustifiedAuxiliaryLineExists, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -1046,10 +1024,9 @@ Vai var atrast tādus veselus skaitļus $x$ un $y$, ka $20x^{3}-17y^{2}+1=2018$?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: WholeIntegers, DivisibilityRelation, EvenOddParity, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: AlgebraicManipulationForInteger, DivisibilityRules, ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: IncompleteResidueCases, CarelessModularComputation
 * _mistakesFit: medium
@@ -1121,11 +1098,10 @@ pieņemot, ka rūtiņas malas garums ir viena vienība!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * subdomain:DOM_GridCut
 * _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, ExhaustiveCheck, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CaseAnalysis, CountingByDoubleCounting
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium

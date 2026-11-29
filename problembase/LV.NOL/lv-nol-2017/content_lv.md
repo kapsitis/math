@@ -20,10 +20,9 @@ joslām noteikti nebrauca autovadītājs?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PalindromeNumbers, DigitRepresentation, DirectProportion, LinearInequality
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
 * _mistakesFit: low
@@ -64,10 +63,9 @@ iegūtais skaitlis dalās ar $3$. Kādu lielāko skaitli varēja iegūt?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRules, DigitSum, DigitRepresentation, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -103,10 +101,9 @@ kad tie visi reizē atkal dosies medībās?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: LCM, DivisibilityRelation, MultiplesSet, PeriodicSequence
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: PeriodicSequence
 * _hasReasoningMistake: ConfusingDivisorAndMultiple
 * _mistakesFit: low
@@ -143,10 +140,9 @@ skat. 1.att.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: CircleAndDisk, QuadrilateralFamilies, ExhaustiveCheck, CaseAnalysis
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, ConcludingFromZeroOrEdgeCase
 * _mistakesFit: high
@@ -182,10 +178,9 @@ bijis tieši vienu reizi.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Geom
 * _hasSolutionConcept: HamiltonianPath, GraphConcept, LatticeGrid, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -221,10 +216,9 @@ summa. Kā var noteikti zināt, ka pirmais čeks bija kļūdains?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, DivisionWithRemainder, RationalNumbers
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -251,10 +245,9 @@ skaitlis dalās ar $9$. Kādu lielāko skaitli varēja iegūt?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRules, DigitSum, DigitRepresentation, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample
 * _mistakesFit: medium
@@ -294,10 +287,9 @@ tieši vienu reizi.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Geom
 * _hasSolutionConcept: HamiltonianPath, LatticeGrid, GraphConcept, Coloring, Invariant
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: medium
@@ -331,10 +323,9 @@ vienāda garuma nogriežnoos.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, PointLineSegmentRay, Angle, TriangleSpecialLines, LatticeGrid
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod:
 * _hasReasoningMistake: RelyingOnDiagramAppearance, MisuseOfMidpointOrParallel
 * _mistakesFit: medium
@@ -365,10 +356,9 @@ salīdzinot ar situāciju pirms tās?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, VariableExpression, DirectProportion
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -406,10 +396,9 @@ labi. Cik dažādos veidos varde no rūtiņas $A$ var nokļut rūtiņā $B$
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: LatticePath, CountingSumRule, LatticeGrid
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: DynamicProgramming, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
 * _mistakesFit: medium
@@ -440,10 +429,9 @@ vērtības un pamato, ka citu nav!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, CoprimeIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PositionalNotation, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -478,10 +466,9 @@ kā lapa var būt sagriezta $4$ daļās, skat. 14.att.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: CircleAndDisk, QuadrilateralFamilies, ExhaustiveCheck, CaseAnalysis
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, ConcludingFromZeroOrEdgeCase
 * _mistakesFit: high
@@ -509,10 +496,9 @@ $\sphericalangle BAF=\sphericalangle BEF!$
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, ParallelPerpendicular, TriangleAngleSum
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -608,10 +594,9 @@ platība. Aprēķini slidotavas platību!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Alg
 * _hasSolutionConcept: QuadrilateralFamilies, VariableExpression, LinearEquation, SquareOfSumIdentity
 * _readingDifficulty: medium
-* _domain: Alg,Geom
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -648,10 +633,9 @@ un pamato, ka citu nav!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, DivisibilityRules
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -676,11 +660,11 @@ ja $c=1$.
 
 # <lo-sample/> LV.NOL.2017.8.3
 
-**a)** Parādi, kā šaha zirdziņš var apstaigāt šaha galdiņu ar izmēriem
+**(A)** Parādi, kā šaha zirdziņš var apstaigāt šaha galdiņu ar izmēriem
 $5 \times 5$ lauciņi! Vienā lēcienā no tās rūtiņas, kurā stāv zirdziņš, tas var
 aizlēkt uz jebkuru rūtiņu, kas atzīmēta ar " $x$ ", skat. 19.att.
 
-**b)** Šaha zirdziņš ir sasitis kāju, tāpēc tas veic vienu garu lēcienu
+**(B)** Šaha zirdziņš ir sasitis kāju, tāpēc tas veic vienu garu lēcienu
 (skat. 19.att.) un vienu īsu lēcienu (no tās rūtiņas, kurā stāv zirdziņš, tas
 var aizlēkt uz jebkuru rūtiņu, kas atzīmēta ar " $y$ ", skat. 20.att.). Vai klibais
 zirdziņš var apstaigāt šaha galdiņu izmēriem $5 \times 5$ lauciņi, pamīšus
@@ -695,10 +679,9 @@ ir bijis tieši vienu reizi.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Geom
 * _hasSolutionConcept: HamiltonianPath, GraphConcept, PigeonholePrinciple, ProofByContradiction
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: high
@@ -711,13 +694,13 @@ ir bijis tieši vienu reizi.
 
 ## Atrisinājums-1
 
-**a)** Šaha zirdziņš galdiņu var apstaigāt tā, kā parādīts, piemēram, 21.att.
+**(A)** Šaha zirdziņš galdiņu var apstaigāt tā, kā parādīts, piemēram, 21.att.
 
 
 ![](LV.NOL.2017.8.3A.png)
 
 
-**b)** Pierādīsim, ka klibais zirdziņš nevar apstaigāt šaha galdiņu ar izmēriem
+**(B)** Pierādīsim, ka klibais zirdziņš nevar apstaigāt šaha galdiņu ar izmēriem
 $5 \times 5$ lauciņi.
 
 Pieņemsim pretējo, ka zirdziņam šādā veidā ir izdevies apstaigāt laukumu.
@@ -743,10 +726,9 @@ iekrāsotās daļas (skat. 23.att.) laukuma attiecību pret $ABCD$ laukumu!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: QuadrilateralFamilies, TriangleCongruence, Angle, DirectProportion
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, AreaWithoutPosition
 * _mistakesFit: medium
@@ -790,10 +772,9 @@ nav!
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DivisibilityRelation, DivisorsSet, LinearEquation, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric, ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -867,10 +848,9 @@ vairāk nekā viens metrs koka sijas. Cik sver viens metrs katras sijas?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, QuadraticEquation, RationalNumbers
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -912,10 +892,9 @@ Pierādīt, ka $9x^{6}-x^{3}+1 > 0$ visiem reāliem $x$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, IrrationalAndReals, SquareOfSumIdentity, PositiveAndNegative
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: CompleteTheSquareForNonNegativity, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
 * _mistakesFit: medium
@@ -964,10 +943,9 @@ $E$ sadala sānu malu $CD$ ?
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: QuadrilateralFamilies, Triangle, PointLineSegmentRay, DirectProportion
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting
 * _hasReasoningMistake: WrongAreaProportionality, AreaWithoutPosition
 * _mistakesFit: medium
@@ -1001,10 +979,9 @@ $9801:1089=9$. Atrast vēl divus citus pārdabiskus skaitļus!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, PositiveIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction, PositionalNotation
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -1039,10 +1016,9 @@ nepārsniedz $2017$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PigeonholePrinciple, EvenOddParity, Counterexample, FiniteSet
 * _readingDifficulty: low
-* _domain: Comb,NT
 * _hasReasoningMethod: PigeonholePrincipleBasic, ExtremalElementArgument, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: high

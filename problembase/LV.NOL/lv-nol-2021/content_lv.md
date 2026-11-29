@@ -2285,10 +2285,9 @@ Kāda ir pirmo $10$ pirmskaitļu summa?
 * answer:129
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeNumbers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: CompleteEnumeration
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -2321,10 +2320,9 @@ bija Mārim trešajā naudas skaitīšanas reizē?
 * answer:40
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Alg
 * _hasSolutionConcept: StateSpaceProcess, Invariant, FiniteSequenceArrangement
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
 * _mistakesFit: medium
@@ -2359,10 +2357,9 @@ Cik dažādos veidos $6$ skolēni var nostāties rindā?
 * answer:720
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Comb
 * _hasSolutionConcept: CountingProductRule, FiniteSequenceArrangement
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: RuleOfProductIndependentChoices
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections
 * _mistakesFit: medium
@@ -2390,10 +2387,9 @@ $1, 4, 3, 6, 5, 8, 7, 2$, skatoties pulksteņa rādītāja kustības virzienā?
 * answer:3
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, Permutation, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -2424,10 +2420,9 @@ tikai visas kvadrātu virsotnes. Cik kvadrāti ar dotajām virsotnēm bija attē
 * answer:5
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: LatticeGrid, QuadrilateralFamilies, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, ProofByExampleForUniversalClaim
 * _mistakesFit: medium
@@ -2455,10 +2450,9 @@ $$A(-1;3.5) \quad B $(-8;6) \quad C(12;-1) \quad D(5;1).$$
 * answer:C
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom,Alg
 * _hasSolutionConcept: CoordinatePlane, PointLineSegmentRay, LinearFunction, EquationSystem
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: newMethod
 * _newReasoningMethodLabel: CoordinateLineEquation
 * _newReasoningMethodDescription: Find line equation from two points and test candidates
@@ -2492,10 +2486,9 @@ trijstūrīšus ieguva?
 * answer:225
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Triangle, DissectionIntoCongruent, CountingSumRule, NumberSequence
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: FromSpecialToGeneral, ProofByExampleForUniversalClaim
 * _mistakesFit: low
@@ -2531,10 +2524,9 @@ malas garums ir $1~\mathrm{cm}$.
 * answer:24
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Triangle, LatticeGrid, ExhaustiveCheck, CountingSumRule
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, CaseAnalysis
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance, ConcludingFromZeroOrEdgeCase
 * _mistakesFit: medium
@@ -2567,10 +2559,9 @@ Cik centu ir Inese?
 * answer:380
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearEquation, VariableExpression, ArithmeticMean
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -2599,15 +2590,16 @@ trīs figūras). No cik trīs posmu stieplītēm
 (skat. 2. att.) var salikt Ingrīdas uzzīmētās figūras kontūru, 
 kas sastāv no 50 rūtiņām?
 
+![](LV.NOL.2021TEST.8.10.png){ width=150px }
+
 <small>
 
 * answer:24
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom
 * _hasSolutionConcept: LatticeGrid, Tiling, CountingSumRule, PositiveIntegers
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -2638,10 +2630,9 @@ iegūtajam rezultātam pieskaitīja $2$. Kāds ir galarezultāta desmitu
 * answer:3
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, DivisionWithRemainder, LastDigit
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules
 * _hasReasoningMistake: CarelessModularComputation
 * _mistakesFit: medium
@@ -2674,10 +2665,9 @@ malas robots apstājās, ja katras trijstūra malas garums ir $7~\mathrm{cm}$?
 * answer:AC
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom
 * _hasSolutionConcept: DivisionWithRemainder, Triangle, PeriodicSequence
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CaseAnalysis
 * _newReasoningMethodLabel: PerimeterCycleRemainder
 * _newReasoningMethodDescription: Using perimeter cycles and remainders on repeated motion
@@ -2709,10 +2699,9 @@ $2 \sqrt{50}+x>20$ būtu patiesa?
 * answer:6
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Alg
 * _hasSolutionConcept: PositiveIntegers, LinearInequality, PerfectSquares
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -2748,10 +2737,9 @@ $60~\mathrm{cm}$. Cik gara ir trijstūra pamata mala centimetros?
 * answer:12
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleInequality, DirectProportion, LinearEquation
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis, IsoscelesTriangleProperties
 * _hasReasoningMistake: SkippingCaseAnalysis, ConcludingFromZeroOrEdgeCase
 * _mistakesFit: medium
@@ -2783,10 +2771,9 @@ būtu patiesa?
 * answer:2
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, EquationSystem, PrimeFactorization
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -2810,10 +2797,9 @@ Cik skaitli intervālā no $1$ līdz $1000$ dalās ar $7$?
 * answer:142
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, MultiplesSet
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -2840,10 +2826,9 @@ vienā dienā izlasīja Rihards?
 * answer:9
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Alg
 * _hasSolutionConcept: ArithmeticMean, CountingSumRule
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
 * _mistakesFit: medium
@@ -2870,10 +2855,9 @@ Nosaki leņķu $\alpha$ un $\beta$ summu (grādos)!
 * answer:120
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Angle, ParallelPerpendicular
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AngleChasing, ParallelLinesAngleProperties
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, UnstatedDirectionAssumption
 * _mistakesFit: high
@@ -2902,10 +2886,9 @@ abu pamata pieleņu summa. Cik grādus liels ir virsotnes leņkis?
 * answer:80
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, Angle, TriangleAngleSum
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: TriangleAngleSum, AngleChasing, IsoscelesTriangleProperties
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -2933,10 +2916,9 @@ un ordinātas kvadrāta summa?
 * answer:2
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearFunction, LinearEquation, CoordinatePlane
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -2962,10 +2944,9 @@ olimpiādē. Cik procentu no skolas skolēniem nepiedalījās olimpiādē?
 * answer:80
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, CountingSumRule
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
 * _mistakesFit: medium
@@ -2997,10 +2978,9 @@ Kurā plaknes daļā atrodas grāmata, kas maksā $37$ eiro?
 * answer:N
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DivisibilityRelation, MultiplesSet, SetDifference, CircleAndDisk
 * _readingDifficulty: medium
-* _domain: NT,Geom
 * _hasReasoningMethod: DivisibilityRules
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -3031,10 +3011,9 @@ dalītāji atrodas aplī. Kurā plaknes daļā atrodas skaitlis $8$?
 * answer:L
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: Comb,NT
 * _hasSolutionConcept: DivisibilityRelation, DivisorsSet, SetIntersection
 * _readingDifficulty: low
-* _domain: NT,Geom
 * _hasReasoningMethod: 
 * _newReasoningMethodLabel: SetIntersectionClassification
 * _newReasoningMethodDescription: Classifying an element by membership in overlapping sets
@@ -3061,10 +3040,9 @@ Kāds atlikums rodas, ja $10003$ dala ar $4$?
 * answer:3
 * questionType:
 * responseFormat:RSP_Answer
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisionWithRemainder, DivisibilityRelation
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule
 * _mistakesFit: medium
@@ -3097,10 +3075,9 @@ Cik dalībniekiem patīk tikai matemātika?
 <small>
 
 * questionType:QTY_FindAll
-* domain:
+* domain: Comb
 * _hasSolutionConcept: EulerVennDiagrams, FiniteSet, SetIntersection, CountingSumRule
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: EulerVennDiagramRegions, RuleOfSumDisjointCases
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: high
@@ -3155,10 +3132,9 @@ Vai ar 2.att. figūrām, kas sastāv no $4$ rūtiņām, var noklāt rūtiņu lau
 
 * questionType:A: QTY_Decide
 * questionType:B:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Tiling, DivisibilityRelation, LatticeGrid
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: ProofByContradiction
 * _newReasoningMethodLabel: DivisibilityByTileArea
 * _newReasoningMethodDescription: Using total area divisibility by tile size
@@ -3203,10 +3179,9 @@ ja ceļš $CD$ ir slēgts (tas ir, pa ceļu $CD$ nedrīkst braukt)?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, WalkPathCycle, EvenOddParity, Invariant
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: high
@@ -3250,10 +3225,9 @@ Zināms, ka katram no skolēniem patīk vismaz viens no šiem priekšmetiem. Cik
 <small>
 
 * questionType:QTY_FindAll
-* domain:
+* domain: Comb
 * _hasSolutionConcept: EulerVennDiagrams, FiniteSet, SetIntersection, SetUnion
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: EulerVennDiagramRegions, RuleOfSumDisjointCases
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -3300,10 +3274,9 @@ ja tām ir kopīga mala.
 <small>
 
 * questionType:QTY_ConstructExample
-* domain:
+* domain: Comb
 * _hasSolutionConcept: LatticeGrid, Coloring, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -3388,10 +3361,9 @@ $y=ax+b$, $y=bx-c$ un $y=cx+a$ grafiki (grafiki nav doti mērogā)?
 <small>
 
 * questionType:QTY_Decide
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearFunction, PositiveAndNegative, CaseAnalysis, CoordinatePlane
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
 * _mistakesFit: medium
@@ -3435,10 +3407,9 @@ Naturālu skaitli sauc par īpašu, ja tas ir vienāds ar četru savu dažādu d
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, DivisorsSet, EvenOddParity, ProofByContradiction, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, ConfusingDivisorAndMultiple
 * _mistakesFit: medium
@@ -3477,10 +3448,9 @@ spēlējot, un kā vinam jārīkojas?
 <small>
 
 * questionType:QTY_Decide,QTY_ConstructProcedure
-* domain:
+* domain: Comb
 * _hasSolutionConcept: SymmetryStrategy, GamePosition, WinningLosingPositions, CentralSymmetry
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: high
@@ -3522,10 +3492,9 @@ funkciju grafiki krustojas vienā punktā!
 <small>
 
 * questionType:QTY_Prove
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearFunction, CoordinatePlane, VariableExpression
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: ParameterizedInvariantValue, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -3561,10 +3530,9 @@ kur $n$ ir kāds vesels skaitlis?
 <small>
 
 * questionType:QTY_FindAll
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeNumbers, PositiveAndNegative, WholeIntegers, CaseAnalysis, DivisibilityRelation
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: CompleteEnumeration, AlgebraicManipulationForInteger, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: ExampleInsteadOfProof, PrimeOnePointConfusion
 * _mistakesFit: medium
@@ -3661,10 +3629,9 @@ ja zināms, ka $\Varangle BAC=120^{\circ}$.
 <small>
 
 * questionType:QTY_Prove
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, TriangleCongruence, Angle
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, PointOnSegmentConstruction, IsoscelesTriangleProperties, AngleChasing, AuxiliaryLines
 * _hasReasoningMistake: UnjustifiedAuxiliaryLineExists, WrongTriangleSimilarityOrCongruence, UnstatedDirectionAssumption
 * _mistakesFit: high
@@ -3714,10 +3681,9 @@ stāvošā ūdenī ir vienādi un upes straumes ātrums ir $5~\mathrm{km}/\mathr
 <small>
 
 * questionType:QTY_FindAll
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearEquation, VariableExpression, RationalNumbers
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -3761,10 +3727,9 @@ $y=bx^{2}+cx+a$ grafiki? Funkciju grafiki nav zīmēti mērogā.
 <small>
 
 * questionType:QTY_Decide
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticFunction, QuadraticEquation, VietasFormulas, PositiveAndNegative, ProofByContradiction
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: UseFunctionGraphForRootsAndComparisons, ProofByContradictionInAlgebra, VietasFormulas
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap
 * _mistakesFit: low
@@ -3812,10 +3777,9 @@ Aprēḳināt $S_{CED}$, ja $AB=1$.
 <small>
 
 * questionType:QTY_FindAll
-* domain:
+* domain: Geom
 * _hasSolutionConcept: PythagoreanTheorem, QuadrilateralFamilies, Triangle, VariableExpression
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: PythagoreanTheorem, ParallelogramProperties
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition, UnstatedDirectionAssumption
 * _mistakesFit: medium
@@ -3853,10 +3817,9 @@ nevienam pirmskaitlim $p$ skaitlis $p+1$ nav naturāla skaitļa $k$-tā pakāpe.
 <small>
 
 * questionType:QTY_FindOptimal
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeNumbers, PositiveIntegers, OptimumProofStructure, Counterexample, ProofByContradiction
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: FactoringAlgebraicExpressions, ProofByContradiction, CompleteEnumeration, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: MissingBoundOrExample, PrimeOnePointConfusion, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -3894,10 +3857,9 @@ rindā augošā secībā, tad 22. un 99. skaitļa summa arī būtu lielāka nek�
 <small>
 
 * questionType:QTY_Prove
-* domain:
+* domain: Comb,Alg
 * _hasSolutionConcept: FiniteSequenceArrangement, TotalOrder, ProofByContradiction, PigeonholePrinciple
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium

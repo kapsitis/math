@@ -8,10 +8,9 @@ $$\frac{5}{16}; \frac{\square}{5}; \frac{3}{4}$$
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, LCM, DivisibilityRelation, PositiveIntegers
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -42,10 +41,9 @@ Kāds ir mazākais iegūtais skaitlis, kas dalās ar **(A)** $8$; **(B)** $18$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRules, DigitRepresentation, DigitSum, EvenOddParity, CoprimeIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, CompleteEnumeration, CoprimeFactorsDivisibility
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -81,10 +79,9 @@ malas garums ir $1~\mathrm{cm}$, ir nepieciešami, lai aplīmētu visu šo figū
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: BasicSolids, Tiling, CountingSumRule, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CountingByDoubleCounting
 * _newReasoningMethodLabel: SurfaceAreaCounting
 * _newReasoningMethodDescription: Counting exposed unit faces of a 3D block figure
@@ -126,10 +123,9 @@ $$\begin{aligned}
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: PositiveIntegers, EquationSystem, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -153,10 +149,9 @@ dalījuma līnijas ietu pa rūtiņu līnijām!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Tiling, QuadrilateralFamilies, LatticeGrid
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -182,10 +177,9 @@ Olafam. Cik naudas ir katram brālim?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearEquation, VariableExpression, RationalNumbers
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
 * _mistakesFit: medium
@@ -223,10 +217,9 @@ Kāds ir mazākais iegūtais skaitlis, kas dalās ar **(A)** $9$; **(B)** $24$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRules, DigitSum, DigitRepresentation, DivisibilityRelation, CoprimeIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, MissingBoundOrExample
 * _mistakesFit: high
@@ -261,10 +254,9 @@ $3;\ 4;\ 5;\ 6;\ 7;\ 8;\ 9;\ 10$ vienības!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Polygon, LatticeGrid, PointLineSegmentRay
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -290,10 +282,9 @@ vieglāko, gan pašu smagāko monētu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: TotalOrder, SetPartition, FiniteSet
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExtremalElementArgument
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -338,10 +329,9 @@ pareizu reizināšanas piemēru! Neviens skaitlis tajā nedrīkst sākties ar $0
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, LastDigit, EvenOddParity, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: LastDigitAnalysis, ParityArgument, BoundingArgument
 * _hasReasoningMistake: WrongDigitSumRange
 * _mistakesFit: low
@@ -385,10 +375,9 @@ nekā Bruno, Cildai ir vairāk naudas nekā Aivaram, Dainai - vairāk nekā Cild
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: DivisionWithRemainder, TotalOrder, Counterexample
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
 * _mistakesFit: medium
@@ -466,10 +455,9 @@ sakrīt.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: AxialSymmetry, Polygon, Rotation
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -594,10 +582,9 @@ Aprēķini izteiksmes $\sqrt{a-b}+\sqrt{b-c}+\sqrt{c-d}+\sqrt{d-a}$ vērtību!
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, IrrationalAndReals, LinearInequality, TotalOrder
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseTrivialInequalitiesAndAddThem
 * _hasReasoningMistake: CaseAnalysisIncomplete, WrongDirectionOfInequalityChain
 * _mistakesFit: medium
@@ -681,10 +668,9 @@ $P$ atrodas uz $AD,\ Q$ - uz $BC$ un $PQ=QD$. Pierādīt, ka $DP=2AP$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: QuadrilateralFamilies, ParallelogramProperties, TriangleCongruence, TriangleSpecialLines
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AuxiliaryLines, ParallelogramProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
 * _mistakesFit: high
@@ -715,10 +701,9 @@ pati sevi krustot vai pieskarties.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Coloring, Invariant, LatticeGrid, Polygon, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -759,10 +744,9 @@ tieši $3$ centi nevar iegūt pēc PVN pievienošanas.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, FunctionConcept, FiniteSet, CountingSumRule
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof
 * _mistakesFit: low
@@ -799,10 +783,9 @@ koordinātas!
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearFunction, InverseProportion, QuadraticEquation, VietasFormulas, CoordinatePlane
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, VietasFormulas
 * _hasReasoningMistake: RootLossByDivisionByExpression, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -842,10 +825,9 @@ vairākus (vismaz divus), kuru summa dalās ar $4$.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb,NT
 * _hasSolutionConcept: ModularArithmetic, DivisionWithRemainder, EvenOddParity, PigeonholePrinciple, CaseAnalysis
 * _readingDifficulty: low
-* _domain: NT,Comb
 * _hasReasoningMethod: CompleteEnumeration, ModularArithmetic, ParityArgument, NumberConstruction
 * _hasReasoningMistake: IncompleteResidueCases, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -901,10 +883,9 @@ Aprēķināt $\sphericalangle BAC$ lielumu!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, TriangleCongruence, TriangleAngleSum, Angle
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: IsoscelesTriangleProperties, CongruentTriangles, AuxiliaryLines, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -948,10 +929,9 @@ Cik partijas izspēlēja Uzrocis?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Invariant, EvenOddParity, FiniteSequenceArrangement
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -984,10 +964,9 @@ vērtība būtu $0$?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PerfectSquares, DivisibilityRelation, FiniteSequenceArrangement
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction, AlgebraicManipulationForInteger
 * _hasReasoningMistake: ExampleInsteadOfProof
 * _mistakesFit: medium

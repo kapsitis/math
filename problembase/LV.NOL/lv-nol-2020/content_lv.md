@@ -8,10 +8,9 @@ $\overline{xzy}<\overline{yaz}<\overline{yax}<\overline{zxa}$?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, TotalOrder, ProofByContradiction
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: ProofByContradiction
 * _newReasoningMethodLabel: LexicographicNumberComparison
 * _newReasoningMethodDescription: Comparing same-length numbers by leading differing digit
@@ -41,19 +40,18 @@ labajā pusē piezīmējot klāt vienu 2.att. doto figūru.
 
 ![](LV.NOL.2020.5.2.png)
 
-**a)** No cik kvadrātiem sastāv $70.$ figūra?
+**(A)** No cik kvadrātiem sastāv $70.$ figūra?
 
-**b)** Nosaki $70.$ figūras perimetru!
+**(B)** Nosaki $70.$ figūras perimetru!
 
-**c)** Vai kādai no Valentīna zīmētajām figūrām perimetrs ir $1000~\mathrm{cm}$?
+**(C)** Vai kādai no Valentīna zīmētajām figūrām perimetrs ir $1000~\mathrm{cm}$?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Polygon, ArithmeticProgression, DivisibilityRelation, DivisionWithRemainder
 * _readingDifficulty: low
-* _domain: Geom,Alg
 * _hasReasoningMethod: ParityInvariant
 * _newReasoningMethodLabel: PatternGrowthArithmetic
 * _newReasoningMethodDescription: Track constant growth in a figure sequence
@@ -67,12 +65,12 @@ labajā pusē piezīmējot klāt vienu 2.att. doto figūru.
 
 ## Atrisinājums-1
 
-**a)** Ievērojam, ka, lai iegūtu nākamo figūru, iepriekšējai figūrai tiek 
+**(A)** Ievērojam, ka, lai iegūtu nākamo figūru, iepriekšējai figūrai tiek 
        pievienoti $4$ kvadrāti. Pirmā figūrai sastāv no $5$ kvadrātiem un vēl 
        jāpievieno $69 \cdot 4$ kvadrāti, tātad $70.$ figūra sastāvēs no 
        $5+276=281$ kvadrāta.
 
-**b)** Ievērojam, ka pirmajai figūrai ir $12$ vienādas malas, tātad katras 
+**(B)** Ievērojam, ka pirmajai figūrai ir $12$ vienādas malas, tātad katras 
        malas garums ir $1~\mathrm{cm}$. Apskatām, kā mainās katras nākamās 
        figūras perimetrs.
 
@@ -95,7 +93,7 @@ $P_{n}=4+n \cdot 8~\mathrm{cm}$.
 
 Tātad $70.$ figūras perimetrs ir $P_{70}=4+70 \cdot 8=564~\mathrm{cm}$.
 
-**c)** Ievērojam, ja no figūras perimetra atņem $4$, tad iegūtajam rezultātam 
+**(C)** Ievērojam, ja no figūras perimetra atņem $4$, tad iegūtajam rezultātam 
        jādalās ar $8$. Tā kā $1000-4=996$ un $996:8=124$, $atl$ $4$ (nedalās 
        ar $8$), tad nav tādas figūras, kuras perimetrs ir $1000~\mathrm{cm}$.
 
@@ -109,10 +107,9 @@ Sagriez 5.att. doto figūru divpadsmit 6.att. figūrās!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, DissectionIntoCongruent, PlaneTransformation
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -133,16 +130,15 @@ Skat., piemēram, 7.att.
 
 Dota tabula ar izmēriem $2 \times 12$ rūtiņas. Katrā rūtiņā ierakstīts naturāls
 skaitlis no $1$ līdz $24$ (katrā rūtiņā cits skaitlis). Vai iespējams, ka 
-rūtiņās, kurām ir kopīga mala, ierakstīto skaitļu starpība ir vismaz **a)** 
-$11$, **b)** $12$?
+rūtiņās, kurām ir kopīga mala, ierakstīto skaitļu starpība ir vismaz **(A)** 
+$11$, **(B)** $12$?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: LatticeGrid, PositiveIntegers, ProofByContradiction, Counterexample
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -154,17 +150,17 @@ $11$, **b)** $12$?
 
 ## Atrisinājums-1
 
-**a)** Jā, prasītais ir iespējams, piemēram, skat. 8.att.
+**(A)** Jā, prasītais ir iespējams, piemēram, skat. 8.att.
 
 ![](LV.NOL.2020.5.4A.png)
 
-**b)** Pierādīsim, ka prasītais nav iespējams. Pieņemsim pretējo, ka iespējams 
-       aizpildīt tabulu. Ievērojam, ka katrai tabulas rūtiņai ir vismaz divas 
-       blakus rūtiņas (blakus rūtiņas ir rūtiņas, kurām ir kopīga mala), un 
-       aplūkosim to rūtiņu, kurā ierakstīts skaitlis $12$. Šim skaitlim tikai 
-       viens no tabulā ierakstītajiem skaitļiem var nodrošināt starpību, kas ir
-       vismaz $12$, ir skaitlis $24$. Esam ieguvuši pretrunu, tātad derīgs 
-       tabulas aizpildījums neeksistē.
+**(B)** Pierādīsim, ka prasītais nav iespējams. Pieņemsim pretējo, ka iespējams 
+aizpildīt tabulu. Ievērojam, ka katrai tabulas rūtiņai ir vismaz divas 
+blakus rūtiņas (blakus rūtiņas ir rūtiņas, kurām ir kopīga mala), un 
+aplūkosim to rūtiņu, kurā ierakstīts skaitlis $12$. Šim skaitlim tikai 
+viens no tabulā ierakstītajiem skaitļiem var nodrošināt starpību, kas ir
+vismaz $12$, ir skaitlis $24$. Esam ieguvuši pretrunu, tātad derīgs 
+tabulas aizpildījums neeksistē.
 
 
 # <lo-sample/> LV.NOL.2020.5.5
@@ -183,10 +179,9 @@ Atrodi tādu trīsciparu skaitli, kam vienlaicīgi izpildās tālāk dotie nosac
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisionWithRemainder, DivisibilityRelation, LCM
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction, PrimeFactorization
 * _hasReasoningMistake: NonCoprimeFactorDivisibility, ConfusingDivisorAndMultiple
 * _mistakesFit: medium
@@ -215,10 +210,9 @@ Aprēķini iegūtās figūras perimetru!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: QuadrilateralFamilies, Polygon, PointLineSegmentRay
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: ParallelogramProperties
 * _newReasoningMethodLabel: PerimeterByBoundaryStraightening
 * _newReasoningMethodDescription: Replacing stepped boundary by equal straight segments
@@ -247,10 +241,9 @@ Atrodi skaitļa $1^{3}+3^{3}+5^{3}+\cdots+101^{3}$ pēdējo ciparu!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: LastDigit, DigitRepresentation, PerfectCubes, DivisionWithRemainder
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: LastDigitAnalysis
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases
 * _mistakesFit: medium
@@ -294,10 +287,9 @@ pagriezt.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, Rotation, Rectangle
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, ProofByExampleForUniversalClaim
 * _mistakesFit: medium
@@ -318,16 +310,15 @@ Skat., piemēram, 13.att.
 
 Dota tabula ar izmēriem $3 \times 10$ rūtiņas. Katrā rūtiņā ierakstīts naturāls
 skaitlis no $1$ līdz $30$ (katrā rūtiņā cits skaitlis). Vai iespējams, ka 
-rūtiņās, kurām ir kopīga mala, ierakstīto skaitļu starpība ir vismaz **a)** 
-$14$, **b)** $15$?
+rūtiņās, kurām ir kopīga mala, ierakstīto skaitļu starpība ir vismaz **(A)** 
+$14$, **(B)** $15$?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: LatticeGrid, PositiveIntegers, ProofByContradiction, Counterexample
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -339,11 +330,11 @@ $14$, **b)** $15$?
 
 ## Atrisinājums-1
 
-**a)** Jā, prasītais ir iespējams, piemēram, skat. 14.att.
+**(A)** Jā, prasītais ir iespējams, piemēram, skat. 14.att.
 
 ![](LV.NOL.2020.6.4A.png)
 
-**b)** Pierādīsim, ka prasītais nav iespējams. Pieņemsim pretējo, ka iespējams 
+**(B)** Pierādīsim, ka prasītais nav iespējams. Pieņemsim pretējo, ka iespējams 
        aizpildīt tabulu. Ievērojam, ka katrai tabulas rūtiņai ir vismaz divas 
        blakus rūtiņas (blakus rūtiņas ir rūtiņas, kurām ir kopīga mala), un 
        aplūkosim to rūtiņu, kurā ierakstīts skaitlis $15$. Šim skaitlim tikai 
@@ -363,10 +354,9 @@ dalās ar $8$?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRules, DigitRepresentation, EvenOddParity, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: CompleteEnumeration, DivisibilityRules, ParityArgument
 * _hasReasoningMistake: WrongDivisibilityRule, IncompleteResidueCases, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -419,10 +409,9 @@ $(14; -2006)$ un krusto doto taisni punktā, kura abscisa ir $0$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg,Geom
 * _hasSolutionConcept: LinearFunction, CoordinatePlane, PointLineSegmentRay
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: 
 * _newReasoningMethodLabel: CoordinateLineEquation
 * _newReasoningMethodDescription: Finding a line equation from given points and intercept
@@ -448,15 +437,14 @@ jeb $k=1$. Tātad meklētās taisnes vienādojums ir $y=x-2020$.
 
 Uz tāfeles rindā uzrakstīti nepāra skaitļi $1;\ 3;\ 5;\ \ldots ;\ 2021;\ 2023$. 
 Katram no tiem priekšā pierakstīja vai nu "+", vai "-" zīmi. Vai var gadīties, 
-ka iegūtās izteiksmes vērtība ir **a)** $4$; **b)** $1$?
+ka iegūtās izteiksmes vērtība ir **(A)** $4$; **(B)** $1$?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: EvenOddParity, Invariant, FiniteSequenceArrangement
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: ParityArgument, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
 * _mistakesFit: low
@@ -468,7 +456,7 @@ ka iegūtās izteiksmes vērtība ir **a)** $4$; **b)** $1$?
 
 ## Atrisinājums-1
 
-**a)** Jā, iegūtās izteiksmes vērtība var būt $4$. Apskatām četrus pēc kārtas 
+**(A)** Jā, iegūtās izteiksmes vērtība var būt $4$. Apskatām četrus pēc kārtas 
        esošus naturālus nepāra skaitļus $2n-1;\ 2n+1;\ 2n+3;\ 2n+5$. Ievērojam, ka
        katram no tiem var pierakstīt priekšā vai nu "+", vai "-" zīmi tā, lai 
        iegūtu summu $0$:
@@ -481,14 +469,14 @@ bet skaitļiem $1; 3; 5; 7$ priekšā liekam attiecīgi "- + - +":
 
 $$\underbrace{-1+3-5+7}_{=4} \underbrace{+9-11-13+15}_{=0}+\ldots \underbrace{+2017-2019-2021+2023}_{=0}=4$$
 
-**b)** Nē, nevar iegūt vērtību $1$. Tā kā uz tāfeles ir uzrakstīts pāra skaits 
-       ($1012$ skaitļi) nepāra skaitļu, tad to summa būs pāra skaitlis, jo, 
-       saskaitot vai atņemot divus nepāra skaitļus, iegūst pāra skaitli.
+**(B)** Nē, nevar iegūt vērtību $1$. Tā kā uz tāfeles ir uzrakstīts pāra skaits 
+($1012$ skaitļi) nepāra skaitļu, tad to summa būs pāra skaitlis, jo, 
+saskaitot vai atņemot divus nepāra skaitļus, iegūst pāra skaitli.
 
 
 # <lo-sample/> LV.NOL.2020.7.3
 
-Vai 15.att. figūru var pārklāt ar **a)** piecpadsmit 16.att. figūrām, **b)** 
+Vai 15.att. figūru var pārklāt ar **(A)** piecpadsmit 16.att. figūrām, **(B)** 
 trīs 16.att. figūrām un divpadsmit 17.att. figūrām? Figūras drīkst pagriezt.
 
 ![](LV.NOL.2020.7.3.png)
@@ -496,10 +484,9 @@ trīs 16.att. figūrām un divpadsmit 17.att. figūrām? Figūras drīkst pagrie
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, ChessboardColoring, EvenOddParity, Invariant
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -511,24 +498,24 @@ trīs 16.att. figūrām un divpadsmit 17.att. figūrām? Figūras drīkst pagrie
 
 ## Atrisinājums-1
 
-**a)** Nē, nevar. Dotajā figūrā kopā ir $60$ rūtiņas, bet vienā figūrā ir $4$ 
-       rūtiņas. Tātad, ja uzdevuma prasības varētu izpildīt, figūra būtu 
-       noklāta ar tieši $15$ figūrām. Izkrāsojam figūru šaha galdiņa veidā 
-       (skat. 18.att.); pavisam melnā krāsā ir nokrāsotas $30$ (pāra skaits) 
-       rūtiņas. Lai kā arī šajā figūrā tiktu novietota 16.att. figūra, tā 
-       noklās vai nu tieši vienu melnu rūtiņu, vai tieši $3$ melnas rūtiņas 
-       (skat. 19.att.), tātad nepāra skaita melnas rūtiņas. Tāpēc arī $15$ 
-       (nepāra skaitlis) šādas figūras kopā var noklāt tikai nepāra skaita 
-       melnas rūtiņas. Tā kā nepāra skaitlis nevar būt vienāds ar pāra 
-       skaitli - melno rūtiņu skaitu visā figūrā, tad figūru pilnībā pārklāt 
-       nevar.
+**(A)** Nē, nevar. Dotajā figūrā kopā ir $60$ rūtiņas, bet vienā figūrā ir $4$ 
+rūtiņas. Tātad, ja uzdevuma prasības varētu izpildīt, figūra būtu 
+noklāta ar tieši $15$ figūrām. Izkrāsojam figūru šaha galdiņa veidā 
+(skat. 18.att.); pavisam melnā krāsā ir nokrāsotas $30$ (pāra skaits) 
+rūtiņas. Lai kā arī šajā figūrā tiktu novietota 16.att. figūra, tā 
+noklās vai nu tieši vienu melnu rūtiņu, vai tieši $3$ melnas rūtiņas 
+(skat. 19.att.), tātad nepāra skaita melnas rūtiņas. Tāpēc arī $15$ 
+(nepāra skaitlis) šādas figūras kopā var noklāt tikai nepāra skaita 
+melnas rūtiņas. Tā kā nepāra skaitlis nevar būt vienāds ar pāra 
+skaitli - melno rūtiņu skaitu visā figūrā, tad figūru pilnībā pārklāt 
+nevar.
 
 ![](LV.NOL.2020.7.3A.png)
 
-**b)** Nē, nevar pārklāt. Dotā figūra satur $60$ rūtiņas, bet 
+**(B)** Nē, nevar pārklāt. Dotā figūra satur $60$ rūtiņas, bet 
        $3 \cdot 4+12 \cdot 3=12+36=48<60$.
 
-*Piezīme.* a) gadīumā pierādīt, ka figūru nevar pārklāt, var arī, piemēram, 
+*Piezīme.* (A) gadīumā pierādīt, ka figūru nevar pārklāt, var arī, piemēram, 
 apskatot apakšējo kreiso rūtiņu, kuru var pārklāt vienā vienīgā veidā, un 
 pamatojot, ka arī tālākais pārklājums ir noteikts viennozīmīgi.
 
@@ -544,10 +531,9 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: OptimumProofStructure, LatticeGrid, FiniteSequenceArrangement, ProofByContradiction
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -582,10 +568,9 @@ reizes mazāka nekā skaitļa $n$ ciparu summa!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitSum, DigitRepresentation, DivisibilityRules, DivisibilityRelation, EvenOddParity
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -619,10 +604,9 @@ stundām vairāk nekā atpakaļceļā!
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearEquation, VariableExpression, RationalNumbers
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -666,10 +650,9 @@ lielākais naturālais skaitlis, kuru nevar iegūt uz kalkulatora ekrāna?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,NT
 * _hasSolutionConcept: FrobeniusType, ExhaustiveCheck, OptimumProofStructure, PositiveIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -711,10 +694,9 @@ Aprēķini trijstūra $ABC$ leņķus!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, TriangleAngleSum
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
 * _mistakesFit: high
@@ -757,10 +739,9 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: OptimumProofStructure, ProofByContradiction, LatticeGrid, GraphConcept, PositiveIntegers
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -797,10 +778,9 @@ no iespējām pastāv īstenībā?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: CaseAnalysis, DecisionTree, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -843,10 +823,9 @@ mazāks nekā $30~\mathrm{cm}$. Kāds var būt trijstūra sānu malas garums?
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleInequality, LinearInequality
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase
 * _mistakesFit: medium
@@ -881,10 +860,9 @@ $\frac{1}{1 \cdot 3}+\frac{1}{3 \cdot 5}+\frac{1}{5 \cdot 7}+\ldots+\frac{1}{201
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, NumberSequence, VariableExpression
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: TelescopingSum, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -926,10 +904,9 @@ $\omega_{2}$ diametru garumu attiecību $\frac{AB}{AC}$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, ParallelPerpendicular, PythagoreanTheorem, AxialSymmetry
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: PythagoreanTheorem, SymmetryStrategy
 * _newReasoningMethodLabel: IntersectingChordsTheorem
 * _newReasoningMethodDescription: Using the power relation for intersecting chords
@@ -989,15 +966,14 @@ Uz katras no $2N$ kartītēm uzrakstīts viens naturāls skaitlis no $1$ līdz $
 katrs skaitlis uzrakstīts uz tieši divām kartītēm. Kartītes jāsaliek rindā 
 vienu aiz otras tā, lai starp kartītēm, uz kurām uzrakstīts skaitlis $k$, 
 atrastos tieši $k$ citas kartītes. Vai kartītes var salikt prasītajā veidā, ja 
-**a)** $N=4$, **b)** $N=5$?
+**(A)** $N=4$, **(B)** $N=5$?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: EvenOddParity, Invariant, FiniteSequenceArrangement, ProofByContradiction
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: high
@@ -1009,11 +985,11 @@ atrastos tieši $k$ citas kartītes. Vai kartītes var salikt prasītajā veidā
 
 ## Atrisinājums-1
 
-**a)** Jā, kartītes var salikt, piemēram, skat. 24.att.
+**(A)** Jā, kartītes var salikt, piemēram, skat. 24.att.
 
 ![](LV.NOL.2020.9.4A.png)
 
-**b)** Pieņemsim, ka ir izdevies salikt kartītes rindā tā, kā prasīts. 
+**(B)** Pieņemsim, ka ir izdevies salikt kartītes rindā tā, kā prasīts. 
 Sanumurēsim tās pēc kārtas ar naturāliem skaitļiem no $1$ līdz $10$ (skat. 
 25.att.).
 
@@ -1047,10 +1023,9 @@ tabulā ierakstīto skaitļu summa ir kāda naturāla skaitļa kubs!
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: PerfectCubes, LatticeGrid, AxialSymmetry, ArithmeticProgression
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium

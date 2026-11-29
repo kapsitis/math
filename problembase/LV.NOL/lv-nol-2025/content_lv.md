@@ -17,10 +17,9 @@ ka iegūtā summa ir vismazākā iespējamā.
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: GCD, CoprimeIntegers, DivisibilityRelation, GraphConcept, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ConfusingDivisorAndMultiple
 * _mistakesFit: medium
@@ -45,10 +44,9 @@ Vai naturāla skaitḷa ciparu reizinājums var būt **(A)** $2520$; **(B)** $54
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitProduct, PrimeFactorization, PrimeNumbers, DigitRepresentation
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PrimeFactorization, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -81,10 +79,9 @@ kam visas rūtiṇas ir neiekrāsotas!
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Tiling, LatticeGrid, Coloring, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -115,10 +112,9 @@ vienmēr var uzvarēt, neatkarīgi no Kates nosauktajiem skaitļiem!
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GamePosition, SymmetryStrategy, PositiveIntegers
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: high
@@ -157,10 +153,9 @@ priekšmets ir smagāks, tad atbilstošais kauss nosveras uz leju.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DecisionTree, CaseAnalysis, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -213,10 +208,9 @@ ka iegūtā summa ir mazākā iespējamā.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,NT
 * _hasSolutionConcept: CoprimeIntegers, GCD, DivisibilityRelation, GraphConcept, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -241,10 +235,9 @@ summu tā, lai arī šo skaitḷu reizinājums būtu 299?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeFactorization, NumberPartitions, PositiveIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PrimeFactorization, NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption, PrimeOnePointConfusion, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -269,7 +262,7 @@ $299=13 \cdot 23 \cdot \underbrace{1 \cdot 1 \cdot \ldots \cdot 1}_{263~\text{vi
 
 # <lo-sample/> LV.NOL.2025.6.3
 
-Dots kvadrāts ar izmēriem $6 \times 6$ rūtiṇas. lekrāso 6 rūtiṇas tā, 
+Dots kvadrāts ar izmēriem $6 \times 6$ rūtiṇas. Iekrāso 6 rūtiṇas tā, 
 lai no dotā kvadrāta nevarētu izgriezt nevienu 6. att. doto figūru, 
 kam visas rūtiņas ir neiekrāsotas!
 
@@ -279,11 +272,10 @@ kam visas rūtiņas ir neiekrāsotas!
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * subdomain:DOM_GridColoring
 * _hasSolutionConcept: Coloring, Tiling, LatticeGrid, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -315,10 +307,9 @@ drīkst iet arī vairāk nekā vienu reizi.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb,Geom
 * _hasSolutionConcept: EvenOddParity, Coloring, LatticeGrid, WalkPathCycle, Invariant
 * _readingDifficulty: medium
-* _domain: Comb,Geom
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: high
@@ -363,10 +354,9 @@ kauss nosveras uz leju.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DecisionTree, CaseAnalysis, LinearInequality, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -410,11 +400,10 @@ redzamo figūru, kurai visas rūtiṇas ir neiekrāsotas?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * subdomain:DOM_GridColoring
 * _hasSolutionConcept: Coloring, Tiling, LatticeGrid, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, UpperBoundWithoutExample
 * _mistakesFit: medium
@@ -441,10 +430,9 @@ Atrodi visus iespējamos variantus un pamato, ka citu nav!
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeFactorization, PrimeNumbers, ExhaustiveCheck, PositiveIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PrimeFactorization, CompleteEnumeration, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: UnstatedNumberSetAssumption, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -489,10 +477,9 @@ Pierādīt, ka trijstūra $ABC$ divi leņk̦i ir vienādi!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, Angle, TriangleAngleSum
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: TriangleAngleSum, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, UnstatedDirectionAssumption
 * _mistakesFit: medium
@@ -522,10 +509,9 @@ otrklasnieku. Cik varēja būt otrklasnieku?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSet, WalkPathCycle, HandshakeLemma, CountingSumRule
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -563,10 +549,9 @@ ka skaitlis $A$ ir **(A)** divciparu skaitlis; **(B)** viencipara skaitlis?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, PositiveIntegers, ArithmeticProgression, FiniteSet
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption
 * _mistakesFit: low
@@ -595,10 +580,9 @@ ir divu skaitl!u, kas atrodas divos taisnstūros tieši zem tā, summa!
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: WholeIntegers, VariableExpression, LinearEquation, MagicConfiguration
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: low
@@ -623,16 +607,15 @@ Iegūstam vienādojumu $11-x = 3x-20+7$, kura atrisinājums $x=6$.
 
 # <lo-sample/> LV.NOL.2025.8.2
 
-Cik starp pirmajiem 2025 naturālajiem skaitlliem ir tādu skaitļu $x$, 
+Cik starp pirmajiem 2025 naturālajiem skaitļiem ir tādu skaitļu $x$, 
 ka skaitlis $x(x+1)$ dalās ar $74$?
 
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, PrimeNumbers, EvenOddParity, MultiplesSet, CountingSumRule
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: CoprimeFactorsDivisibility, PrimePropertiesAndUniqueness, DivisibilityByConsecutive
 * _hasReasoningMistake: WrongDivisibilityDirection, IncompleteResidueCases
 * _mistakesFit: medium
@@ -669,10 +652,9 @@ Aprēḳināt $\sphericalangle ACB$, ja $AB=CM$!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, TriangleAngleSum, TriangleCongruence
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, TriangleAngleSum, IsoscelesTriangleProperties, AuxiliaryLines
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -718,10 +700,9 @@ spēlētājas gājieniem?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GamePosition, WinningLosingPositions, SymmetryStrategy, PositiveIntegers
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: high
@@ -754,10 +735,9 @@ ka skaitlis $A$ ir **(A)** divciparu skaitlis; **(B)** viencipara skaitlis?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, PositiveIntegers, ArithmeticProgression, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
 * _mistakesFit: medium
@@ -785,10 +765,9 @@ Aprēḳināt izteiksmes $\frac{20252024^{2}}{20252023^{2}+20252025^{2}-2}$ vēr
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: SquareOfSumIdentity, VariableExpression, RationalNumbers
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, SubstitutionForSimplification, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
 * _mistakesFit: medium
@@ -816,10 +795,9 @@ Atrast vismazāko naturālo skaitli $N$, kam reizinājums $1 \cdot 2 \cdot 3 \cd
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, PrimeFactorization, PrimeNumbers, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PrimeFactorization, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: MissingBoundOrExample, NonCoprimeFactorDivisibility, ConfusingDivisorAndMultiple
 * _mistakesFit: medium
@@ -862,10 +840,9 @@ Zināms, ka $BK=KL$. Pierādīt, ka trijstūris $ABC$ ir vienādsānu!
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, TriangleAngleSum
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
 * _mistakesFit: medium
@@ -905,10 +882,9 @@ ierakstīto skaitlu summa ir viena un tā pati!
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Alg
 * _hasSolutionConcept: MagicConfiguration, PositiveIntegers, Triangle, Rotation
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -937,10 +913,9 @@ bumbiṇa krāsā $A$, kas atrodas pa kreisi no kādas bumbiṇas krāsā $B$
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, Coloring, OptimumProofStructure, ExistenceVsUniversal, FiniteSet
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium

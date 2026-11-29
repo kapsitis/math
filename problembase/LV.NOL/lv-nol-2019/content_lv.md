@@ -9,10 +9,9 @@ esošās degvielas. Cik litru degvielas tagad ir katrā tvertnē?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: RationalNumbers, ArithmeticMean
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
 * _mistakesFit: medium
@@ -44,10 +43,9 @@ vieglāko, gan pašu smagāko monētu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DecisionTree, TotalOrder, SetPartition, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExtremalElementArgument, RuleOfSumDisjointCases
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -123,10 +121,9 @@ nekā Jānītis? Figūra $stūrītis$ var būt arī pagriezta.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Coloring, LatticeGrid, Rotation, Counterexample
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, SkippingCaseAnalysis
 * _mistakesFit: medium
@@ -158,10 +155,9 @@ Valentīns uzlīmes nesaņem un netērē.)
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: StateSpaceProcess, Invariant, LinearEquation
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -189,10 +185,9 @@ cipariem), bet vienādus - vienādi, turklāt izveidotais skaitlis ir pirmskaitl
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeNumbers, DigitSum, DivisibilityRules, DigitRepresentation, FiniteSet
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, SumOfArithmeticOrTriangularNumbers, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: WrongDivisibilityRule, PrimeOnePointConfusion
 * _mistakesFit: medium
@@ -225,10 +220,9 @@ cik jautājumiem Olafs nesniedza atbildi?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: WholeIntegers, CountingSumRule
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -256,10 +250,9 @@ Kā ar $3$ svēršanām uz sviras svariem bez atsvariem atrast viltoto monētu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -327,10 +320,9 @@ pagrieztas vai apgrieztas spoguļattēlā.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Tiling, Coloring, EvenOddParity, Invariant, Rotation, AxialSymmetry
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, SkippingCaseAnalysis
 * _mistakesFit: high
@@ -365,13 +357,14 @@ naturālam skaitlim, tā, lai visi deviņi skaitļi ir dažādi un visās rindā
 visās kolonnās un abās diagonālēs skaitļu summas būtu vienādas! (Pietiek 
 parādīt vienu veidu, kā to izdarīt.)
 
+![](LV.NOL.2019.6.4.png)
+
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: MagicConfiguration, PositiveIntegers, ExhaustiveCheck, CaseAnalysis
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ImplicitAssumptionAboutObjectsBeingDistinct
 * _mistakesFit: medium
@@ -384,6 +377,8 @@ parādīt vienu veidu, kā to izdarīt.)
 ## Atrisinājums-1
 
 Skaitļu izkārtojumu skat., piemēram, 12.att.
+
+![](LV.NOL.2019.6.4A.png)
 
 *Piezīme.* Atrast atrisinājumu var palīdzēt tālāk aprakstītie 
 spriedumi.
@@ -399,8 +394,6 @@ jābūt naturāliem.
 *Piezīme.* Atrisinājumu var iegūt kā sekas no $3 \times 3$ maģiskā 
 kvadrāta, pieskaitot $1$.
 
-![](LV.NOL.2019.6.4A.png)
-
 
 # <lo-sample/> LV.NOL.2019.6.5
 
@@ -412,10 +405,9 @@ atšķirīgi).
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, EquationSystem, EvenOddParity, CaseAnalysis, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: NT
 * _hasReasoningMethod: CompleteEnumeration, ParityArgument
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -446,18 +438,16 @@ atbilst vienādi cipari.
 Doti trīs vienādojumi $ax+b=0,\ bx+c=0$ un $cx+a=0$. Neviens no koeficientiem 
 $a, b, c$ nav $0$.
 
-**a)** Vai var gadīties, ka tieši diviem no šiem vienādojumiem saknes ir 
-       vienādas?
-
-**b)** Vai noteikti vismaz vienam no šiem vienādojumiem ir negatīva sakne?
+**(A)** Vai var gadīties, ka tieši diviem no šiem vienādojumiem saknes ir 
+vienādas?  
+**(B)** Vai noteikti vismaz vienam no šiem vienādojumiem ir negatīva sakne?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearEquation, RationalNumbers, PositiveAndNegative, Counterexample
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain, CaseAnalysisIncomplete
 * _mistakesFit: medium
@@ -469,11 +459,11 @@ $a, b, c$ nav $0$.
 
 ## Atrisinājums-1
 
-**a)** Jā, var. Piemēram, ja $a=4,\ b=8,\ c=2$, tad vienādojumi ir 
+**(A)** Jā, var. Piemēram, ja $a=4,\ b=8,\ c=2$, tad vienādojumi ir 
 $4x+8=0,\ 8x+2=0$ un $2x+4=0$ un to saknes attiecīgi ir $x=-2,\ x=-0,25$ un 
 $x=-2$.
 
-**b)** Jā, noteikti. Doto vienādojumu saknes ir 
+**(B)** Jā, noteikti. Doto vienādojumu saknes ir 
 $x=-\frac{b}{a},\ x=-\frac{c}{b}$ un $x=-\frac{a}{c}$. Sakņu reizinājums
 ir $-\frac{b}{a} \cdot\left(-\frac{c}{b}\right) \cdot\left(-\frac{a}{c}\right)=-1$,
 tātad vismaz viena sakne ir negatīva.
@@ -574,10 +564,9 @@ nekā Jānītis? Figūra stūrītis var būt arī pagriezta.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Coloring, LatticeGrid, Rotation, Counterexample
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, SkippingCaseAnalysis
 * _mistakesFit: medium
@@ -686,10 +675,9 @@ malas garumu kvadrātam, kura laukums ir tikpat liels kā dotajam taisnstūrim
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: QuadrilateralFamilies, DiffOfSquaresFactoring, RationalNumbers, IrrationalAndReals
 * _readingDifficulty: low
-* _domain: Geom,Alg
 * _hasReasoningMethod: ParallelogramProperties
 * _newReasoningMethodLabel: ArithmeticSimplification
 * _newReasoningMethodDescription: Simplifying radicals, products, and area formulas numerically
@@ -725,10 +713,9 @@ atsvariem atrast viltoto monētu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -778,10 +765,9 @@ $EM=BC$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: TriangleCongruence, Triangle, Angle, PointLineSegmentRay, Polygon
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -909,10 +895,9 @@ augoša vai dilstoša!
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearFunction, QuadraticEquation, VariableExpression, CoordinatePlane
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, UseFunctionGraphForRootsAndComparisons, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -946,10 +931,9 @@ lodīti?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: CaseAnalysis, DecisionTree, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -1032,10 +1016,9 @@ punkts $O$. Pierādīt, ka $S_{AEOH}+S_{FCGO}=S_{BFOE}+S_{DHOG}$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: QuadrilateralFamilies, Triangle, ParallelPerpendicular, TriangleCongruence, Invariant
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AuxiliaryLines, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence
 * _mistakesFit: medium
@@ -1107,10 +1090,9 @@ no visu šajā kolonnā ierakstīto skaitļu reizinājuma. Vai tas ir iespējams
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Invariant, ProofByContradiction, PerfectSquares, EvenOddParity, LatticeGrid
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium

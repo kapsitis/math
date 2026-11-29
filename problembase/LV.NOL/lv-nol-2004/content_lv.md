@@ -12,10 +12,9 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $10$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, WalkPathCycle, PositiveIntegers, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -49,10 +48,9 @@ var sadalīt grupās tā, lai katras grupas skaitļu summa dalītos ar $3$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, SetPartition, PositiveIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction, SumOfArithmeticOrTriangularNumbers, ProofByContradiction
 * _hasReasoningMistake: ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -83,10 +81,9 @@ sastāv šī figūra, ir tikpat lielas kā tās, kurās sadalīta kuba virsma.)
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, BasicSolids, LatticeGrid, Rotation
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
 * _mistakesFit: medium
@@ -109,18 +106,16 @@ Kvadrāts sastāv no $9 \times 9$ vienādām kvadrātiskām rūtiņām. Tajā ie
 $5$ taisnstūri, katrs no kuriem sastāv no $4$ rūtiņām (šie taisnstūri nav 
 kvadrāti).
 
-Vai var gadīties, ka katram no $2$ rūtiņām sastāvošam taisnstūrim ir vismaz 
-viens kopīgs punkts ar kādu jau iekrāsoto taisnstūri?
-
-Vai tā var gadīties, ja kvadrāta izmēri ir $10 \times 10$ rūtiņas?
+**(A)** Vai var gadīties, ka katram no $2$ rūtiņām sastāvošam taisnstūrim ir vismaz 
+viens kopīgs punkts ar kādu jau iekrāsoto taisnstūri?  
+**(B)** Vai tā var gadīties, ja kvadrāta izmēri ir $10 \times 10$ rūtiņas?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, LatticeGrid, FiniteSet, Counterexample, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, UpperBoundWithoutExample
 * _mistakesFit: high
@@ -153,10 +148,9 @@ iegūt virkni $\mathbf{aaaaabbbbb}$?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Invariant, Monovariant, FiniteSequenceArrangement, OptimumProofStructure
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: medium
@@ -195,10 +189,9 @@ vai Jānim?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, EquationSystem, LinearEquation
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
 * _mistakesFit: medium
@@ -225,10 +218,9 @@ spoguļattēli, uzskata par vienādiem.)
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: OptimumProofStructure, Tiling, ExhaustiveCheck, AxialSymmetry, FiniteSet
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: high
@@ -257,10 +249,9 @@ reizinājumu, iegūst tā ciparu summu. Kuri divciparu naturāli skaitļi ir lab
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, DigitSum, DigitProduct, LinearEquation
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -286,10 +277,9 @@ tabulā ierakstīto skaitļu summa?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: OptimumProofStructure, PositiveIntegers, EvenOddParity, LatticeGrid
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -324,10 +314,9 @@ ir tāds cilvēks, kurš pazīst visus pārējos ap galdu sēdošos.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, BinaryRelation, ExistenceVsUniversal
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -396,10 +385,9 @@ $y=f(x)$ un $y=g(x)$ abas ir lineāras funkcijas.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearFunction, FunctionConcept, Counterexample, VariableExpression
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap
 * _mistakesFit: low
@@ -429,10 +417,9 @@ Cik garš ir nogrieznis $BD$?
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: TriangleInequality, Triangle, CaseAnalysis, PointLineSegmentRay
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, FromSpecialToGeneral, ProofByExampleForUniversalClaim
 * _mistakesFit: medium
@@ -466,10 +453,9 @@ vienāds ar abu pārējo reizinājumu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PigeonholePrinciple, LinearInequality, PositiveIntegers, LatticeGrid
 * _readingDifficulty: low
-* _domain: Comb,NT
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -496,11 +482,10 @@ jāizgriež taisnstūrus ar izmēriem $1 \times 9$ rūtiņas. Kādu lielāko dau
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Geom
 * subdomain:DOM_GridCut
 * _hasSolutionConcept: Tiling, Coloring, Invariant, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: high
@@ -630,10 +615,9 @@ ka piecstūris var arī nebūt izliekts.)
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Polygon, PointLineSegmentRay, CountingSumRule, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, SkippingCaseAnalysis, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -670,10 +654,9 @@ nekā vienā veidā, tad jāuzrāda tos visus.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: OptimumProofStructure, FiniteSequenceArrangement, VariableExpression, PositiveIntegers
 * _readingDifficulty: medium
-* _domain: Alg,Comb
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
 * _mistakesFit: medium
@@ -711,10 +694,9 @@ mērķi? (Atbilde **varbūt** ir atkarīga no $a$ un $b$ vērtībām.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Geom
 * _hasSolutionConcept: TriangleInequality, Triangle, GamePosition, WinningLosingPositions, CaseAnalysis
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, ConcludingFromZeroOrEdgeCase
 * _mistakesFit: medium
@@ -749,10 +731,9 @@ $$a^{2}+a b+b^{2} \geq 9(a+b-3)$$
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, IrrationalAndReals, SquareOfSumIdentity
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CompleteTheSquareForNonNegativity, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: medium
@@ -808,10 +789,9 @@ līnijai $W_{2}$ un kas nesakrīt ar $AB$, ir paralēlas savā starpā.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, TriangleCongruence, Angle, ParallelPerpendicular
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AngleChasing, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition
 * _mistakesFit: medium
@@ -877,10 +857,9 @@ draudzētos. Kāds ir mazākais iespējamais cilvēku skaits šajā kolektīvā?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
