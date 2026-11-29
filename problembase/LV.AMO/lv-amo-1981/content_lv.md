@@ -6,6 +6,9 @@ Uzzīmēt astoņus taišņu nogriežņus tā, lai katrs no tiem krustotu tieši 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,9 @@ Uzzīmēt visas dažādas figūras, kas sastāv no $5$ rūtiņām. Figūru un t�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -44,6 +50,9 @@ Jānis saka Andrim, ka viņš (Jānis) ir saskaitījis trīs dažādus veselus p
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -64,6 +73,9 @@ Vai var ierakstīt 10. zīmējumā attēlotajā figūrā katrā aplītī pa vien
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -82,6 +94,9 @@ Tabulā, kas sastāv no $4 \times 4$ rūtiņām, katrā rūtiņā ierakstīta "$
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -100,6 +115,9 @@ Trīs futbolkomandas - $A$, $B$ un $C$ - katra ar katru nospēlēja vienu spēli
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -116,6 +134,9 @@ Atrast kaut vienu sešciparu skaitli, kas satur ciparus $1$, $2$, $3$, $4$, $5$,
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +153,9 @@ Uz riņķa līnijas atzīmēts $21$ punkts. Andris izvēlas vienu no tiem un, s�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -150,6 +174,9 @@ Aplūkosim taisnstūrveida tabulu, kas sastāv no $63 \times 37$ rūtiņām. No 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -170,6 +197,9 @@ Vai var atrast $5$ skaitļus ar tādu īpašību?
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -190,6 +220,9 @@ Ierakstiet 12. zīmējumā attēlotajā tabulā tukšajās rūtiņās skaitļus 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -208,6 +241,9 @@ Cik malu var būt divu izliektu četrstūru šķēlumam? Uzrādiet visas iespēj
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -224,6 +260,9 @@ Pierādiet, ka no $12$ pēc kārtas ņemtiem veseliem pozitīviem skaitļiem vis
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -250,6 +289,12 @@ Vai 13. zīm. attēlotās tabulas rūtiņās var ierakstīt pa ciparam tā, lai 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionType:D: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -266,6 +311,9 @@ Dots, ka $25$ punkti izvietoti kvadrātiska režģa veidā. Kāds ir mazākais i
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -286,6 +334,9 @@ $$x(x+1)+(x+2)(x+3)<x(x+3)+(x+1)(x+2).$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -306,6 +357,9 @@ Izliektā četrstūrī $ABCD$ tā iekšējo leņķu $A$, $B$ un $C$ bisektrises 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -324,6 +378,9 @@ Paralelogramā $ABCD$ caur diagonāles $AC$ patvaļīgu punktu $P$ novilktas tai
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -346,6 +403,9 @@ No sākuma dots skaitlis $1$. Kā ar šādām operācijām, izmantojot tikai aut
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -368,6 +428,9 @@ Dota kvadrātveida tabula ar $8 \times 8$ rūtiņām. Vai var katrā tās rūti�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -392,6 +455,9 @@ Atrast mazāko no tiem veselajiem pozitīvajiem skaitļiem, kas dalās ar $99$ u
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -410,6 +476,9 @@ Sākumā dots skaitlis $2$. Kādus skaitļus no tā var iegūt, izmantojot tikai
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -444,6 +513,9 @@ Dots trijstūris, kura visas malas ir dažāda garuma. Pierādīt, ka to var sag
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -462,6 +534,9 @@ Vai eksistē bezgalīga augoša aritmētiskā progresija, kuras visi locekļi ir
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -478,6 +553,9 @@ Rūtiņu lapā rūtiņas malas garums ir $1$. Šajā lapā atzīmētas piecas r�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -494,6 +572,9 @@ Aprēķināt $\lim_{x\to\infty}\frac{[x]}{x}$. Ar $[x]$ apzīmēta skaitļa $x$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -512,6 +593,9 @@ Plaknē doti $10$ vektori. Katru $9$ vektoru summas garums mazāks par visu $10$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -532,6 +616,9 @@ Dota bezgalīga skaitļu virkne $(x_n)$. Katram naturālam $a>1$ virknes $x_a,\ 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -553,6 +640,9 @@ Izliektā piecstūrī $ABCDE$ visas malas ir vienādas. Bez tam dots, ka $\angle
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -573,6 +663,9 @@ Plaknē doti $10$ punkti. Aplūkojam visus taišņu nogriežņus, kas savieno ka
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -589,6 +682,9 @@ Pierādīt identitāti $\sin^2 2x-\sin x \cdot \sin 3x=\sin^2 x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -607,6 +703,9 @@ Dotas divas trijstūra piramīdas. Katrai no tām šķautņu garumi ir $2$ cm, $
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -625,6 +724,9 @@ $$\begin{cases}\sin x=y\\ \sin y=z\\ \sin z=x.\end{cases}$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -651,6 +753,9 @@ Polinoma $P(x)$ vērtības ir vesels skaitlis tad un tikai tad, ja $x$ ir vesels
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -674,6 +779,9 @@ Pierādīt, ka var izgriezt vismaz $33$ melnus rombus, no kuriem katrs sastāv n
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -690,6 +798,9 @@ Atrisināt vienādojumu $\sqrt{x-1}+\sqrt{x-16}=15$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -706,6 +817,9 @@ Uzzīmēt lauztu līniju (ne obligāti noslēgtu), kas katru savu posmu krusto t
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -728,6 +842,9 @@ Pierādīt, ka intervālā $[0;\ 1]$ eksistē vismaz divi tādi dažādi skaitļ
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -746,6 +863,9 @@ Dots kubs, kura šķautnes garums ir $1$. Tā iekšpusē atrodas izliekts daudzs
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -766,6 +886,9 @@ Direktors dodas komandējumā. Viņam ir četri vietnieki. Direktors grib, lai *
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

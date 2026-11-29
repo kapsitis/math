@@ -8,6 +8,9 @@ Pierādīt, ka nevienādība $y\geq 0$ pastāv visiem $x$ (ne tikai veseliem).
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -36,6 +39,9 @@ Pierādīt, ka punkti $D$, $L$, $K$, $O$ atrodas uz vienas riņķa līnijas.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -72,6 +78,9 @@ Pierādīt, ka visiem naturāliem $n$ skaitlis $n^5-n$ dalās ar $30$. Kādiem n
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -116,6 +125,9 @@ Pierādīt, ka katru daudzstūri var sagriezt platleņķa trijstūros.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +144,9 @@ Sešos grozos atrodas attiecīgi $31$, $32$, $33$, $34$, $35$, $36$ konfektes. A
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -150,6 +165,9 @@ Vienādojuma $x^2+px+q=0$ saknes ir $2p$ un $2q$. Atrast $p$ un $q$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -187,6 +205,9 @@ Zināms, ka ap četrstūri $ABCD$ var apvilkt riņķa līniju. Pierādīt, ka ar
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -241,6 +262,9 @@ Pierādīt, ka skaitli $2n$ var izsacīt kā divu veselu skaitļu kvadrātu summ
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -271,6 +295,9 @@ Pierādīt, ka nevienu izliektu daudzstūri nevar sagriezt gabalos tā, lai visi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -293,6 +320,10 @@ Tabula sastāv no $2n \cdot 2n$ rūtiņām. Tieši $3n$ rūtiņās ierakstīts p
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -317,6 +348,9 @@ Koordinātu plaknē uzzīmēti funkciju $y=x^2+px+q$ un $y=x^2+ax+b$ grafiki. Ci
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -349,6 +383,10 @@ Divas kuba virsotnes sauc par blakus virsotnēm, ja tās savieno šķautne.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -383,6 +421,9 @@ $$3^x+3^y=z^2.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -440,6 +481,9 @@ Pierādīt, ka $MKNL$ ir rombs.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -478,6 +522,9 @@ Turnīrā piedalās $22$ komandas. Līdz pārtraukumam turnīrā izspēlētas $1
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -508,6 +555,9 @@ Pierādīt, ka $\sin 1994x+\sin 1994y=0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -533,6 +583,10 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa; kvadrāta malas garums ir $1$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -557,6 +611,9 @@ Pierādīt, ka vismaz viens no skaitļiem $a$, $b$, $c$ ir lielāks par $1{,}7$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -591,6 +648,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -629,6 +689,9 @@ Iestādē strādā $1994$ cilvēki. Katram no viņiem šajā iestādē ir $1600$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -657,6 +720,9 @@ Pierādīt, ka $x-y$, $3x+3y+1$ un $4x+4y+1$ ir naturālu skaitļu kvadrāti.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -689,6 +755,10 @@ Vai var atrast tādus $2^{1994}$ dažādus naturālu skaitļu pārus $(a_i,b_i)$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -725,6 +795,10 @@ Plaknē dots riņķis ar rādiusu $1$. Sauksim nogriežņu sistēmu par nosedzo�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -771,6 +845,9 @@ Vai pirmais spēlētājs noteikti var sasniegt savu mērķi, pat ja otrais cenš
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -789,6 +866,9 @@ Pierādīt, ka $\triangle$ laukums ir vismaz $9$ reizes lielāks par trijstūra 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

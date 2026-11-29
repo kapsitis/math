@@ -6,6 +6,9 @@ Vienkāršot izteiksmi $\frac{|x-1|+|x|+x}{3x^2-4x+1}$ atkarībā no reālā ska
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -28,6 +31,9 @@ Atrast divciparu skaitli, ja zināms, ka tas ir piecas reizes lielāks par savu 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -48,6 +54,9 @@ Dots regulārs sešstūris $ABCDEF$. Izteikt ar vektoriem $\overline{AB}=\overli
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -64,6 +73,9 @@ Modinātājs atpaliek par $4$ minūtēm stundā. Trīs ar pusi stundas atpakaļ 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -80,6 +92,9 @@ Vai var uz apaļa šķīvja ar rādiusu $10$ cm novietot taisnstūrveida torti a
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +113,9 @@ Dodoties ceļojumā, tūrists paredzēja ceļa izdevumiem $72$ rbļ. Pirmo $5$ d
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -120,6 +138,9 @@ Dots $\angle MON=60^{\circ}$. $A \in OM$. Uz tā malas $OM$ ņemts punkts $A$ un
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +159,9 @@ $$\begin{cases}x^2+2xy+y^2+7z=0,\\(x-y-6)^2-4z=0.\end{cases}$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -160,6 +184,9 @@ Atrast skaitļa $3^{1975}+6^{1975}+8^{1975}$ pēdējo ciparu.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -176,6 +203,9 @@ Vai var uz apaļa šķīvja ar rādiusu $10$ cm novietot taisnstūrveida torti a
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -192,6 +222,9 @@ Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -218,6 +251,9 @@ Pierādīt, ka $4^n+15n-1$ dalās ar $9$, ja $n$ ir naturāls skaitlis.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -238,6 +274,9 @@ Atrast funkcijas $y=\sqrt{x+2(1+\sqrt{x+1})}+\sqrt{x+2(1-\sqrt{x+1})}$ mazāko v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -258,6 +297,9 @@ Atrast regulāra $10$-stūra malas garumu, ja ap to apvilktās riņķa līnijas 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -274,6 +316,9 @@ Plkst. $7.00$ no punkta $A$ uz punktu $B$ pa straumi izbrauca kuteris un laiva. 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -290,6 +335,9 @@ Atrast $a$ un $b$, ja zināms, ka polinoms $x^4 - 3x^3 + 2(a - b)x^2 - a^2x + b^
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -306,6 +354,9 @@ Pierādīt, ka $11^{n+2} + 12^{2n+1}$ dalās ar $133$, ja $n$ ir naturāls skait
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -346,6 +397,9 @@ Katrai trijstūra piramīdai ir $4$ augstumi. Aprakstīt tās piramīdas, kurām
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -362,6 +416,9 @@ Vienādsānu trapeces sānu mala vienāda ar mazāko pamatu. Tās garums ir $a$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -380,6 +437,9 @@ Atrisināt vienādojumu $1+\sin^3 x+\cos^3 x=\frac{3}{2}\sin 2x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -434,6 +494,9 @@ Ja izliektam daudzskaldnim ir $s$ skaldņu, $n$ virsotņu un $l$ šķautņu, tad
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -456,6 +519,9 @@ Uz riņķa līnijas atrodas galīgs daudzums loku, kas kopumā pārklāj visu ri
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

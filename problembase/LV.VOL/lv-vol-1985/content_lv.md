@@ -9,6 +9,9 @@ Atbildi centieties pierakstīt parastajā decimālajā pierakstā, neizmantojot 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -31,6 +34,9 @@ Atbilde: $x=1985$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -55,6 +61,10 @@ Trijstūrī $\triangle ABC$ novilkti nogriežņi $AM$ un $CN$, kas krustojas pun
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -96,6 +106,9 @@ Doti $1985$ dažādi akmeņi, kuru svars ir $1\ \mathrm{kg}$, $2\ \mathrm{kg}$, 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -122,6 +135,10 @@ $$1\quad \frac{1}{2}\quad \frac{1}{3}\quad \frac{1}{4}\ldots\frac{1}{11}\quad \f
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -158,6 +175,9 @@ Izliektā četrstūrī $ABCD$ malas $BC$ un $AD$ ir paralēlas. Ir zināms, ka u
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -178,6 +198,9 @@ Noteikt funkciju $f(x)$. (Mēģiniet atrast visas iespējas un pierādīt, ka ci
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -224,6 +247,9 @@ Kvadrāts sagriezts $5$ taisnstūros, kā parādīts 35.3. zīmējumā. Zināms,
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -240,6 +266,9 @@ Uz tāfeles uzrakstīja visus naturālos skaitļus no $1$ līdz $n$, katru vienu
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -294,6 +323,9 @@ Kādus skaitļus $Z$ iedomājies? (Visi sarunā izdarītie apgalvojumi ir paties
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -314,6 +346,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -344,6 +379,9 @@ Kāds mazākais skaits kuba šķautņu jāpārgriež, lai pa atlikušajām šķa
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -368,6 +406,10 @@ Istabā atrodas $10$ cilvēki. Vai var gadīties, ka viņiem ir šāds paziņu s
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -390,6 +432,9 @@ Dota trijstūra piramīda un punkts $M$ tās iekšpusē. Pierādīt, ka uz piram
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence,QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -422,6 +467,11 @@ Aprēķināt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionType:C: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -454,6 +504,9 @@ Pierādīt, ka $\log_{10}11$ ir iracionāls skaitlis.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -480,6 +533,10 @@ $$\cos\alpha+\cos\beta+\cos\gamma=1+\frac{r}{R}.$$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -500,6 +557,10 @@ $$\cos\alpha+\cos\beta+\cos\gamma=1+\frac{r}{R}.$$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -520,6 +581,9 @@ $$0<\frac{x-y}{1+xy}<1.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -548,6 +612,9 @@ Dots, ka $A$, $B$ un $C$ ir naturāli skaitļi, kas nepārsniedz $100$. Pierād�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -570,6 +637,9 @@ Dots, ka $a$ un $b$ ir racionāli skaitļi, pie tam $a\ne0$. Pierādīt, ka var 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -590,6 +660,9 @@ Cik kvadrātos var sagriezt kvadrātu?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -614,6 +687,9 @@ Pierādīt, ka katru naturālu skaitli, kas lielāks par $17$, var izsacīt kā 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -643,6 +719,9 @@ Izliektā piecstūrī $ABCDE$ apzīmējam ar $A_1$, $B_1$, $C_1$, $D_1$, $E_1$ a
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -669,6 +748,9 @@ Funkcijas $f(x)$ argumenta $x$ vērtības var būt naturāli skaitļi $1; 2; 3; 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -699,6 +781,9 @@ Regulārs trijstūris $S$ pilnīgi pārklāts ar pieciem mazākiem vienādiem re
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -721,6 +806,10 @@ Pierādīt, ka, sākot no kādas vietas, virkne $(x_n)$ kļūst periodiska.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -741,6 +830,9 @@ Trīs vienādas riņķa līnijas krustojas viena punktā $O$. Trijstūra $ABC$ m
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -764,6 +856,9 @@ Kā viņiem sadalīt torti, lai katrs uzskatītu, ka neviens cits nav saņēmis 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -782,6 +877,9 @@ Dots, ka $p$, $q$ un $r$ ir pozitīvi skaitļi un $p + q + r = 1$. Pierādīt ne
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -821,6 +919,9 @@ Kā piešķirt skaitļiem $x_1; x_2; x_3; \ldots; x_{1985}$ vērtības $1; 2; 3;
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -837,6 +938,9 @@ Pierādīt, ka eksistē $1985$ pēc kārtas ņemti naturāli skaitļi, no kuriem
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -853,6 +957,9 @@ Ziedu pilsētā ir $25$ dārziņi; tie ir kvadrāti ar izmēriem $1 \cdot 1$ un 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -891,6 +998,9 @@ Sfērā, kuras rādiuss ir $1$, ievilkta trijstūra piramīda; sfēras centrs at
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -913,6 +1023,11 @@ Skaitļu virkni $\left(x_n\right)$ veido pēc likuma $x_1=1$; $x_{n+1}=x_n+\frac
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

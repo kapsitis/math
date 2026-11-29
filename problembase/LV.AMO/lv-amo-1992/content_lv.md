@@ -8,6 +8,9 @@ Vai 46. zīm. attēlotās tabulas tukšajās rūtiņās var ierakstīt ciparus $
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,9 @@ Ar cipariem $1$, $2,\ldots,9$, katru no tiem lietojot tieši vienu reizi, uzraks
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -42,6 +48,9 @@ Kuba virsotnēs ierakstīts pa naturālam skaitlim. Katras šķautnes vidū uzra
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -60,6 +69,9 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Divas rūtiņas no tā izgrieztas 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -76,6 +88,9 @@ Vienpadsmit skolēniem kopā ir $110$ mācību grāmatas; nekādiem diviem nav v
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -92,6 +107,9 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Ieraksti rūtiņās pa naturālam 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -114,6 +132,9 @@ Ja nevarat tikt galā ar $9$ sērkociņu noņemšanu, noņemiet $10$, $11$, ... 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +153,10 @@ Pietiek noņemt $9$ sērkociņus.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -150,6 +175,9 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Vai tā rūtiņās var ierakstīt 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -168,6 +196,9 @@ Kādu lielāko daudzumu "dubulttrijstūru", kāds parādīts 49. zīm., var izgr
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -184,6 +215,9 @@ Dotas divas funkcijas $y=ax+b$ un $y=cx+d$. Vai var gadīties, ka pie $x=3$ un $
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +236,9 @@ Vai 51. zīm. attēlotajā figūrā trijstūrīšos var ierakstīt naturālus sk
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -220,6 +257,9 @@ Sakārtojiet pasta indeksos izmantojamos ciparus pēc to uzzīmēšanai nepiecie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -236,6 +276,9 @@ Pa apli stāv $100$ bērni: $50$ zēni un $50$ meitenes. Divi zēni stāv blakus
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -260,6 +303,11 @@ Vai taisnstūri, kas sastāv no
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -284,6 +332,9 @@ Jānis aprēķināja $\sqrt{a-b}+\sqrt{b-c}+\sqrt{c-d}+\sqrt{d-a}$ vērtību. K�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -300,6 +351,9 @@ Tā kā skaitļu $(a-b)$, $(b-c)$, $(c-d)$, $(d-a)$ summa ir $0$, un katrs no š
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -316,6 +370,9 @@ Jānis uzzīmēja visus dažādos trijstūrus, kuru malu garumi izsakās ar vese
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -332,6 +389,9 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Tā rūtiņās ierakstīts pa nenu
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -348,6 +408,9 @@ Kvadrāts sastāv no $12 \times 12$ rūtiņām. Kādu mazāko domino kauliņu da
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -366,6 +429,9 @@ $x = y^2 + 1$ un $y = x^2 + 1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -390,6 +456,10 @@ Paralelograma $ABCD$ leņķi nav ne $60^{\circ}$, ne $120^{\circ}$ lieli. Uz mal
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -406,6 +476,9 @@ Zināms, ka $0 \leq a \leq b \leq c \leq d \leq e$ un $a + b + c + d + e = 100$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -422,6 +495,9 @@ Taisnleņķa trijstūrī $ACB$ ievilktā riņķa līnija pieskaras hipotenūzai 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -440,6 +516,9 @@ Deviņstūrī novilktas $9$ diagonāles (sk. 54.zīm.). Vai var virsotnēs ierak
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -469,6 +548,9 @@ Kādiem naturāliem $n$ skaitlis $n^2+2$ dalās ar $n+2$?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -487,6 +569,9 @@ Horda $AB$ nav diametrs. Punkti $M$ un $N$ sadala mazāko no lokiem $AB$ trīs v
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -505,6 +590,9 @@ $$c^3+(a+b)(ab+c^2)>6abc.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -527,6 +615,9 @@ Atrast visas šādas funkcijas $f(t)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -543,6 +634,9 @@ Ap apaļu galdu brokastīs sēdēja $1992$ cilvēki. Vakarā visi nosēdās ap �
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -559,6 +653,9 @@ Dots, ka $k$ - naturāls skaitlis. Pierādīt, ka $7^k+7$ nav naturāla skaitļa
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -577,6 +674,9 @@ Trijstūra $ABC$ leņķu $A$, $B$ un $C$ bisektrises krusto apvilkto riņķa lī
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -595,6 +695,9 @@ $$\begin{cases}2x(1+y+y^2)=3(1+y^4)\\2y(1+z+z^2)=3(1+z^4)\\2z(1+x+x^2)=3(1+x^4)\
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -611,6 +714,9 @@ Doti $1992$ iracionāli skaitļi. Pierādīt, ka tos var sakārtot virknē tā, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -635,6 +741,9 @@ Kustības sākumā pie pirmā stopsignāla nostājās $k$ vilcieni; katra vilcie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -651,6 +760,9 @@ Kādiem naturāliem $n$ skaitlis $(n-1)!$ dalās ar $n+1$?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -667,6 +779,9 @@ Uz trijstūra $ABC$ malām $AB$ un $AC$ ņemti attiecīgi punkti $P$ un $Q$, kas
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -687,6 +802,9 @@ Atrast visas šādas funkcijas $f(t)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -711,6 +829,9 @@ Telpā dots punkts $A$ un galīgs skaits nogriežņu, kuru garumu summa ir $1992
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -729,6 +850,9 @@ Kāds mazākais skaits kombināciju jāpārbauda, lai garantēti atvērtu seifu?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

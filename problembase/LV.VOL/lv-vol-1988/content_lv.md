@@ -6,6 +6,9 @@ Vai eksistē tāda kvadrātfunkcija $y=ax^2+bx+c$, kurai vienlaikus ir spēkā �
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -39,6 +42,9 @@ Dotās $4$ aritmētiskās progresijas. To diferences ir attiecīgi $3$, $4$, $5$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -59,6 +65,10 @@ Apskatām tikai pozitīvus dalītājus; punktos **(A)** un **(B)** runa iet par 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -82,6 +92,9 @@ Sauksim divus trijstūrus par gandrīz vienādiem, ja viena trijstūra divas mal
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +111,9 @@ Divi spēlētāji pēc kārtas iekrāso rūtiņas kvadrātā, kas sastāv no $8 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -120,6 +136,9 @@ Skaitļu virknē $a_1, a_2, a_3, \ldots$ pastāv sakarība $a_{n+1}=a_n-a_{n-1}$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -142,6 +161,9 @@ Dots, ka $ABCD$ ir izliekts četrstūris. Paralelograma divas virsotnes atrodas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -176,6 +198,9 @@ Pierādīt, ka neviens no šo virkņu locekļiem nav lielāks par $1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -203,6 +228,9 @@ Dots, ka $n$ — naturāls skaitlis. Pierādīt, ka kvadrātu var sadalīt $3 \c
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -237,6 +265,10 @@ Nuļļu un vieninieku virkni sauc par $k$-universālu, ja tā satur kā fragment
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -259,6 +291,10 @@ Nuļļu un vieninieku virkni sauc par $k$-universālu, ja tā satur kā fragment
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -277,6 +313,9 @@ Pierādīt, ka $20^{15}-1$ dalās ar $19 \cdot 31$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -298,6 +337,9 @@ $AB^2+BC^2+CD^2+DA^2=2(AO^2+BO^2+CO^2+DO^2)$. Pierādīt, ka vai nu četrstūra 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -334,6 +376,9 @@ Doti $10$ skaitļi. Neviena skaitļa modulis nav mazāks par visu $9$ pārējo s
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +399,9 @@ Dots, ka $0<x<\pi$ un $0<y<1$. Pierādīt, ka $(\sin x)\cdot y<\sin(xy)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -377,6 +425,9 @@ Vai tiesa, ka katrā platleņķa trijstūrī pastāv nevienādība $m_1+m_2+m_3\
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -395,6 +446,9 @@ Pierādīt nevienādību $\cos(x+y)+2\cos x+2\cos y+3\ge0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -431,6 +485,9 @@ Dots, ka $2^n$ un $5^n$ sākas ar vienu un to pašu ciparu ($n$ – naturāls sk
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -471,6 +528,9 @@ Aprēķināt $\lim\limits_{n\to\infty}\int_{\frac{1}{n}}^{n}\left\lfloor \log_a\
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -519,6 +579,9 @@ eksistē atrisinājums.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -545,6 +608,9 @@ Vai piecu pēc kārtas ņemtu naturālu skaitļu reizinājums var būt naturāla
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -567,6 +633,9 @@ Izliekta $n$-stūra $D_1$ perimetrs ir $P_1$. Savienojot pēc kārtas $D_1$ malu
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -595,6 +664,9 @@ Kāds ir mazākais gājienu skaits, ar kuru no jebkura komplekta noteikti var ie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -613,6 +685,9 @@ Riņķa līnijas iekšpusē atrodas piecstūris $ABCDE$, kura visu malu garumi i
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -653,6 +728,9 @@ $$a_1\cdot b_1+a_2\cdot b_2+\cdots+a_{50}\cdot b_{50}=2(c_1\cdot d_1+c_2\cdot d_
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -691,6 +769,9 @@ Kuram no naturāliem skaitļiem no $1$ līdz $1988$ ir vislielākais dalītāju 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -711,6 +792,9 @@ Dots, ka $n\ge2$, $n$ – naturāls skaitlis. Pierādīt, ka var konstruēt slē
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -736,6 +820,9 @@ Tiek aplūkotas burtu $a$ un $b$ virknes $a$, $b$, $ab$, $bab$, $abbab$, $bababb
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -755,6 +842,9 @@ Caur punktu $O$ riņķa līnijas iekšpusē novilkts nepāra skaits hordu. Tās 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -771,6 +861,9 @@ Skaitļu virkne definēta šādi: $a_1=k$, $k$ – naturāls skaitlis, $a_{n+1}=
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -819,6 +912,9 @@ $$5^x\cdot 7^y+4=3^z.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -841,6 +937,9 @@ Doti $49$ naturāli skaitļi. Tie kaut kā sadalīti $3$ grupās. Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -871,6 +970,9 @@ $$\sin x\cdot \sin 2x\cdot \ldots \cdot \sin nx+\cos x\cdot \cos 2x\cdot \ldots 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -927,6 +1029,9 @@ Uz riņķa līnijas atzīmēti $6$ punkti. Izvēlamies $3$ no tiem un atrodam to
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -951,6 +1056,9 @@ Ap galdu sēž desmit spēlētāji. Katram priekšā ir krūze, kurā ieliets $1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

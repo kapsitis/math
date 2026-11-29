@@ -17,6 +17,10 @@ Vai var atrast *jauku* skaitli, kuram ir tieši:
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -37,6 +41,9 @@ Doti četri pēc izskata vienādi akmeņi, bet ar dažādu masu, un sviras svari
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -57,6 +64,9 @@ $1.$ att.
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -81,6 +91,9 @@ Kristīnes dzimšanas diena $2025.$ gadā bija svētdienā. Kurā nedēļas dien
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -103,6 +116,9 @@ Kurš sivēntiņš apēda cepumu?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -119,6 +135,9 @@ Vieglatlētikas sacensībām tika pieteikti $50$ skolēni, tomēr sacensību die
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -144,6 +163,10 @@ Skaitli sauksim par *skaistu*, ja tam vienlaicīgi izpildās šādas četras īp
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -174,6 +197,9 @@ Dotas sešas pēc izskata vienādas monētas. Četras no tām ir īstas, bet div
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -204,6 +230,10 @@ Kāds mazākais rūtiņu skaits jāiekrāso, lai nevarētu izgriezt nevienu 2.at
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -244,6 +274,9 @@ Kuras valsts komanda ieguva kausu?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -264,6 +297,9 @@ Pirmdien desmitnieku matemātikā saņēma pieci klases skolēni, otrdien – as
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -280,6 +316,9 @@ Dotas astoņas pēc izskata vienādas monētas, starp kurām var būt viena vilt
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -299,6 +338,9 @@ Dārzniekam ir taisnstūra formas dārzs, kura perimetrs ir $28m$ un laukums ir 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -319,6 +361,9 @@ Atrast visus tādus pirmskaitļus $p$, kam $p+10$ un $p+20$ arī ir pirmskaitļi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -335,6 +380,9 @@ Maisā ir $100$ konfektes. Milana un Kristīne izdara gājienus pēc kārtas un 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -351,6 +399,9 @@ Milana uzrakstīja divciparu skaitli, kura cipari ir dažādi. Kristīne tam pie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -367,6 +418,9 @@ Dotās sešas pēc izskata vienādas monētas, no kurām divas ir viltotas (vilt
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -387,6 +441,9 @@ Punkti $A$, $B$ un $C$ atrodas uz vienas taisnes tā, ka $CA = AB$. Kvadrāts $A
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -409,6 +466,9 @@ Naturālu skaitli sauksim par *smieklīgu*, ja to var uzrakstīt formā $6x + 7y
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -429,6 +489,9 @@ Doti $67$ kvadrātiņi ar izmēriem $1 \times 1$ vai $2 \times 2$, no katra veid
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -447,6 +510,9 @@ Noskaidrot, vai ir patiess apgalvojums: ja $a$ un $b$ ir naturāli skaitļi un $
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -463,6 +529,9 @@ Dotas piecas pēc izskata vienādas monētas. Trīs no tām ir īstas un katras 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -481,6 +550,9 @@ Punkti $M$ un $N$ ir attiecīgi taisnstūra $ABCD$ malu $AB$ un $BC$ viduspunkti
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -505,6 +577,10 @@ Sākumā uz tāfeles uzrakstīts skaitlis $8$. Katrā gājienā uz tāfeles tobr
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -525,6 +601,9 @@ Rindā novietoti $100$ dažādas vērtības žetoni. Divi spēlētāji pēc kār
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -541,6 +620,9 @@ Atrast visus veselos skaitļus $n$, kuriem $n^2+2n-120$ ir pirmskaitlis!
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -564,6 +646,9 @@ Dotas $32$ pēc izskata vienādas lodītes, kurām visām ir atšķirīga masa. 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -580,6 +665,9 @@ Taisne, kas ir paralēla trapeces pamatiem, krusto trapeces sānu malas punktos 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -604,6 +692,10 @@ Tātad $\triangle DAC \sim \triangle KAN(\ell\ell)$, jo $\angle AKN=\angle ADC$ 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -632,6 +724,9 @@ Spēles sākumā $10 \times 10$ rūtiņu laukuma augšējā labajā stūrī atro
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -656,6 +751,9 @@ Doti reāli skaitļi $a$ un $b$. Vienādojuma $x^2+ax+b+1=0$ saknes ir naturāli
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -672,6 +770,9 @@ Doti sviras svari un četras vienāda izskata monētas, no kurām viena ir vilto
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -690,6 +791,9 @@ Nogriežnis $AD$ ir trijstūra $ABC$ bisektrise. Riņķa līnija $\omega_1$ ir a
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -720,6 +824,9 @@ Doti veseli skaitļi $a$ un $b$, kam ir spēkā sakarība $a>b>1$ un $b$ ir liel
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -740,6 +847,9 @@ $4.$ att.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -768,6 +878,9 @@ Pierādīt, ka neeksistē tādi naturāli skaitļi $a$ un $b$, ka gan $a^2+2b$, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -784,6 +897,9 @@ Starp $n$ monētām ($n \ge 3$) tieši viena ir viltota, turklāt viltotā monē
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -804,6 +920,9 @@ $$x^2 - 6[x] + 7 = 0$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -824,6 +943,9 @@ Dots taisnleņķa trijstūris $ABC$ ($\angle ACB = 90^{\circ}$), punkts $M$ ir �
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -846,6 +968,9 @@ Klasē ir $n$ skolēni. Starp jebkuriem pieciem skolēniem ir vismaz viens pāri
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

@@ -14,6 +14,11 @@ Kā iegūt skaitļus
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionType:C: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -34,6 +39,9 @@ Naturāls skaitlis $n$ satur tikai ciparus $0$, $1$ un $2$, turklāt vieninieku 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -50,6 +58,9 @@ Plaknē novilktas $4$ dažādas taisnes. Cik dažādu krustpunktu tām var būt?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -66,6 +77,9 @@ Kvadrāts sastāv no $6\times 6$ rūtiņām. Vai var nokrāsot tajā dažas rūt
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -88,6 +102,10 @@ Dots ar ūdeni piepildīts trauks, kura tilpums ir $21$ litrs. Doti arī tukši 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -106,6 +124,9 @@ Septiņdesmitvietīgā autobusā brauc ekskursanti. Trešā daļa no tiem prot a
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -126,6 +147,10 @@ Pa apli izrakstīti $1986$ skaitļi. Katru skaitli pareizināja ar tam sekojošu
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -142,6 +167,9 @@ Kubs sastādīts no $10 \times 10 \times 10$ maziem kubiņiem. Cik taisnu leņķ
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -158,6 +186,9 @@ Kvadrāts sastāv no $9 \times 9$ rūtiņām. Vai var katrā rūtiņā ierakstī
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -176,6 +207,9 @@ $7 \times 7$ rūtiņas lielā kvadrātā nokrāsot $20$ rūtiņas tā, lai nevie
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -194,6 +228,9 @@ Atrisināt vienādojumu $\frac{x+1}{x+2}=\frac{2x+1}{2x+2}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -218,6 +255,11 @@ Vai taisnstūri ar izmēriem
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -242,6 +284,9 @@ Jānis grib uzrakstīt četrus skaitļus uz zilām kartītēm un četrus - uz sa
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -258,6 +303,9 @@ Plaknē jāatzīmē $n$ zili punkti tā, lai attālumā $1$ cm no zilā punkta a
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -276,6 +324,9 @@ Vai taisnstūrī, kas sastāv no $3 \times 6$ kvadrātiskām rūtiņām, var da�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -294,6 +345,9 @@ Atrisināt nevienādību $x(x+1)(x+2)>0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -310,6 +364,9 @@ Izliektā sešstūrī $ABCDEF$ diagonāles $AD$, $BE$ un $CF$ krustojas vienā p
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -330,6 +387,9 @@ Vai visu naturālo skaitļu $1$ līdz $50$ reizinājums dalās ar $2^{50}$?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -346,6 +406,9 @@ Doti $5$ skaitļi, kuru summa ir $0$. Pierādīt, ka tos var apzīmēt ar burtie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -370,6 +433,10 @@ Katras rūtiņas malas garums ir $1$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -386,6 +453,9 @@ Aritmētiskā progresijā $a_1, a_2, a_3, a_4,\ldots$ dots, ka $a_{100}+a_{200}=
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -406,6 +476,9 @@ Regulāra astoņstūra $ABCDEFGH$ malas garums ir $1$. Apskatām tos trijstūrus
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -426,6 +499,9 @@ Trijstūra laukums un to malu garumi ir veseli skaitļi. Pierādīt, ka tam līd
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -442,6 +518,9 @@ Par naturāla skaitļa $n$ fragmentu sauc katru skaitli, kuru iegūst, nosvītro
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -462,6 +541,9 @@ $n$ kastēs kaut kā izvietotas $2n$ konfektes. Divi spēlētāji pēc kārtas �
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -478,6 +560,9 @@ Funkcija $f(x)$ ir nepārtraukta un definēta visiem $x$. Bez tam katram $x$ pas
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -502,6 +587,10 @@ Atrisināt naturālos skaitļos vienādojumus
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -530,6 +619,9 @@ Skaitļu virkni $x_1$, $x_2$, $x_3$, ... definē šādi: $x_1=3$; $\sqrt{x_{n+1}
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -548,6 +640,9 @@ Pārbaudām, ka $x_1=3$, $x_2=48$ un $x_{n+2}=14x_{n+1}-x_n+6$. No šejienes sek
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -568,6 +663,9 @@ Pa apli kaut kādā kārtībā novietotas $15$ melnas un $15$ baltas figūriņas
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -584,6 +682,9 @@ Atrisināt vienādojumu $\sin x \cdot \sin 2x=\cos x \cdot \cos 2x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -602,6 +703,9 @@ Atrast visu dažādo starpību $(\sqrt[i]{i}-\sqrt[j]{j})$ reizinājumu, ja $1<i
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -620,6 +724,9 @@ $f_1(x)=f(x)$; $f_{n+1}(x)=f_n(x-1) \cdot f_n(x+1)$, ja $n \geq 1$. Pierādīt, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -638,6 +745,9 @@ Vai var konstruēt daudzskaldni $M$ un punktu $O$ šī daudzskaldņa iekšpusē 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -658,6 +768,9 @@ Trijstūrī ievilkta riņķa līnija $w$ ar rādiusu $r$. Bez tam novilktas trī
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -680,6 +793,10 @@ ir periodiska?
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -698,6 +815,9 @@ Dots, ka $a$ - pāra skaitlis, $a\geq 2$. Pierādīt, ka skaitlis $a^{2^n}-1$ da
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -718,6 +838,9 @@ Lodes iekšpusē fiksēts punkts $M$. Caur $M$ novilktas trīs savstarpēji perp
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -734,6 +857,9 @@ Daudzskaldņa $M$ katra šķautne nokrāsota vienā no $n$ krāsām. Katrā virs
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -750,6 +876,9 @@ Kongresā piedalās $1986$ zinātnieki. Katrs no tiem runā ne vairāk kā $5$ v
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

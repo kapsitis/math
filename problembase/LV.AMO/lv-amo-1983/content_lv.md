@@ -8,6 +8,9 @@ Uzrādiet visas iespējas un pierādiet, ka citu bez uzrādītajām iespējām n
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -28,6 +31,9 @@ Pierādiet, ka, lai arī kā uzrādītu $11$ skaitļus, noteikti starp tiem atra
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -46,6 +52,9 @@ Taisnstūra izmēri ir $10$ cm $\times$ $12$ cm. Parādiet, kā to var sagriezt 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -64,6 +73,9 @@ Atrast mazāko veselo pozitīvo skaitli, kura ciparu reizinājums ir $840$ un ka
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -84,6 +96,9 @@ Pietiek parādīt vienu veidu, kā to izdarīt.
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -102,6 +117,9 @@ Kvadrāts sadalīts $10 \times 10$ rūtiņās. Iezīmēt dažās rūtiņās pa v
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -120,6 +138,9 @@ Vai eksistē tāds vesels pozitīvs skaitlis $n$, ka visu veselo pozitīvo skait
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -136,6 +157,9 @@ Ja kvadrātveida istabas vidū novieto sveci, tā pilnībā apgaismo visas šīs
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -154,6 +178,9 @@ Katras divas no $7$ pilsētām $A$, $B$, $C$, $D$, $E$, $F$, $G$ savienotas ar c
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -174,6 +201,9 @@ Pierādiet, ka katram cilvēkam ir tieši $1$ rublis.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -190,6 +220,9 @@ Dots, ka $n$ naturāls skaitlis, bet $n^2$ beidzas ar ciparu $6$. Kāds var būt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -208,6 +241,9 @@ Pozitīvā divciparu skaitlī neviens no cipariem nav $0$. Pierādiet, ka dalot 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -234,6 +270,11 @@ Pierādiet, ka kvadrātu var sagriezt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveExistence
+* _questionType:C: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -258,6 +299,9 @@ Divos trijstūros katras malas garums ir $1$ m. Tie novietoti tā, ka to kontūr
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -284,6 +328,9 @@ Plaknē novietoti vairāki vienādu izmēru riņķi. Daži savā starpā pieskar
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -304,6 +351,9 @@ Kādām veselām $n$ vērtībām skaitlis $\frac{3n+6}{2n+1}$ ir vesels?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -324,6 +374,9 @@ Cik daļās plakni var sadalīt $3$ riņķa līnijas, no kurām nekādas divas n
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +393,9 @@ Atrast izteiksmes $|x-1|+|x-3|+|x-5|+|x-7|+|x-11|$ mazāko iespējamo vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -362,6 +418,9 @@ Dots, ka $ABCD$ - trapece, bet $O$ - viduslīnijas viduspunkts. Caur $O$ novilkt
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -386,6 +445,10 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Četras rūtiņas nokrāsotas meln
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -404,6 +467,9 @@ Atrast visu to naturālo skaitļu summu, kas lielāki par $1000$, mazāki par $2
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -420,6 +486,9 @@ Riņķī ievilkts $7$-stūris. Tā visi leņķi ir vienādi. Pierādīt, ka šis
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -440,6 +509,9 @@ Trijstūra malu garumi ir $a$, $b$ un $c$, turklāt $a \leq b \leq c$. Trijstūr
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -458,6 +530,9 @@ $$(\text{Piemērs: }\frac{1}{1}+\frac{1}{2}+\frac{1}{3}+\frac{1}{1 \cdot 3}+\fra
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -484,6 +559,10 @@ Risinājumu pamatot.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -506,6 +585,9 @@ Caur kuba centru novilkta plakne. Vai tās šķēlums ar kubu var būt piecstūr
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -522,6 +604,9 @@ Doti $50$ veseli skaitļi, kuru summa ir $0$. No tiem jāizvēlas $2$ skaitļi t
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -542,6 +627,9 @@ Vairāk nekā $49$ pārus, kuros abu skaitļu summa nebūtu negatīva, var arī 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -558,6 +646,9 @@ Uz taisnes $t$ ņemts punkts $O$. No tā atlikti $1983$ vienības vektori tā, k
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -576,6 +667,9 @@ Vai var tā izvēlēties $a_1$, lai virknes pirmie $1983$ locekļi būtu pāra s
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -592,6 +686,9 @@ Kurš no skaitļiem $\frac{\sin 2}{2}$ vai $\frac{\sin 3}{3}$ ir lielāks? Pamat
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -609,6 +706,9 @@ Kādām naturālām $n$ vērtībām $\left[\frac{n^2}{3}\right]$ ir pirmskaitlis
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -633,6 +733,9 @@ Apskatām visus tādus trijstūrus, kam visas $3$ virsotnes atrodas dota regulā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -649,6 +752,9 @@ Pierādīt, ka telpā iespējams konstruēt $9$ posmu slēgtu lauztu līniju tā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -668,6 +774,9 @@ $$\frac{x_0^3}{1-3x_0+3x_0^2}+\frac{x_1^3}{1-3x_1+3x_1^2}+\cdots+\frac{x_{11}^3}
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -684,6 +793,9 @@ Atrast izteiksmes $\sin^8 x+\cos^8 x$ iespējamo vērtību kopu.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -700,6 +812,9 @@ Trijstūra piramīdā novilktas visu skaldņu mediānas. Katras divas mediānas,
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -724,6 +839,11 @@ Regulāra $n$-stūra iekšpusē ņemts punkts $O$. No tā novilkti perpendikuli 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -740,6 +860,9 @@ Atrisināt naturālos skaitļos vienādojumu $x!+15=y^2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -756,6 +879,9 @@ Uz plaknes novietota trijstūra piramīda, kuras visas šķautnes vienādas. Ar 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

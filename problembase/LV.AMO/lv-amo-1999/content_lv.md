@@ -8,6 +8,9 @@ Cik konfektes apēda Edgars?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,9 @@ Cik no $1$ līdz $1999$ ieskaitot ir tādu naturālu skaitļu, kuru ciparu summa
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -44,6 +50,9 @@ Apskatām taisnstūrus, kuru malu garumi ir veseli skaitļi un augstums nepārsn
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -62,6 +71,9 @@ Astoņstūra virsotnēs ierakstīja pa naturālam skaitlim. Katras malas viduspu
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -80,6 +92,9 @@ Konferencē piedalījās $17$ zinātnieki. Katrs no viņiem konstatēja, ka konf
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +113,9 @@ Pieci bērni apēd $5$ mandarīnus $5$ minūtēs. Cik bērni apēd $50$ mandarī
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -120,6 +138,9 @@ Katra kuba skaldne sadalīta $4$ vienādās kvadrātiskās rūtiņās. Vai kuba 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -140,6 +161,9 @@ Kādas vērtības var pieņemt ciparu summa naturālam skaitlim, kas dalās ar $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -164,6 +188,9 @@ Pa apli kaut kādā kārtībā uzrakstīti visi nenulles cipari, katrs vienu rei
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -183,6 +210,10 @@ $$(1+2+3+\cdots+9)\cdot 111=45\cdot 111=4995.$$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +233,9 @@ Kādu lielāko daudzumu naturālu skaitļu, kas dalās ar $3$, var uzrakstīt, l
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -228,6 +262,10 @@ Atrisināt uzdevumu, ja
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -246,6 +284,9 @@ Dots, ka $a,\ b,\ c,\ d$ - naturāli skaitļi un $a+b=c+d$. Pierādīt, ka skait
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -264,6 +305,9 @@ Dots, ka $ABC$ ir vienādmalu trijstūris. Uz malas $BC$ ņemts punkts $M$, kas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -288,6 +332,9 @@ Dotas $13$ pēc ārējā izskata vienādas monētas. No tām $12$ monētas ir ar
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -310,6 +357,9 @@ Dots, ka $a+b+c=0$ un $a \neq 0$. Pierādīt, ka vienādojumam $ax^2+bx+c=0$ ir 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -326,6 +376,9 @@ Dots, ka $ABC$ ir vienādsānu trijstūris, $AB=BC$. Uz malas $AC$ ņemts punkts
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -348,6 +401,9 @@ Jānis raksta uz tāfeles skaitļus. Pirmais skaitlis ir $23$, katrs nākošais 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -366,6 +422,9 @@ Rindā kaut kādā kārtībā jāizraksta naturālie skaitļi no $1$ līdz $13$,
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -392,6 +451,9 @@ Pierādīt, ka spēlētājs, kas izdara pirmo gājienu, var panākt, lai iegūt�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -411,6 +473,9 @@ $$\begin{cases}x^2+y=1,\\x+y^2=1.\end{cases}$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -438,6 +503,10 @@ Dots, ka $k$ ir naturāls skaitlis. Pierādīt:
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -460,6 +529,9 @@ Punkts $M$ ir paralelograma $ABCD$ malas $AD$ viduspunkts. Punkts $K$ ir tā per
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -480,6 +552,9 @@ Uz riņķa līnijas atzīmēti $n$ punkti, $n>3$. Pakāpeniski novelkam pa viena
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -506,6 +581,10 @@ Vai taisnība, ka konfektes var apvienot vienā visas kaudzē neatkarīgi no to 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -524,6 +603,9 @@ Dots, ka $x^2+y^2=1$, $x$ un $y$ - pozitīvi skaitļi. Kādas vērtības var pie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -568,6 +650,9 @@ $$(x^2+x+1)^3+(x^2-2x-2)^3=(2x^2-x-1)^3.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -596,6 +681,9 @@ Trijstūrī $ABC$ novilkta bisektrise $BD$. Trijstūrim $BDC$ apvilktā riņķa 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -634,6 +722,9 @@ Pierādīt, ka izdarot šādus gājienus pietiekami ilgi, uz tāfeles uzrakstīt
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -660,6 +751,9 @@ Jānis uzrakstījis naturālus skaitļus no $1$ līdz $20$ (katru vienu reizi) r
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -694,6 +788,9 @@ Doti sviras svari bez atsvariem un sešas pēc ārējā izskata vienādas monēt
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -716,6 +813,10 @@ Smaragda pilsētas armijā ir $n$ karavīri. Cik dažādos veidos var sarīkot p
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -740,6 +841,9 @@ Dots, ka $x^2+y^2+z^2=t^2$, kur $x,\ y,\ z,\ t$ - naturāli skaitļi. Cik no ska
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -764,6 +868,9 @@ Dots, ka $A_1A_2A_3\ldots A_n$ - regulārs $n$-stūris. Tā virsotnēs atbilsto�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -796,6 +903,9 @@ $$-1\leq ab+bc+cd+da\leq 0.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -828,6 +938,9 @@ $$x^{3}+x^{2}+1=0?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -858,6 +971,10 @@ Atrast visas šādas funkcijas $f(x)$ un pierādīt, ka citu bez atrastajām nav
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -898,6 +1015,11 @@ Vai telpā var novietot $5$ punktus tā, lai vienlaicīgi izpildītos sekojošas
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -918,6 +1040,9 @@ Katram naturālam skaitlim no $1$ līdz $2^{n}$ atrodam lielāko nepāra skaitli
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -948,6 +1073,9 @@ Andris norāda uz divām figūriņām. Pierādīt, ka ar šādu gājienu palīdz
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

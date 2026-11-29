@@ -10,6 +10,10 @@ Sienāža lēciena garums ir $5$. Viņš sākotnēji atrodas punktā ar koordin�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -28,6 +32,9 @@ Naturāla skaitļa $A$ ciparus uzrakstīja pretējā secībā un ieguva skaitli 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -44,6 +51,9 @@ Punkta $O$ attālumi līdz izliekta četrstūra virsotnēm ir $a; b; c; d$, pie 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -85,6 +95,9 @@ Aprēķināt $\frac{x^2+y^2}{x^2-y^2}+\frac{x^2-y^2}{x^2+y^2}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -105,6 +118,10 @@ Kvadrāts sastāv no $8\times 8$ vienādām kvadrātiskām rūtiņām; $n$ rūti
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -133,6 +150,9 @@ Dots, ka $a$, $b$, $c$ - reāli skaitļi. Cik daudzas no nevienādībām $a^2+ab
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -153,6 +173,10 @@ Pierādiet, ka jebkuru trijstūri var sagriezt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -183,6 +207,9 @@ Dots, ka $P(x)$ un $Q(x)$ ir kvadrāttrinomi. Zināms, ka vienādojumam $P(Q(x))
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -199,6 +226,9 @@ No dotā seko, ka vienādojumam $P(t)=0$ ir divas saknes $t_1$ un $t_2$, un pa d
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -219,6 +249,9 @@ Kādiem naturāliem skaitļiem $n$ piemīt sekojoša īpašība: nosvītrojot sk
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -241,6 +274,9 @@ Pierādīt, ka $\sqrt[3]{5\sqrt{2}+7}-\sqrt[3]{5\sqrt{2}-7}=2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -265,6 +301,12 @@ Vai eksistē funkcija $f(x)$, kas vienlaicīgi apmierina šādus nosacījumus:
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionType:D: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -281,6 +323,9 @@ Atrisināt naturālos skaitļos vienādojumu $x^2+3^x=y^2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -309,6 +354,9 @@ Tāpēc vienīgie atrisinājumi ir $x=1$; $y=2$ un $x=3$; $y=6$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -339,6 +387,9 @@ $A$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -364,6 +415,9 @@ $$14+4\cos(\alpha-\beta)+6\cos(\alpha-\gamma)+12\cos(\beta-\gamma)\ge 0.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -387,6 +441,9 @@ Telpā caur vienu punktu novilktas $n$ taisnes. Tās visas pa pāriem savā star
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -409,6 +466,9 @@ Atrisināt naturālos skaitļos vienādojumu $x^2-y!=2001$. (Piezīme: ar $y!$ s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -429,6 +489,10 @@ Riņķa līnijas $\omega_1$ un $\omega_2$, kuru centri ir atbilstoši $O_1$ un $
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -459,6 +523,10 @@ Profesora Cipariņa kopoto rakstu $10$ sējumi atrodas plauktā vienā rindā. A
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

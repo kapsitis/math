@@ -14,6 +14,12 @@ Uzzīmēt piemēru, kas parāda, ka taisne var sadalīt astoņstūri
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionType:C: QTY_ConstructExample
+* _questionType:D: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -32,6 +38,9 @@ Cik ir tādu divciparu skaitļu, kas nesatur ne ciparu $0$, ne ciparu $9$? Atras
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -48,6 +57,9 @@ Naturāla skaitļa $n$ pierakstā ir tikai cipari $0$, $1$ un $2$, turklāt vien
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -66,6 +78,9 @@ Pa Ziedu pilsētas telegrāfu var noraidīt 30. zīmējumā attēlotās zīmes. 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -84,6 +99,9 @@ Kvadrāts sastāv no $7 \times 7$ rūtiņām. Tās visas sākumā ir baltas. Kā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -108,6 +126,9 @@ Vai līdzīgu uzdevumu var atrisināt tabulai ar $2$ rindiņām un $10$ kolonnā
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +153,10 @@ Pa apli uzrakstīti $1987$ skaitļi. Katru skaitli pareizināja ar tam sekojošu
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -148,6 +173,9 @@ Istabā vienmērīgi nosēžas putekļi - katru diennakti $1$ g. Mazgājot grīd
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -164,6 +192,9 @@ Vai var uzcelt mūra sienu astoņstūra formā un ārpus tās nostādīt sargkar
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -182,6 +213,9 @@ Karalim ir $33$ bruņinieki; katru vakaru karalis sūta sardzē $9$ vai $10$ no 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -200,6 +234,9 @@ Koordinātu plaknē konstruēti funkciju $y=ax+b$ un $y=cx+d$ grafiki (33. zīm.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -224,6 +261,11 @@ Vai iespējams taisnstūri ar izmēriem sagriezt tādās figūrās, kāda attēl
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -248,6 +290,9 @@ Vai var uzcelt mūra sienu sešstūra kontūra formā un tās iekšpusē nostād
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -266,6 +311,9 @@ Vai kvadrātu var sagriezt mazākos kvadrātos tā, lai starp griežot iegūtaji
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -286,6 +334,9 @@ Uz šaha galdiņa novietoti vairāki torņi tā, ka katrs neaizņemtais lauciņ�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -310,6 +361,9 @@ Atrisināt nevienādību $x(x+1)(x+2)>0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -326,6 +380,9 @@ Vai var uz skaitļu ass atzīmēt $3$ nogriežņus tā, ka katra nogriežņa gar
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -342,6 +399,9 @@ No $1987$ vienādiem kubiņiem jāsaliek taisnstūra paralēlskaldnis. Kubiņa i
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -358,6 +418,9 @@ Sešciparu skaitļa $\overline{abcdef}$ ciparus pārlika citā kārtībā un ieg
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -374,6 +437,9 @@ Jānim ir $6$ atsvaru komplekts. Ar atsvariem no šī komplekta var līdzsvarot 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -390,6 +456,9 @@ Taisnleņķa trijstūrim apvilktās riņķa līnijas rādiuss ir $10$ cm, ievilk
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -408,6 +477,9 @@ Dota bezgalīga aritmētiskā progresija $a_1$, $a_2$, $a_3$, ... . Zināms, ka 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -424,6 +496,9 @@ Izliektā piecstūrī novilktas visas diagonāles, kas sadala piecstūri $11$ da
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -446,6 +521,9 @@ zvaigznītes var aizstāt ar "$>$" vai "$<$" zīmēm tā, lai iegūtajai nevien�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -466,6 +544,10 @@ Uz tāfeles uzrakstīti veseli pozitīvi skaitļi no $1$ līdz $n$ ieskaitot. Di
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideWinner
+* _questionType:B: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -484,6 +566,9 @@ Atrisināt vienādojumu $\cos 2x=\sin x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -504,6 +589,9 @@ Dots, ka $0<y<1$. Pierādīt, ka $y$ var izsacīt kā $10$ bezgalīgu decimālda
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -522,6 +610,9 @@ $$f\left(\frac{1}{100}\right)+f\left(\frac{2}{100}\right)+\ldots+f\left(\frac{99
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -540,6 +631,9 @@ Kāds mazākais daudzums tādu figūru, kas parādītas 35.zīmējumā, jāievie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -562,6 +656,11 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Rūtiņās jāieraksta pa vienam v
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -583,6 +682,9 @@ Atrisināt vienādojumu $\cos 2x=\sin x+\cos x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -603,6 +705,9 @@ Trijstūra $ABC$ iekšpusē atrodas punkts $O$. Taisnes $AO$, $BO$, $CO$ sadala 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -625,6 +730,9 @@ $$x_1^2+x_2^2+\cdots+x_{10}^2=y_1^2+y_2^2+\cdots+y_{10}^2.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -652,6 +760,9 @@ Vai kubu, kura izmēri ir $6 \times 6 \times 6$, var sagriezt $20$ daļās tā, 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -670,6 +781,9 @@ Noskaidrot, kuram spēlētājam ir uzvaroša stratēģija, un atrast to.
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -686,6 +800,9 @@ Kādiem naturāliem $n$ skaitlis $2^n + 65$ ir naturāla skaitļa kvadrāts?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -712,6 +829,9 @@ Trijstūrī $ABC$ leņķi $A$ un $B$ sadalīti katrs $5$ vienādās daļās. Pie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -728,6 +848,9 @@ Pierādīt, ka katrā trijstūrī, kura leņķa lielumi ir $\alpha$, $\beta$ un 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -750,6 +873,9 @@ Kvadrāts sastāv no $n \times n$ rūtiņām. Katrā rūtiņā ierakstīts skait
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -770,6 +896,9 @@ Divas vienādas regulāras četrstūra piramīdas novietotas tā, ka to pamati s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

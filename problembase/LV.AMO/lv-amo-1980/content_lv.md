@@ -10,6 +10,10 @@ Ir uzrakstīts sešciparu skaitlis, kura pēdējie trīs cipari ir $261$. Zinām
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +30,9 @@ Taisnstūra paralēlskaldnis ar izmēriem $5\ \mathrm{cm} \cdot 6\ \mathrm{cm} \
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -42,6 +49,9 @@ Starp ceļotāju kluba biedriem ir $50$ tādi, kas zina angļu valodu, $50$ tād
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -68,6 +78,9 @@ Trīsciparu skaitlī pārlika ciparus citā kārtībā un iegūto skaitli saskai
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -88,6 +101,9 @@ Lielu lauku ceļu šķērso taisns ceļš. Laukā ieraktas četras vertikālas a
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -106,6 +122,9 @@ Cik ir tādu veselu skaitļu, kuri ir lielāki par $9123135678$ un reizē mazāk
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -124,6 +143,9 @@ Kā sagriezt $7.$ zīmējumā attēloto figūru $3$ daļās, no kurām var salik
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -142,6 +164,9 @@ Piecas pilsētas katru ar katru savieno ceļš. No viena ceļa uz otru var nogri
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -160,6 +185,9 @@ Dotas $2$ sarkanas, $2$ zilas, $2$ baltas un $2$ melnas lodītes. Divi spēlēt�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -176,6 +204,9 @@ Uz galda atrodas $101$ pēc ārējā izskata pilnīgi vienādas monētas. No tā
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -192,6 +223,9 @@ Sastādīt vienādojumu, kura sakņu kopa ir $\{0;\ 1;\ 2\}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -208,6 +242,9 @@ Uzrādīt kopu, kas sastāv no četriem dažādiem veseliem skaitļiem un kurai 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -224,6 +261,9 @@ Divi spēlētāji pēc kārtas iekrāso pa vienai rūtiņai kvadrātā, kas sast
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -242,6 +282,9 @@ Izteiksmē $x^2+*x+*$ divi spēlētāji pēc kārtas zvaigznīšu vietā ierakst
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -258,6 +301,9 @@ Kāds ir lielākais iespējamais daļu skaits, kādā plakni var sadalīt $10$ t
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -276,6 +322,9 @@ Punkti $A$, $B$, $C$ un $D$ atrodas vienā plaknē. Nogriežņu $AB$, $BC$ un $C
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -292,6 +341,9 @@ Punkts $E$ atrodas uz trapeces $ABCD$ pamata $AD$. Dots, ka trijstūru $ABE$, $B
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -310,6 +362,9 @@ Vai var uzrakstīt garāku skaitli ar šādām īpašībām, izmantojot tikai ci
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -334,6 +389,9 @@ Jāatrod visas atbildes un jāpierāda, ka citu bez atrastajām nav.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -358,6 +416,9 @@ Pierādīt, ka skaitlis $\frac{1}{\sqrt{2}+\sqrt{3}}$ pieder kopai $S$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -380,6 +441,9 @@ Cik ir veselu pozitīvu trīsciparu skaitļu, kas sastādīti no cipariem $1$, $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -407,6 +471,9 @@ $ABCDEF$ ir regulārs sešstūris, $M$ - malas $BC$ viduspunkts, $N$ - malas $CD
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -425,6 +492,9 @@ Plaknē dotas divas riņķa līnijas. Leņķis, kas izgatavots no caurspīdīga 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -441,6 +511,9 @@ Dots, ka $f(x)=ax^2+bx+c$. Dots arī, ka vienādojumam $f(x)=x$ nav atrisinājum
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -457,6 +530,9 @@ Veselam pozitīvam skaitlim $n$ ir $22$ cipari. Tā pirmie $10$ cipari ir vienin
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -477,6 +553,10 @@ Kā izteikt skaitli $99$ kā
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -501,6 +581,10 @@ Izvēloties uz kuba šķautnes virzienu, iegūstam vektoru.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -525,6 +609,11 @@ Skaitļu virknē $(a_n)$ pirmais loceklis $a_1>0$, bet visiem naturāliem $n$ pa
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -545,6 +634,9 @@ Dots, ka $0<a<b<c<d$. Pierādīt, ka $\frac{a}{b}+\frac{b}{c}+\frac{c}{d}+\frac{
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -563,6 +655,9 @@ Pierādīt, ka tabulā ir tāda kolonna, kuru izsvītrojot, atlikušajā tabulas
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -579,6 +674,9 @@ Divi spēlētāji pēc kārtas ieraksta izteiksmē $x^3+*x^2+*x+*$ zvaigznīšu 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -595,6 +693,9 @@ Pierādīt, ka visiem $x$ pastāv nevienādība $\sin^4 x+\cos^4 x\geq \frac{1}{
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -611,6 +712,9 @@ Izvēloties uz trijstūra piramīdas šķautnes virzienu, iegūstam vektoru. Vai
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -627,6 +731,9 @@ Andris ierakstījis katrā šaha galdiņa rūtiņā naturālu skaitli no $1$ lī
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -649,6 +756,9 @@ Dots, ka $0<a_1,\ a_2,\ a_3,\ldots,\ a_n<90^{\circ}$ un $(1+\cos a_1)+(1+\cos a_
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -679,6 +789,9 @@ Uzrakstīt nevienādību, kuras atrisinājumu kopa ir $(-\infty;-3]\cup\{2;4\}\c
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -697,6 +810,9 @@ Atrisināt vienādojumu $\sin x+\sin 1=\sin(x+1)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -719,6 +835,9 @@ Divplakņu kakta skaldnes ir $P$ un $Q$, bet šaurais leņķis ir $\alpha$; kakt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -737,6 +856,9 @@ Atrast visas funkcijas $f(x)$, kas apmierina šos nosacījumus.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -763,6 +885,10 @@ $b_n$ ir skaitļa $a_n$ pēdējais cipars. Noskaidrot,
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_DecideExistence,QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

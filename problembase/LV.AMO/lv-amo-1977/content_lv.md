@@ -6,6 +6,9 @@ Atrisināt nevienādību $\frac{(7-x)(x+5)}{x-3}>0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Uz papīra lapas uzzīmēts šaurleņķa trijstūris. Vienai no malām atzīmēt
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -38,6 +44,9 @@ Par kādu naturālu skaitli zināms tikai tas, ka tajā ir vairāk par vienu cip
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -58,6 +67,9 @@ Jānim pieder akmeņu kolekcija. Zināms, ka neviens akmens nesver vairāk par $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -82,6 +94,11 @@ Vai var uzzīmēt tādu slēgtu lauztu līniju, kas katru savu posmu krusto tie�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -102,6 +119,9 @@ Skaitļi $x$, $y$, $z$ veido ģeometrisko progresiju. Skaitļi $z-1$, $y$, $x$ v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -124,6 +144,9 @@ Plaknē dots punkts $P$ un taisne $k$. Atrast visu to taišņu $t$ kopu, kurām 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -140,6 +163,9 @@ Dots šaurs leņķis. Starp tā malām doti divi punkti. Izmantojot cirkuli un l
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -162,6 +188,9 @@ Plakne nokrāsota $3$ dažādās krāsās tā, ka katrs punkts nokrāsots vienā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -184,6 +213,9 @@ $$0\leq \left[1{,}5\left\{\frac{x-1}{3}\right\}\right]+2\left[\frac{x+1}{3}\righ
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +234,9 @@ Cik ir tādu septiņciparu skaitļu, kas dalās ar $4$ un kuru decimālajā pier
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -236,6 +271,9 @@ Divas riņķa līnijas pieskaras viena otrai ārēji, un abas iekšēji pieskara
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -256,6 +294,9 @@ atrisinājumi veido uz skaitļu ass nogriezni, kas nav īsāks par $1$?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -272,6 +313,9 @@ Atbilde: $a=1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -290,6 +334,9 @@ Dotas trīs riņķa līnijas, kas visas krustojas vienā punktā $A$. Otrās un 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -308,6 +355,9 @@ Atrisināt rēbusu sistēmu (zīm.), ja zināms, ka vienādiem burtiem atbilst v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -324,6 +374,9 @@ Vai funkcijas $f=\frac{\sin x}{1+\sqrt{2}\sin^2 x}$ un $g=\frac{\sin x}{1+\sin^2
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -356,6 +409,9 @@ Kāda valsts izveidota okeānā uz $1977$ salām. No dažām salām uz dažām c
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -373,6 +429,9 @@ $$\begin{cases}\sin x+\sin y=1,\\ \cos x+\cos y=\sqrt{3}.\end{cases}$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -396,6 +455,9 @@ Dota rindiņa, kas sastāv no $12$ rūtiņām (2. zīm.). Divi spēlētāji pēc
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -412,6 +474,9 @@ Trijstūra piramīdā divas šķērsas šķautnes ir savstarpēji perpendikulār
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -428,6 +493,9 @@ Dota koka lode, cirkulis un lineāls. Kā konstruēt uz papīra nogriezni, kura 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -448,6 +516,9 @@ Dots, ka $a$, $b$ un $c$ ir nenegatīvi skaitļi un $a+b+c=1$. Pierādīt, ka $a
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

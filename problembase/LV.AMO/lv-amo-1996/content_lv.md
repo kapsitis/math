@@ -10,6 +10,10 @@ Augošā kārtībā rindā izrakstīti visi naturālie skaitļi, kas nedalās ne
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -32,6 +36,9 @@ Kvadrāts sastāv no $5 \times 5$ rūtiņām; centrālā rūtiņa izgriezta. Vai
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -50,6 +57,9 @@ Kuba izmēri ir $8 \times 8 \times 8$. Tā virsma nokrāsota. Pēc tam kubu sagr
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -68,6 +78,9 @@ Pierādīt, ka no katra stāva var nokļūt uz katru citu.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -84,6 +97,9 @@ Kādā valstī runā $1996$ dažādās valodās. Kāds ir mazākais vārdnīcu s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -100,6 +116,9 @@ Taisnstūris sastāv no $4 \times 5$ rūtiņām. Tas jāsagriež četrās dažā
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -118,6 +137,9 @@ Pa apli izrakstīti naturāli skaitļi no $1$ līdz $6991$ ieskaitot kaut kādā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -134,6 +156,9 @@ Cik ciparu ir skaitlim, kuru iegūst, aprēķinot summas $1+2+3+\cdots+1000$ vē
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -150,6 +175,9 @@ Dotas $10$ kartiņas; uz tām uzrakstīts pa vienam ciparam (visi cipari dažād
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -170,6 +198,10 @@ Rindā uzrakstīti $1996$ vieninieki. Ar vienu gājienu nosvītro divus pirmos v
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -192,6 +224,10 @@ Iedomāsimies, ka tiek atvērtas iekavas izteiksmē $(a+b+c)(a+b+c)(a+b+c)$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -210,6 +246,9 @@ Daudzstūri ar vienu taisnu griezienu sagrieza divās daļās - piecstūrī un s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -236,6 +275,10 @@ Uz galda ir konfektes. Divi spēlētāji pēc kārtas ēd vai nu pa $2$, vai pa 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideWinner
+* _questionType:B: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -254,6 +297,9 @@ Uz tāfeles uzrakstīti $5$ dažādi naturāli skaitļi. Pierādīt, ka no tiem 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -272,6 +318,9 @@ Vai, daudzkārt atkārtojot šādus gājienus, var panākt, lai uz tāfeles vien
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -288,6 +337,9 @@ Vienādojumu $x^2+ax+b=0$ un $x^2+px+q=0$ saknes ir naturāli skaitļi; abas pir
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -304,6 +356,9 @@ Andris izvēlējās $6$ dažādus naturālus skaitļus un aprēķināja to summa
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -320,6 +375,9 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Katrā rūtiņā ierakstīts natur
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -336,6 +394,9 @@ Nezinītim ir $15$ pēc ārējā izskata vienādas lodītes; uz tām uzrakstīts
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +415,9 @@ Novilktas $5$ taisnes (skat. 71. zīm.). Vai nogriežņu garumi var būt tādi, 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -370,6 +434,9 @@ Kādām $n$ vērtībām vienādojumam $x^2+nx+6n=0$ eksistē vismaz viena sakne?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -388,6 +455,9 @@ Trijstūra malu garumi ir $a$, $b$, $c$; pie tam $a \leq b \leq c$. Tā laukums 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -404,6 +474,9 @@ Uz tāfeles uzrakstīti $50$ dažādi naturāli skaitļi, kas nepārsniedz $100$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -420,6 +493,9 @@ Riņķī ievilkts sešstūris $ABCDEF$. Tā diagonāles $AD$, $BE$, $CF$ krustoj
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -436,6 +512,9 @@ Darbnīcā strādā $7$ strādnieki; tajā ir $5$ dažādi darbgaldi. Katru dien
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -452,6 +531,9 @@ Apskatām visus vienādojumus $x^2+px+q=0$, kur $p$ un $q$ - naturāli skaitļi,
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -468,6 +550,9 @@ Uz šaurleņķa trijstūra $ABC$ malām kā pamatiem ārpus $ABC$ konstruēti re
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -484,6 +569,9 @@ Vai var atrast tādus $5$ dažādus naturālus skaitļus, lai katru četru summa
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -504,6 +592,9 @@ Pierādīt, ka visu virkņu minimālo elementu summa ir $1^4+2^4+\ldots+n^4$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -522,6 +613,9 @@ Aprēķināt summu $\frac{1}{a(1)}+\frac{1}{a(2)}+\cdots+\frac{1}{a(1996)}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -538,6 +632,9 @@ Kvadrātvienādojuma $x^2+px+q=0$ saknes $x_1$ un $x_2$. Izsacīt izteiksmes $x_
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -555,6 +652,9 @@ Dots, ka $a+b+c>0$, $ab+ac+bc>0$ un $abc>0$. Pierādīt, ka $a$, $b$, $c$ visi i
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -573,6 +673,9 @@ Atrisināt naturālos skaitļos vienādojumu $x^2+x=y^7$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -589,6 +692,9 @@ Dots, ka $ABC$ ir šaurleņķa trijstūris un $\angle BAC=60^{\circ}$. Novelkam 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -605,6 +711,9 @@ Trīs valstīs katrā dzīvo pa $n$ zinātniekiem. Katram no viņiem abās pār�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -621,6 +730,9 @@ Atrisināt vienādojumu $\sin x \sin 2x = \sin 3x \sin 4x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -637,6 +749,9 @@ Izliektam daudzskaldnim ir $n$ skaldnes; tās visas ir trijstūri. Kāds var bū
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -657,6 +772,10 @@ Visiem pāra skaitļiem, kas lielāki par $2$, šādu daudzskaldni var uzrādīt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -677,6 +796,9 @@ Pierādīt, ka $\angle BAC \geq 45^{\circ}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -693,6 +815,9 @@ Viesībās piedalās $2n$ cilvēki; katrs no viņiem pazīst vismaz $n$ citus (j
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

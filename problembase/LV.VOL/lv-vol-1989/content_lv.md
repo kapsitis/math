@@ -6,6 +6,9 @@ No naturālu skaitļu virknes izsvītrots vieninieks, kā arī visi pāra skait�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,10 @@ Kvadrātvienādojumiem $x^2 + ax + b = 0$ un $x^2 + px + q = 0$ ir kopīga sakne
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -58,6 +65,9 @@ Izliekta četrstūra $ABCD$ diagonāles ir savstarpēji perpendikulāras. Caur m
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -78,6 +88,9 @@ Izliektā $100$-stūrī nekādas $3$ diagonāles nekrustojas vienā punktā. Pie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +111,10 @@ Klasē mācās $n$ skolēnu. Katram no tiem šajā klasē ir tieši $3$ draugi.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -122,6 +139,9 @@ Kubā $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir savstarpē
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +158,9 @@ Dots, ka $a$ un $b$ – naturāli skaitļi. To lielākais kopīgais dalītājs i
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -168,6 +191,9 @@ Tā kā reizinājums dalās gan ar $3$, gan ar $8$, tad tas dalās ar $24$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -196,6 +222,9 @@ Trijstūra iekšpusē atzīmēts punkts $O$. Caur to novilktas taisnes $MN$, $KL
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -220,6 +249,9 @@ Dota naturālu skaitļu virkne $n_1, n_2, n_3, \ldots$. Zināms, ka katram $k$ p
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -244,6 +276,9 @@ Vai var katru kuba virsotni ar vektoru savienot ar vienas skaldnes centru tā, l
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -260,6 +295,9 @@ Atrast izteiksmes $\sin 5x+\sin 1989x$ lielāko iespējamo vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -276,6 +314,9 @@ Trijstūrī $ABC$ ievilkta riņķa līnija, kas pieskaras malām punktos $M$, $N
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -298,6 +339,9 @@ Pļavā stāv $1989$ skolēni; visi attālumi starp viņiem ir atšķirīgi. Kat
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -322,6 +366,9 @@ Pierādīt, ka $n$ dalās ar $4$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -344,6 +391,10 @@ Dots, ka funkcijai $f(x)$ eksistē atvasinājums visos skaitļu ass punktos.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -366,6 +417,9 @@ Trijstūrī novilktas mediānas, kas sadala to sešos mazos trijstūrīšos; ap 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -389,6 +443,9 @@ Kvadrāts, kura izmēri ir $10 \times 10$ rūtiņas, pārklāts ar $50$ domino k
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -415,6 +472,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -453,6 +513,9 @@ būtu $5$ veselas saknes.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -481,6 +544,9 @@ Pusplakne sadalīta kvadrātiņos kā rūtiņu lapa. Katrā rūtiņā ierakstīt
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -507,6 +573,9 @@ Vai 39.2. zīmējumā attēlotajos aplīšos var ierakstīt skaitļus no $1$ lī
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -533,6 +602,9 @@ Vai eksistē trijstūris, kuru var sagriezt tieši $1989$ vienādos trijstūros?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -558,6 +630,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -594,6 +669,9 @@ Uz trijstūra $\triangle ABC$ malām $AB$, $BC$ un $CA$ ņemti atbilstoši iekš
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -616,6 +694,9 @@ Plauktā atrodas kopotie raksti $20$ sējumos. Bibliotekārs vēlas tos sakārto
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -638,6 +719,9 @@ Pierādīt, ka $a+b$ ir naturāla skaitļa kvadrāts.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -666,6 +750,9 @@ Atrast visas iespējas, kā var izvēlēties $x_1$ un $x_2$, lai bezgalīgi daud
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -689,6 +776,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -705,6 +795,9 @@ Parkā ir $m\cdot n$ taciņas un daži klajumi. Katra taciņa savieno divus klaj
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -725,6 +818,9 @@ Doti divi vienādi regulāri $100$-stūri. Katram no tiem virsotnes kaut kādā 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -751,6 +847,9 @@ Vai kubā, kura šķautnes garums ir $1$, var ievietot trīs trijstūra piramīd
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -767,6 +866,9 @@ Dots, ka $a$, $b$ un $c$ ir veseli skaitļi, kas atšķiras no nulles. Zināms, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -800,6 +902,9 @@ Dots, ka $P(x)$ ir $n$-tās pakāpes polinoms. Zināms, ka $P(x)=2^x$, ja $x=1,2
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -834,6 +939,9 @@ Plaknē dota līnija ar garumu $l$. Pierādīt, ka to var pārklāt ar rombu, ku
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

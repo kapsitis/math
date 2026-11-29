@@ -6,6 +6,9 @@ Jānis no grāmatas bija izlasījis $50$ lappuses, kad šo pašu grāmatu sāka 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -28,6 +31,9 @@ Kvadrātisku rūtiņu režģī dažas virsotnes atzīmētas (sk. $20.$ zīm.). C
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -44,6 +50,9 @@ Vai eksistē $6$ pēc kārtas ņemti naturāli skaitļi, no kuriem nevienam cipa
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -62,6 +71,9 @@ Kvadrāts sadalīts $8 \times 8$ kvadrātiskās rūtiņās. Labajā augšējā r
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -88,6 +100,9 @@ Pierādīt, ka šie strādnieki var vienlaicīgi strādāt katrs ar savu instrum
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue,QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -104,6 +119,9 @@ Grāmatnīcā $A$ ir par $10\%$ vairāk grāmatu nekā grāmatnīcā $B$. Grāma
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -124,6 +142,9 @@ Plaknē atzīmēja punktus $A(-1;\ 4)$, $B(1;\ 2)$ un $C(-3;\ -6)$. Pēc tam koo
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -140,6 +161,9 @@ Uz tāfeles uzrakstīti $1983$ skaitļi "$-1$" un $1984$ skaitļi "$+1$". Atļau
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -156,6 +180,9 @@ Kvadrāts sadalīts $5 \times 5$ rūtiņās. Kādu lielāko rūtiņu daudzumu va
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -176,6 +203,9 @@ Var iekrāsot $15$ rūtiņas tā kā parādīts 11.2. zīmējumā.
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -192,6 +222,9 @@ Atrast visas tās veselās $k$ vērtības, pie kurām $(k-2)(k+4)$ ir pirmskaitl
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -208,6 +241,9 @@ Punkts $B$ atrodas trijstūra $ADC$ iekšpusē. Pierādīt, ka leņķis $ABC$ li
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -232,6 +268,10 @@ Dota kartīte, uz kuras uzrakstīts skaitlis $2$, un divi automāti $A$ un $B$. 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -252,6 +292,9 @@ Bērnudārza grupā ir $12$ bērni. Kāds ir lielākais iespējamais dienu skait
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -270,6 +313,9 @@ Plaknē doti $4000$ punkti. Nekādi trīs no tiem neatrodas uz vienas taisnes. P
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -286,6 +332,9 @@ Dots, ka $n$ un $n^2+9$ ir pirmskaitļi. Atrast visas iespējamās $n$ vērtība
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -304,6 +353,9 @@ $$1+\frac{1}{2+\frac{1}{3+\frac{1}{4+x}}}=\frac{53}{37}$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -320,6 +372,9 @@ Doti $8$ nogriežņi. Neviens no tiem nav īsāks par $1$ cm un neviens nav gar�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +395,9 @@ Regulārs $12$-stūris sagriezts paralelogramos. Pierādiet, ka vismaz $3$ no š
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -360,6 +418,10 @@ Dotas vairākas pēc ārējā izskata vienādas monētas, kuru masas visas ir da
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructProcedure
+* _questionType:B: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -378,6 +440,9 @@ Dots, ka $x+y=a+b$ un $xy=ab$. Pierādīt, ka vai nu $x=a$ un $y=b$, vai arī $x
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -396,6 +461,9 @@ Kvadrāts sastāv no $16\times 16$ rūtiņām. Viena no tām nokrāsota melna. P
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -418,6 +486,9 @@ Pierādīt, ka izliekta sešstūra $ABCDEF$ perimetrs ir lielāks par $\frac{2}{
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -434,6 +505,9 @@ Pulksteņa ciparnīca tās centrā piestiprināta pie tāfeles un var pagrieztie
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -450,6 +524,9 @@ Riņķī, kura rādiuss ir $r$, ievilkts daudzstūris ar laukumu $S$; riņķa ce
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -466,6 +543,9 @@ Apskatām divas skaitļu virknes $(a_n)$ un $(b_n)$. Dots, ka $\lim_{n \to \inft
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -488,6 +568,10 @@ Figūra atrodas plaknē. Tās ortogonālā projekcija uz katru taisni šajā pla
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -510,6 +594,10 @@ No trīsciparu naturāla skaitļa atņem tā ciparu kubu summu.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -536,6 +624,9 @@ Aplūkojam nevienādību $|x^2+px+q|\leq 2$, kur $p$ un $q$ ir konstantes. Pier�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -564,6 +655,9 @@ Plauktā novietoti $30$ sējumu kopotie raksti numuru pieaugšanas kārtībā. A
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -580,6 +674,9 @@ Vai var gadīties, ka trīsplakņu kaktā triju virsotnes leņķu summa vienāda
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -596,6 +693,9 @@ Pierādīt, ka starp skaitļiem $6n+3$, kur $n$ - naturāls skaitlis, ir bezgal�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -622,6 +722,10 @@ Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -648,6 +752,9 @@ Valsts teritorijai ir kvadrāta forma, kvadrāta malas garums $1000$ km. Valstī
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -670,6 +777,9 @@ Plaknē dotas $6$ taisnes. Apskatām visus regulāros trijstūrus, kuru malas at
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -688,6 +798,9 @@ Pierādīt nevienādību $\sin^6 x+\cos^6 x \geq \sin^8 x+\cos^8 x$. Kad pastāv
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -710,6 +823,9 @@ Regulāra trijstūra $ABC$ iekšpusē ņemts punkts $O$. Taisne $AO$ krusto $BC$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -728,6 +844,9 @@ Uz $50$ kartītēm uzrakstīti dažādi skaitļi, uz katras kartītes viens skai
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -744,6 +863,9 @@ Trijstūra piramīdas $ABCD$ skaldnē $BCD$ ņemts punkts $A_1$, skaldnē $ACD$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -766,6 +888,10 @@ Vai eksistē tāds naturāls skaitlis $n$, ka $2^n$ beidzas ar cipariem
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

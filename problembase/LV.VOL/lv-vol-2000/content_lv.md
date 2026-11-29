@@ -6,6 +6,9 @@ Dots, ka $n$ - vesels skaitlis. Cik daudzi no skaitļiem $n^2+1$, $n(n+1)$ un $3
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Skaitļi $a$, $b$, $c$ visi ir dažādi. Bez tam eksistē tāds skaitlis $d$, ka
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -44,6 +50,9 @@ No trijstūra $\triangle ABC$ virsotnes $B$ novilkti perpendikuli pret trijstūr
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -66,6 +75,9 @@ Kurus no skaitļiem $1$; $55$; $56$; $7$; $36$ var izsacīt formā $\frac{1}{a_1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -102,6 +114,9 @@ Kvadrāts sastāv no $8\times 8$ vienādām kvadrātiskām rūtiņām. To sagrie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +147,9 @@ Vienādojumam $x^2-2\cdot a\cdot x-a=0$ ir divas dažādas reālas saknes $x_1$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -150,6 +168,9 @@ Kādu mazāko naturālo skaitli var iegūt kā vērtību, ievietojot iekavas izt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -168,6 +189,9 @@ Trijstūrī $\triangle ABC$ zināms, ka $\angle CAB=45^{\circ}$ un $\angle CBA=3
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -194,6 +218,10 @@ Dots, ka $x$, $y$, $z$ - pozitīvi skaitļi.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -218,6 +246,9 @@ Kvadrāts sastāv no $16\times 16$ vienādām kvadrātiskām rūtiņām. Katrā 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -260,6 +291,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -278,6 +312,9 @@ Vai jebkuram naturālam $n$ var atrast tādus naturālus $a$ un $b$, ka $a+\frac
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -296,6 +333,9 @@ Riņķa līnijā ievilkts kvadrāts $ABCD$. Tā iekšpusē ņemts punkts $M$. St
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +380,9 @@ Doti seši dažādi iracionāli skaitļi. Pierādīt, ka no tiem var izvēlētie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -360,6 +403,9 @@ Uz riņķa līnijas atzīmēti $100$ punkti. Tiem pierakstīti naturāli skaitļ
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -392,6 +438,9 @@ Dots, ka $\alpha$ un $\beta$ ir šauri leņķi un $\sin^2\alpha+\sin^2\beta=\cos
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -436,6 +485,11 @@ $$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -460,6 +514,10 @@ Trijstūra $\triangle ABC$ iekšpusē ņemts punkts $T$. Caur to novilktas taisn
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -488,6 +546,9 @@ Komisijā ir $7$ cilvēki. Ierodoties uz sēdi, daži no viņiem sarokojās. Kā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -530,6 +591,10 @@ Doti $12$ dažādi naturāli skaitļi. Katriem $5$ no tiem mazākais kopīgais d
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

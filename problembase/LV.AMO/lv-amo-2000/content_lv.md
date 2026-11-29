@@ -6,6 +6,9 @@ Cik no $1$ līdz $2000$ ieskaitot ir tādu naturālu skaitļu, katram no kuriem 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,9 @@ Atrast, kādi cipari saskaitīšanas piemērā aizstāti ar burtiem, ja vienādi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -60,6 +66,11 @@ Ceturtdien pēc vakariņām mežā palika tikai viens rūķītis. Cik katras cil
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_FindAll
+* _questionType:C: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -104,6 +115,9 @@ Trīsdesmit zēni nostājušies taisnstūrī piecās rindās un sešās kolonnā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -134,6 +148,9 @@ Kāds lielākais skaits daļu var būt tādas kā 27.1. zīm. attēlotā figūra
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -152,6 +169,9 @@ Cik nepāra ciparu uzrakstīts, ja pa reizei uzrakstīti visi naturālie skaitļ
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -168,6 +188,9 @@ Kādas vērtības var pieņemt ciparu summa naturālam skaitlim, kas dalās ar $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -192,6 +215,9 @@ Parlamentā ir $100$ deputāti. Tajā nodibinātas $17$ komisijas (katrs deputā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -214,6 +240,10 @@ Kuba virsotnēs ierakstīti naturāli skaitļi no $1$ līdz $8$, katrs vienu rei
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -236,6 +266,9 @@ Kāds lielākais skaits daļu var būt tādas kā 27.2. zīm. attēlotā figūra
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -260,6 +293,9 @@ Dots, ka $a,\ b,\ c,\ d$ - naturāli skaitļi un $ab=cd$. Pierādīt, ka skaitli
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -280,6 +316,9 @@ Atrast mazāko naturālo skaitli, kam visi cipari ir vienādi un kas dalās ar $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -298,6 +337,9 @@ Taisnes, kas caur $M$ vilktas paralēli $AB$ un $AC$, krusto malas $AC$ un $AB$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -328,6 +370,10 @@ var tā sadalīt pa pāriem, lai visas pāros ieejošo skaitļu summas būtu da�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -348,6 +394,9 @@ Kvadrāts sastāv no $6 \times 6$ vienādām kvadrātiskām rūtiņām. Kādu ma
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -376,6 +425,9 @@ Dots, ka $a+b+c=0$ un $a\neq 0$. Pierādīt, ka vienādojumam $ax^2+bx+c=0$ ir s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -395,6 +447,10 @@ $$x_1=1,\quad x_2=-\frac{b}{a}-1.$$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -421,6 +477,10 @@ Uz katras no vairākām kartītēm uzrakstīts pa naturālam skaitlim (starp tie
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -441,6 +501,9 @@ Pierādīt, ka to hordu garumu summa, kurām abi gali ir balti, ir vienāda ar t
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -461,6 +524,9 @@ Kāds lielākais skaits daļu var būt tādas kā 27.4. zīm. attēlotā figūra
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -484,6 +550,9 @@ $$\begin{cases} x^2+y=1, \\ x+y^2=1. \end{cases}$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -515,6 +584,10 @@ var izsacīt kā četriem dažādiem naturālu skaitļu kvadrātiem apgriezto li
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -536,6 +609,9 @@ Caur taisnleņķa trijstūrī ievilktās riņķa līnijas centru novilktas taisn
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -560,6 +636,10 @@ Apskatām pirmos $n$ naturālos skaitļus. No tiem jāizvēlas divus tā, lai to
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -590,6 +670,9 @@ Pierādīt, ka zirneklītis var izvēlēties vienu no šīm krāsām tā, ka, r�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -608,6 +691,9 @@ Dots, ka $x^2+y^2=1$, $x>0$ un $y>0$. Kādas vērtības var pieņemt reizinājum
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -650,6 +736,9 @@ Divu pirmskaitļu starpība ir $100$. Uzrakstot pirmo galā otrajam, atkal iegū
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -674,6 +763,9 @@ Pierādīt, ka $M$ atrodas uz tās riņķa līnijas, kas iet caur trijstūra $AB
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -706,6 +798,11 @@ Kvadrāts sastāvēja no $n\times n$ kvadrātiskām rūtiņām. Tās četras st�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -738,6 +835,11 @@ Kvadrāts sastāv no $8\times 8$ vienādām kvadrātiskām rūtiņām. To centru
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -762,6 +864,9 @@ Dots, ka $x^2+y^2+z^2=t^2$, kur $x,\ y,\ z,\ t$ - naturāli skaitļi. Cik no ska
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -786,6 +891,9 @@ Paralelograma $ABCD$ iekšpusē atrodas punkts $M$. Ir zināms, ka $\angle AMB+\
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -812,6 +920,10 @@ Pierādīt:
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -838,6 +950,9 @@ Atrast visas šādas funkcijas $f(x)$ un pierādīt, ka citu bez atrastajām nav
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -870,6 +985,9 @@ Volejbola turnīrā piedalās $(n+2)\cdot 2^{n-1}-3$ komandas ($n$ - naturāls s
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -898,6 +1016,9 @@ $$x^{3}+x^{2}+1=0?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -922,6 +1043,9 @@ $$(2a+b)\cdot(2b+a)=2^{c}.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -942,6 +1066,9 @@ Trijstūra piramīdas šķautņu garumi ir $17$, $18$, $19$, $20$, $21$, $23$. V
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -964,6 +1091,9 @@ Riņķī ar rādiusu $1$ atrodas $2000$ punkti. Novilkti visi iespējamie nogrie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1004,6 +1134,10 @@ $F$-virkņu ar īpašību: katrs naturāls skaitlis pieder tieši vienai no tām
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

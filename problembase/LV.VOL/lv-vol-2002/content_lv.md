@@ -6,6 +6,9 @@ Par naturāliem skaitļiem $x$ un $y$ zināms, ka $30<x<40<y<50$ un $xy$ ir kād
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Reizinājumā $xy$ katram pirmskaitlim, kas tur vispār parādās, jāparādās 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -42,6 +48,9 @@ No regulāra $100$-stūra virsotnēm $10$ nokrāsotas baltas, bet citas $10$ —
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -69,6 +78,11 @@ Vai ar šādām operācijām (atkārtojot tās, ja vajadzīgs, vairākas reizes)
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -97,6 +111,10 @@ Kvadrāts $ABCD$ sastāv no $7 \cdot 7$ vienādām kvadrātiskām rūtiņām. Š
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -131,6 +149,10 @@ Regulāra $1000$-stūra virsotnes sākotnēji ir baltas. Kādu mazāko daudzumu 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -149,6 +171,9 @@ Dots, ka $0 \le a_1 \le a_2 \le \ldots \le a_{2002}$ un $a_1+a_2+\ldots+a_{2002}
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -184,6 +209,9 @@ Vai kvadrātu, kura malas garums ir $5$ cm, var pilnībā pārklāt ar trim kvad
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -210,6 +238,9 @@ Kādiem naturāliem skaitļiem $n$ skaitlis $n \cdot 2^{n-1}$ ir naturāla skait
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -248,6 +279,9 @@ Uz tāfeles sākotnēji pa reizei uzrakstīti veselie skaitļi no $0$ līdz $102
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -268,6 +302,9 @@ Kuģa komandā ir $12$ matroži un kapteinis. Komandas vidējais vecums ir par $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -296,6 +333,9 @@ Vienā kaudzītē ir $m$ konfektes, otrā - $n$ konfektes. Ar vienu gājienu var
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -326,6 +366,10 @@ Ap četrstūri $ABCD$ var apvilkt riņķa līniju.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -350,6 +394,9 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Katrā rūtiņā jāieraksta $0$ v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -376,6 +423,9 @@ Kuriem naturāliem skaitļiem $n$, kas lielāki par $3$ un nedalās ar $3$, izpi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -396,6 +446,9 @@ Ja $a$ un $b$ - naturāli skaitļi, tad ar $(a,b)$ apzīmējam $a$ un $b$ lielā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -416,6 +469,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -461,6 +517,10 @@ Uz galda atrodas $1001$ viena lata monētas. Katrai no tām uz augšu var būt v
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -491,6 +551,10 @@ Punkts $C$ ir nogriežņa $AB$ iekšējs punkts. Vienādmalu trijstūri $ACB_1$ 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -523,6 +587,9 @@ Atrodiet visas iespējamās funkcijas $f$ un pierādiet, ka citu bez jūsu atras
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

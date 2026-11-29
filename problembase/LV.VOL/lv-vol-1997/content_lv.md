@@ -10,6 +10,9 @@ vērtība nevar būt negatīva.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,9 @@ Ar kādiem pirmskaitļiem var dalīties sešciparu skaitlis $\overline{ababab}$,
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -58,6 +64,9 @@ Centieties atrast vismaz $7$ dažādus sadalījumus, kas viens no otra nav iegū
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -84,6 +93,9 @@ Pierādīt, ka iesvītroto un neiesvītroto trijstūru laukumu summas ir vienād
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -106,6 +118,9 @@ Dotas $7$ pēc ārējā izskata vienādas monētas. Sešām no tām ir vienādas
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +153,9 @@ sakņu kvadrātu summas atšķiras viena no otras.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -171,6 +189,11 @@ Vai skaitli $1$ var izteikt kā
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -207,6 +230,9 @@ Tātad skaitli $1$ var izteikt arī kā $1997$ dažādu naturālu skaitļu apgri
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -243,6 +269,10 @@ atrisinājumus pozitīvos skaitļos;
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -286,6 +316,9 @@ Pieņemsim, ka $n$ ir kaut kāds naturāls skaitlis. Doti patvaļīgi $3n+1$ nat
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -308,6 +341,10 @@ Izmantojot Dirihlē principu, no šejienes seko prasītais.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -329,6 +366,9 @@ Dots, ka $a$, $b$, $c$, $d$ – veseli skaitļi. Pierādīt, ka $|a-b|+|b-c|+|c-
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -348,6 +388,9 @@ Divas riņķa līnijas iekšēji pieskaras punktā $M$. Lielākās riņķa līni
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -374,6 +417,9 @@ Dots, ka $0 \le x \le 1$ un $0 \le y \le 1$. Atrast izteiksmes $x^2y-y^2x$ liel�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -394,6 +440,9 @@ Uz riņķa līnijas sākotnēji atzīmēti $n$ sarkani punkti, $n \ge 3$. Sienā
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -412,6 +461,9 @@ $$0<\sin^2 x+\cos^4 x \le 1$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -436,6 +488,10 @@ $$\sin^2 x+\cos^4 x\le \sin^2 x+\cos^2 x=1.$$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -462,6 +518,10 @@ Trapeces diagonāles ir savstarpēji perpendikulāras.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -501,6 +561,9 @@ Vai taisne $MK$ noteikti perpendikulāra plaknei $ABCD$?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -525,6 +588,9 @@ Pierādīt, ka spēle nekad nebeigsies, lai kā arī rūķīši censtos to pabei
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -549,6 +615,9 @@ Dots, ka $a$ un $b$ – dažādi naturāli skaitļi. Pierādīt, ka eksistē bez
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -572,6 +641,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -606,6 +678,9 @@ Telpā doti $9$ punkti; nekādi $4$ no tiem neatrodas vienā plaknē. Atrast maz
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -631,6 +706,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -695,6 +773,9 @@ Pierādīt, ka punkts $X$ nav atkarīgs no $M$ izvēles.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

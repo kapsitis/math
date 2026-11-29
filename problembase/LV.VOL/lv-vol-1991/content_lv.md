@@ -6,6 +6,9 @@ Naturālu skaitli pareizināja ar tā ciparu summu. Vai rezultāts var būt $100
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Kvadrātiska tabula sastāv no $10 \times 10$ rūtiņām. Tās rūtiņās ieraks
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -42,6 +48,9 @@ Kvadrātvienādojuma $x^2+px+q=0$ saknes ir $x_1$ un $x_2$. Zināms, ka $\frac{1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -66,6 +75,9 @@ Trijstūra $ABC$ laukums ir $S_0$. Punkti $M$ un $N$ ir atbilstoši malu $BC$ un
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -97,6 +109,9 @@ Vai uzdevuma apgalvojums paliek spēkā, ja sākumā izvietotas tikai $14$ figū
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -119,6 +134,9 @@ Kuram no vienādojumiem $\cos x=\cos 3x$ un $\cos x=\cos 5x$ intervālā $[0,2\p
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -137,6 +155,9 @@ Skaitlis $n$ satur vismaz $3$ ciparus, beidzas ar ciparu $5$ un ir kāda naturā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -153,6 +174,9 @@ Dots pusriņķis ar centru $O$ un diametru $AB$. Uz rādiusa $OA$ izvēlēts pun
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -181,6 +205,10 @@ Pierādīt, ka no jebkura vienādsānu trijstūra ar laukumu $S$ var izgriezt tr
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -201,6 +229,9 @@ Doti $n^2+n$ “stūrīši”; katrs no tiem izveidots no diviem metāliskiem st
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -230,6 +261,9 @@ Dots polinoms $P(x)$; polinoms $F(x)$ ir $P(x)$ atvasinājums. Vai var gadīties
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -246,6 +280,9 @@ Dots, ka $\cos x+\cos 2x+\cos 3x=3$. Aprēķināt $\sin x+\sin 2x+\sin 3x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -266,6 +303,9 @@ Katrā no kuba virsotnēm sēdēja pa mušai. Tās visas reizē pacēlās gaisā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -290,6 +330,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -314,6 +357,9 @@ Simts karavīri nostādīti $10$ rindās un $10$ kolonnās. Katrā rindā karav�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -336,6 +382,9 @@ Zināms, ka starp skaitļiem $\sin x$, $\cos x$, $\sin y$, $\cos y$ ir tikai div
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -374,6 +423,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -404,6 +456,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -436,6 +491,10 @@ Pierādīt, ka pilsētā ir tāds kvartāls, kuram var apbraukt pa ielām, kas t
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -464,6 +523,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -490,6 +552,9 @@ Doti $33$ dažādi naturāli skaitļi; neviens no tiem nepārsniedz $100$. Pier�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -516,6 +581,9 @@ $$(1+a)(1+b)(1+c)\ge 8(1-a)(1-b)(1-c).$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -542,6 +610,9 @@ Augoša aritmētiskā progresija sastāv no $12$ naturāliem skaitļiem. Tās di
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -564,6 +635,9 @@ Uz riņķa līnijas fiksēti punkti $A$, $B$, $C$, $D$ (šādā secībā). Uz ri
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -596,6 +670,9 @@ Kongresa delegātiem jāievēl komisija. Katram delegātam ir $10$ viņam tuvas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -628,6 +705,9 @@ $$\frac{a_1}{a_2}+\frac{a_2}{a_3}+\ldots+\frac{a_{n-1}}{a_n}+\frac{a_n}{a_1}<2n-
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -654,6 +734,9 @@ Telpā doti $7$ punkti; nekādi $4$ no tiem neatrodas vienā plaknē. Katrs tais
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -678,6 +761,9 @@ Dots polinoms $2x^3-60x^2+ax$, $a$ — vesels skaitlis. Zināms, ka, ievietojot 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -714,6 +800,9 @@ Uz trijstūra $ABC$ malām $AB$, $BC$, $CA$ ņemti atbilstoši punkti $N$, $M$ u
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -738,6 +827,9 @@ $$f(f(x))=x+1991?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -769,6 +861,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -813,6 +908,9 @@ No $n^3$ vienādiem kubiņiem salikts kubs. Atzīmēti vairāk nekā $\frac{3}{2
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -829,6 +927,9 @@ Trijstūrī $ABC$ mazākais leņķis ir $\angle BAC=30^{\circ}$. Uz malām $AB$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -869,6 +970,9 @@ No koordinātu plaknes punkta $(x,y)$ ar vienu gājienu drīkst pāriet uz jebku
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -887,6 +991,9 @@ Pierādīt, ka $n_1=n_2=\cdots=n_k=1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

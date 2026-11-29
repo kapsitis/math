@@ -6,6 +6,9 @@ Divu naturālu skaitļu summa ir $1001$. Vai to reizinājums var būt $8991$?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,9 @@ Zvaigznīšu vietā (skat. 1. zīm.) ierakstīt pa vienam burtam $a$, $b$, $c$ t
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -42,6 +48,9 @@ Cik no $1$ līdz $1998$ ieskaitot ir tādu naturālu skaitļu, kuru ciparu summa
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -58,6 +67,9 @@ Kvadrāts sastāv no $4\cdot 4$ rūtiņām. Skudra rāpo pa kvadrātu, katrā r�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -86,6 +98,10 @@ ja rūtiņas malas garums ir $1$? Kāsīši drīkst krustoties, bet nedrīkst da
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -102,6 +118,9 @@ Ar cik nullēm beidzas visu nepāra skaitļu reizinājums no $1$ līdz $25$ iesk
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -122,6 +141,9 @@ Kuba katra skaldne sadalīta $4$ vienādās kvadrātiskās rūtiņās. Vai kuba 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +160,9 @@ Rīmu ciemā dzīvo $7$ rīmas. Pirmais no tiem var apēst milzu torti $3$ dien�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -156,6 +181,10 @@ TBD (atrisinājums nav pieejams)
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -172,6 +201,9 @@ Vai vairāk ir sešciparu pāra skaitļu ar ciparu summu $45$, vai sešciparu ne
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -188,6 +220,9 @@ Dots, ka $a$, $b$, $c$, $d$ - naturāli skaitļi. Vai skaitlis $(6 \cdot a+1)(6 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -208,6 +243,10 @@ Rindā stāv $n$ dažāda auguma skolnieki. Pats kreisais no tiem ir īsāks par
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -224,6 +263,9 @@ Ievietot izteiksmē $1:2:3:4:5:6:7:8:9:10$ iekavas tā, lai izteiksmes vērtība
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -240,6 +282,9 @@ Uzzīmētas divas lauztas līnijas; katra no tām sastāv no četriem posmiem. C
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -260,6 +305,9 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Dažās rūtiņās jānovieto pa p
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -276,6 +324,9 @@ Dots, ka $a+b+c=0$ un $a \ne 0$. Pierādīt, ka vienādojumam $a \cdot x^2+b \cd
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -292,6 +343,9 @@ No cipariem $1,2,\ldots,9$ izveidot vairāku naturālu skaitļu decimālos piera
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -308,6 +362,9 @@ Trijstūra $ABC$ iekšpusē atrodas punkts $O$. Zināms, ka visi trijstūri $AOB
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -324,6 +381,9 @@ Pasaku meža rūķīši gada laikā sarīkoja $38$ sapulces. Katrā sapulcē pie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +400,9 @@ Taisnstūris ar izmēriem $6 \times 8$ sadalīts vienādās kvadrātiskās rūti
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -356,6 +419,9 @@ Vai var izvietot naturālos skaitļus no $1$ līdz $11$ (katru vienu reizi) pa r
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -372,6 +438,9 @@ Kvadrātvienādojuma $x^2+px+q=0$ saknes ir $D$ un $1-D$ ($D$ - šī vienādojum
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -388,6 +457,9 @@ Punkts $M$ ir paralelograma $ABCD$ malas $AD$ viduspunkts. Punkts $K$ ir tā per
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -404,6 +476,9 @@ Kvadrāts sastāv no $7 \times 7$ rūtiņām. Kādu mazāko rūtiņu daudzumu j�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -430,6 +505,11 @@ tā, lai izpildītos īpašība: ja $a$ atrodas pa kreisi no $b$, bet $b$ - pa k
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -450,6 +530,10 @@ Trīsciparu skaitlī ciparus pārlika citā kārtībā. Vai iegūtā un sākotn�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -466,6 +550,9 @@ Uz šaurleņķu trijstūra $ABC$ malām kā pamatiem ārpus $ABC$ konstruēti re
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -484,6 +571,9 @@ $$(x^2+x+1)^3+(x^2-2x-2)^3=(2x^2-x-1)^3.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -500,6 +590,9 @@ Taisnstūris sastāv no $5 \times 41$ rūtiņām. Katra rūtiņa nokrāsota meln
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -520,6 +613,10 @@ Vai $n$-stūra virsotnēs var ierakstīt naturālus skaitļus, kas nepārsniedz 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -536,6 +633,9 @@ Dots, ka $n$ - naturāls skaitlis un skaitļa $5^n$ ciparu summa ir $8$. Atrast 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -558,6 +658,10 @@ $$x^2-y=\sqrt{x-y}-\frac{1}{2};$$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -576,6 +680,9 @@ Pierādīt, ka $\angle BAK=\angle ACB$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -594,6 +701,9 @@ ja skaitļi $x$ un $y$ pieder dažādām daļām, tad skaitlis $x+y+xy$ neatroda
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -616,6 +726,10 @@ Cik dažādos veidos var sarīkot paaugstināšanu dienesta pakāpē un ordeņa 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -634,6 +748,9 @@ $$x^2+y^2=z^2.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -652,6 +769,9 @@ $$1<\frac{a}{d+a+b}+\frac{b}{a+b+c}+\frac{c}{b+c+d}+\frac{d}{c+d+a}<2.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -668,6 +788,9 @@ Izliekta četrstūra $ABCD$ diagonāles krustojas punktā $S$, pie tam $AS=DS$ u
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -696,6 +819,10 @@ Vai, izpildot šādus gājienus, var panākt, lai
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -714,6 +841,9 @@ Atrodiet šo lielāko nepāra dalītāju summu!
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

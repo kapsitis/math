@@ -6,6 +6,9 @@ Trijstūra $ABC$ leņķis $\angle ABC=70^{\circ}$. Aprēķināt šauro leņķi, 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Dots, ka $p$ ir pirmskaitlis un $p>2$. Pierādīt, ka $p^2-1$ dalās ar $8$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -38,6 +44,9 @@ Ezerā ietek upe. Pie ietekas atrodas ciems $A$. Pa upi uz augšu atrodas ciems 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -62,6 +71,9 @@ Rajonā ir $16$ ciemi. Visi attālumi starp tiem ir dažādi. Katru ciemu ar tam
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -82,6 +94,9 @@ Ar cirkuļa un lineāla palīdzību konstruēt taisnstūri, kura perimetrs ir $1
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +113,9 @@ Kārbiņā novietoti vairāki no kartona izgriezti trijstūri, četrstūri un pi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -118,6 +136,9 @@ eksistētu atrisinājums?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -134,6 +155,9 @@ Vienādojumu $a x^2 + b x + c = 0$ un $a'x^2 + b'x + c' = 0$ saknes ir atbilsto�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -150,6 +174,9 @@ Atrast paņēmienu, kā ar cirkuļa un lineāla palīdzību konstruēt $1^{\circ
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -166,6 +193,9 @@ Pierādīt, ka katrā trijstūrī mediāna ir lielāka vai vienāda ar bisektris
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -182,6 +212,9 @@ Divas skudras sāk vienlaicīgi kustēties viena otrai pretī pa taisni. Skudras
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +235,9 @@ Logs sastāv no taisnstūra un regulāra trijstūra, kas konstruēts uz vienas n
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -218,6 +254,9 @@ Izliektā četrstūrī pastāv sakarība $\angle BAD+\angle CDA=90^{\circ}$. Mal
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -238,6 +277,9 @@ $$\begin{cases} \sqrt{a-x}-\sqrt{y-x}=\sqrt{y} \\ \sqrt{b-x}+\sqrt{y-x}=\sqrt{y}
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -266,6 +308,9 @@ Koordinātu sākumpunktā atrodas prožektors. No punkta $(a,\ b)$ izrāpo gliem
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -282,6 +327,9 @@ Aprēķināt $\sin 54^{\circ}-\sin 18^{\circ}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -302,6 +350,9 @@ Rindā atrodas $1974$ monētas. Viena no tām atrodas ar ciparu, citas - ar ģē
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -318,6 +369,9 @@ Vai eksistē $4$ atsvari, ar kuriem var nosvērt (ne līdzsvarot !) jebkuru vese
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -334,6 +388,9 @@ Pierādīt, ka $6$ kuba šķautņu viduspunkti atrodas vienā plaknē.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -350,6 +407,9 @@ Konstruēt trijstūri, ja dots tā pamats, augstums un divu pamata pieleņķu st
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -366,6 +426,9 @@ Trijstūra piramīdā visu šķautņu garumi ir $a$. Sfēra pieskaras visām š�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -394,6 +457,11 @@ Trijstūra iekšpusē atrodas $k$ punkti. Tie un trijstūra virsotnes neatrodas 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_FindValue
+* _questionType:C: QTY_ProveUniversal,QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -414,6 +482,9 @@ Vai funkciju, kuras grafiks attēlots zīmējumā, var izsacīt kā funkcijas $y
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -430,6 +501,9 @@ Plaknē novilktas trīs dažādas riņķa līnijas bez kopīgiem punktiem viena 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -446,6 +520,9 @@ Kāds ir mazākais operāciju skaits $3$ Hanojas torņu gadījumā ar $n$ diskie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

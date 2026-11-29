@@ -10,6 +10,9 @@ ir saknes?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -38,6 +41,10 @@ Zināms, ka $10$ dažādi pozitīvi skaitļi veido aritmētisku progresiju. Vai 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -62,6 +69,9 @@ Dotas $4$ pēc ārējā izskata vienādas monētas; to masas ir $1$ g, $2$ g, $3
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -86,6 +96,9 @@ Uz trijstūra $ABC$ malas $AB$ atzīmēts nogrieznis $PQ$ ar konstantu garumu $a
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -119,6 +132,9 @@ No $16$ maziem vienādiem regulāriem trijstūriem izveidots viens liels regulā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -141,6 +157,9 @@ Telpā atradās regulārs piecstūris. Tā virsotnes ar paralēlās projekcijas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -161,6 +180,9 @@ Cik daudzas no $\sin x$, $\cos x$, $\operatorname{tg} x$, $\operatorname{ctg} x$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -179,6 +201,9 @@ Dota riņķa līnija $\omega_1$ un tās horda $OC$. Riņķa līnija $\omega_2$ a
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -203,6 +228,9 @@ Kādu lielāko daudzumu naturālu skaitļu, kas nepārsniedz $360$, var izvēlē
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -226,6 +254,9 @@ Funkcija $F(x)$ definēta visam naturālam $x$ vērtībām. Patvaļīgiem natur�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -248,6 +279,9 @@ Doti $1990$ dažādi polinomi. Pierādīt, ka vismaz viens no tiem nav neviena c
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -268,6 +302,9 @@ lielāko iespējamo vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -284,6 +321,9 @@ Dots riņķis ar rādiusu $1$. Tā iekšpusē atrodas divi trijstūri, katrs ar 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -302,6 +342,9 @@ Doti $8$ vienādi kubi ar šķautnes garumu $1$. No to $48$ skaldnēm $24$ skald
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -322,6 +365,9 @@ Ir zināms, ka $133^5+110^5+84^5+27^5=n^5$, $n$ – naturāls skaitlis. Atrast $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +386,9 @@ Cik pozitīvu atrisinājumu ir vienādojumam $x^x=2$?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -366,6 +415,9 @@ Trijstūris $ABC$ ir ortogonāli projicēts katrā no trim savstarpēji perpendi
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -402,6 +454,9 @@ Taisnstūra $ABCD$ iekšpusē ņemts punkts $M$. Dots, ka $\angle BMC+\angle AMD
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -428,6 +483,9 @@ Plaknē doti $1990$ punkti. Daži no tiem nokrāsoti sarkani, pārējie – zili
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -446,6 +504,9 @@ Atrisināt naturālos skaitļos vienādojumu $x^5-x^3-x^2+1=y^2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -476,6 +537,9 @@ Apskatām pirmo $1990$ naturālu skaitļu kopu $S=\{1; 2; 3; \ldots; 1990\}$. Ka
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -492,6 +556,9 @@ Uz tāfeles uzrakstīti četri pozitīvi skaitļi $a$, $b$, $c$, $d$, turklāt z
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -516,6 +583,9 @@ Pierādīt, ka kvadrātu var sagriezt trīs līdzīgos četrstūros, starp kurie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -538,6 +608,9 @@ Starp izliekta piecstūra $ABCDE$ malām un diagonālēm nav savstarpēji paral�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -562,6 +635,9 @@ Vai var atrast četrus tādus naturālus skaitļus, lai, katru divu reizinājuma
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -580,6 +656,9 @@ Uz leņķa malām ņemti punkti $M$ un $N$, kas atšķiras no virsotnes (katrs u
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -596,6 +675,9 @@ Atrisināt naturālos skaitļos vienādojumu $7^x-3\cdot 2^y=1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -639,6 +721,9 @@ Doti $7$ vektori. Katru $3$ vektoru summas garums vienāds ar $4$ pārējo vekto
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -683,6 +768,9 @@ Dots, ka $x^2+y^2+z^2=2$. Pierādīt, ka $x+y+z\le xyz+2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -719,6 +807,9 @@ Telpā atzīmēti $n$ punkti, $n\ge 4$. Nekādi $4$ no tiem neatrodas vienā pla
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -751,6 +842,9 @@ $$f(x)\le Ax+B$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -775,6 +869,9 @@ Plaknē doti $n$ punkti, $n\ge 3$. Atrodam visus attālumus starp diviem no tiem
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -803,6 +900,9 @@ Vai eksistē tāda punktu kopa telpā, ka katra plakne satur tikai galīgu skait
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -835,6 +935,9 @@ Kvadrāts sastāv no $n\times n$ rūtiņām un izkrāsots šaha galdiņa kārtī
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -857,6 +960,9 @@ $A$ ir bezgalīga naturālu skaitļu kopa. Katrs $A$ elements ir ne vairāk kā 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

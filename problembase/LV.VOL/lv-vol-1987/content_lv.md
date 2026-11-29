@@ -16,6 +16,9 @@ ir atrisinājums.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -36,6 +39,9 @@ Trapecē $ABCD$ mala $AD$ ir pamats. Dots, ka $AB=BC$, $AC=CD$, $AD=BC+CD$. Apr�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -68,6 +74,10 @@ Tā kā $ACD$ ir vienādsānu trijstūris, tad $\angle CDE = \angle CAD = \alpha
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -94,6 +104,9 @@ Katrs plaknes punkts var būt nokrāsots baltā vai melnā krāsā. Punktu krās
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -118,6 +131,9 @@ Kādiem naturāliem $n$ skaitlis $\underbrace{144444\ldots 44}_{n}$ ir naturāla
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -143,6 +159,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -176,6 +195,10 @@ $$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -198,6 +221,9 @@ Izliektā sešstūrī $ABCDEF$ dots, ka $AB\parallel CF$, $CD\parallel BE$, $EF\
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -231,6 +257,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -251,6 +280,10 @@ Identitāti pierāda, pakāpeniski konstruējot vienādības labajā un kreisaj�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -276,6 +309,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -302,6 +338,9 @@ Dotas četras monētas: $1$, $2$, $3$ un $5$ kap. Zināms, ka tieši viena no t�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -326,6 +365,9 @@ Izliektā četrstūrī $ABCD$ pastāv vienādība $AB=CD$; turklāt diagonāļu 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -352,6 +394,9 @@ Dots, ka $a>0$, $a+b\geq 0$, $a+b+c\geq 0$, $a+b+c+d\geq 0$. Pierādīt, ka vien
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -374,6 +419,9 @@ Klases vakarā neviens zēns nedejoja ar visām meitenēm, bet katra meitene dej
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -395,6 +443,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -423,6 +474,9 @@ Riņķa līnija neiet ne caur vienu izliekta $1987$-stūra virsotni, un tai ar k
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -445,6 +499,11 @@ $1987$ vieninieki uzrakstīti rindā. Pirmos divus skaitļus nosvītro un rindas
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionType:C: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -465,6 +524,9 @@ Vai, šķeļot ar plakni daudzskaldni, kuram ir $6$ virsotnes, var šķēlumā i
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -481,6 +543,9 @@ Pēc klases vakara skolēni steidzās mājās un steigā sajauca cepures. Savu k
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -509,6 +574,9 @@ Caur divu riņķa līniju krustpunktu $M$ novilktas divas taisnes, kas veido vie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -554,6 +622,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -590,6 +661,9 @@ Kvadrāts sastāv no $8 \cdot 8$ rūtiņām. Sākumā visas rūtiņas ir baltas.
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -606,6 +680,9 @@ Trijstūra laukums ir $100\ \mathrm{cm}^2$, bet perimetrs $100\ \mathrm{cm}$. No
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -628,6 +705,9 @@ Kurš uzvar, pareizi spēlējot, -- tas, kurš izdara pirmo gājienu, vai tas, k
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -644,6 +724,9 @@ Uz skaitļu ass atrodas kopa $M$; to var pārklāt ar pieciem vienības nogriež
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -660,6 +743,9 @@ Izliekta piecstūra $A_1A_2A_3A_4A_5$ visi leņķi ir vienādi. Piecstaru zvaigz
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -676,6 +762,9 @@ Pierādīt, ka, lai kāda arī būtu konstante $A$, vienādojumam $x! - y^2 = A$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -696,6 +785,9 @@ Dots, ka skaitļu virknē $(x_n)$ pastāv sakarības $0 < x_1 < 1$; $x_{n+1}=x_n
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -718,6 +810,9 @@ $A$ un $B$ ir regulāra $n$-stūra blakusvirsotnes ($n\ge 5$), $n$-stūra centrs
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -744,6 +839,9 @@ Regulāra trijstūra malu iekšpuses ir spoguļi. Trijstūrī palaida gaismas st
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -764,6 +862,10 @@ Telpiskas lauztas līnijas garumu apzīmēsim ar $l$, bet tās projekciju garumu
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -810,6 +912,9 @@ kur $m$ un $n$ – naturāli skaitļi. Pierādīt, ka $m$ dalās ar $1987$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -836,6 +941,9 @@ $M$ ir koordinātu plaknes punktu galīga kopa; visiem $M$ punktiem abas koordin
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -852,6 +960,9 @@ Katra regulāra piecstūra virsotnē ierakstīts vesels skaitlis tā, ka visu ie
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

@@ -6,6 +6,9 @@ Vienādmalu trijstūra $ABC$ iekšpusē atrodas punkts $O$. Pierādīt, ka eksis
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -34,6 +37,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -56,6 +62,9 @@ Sešstūris $ABCDEF$ ievilkts riņķī, kura diametri ir $AD$, $BE$ un $CF$. Pie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -80,6 +89,9 @@ Ar $[x]$ apzīmēsim lielāko veselo skaitli, kas nepārsniedz $x$. Cik no $1$ l
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +110,9 @@ Kāds lielākais karavīru skaits var būt Ilīrijas armijā?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -118,6 +133,9 @@ Dots, ka $a+b=1$. Pierādīt, ka $a^3+b^3\geq \frac{1}{4}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -141,6 +159,9 @@ Izliektā četrstūrī $ABCD$ malu $BC$ un $AD$ viduspunkti ir atbilstoši $M$ u
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -168,6 +189,9 @@ $n^2+(n+1)^2=m^4+(m+1)^4$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -201,6 +225,9 @@ Tātad vienādojumam atrisinājuma naturālos skaitļos nav.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -225,6 +252,9 @@ Ar $A$ apzīmēsim patvaļīgu $25$-ciparu skaitli. Pierādīt, ka eksistē tād
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -247,6 +277,9 @@ vērtību, izsakot to kā nesaīsināmu daļu.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -279,6 +312,9 @@ Pierādīt, ka šaurleņķa trijstūrī divu malu reizinājums lielāks par ievi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -325,6 +361,9 @@ Vai var uzzīmēt plaknē galīgu punktu kopu $S$ tā, lai katra tāda nogriež�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -347,6 +386,9 @@ Atrast vislielāko pāra skaitli, kuru nevar izsacīt kā divu saliktu nepāra s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -397,6 +439,9 @@ Pēc parlamenta ievēlēšanas izveidoja $12$ frakcijas (katrs deputāts ietilpa
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -419,6 +464,9 @@ Riņķī ar rādiusu $R$ novilktas divas savstarpēji perpendikulāras hordas. D
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -463,6 +511,9 @@ Izsacīt izteiksmi $a^4+b^4+c^4+d^4-4abcd$ kā tādu izteiksmju kvadrātu summu,
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -483,6 +534,9 @@ Izliektā četrstūrī $ABCD$ zināms, ka $\cos A+\cos B+\cos C+\cos D=0$. Pier�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -550,6 +604,9 @@ kur $[F]$ apzīmē figūras $F$ laukumu.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -616,6 +673,9 @@ Rindā izrakstīti $64$ naturāli skaitļi; starp tiem ir tikai $6$ dažādi. Pi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -648,6 +708,9 @@ Pavisam iespējamas $64$ burtu $p$ un $n$ virknes garumā $6$. Aplūkosim divus 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -690,6 +753,9 @@ Dots naturāls skaitlis $a>2$. Pierādīt, ka eksistē tikai galīgs skaits tād
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -736,6 +802,9 @@ Aprēķināt izteiksmes $2^0\cdot x_0+2^1\cdot x_1+\cdots+2^{1993}\cdot x_{1993}
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -791,6 +860,10 @@ Turnīrā piedalās $n$ komandas, $n\geq 2$. Katra spēlē ar katru tieši vienu
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -846,6 +919,10 @@ Atrast visas šādas funkcijas.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

@@ -6,6 +6,9 @@ Atrisināt vienādojumu $x^2+2x+15=2x\sqrt{2x+15}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -24,6 +27,9 @@ $M$ ir paralelograma $ABCD$ malas $BC$ viduspunkts, bet $N$ -- malas $CD$ punkts
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -50,6 +56,11 @@ Atrast visas aritmētiskās progresijas, kas apmierina šādus nosacījumus:
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_FindAll
+* _questionType:C: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -68,6 +79,9 @@ Ciemi $A$, $B$ un $C$ savienoti cits ar citu ar taisniem ceļiem. Blakus ceļam 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -94,6 +108,10 @@ Taisnstūrveida tabulā ar sešām rindiņām un piecām kolonām jāieraksta vi
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -120,6 +138,11 @@ Pierādīt, ka katru naturālu skaitli no intervāla $[11;30]$ var pārveidot pa
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -140,6 +163,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -162,6 +188,9 @@ Aprēķināt $\lim\limits_{n\to\infty}a_n$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -188,6 +217,9 @@ $ABCD$ un $CEFG$ ir kvadrāti ar kopīgu virsotni $C$. $M$ ir nogriežņa $BE$ v
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -212,6 +244,10 @@ $27$ kubiņi ar izmēriem $1\times1\times1$ salikti tā, ka tie veido kubu ar iz
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -230,6 +266,9 @@ Atrisināt vienādojumu $\operatorname{tg}2x\cdot\operatorname{tg}7x=1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -252,6 +291,9 @@ Atrast funkcijas $f(x)=2\sin x+\cos 2x+3$ lielāko iespējamo vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -268,6 +310,9 @@ Pierādīt, ka eksistē $5$ dažādi pirmskaitļi $a$, $b$, $c$, $d$ un $e$ ar �
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -288,6 +333,10 @@ Jāatrod galīga punktu kopa $M$, kurai piemīt šāda īpašība: katriem divie
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -306,6 +355,9 @@ Kvadrātveida tabulas izmēri ir $n \times n$ rūtiņas. Katras rūtiņas malas 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -322,6 +374,9 @@ Atrisināt vienādojumu $\sin 3x+1=\cos 2x+\sin x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -348,6 +403,9 @@ Atrisināt vienādojumu $\log_4 4x \cdot \log_4 x+\log_x 2x \cdot \log_x 2+\frac
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -376,6 +434,9 @@ Kubs, kura šķautnes garums ir $1$, rotē ap savu diagonāli (ne ap skaldnes di
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -392,6 +453,9 @@ Dots, ka $m<n<100$, $m$ un $n$ – naturāli skaitļi. Pierādīt, ka, pārveido
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -416,6 +480,9 @@ Uz rūtiņu lapas uzzīmēts daudzstūris, kura malas iet pa rūtiņu līnijām.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -440,6 +507,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -468,6 +538,9 @@ Dots, ka $a$, $b$ un $c$ – reāli skaitļi, un visiem $x$ no intervāla $[0; 1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -506,6 +579,9 @@ Kādas ir mazākās apmācības izmaksas, ar kurām var garantēt, ka katru dien
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -532,6 +608,9 @@ Kādam punkta $M$ stāvoklim uz $\omega$ nogriežņa $KN$ garums ir maksimālais
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -554,6 +633,9 @@ Cik nogriežņu izdosies novilkt? Vai novilkto nogriežņu skaits var būt atkar
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -574,6 +656,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -592,6 +677,9 @@ Ja $a_1, a_2, a_3, \ldots, a_n, \ldots$ ir skaitļu virkne, tad apzīmēsim $s_n
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -614,6 +702,9 @@ Vai eksistē tāds izliekts daudzskaldnis, kura katrai skaldnei ir vismaz $6$ š
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -639,6 +730,9 @@ Joslā starp divām paralēlām taisnēm $t_1$ un $t_2$ doti četri punkti $A$, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -655,6 +749,9 @@ Uz lapas, kuras laukums ir $1$, uzkrituši $5$ dažādu krāsu traipi. Neviena t
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -689,6 +786,9 @@ Dots, ka $m$ un $n$ naturāli skaitļi, $m>n$, $x$ – pozitīvs skaitlis, kas n
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -713,6 +813,9 @@ Katra no izliekta četrstūra malām sadalīta trīs vienādās daļās. Pretēj
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -743,6 +846,9 @@ Pierādīt, ka pēc turnīra nobeiguma var atrast vai nu trīs tādas komandas, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -763,6 +869,9 @@ Rūtiņu lapā uzzīmēts daudzstūris, kura malas iet pa rūtiņu līnijām. Ka
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -783,6 +892,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

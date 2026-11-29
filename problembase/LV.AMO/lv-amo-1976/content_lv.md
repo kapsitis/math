@@ -6,6 +6,9 @@ Atrisināt vienādojumu $\left[\left(6\frac{3}{7}-\frac{0,75x-2}{0,35}\right)\cd
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Kvadrātā $ABCD$, kura mala ir $1$ m gara, virsotne $A$ savienota ar virsotni $
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -42,6 +48,9 @@ Skaitlim $34$ pa kreisi un pa labi pierakstīt pa ciparam tā, lai iegūtais ska
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -60,6 +69,9 @@ Jānis un Andris pēc kārtas pieskaita nullei skaitli no $1$ līdz $10$. Uzvar 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -76,6 +88,9 @@ Dots riņķis, kurā novilkti $2$ rādiusi. Novilkt hordu, kuru šie rādiusi sa
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -94,6 +109,9 @@ Dotie rādiusi ir $OA$ un $OB$ (skat. 3.2. zīm.). Uz taisnes $AB$ atliekam punk
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -118,6 +136,11 @@ Kvadrātā $ABCD$, kura malas garums ir $a$, novilkta diagonāle $AC$ un patvaļ
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionType:C: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -150,6 +173,9 @@ x_8+x_1+x_2=2.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -180,6 +206,9 @@ Pierādīt vienādību $\sqrt{\underbrace{111\cdots111}_{2n\ \text{ciparu}}-\und
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -196,6 +225,9 @@ Konstruēt trijstūri $ABC$, ja dota taisne, uz kuras atrodas mala $AC$, un punk
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -214,6 +246,9 @@ Ja vilciens brauc ar ātrumu $60$ km/h, tad tā ekspluatācijas izdevumi stundas
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -230,6 +265,9 @@ Pierādīt nevienādību $\underbrace{\sqrt{c+\sqrt{c+\sqrt{c+\cdots+\sqrt{c}}}}
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -260,6 +298,9 @@ $$\begin{cases}6x^2-2y=\left(1+\frac{a}{|a|}\right)\left(x^4-y-\frac{4}{5}\right
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -278,6 +319,9 @@ Dots taisnstūris un patvaļīgs punkts $M$, kurš nesakrīt ar tā virsotnēm. 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -304,6 +348,9 @@ Divas riņķa līnijas ārēji pieskaras punktā $P$. Tām novilkta kopējā ār
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -322,6 +369,9 @@ Atrisināt vienādojumu $\operatorname{tg}^{2} x=\frac{1-\cos |x|}{1-\sin |x|}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +404,9 @@ Regulāras sešstūra piramīdas sānu skaldnes laukums ir $S$. Atrast tā šķ�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -370,6 +423,9 @@ Atrast visus desmitciparu skaitļus, kuru pirmais cipars vienāds ar nuļļu ska
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -386,6 +442,9 @@ Kādām naturālām $n$ vērtībām eksistē slēgta lauzta līnija ar $n$ posmi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -406,6 +465,9 @@ Vai eksistē tādi polinomi $f(x,y,z,\alpha,\beta,\gamma)$, $g(x,y,z,\alpha,\bet
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -422,6 +484,9 @@ Dots regulārs trijstūris, kura mala ir $100$ m gara. Tā virsotnēs pulksteņa
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -438,6 +503,9 @@ Vai uz riņķa līnijas var uzrakstīt skaitļus $1$, $2$, $3,\ldots$, $11$, $12
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -454,6 +522,9 @@ Ap šaurleņķa trijstūri apvilktās riņķa līnijas rādiuss ir $R$. Ap trijs
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -470,6 +541,9 @@ Dots izliekts daudzskaldnis ar tukšu iekšpusi. Katra tā skaldne izstaro gaism
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -486,6 +560,9 @@ Atrisināt naturālos skaitļos vienādojumu $x^4+x^3+x^2+x=y^2+y$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

@@ -10,6 +10,10 @@ Atrast
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -32,6 +36,10 @@ Vai var atrast tādus divus skaitļus $a$ un $b$, lai vienlaikus būtu spēkā �
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -65,6 +73,10 @@ Trijstūrī $ABC$ novilktas iekšējo leņķu bisektrises, kas to sadala $6$ maz
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -121,6 +133,9 @@ Kubam katra skaldne sadalīta $4$ vienādos kvadrātos. Katrs no iegūtajiem $24
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -141,6 +156,9 @@ Doti atsperu svari ar skalu, kuras iedaļas vērtība ir $1$ g, un četras monē
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -169,6 +187,9 @@ Aplūkosim funkciju $f(x)=ax^3+bx^2+cx+d$ ($a,b,c,d$ -- konstantes). Dots, ka $g
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -225,6 +246,10 @@ Plaknē doti $5$ punkti $A$, $B$, $C$, $D$ un $E$. Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -263,6 +288,11 @@ Konstruēt kaut vienu funkciju $f(x)$, kas vienlaikus apmierina šādas trīs ī
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionType:C: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -293,6 +323,9 @@ Autobusā brauc $10$ cilvēki. Ir zināms, ka starp jebkuriem trim no šiem cilv
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -321,6 +354,11 @@ Jānis iedomājies naturālu skaitli no $1$ līdz $16$. Andris drīkst viņam uz
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructProcedure
+* _questionType:B: QTY_ConstructProcedure
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -362,6 +400,9 @@ $$\cos^8\alpha-\sin^8\alpha=\cos 2\alpha\left(1-\frac{1}{2}\sin^2 2\alpha\right)
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -387,6 +428,9 @@ Ir zināms, ka divu skolēnu apgalvojumi ir aplami, bet $28$ – patiesi, turkl�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -409,6 +453,9 @@ Kubs atrodas vienā pusē no plaknes $\alpha$. Pierādīt, ka tā virsotnes var 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -425,6 +472,9 @@ Apskatām labirintu, kura gaiteņi ir izliekta $n$-stūra visas malas un visas d
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -443,6 +493,9 @@ Pa apli pēc kārtas izrakstīti $64$ skaitļi $a_1; a_2; \ldots; a_{64}$; katrs
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -485,6 +538,10 @@ $ABCD$ – trijstūra piramīda. Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -512,6 +569,9 @@ $a^2 + b^2 + c^2 + d^2 + e^2 \geq a(b + c + d + e)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -537,6 +597,10 @@ $\sin 4\alpha = 8 \sin \alpha \sin \left(\alpha + \frac{\pi}{4}\right) \sin \lef
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -579,6 +643,10 @@ Kvadrātiska tabula sastāv no $n \times n$ rūtiņām. Šajās rūtiņās ierak
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -603,6 +671,9 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa; rūtiņas malas garums ir $1$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -625,6 +696,9 @@ Pierādīt, ka katrā augošā aritmētiskā progresijā ir bezgalīgi daudz ska
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -643,6 +717,9 @@ Riņķa līnija $\omega_1$ pieskaras riņķa līnijai $\omega$ punktā $B$ un at
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -661,6 +738,9 @@ Kādu lielāko daudzumu vienādu kvadrātu var novietot tā, lai tie nepārklāt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -687,6 +767,10 @@ Uzskatīsim, ka novietojamo kvadrātu malu garums ir $1$; tad novietojamo kvadr�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -711,6 +795,10 @@ Punktā $M$ atrodas divi miliči, bet kaut kur pilsētā slēpjas noziedznieks. 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideWinner
+* _questionType:B: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -727,6 +815,9 @@ Dots, ka $ABCD$ – izliekts četrstūris, bet $M_1$, $M_2$, $M_3$, $M_4$ ir atb
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -746,6 +837,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -770,6 +864,9 @@ Dots, ka $A$, $B$, $C$ – pozitīvi skaitļi un $A+B+C=\pi$. Pierādīt, ka $A\
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -792,6 +889,9 @@ Tenisa turnīrā katrs spēlētājs spēlē ar katru vienu reizi, neizšķirtu n
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -812,6 +912,9 @@ Funkcija $f(x)$ ir stingri augoša, definēta naturālām argumenta vērtībām,
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -874,6 +977,9 @@ Ar kādu lielāko skaitu vienādu, no nulles atšķirīgu ciparu, var beigties n
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -896,6 +1002,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -924,6 +1033,9 @@ Dots, ka $P(x)$ ir $n$-tās pakāpes polinoms, $n>1$. Pierādīt, ka ne no viena
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -940,6 +1052,9 @@ Apskatīsim slēgtu lauztu līniju ar $2n$ posmiem, kuras virsotnes atrodas regu
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -978,6 +1093,9 @@ Dots, ka trijstūru $\triangle AC_1D_1$, $\triangle BD_1E_1$, $\triangle CE_1A_1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

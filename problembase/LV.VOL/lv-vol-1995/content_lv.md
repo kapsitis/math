@@ -10,6 +10,10 @@ Dots, ka $x^3>2$. Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -32,6 +36,9 @@ Pierādīt, ka $x \cdot y$ nedalās ar $1995$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -52,6 +59,10 @@ Divu koncentrisku riņķa līniju rādiusi ir $R$ un $r$ ($R>r$). Taisnstūra $A
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -82,6 +93,9 @@ Plaknē doti $1995$ sarkani punkti; nekādi $3$ no tiem neatrodas uz vienas tais
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -104,6 +118,9 @@ Katrs klases skolēns apmeklē divus pulciņus. Katriem diviem skolēniem var at
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -126,6 +143,9 @@ Pierādīt, ka $(\alpha-\gamma)(\beta-\gamma)(\alpha-\delta)(\beta-\delta)=(q-p)
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -172,6 +192,9 @@ Neviens no četriem naturāliem skaitļiem $a; b; c; d$ nedalās ar $5$. Pierād
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +225,9 @@ Pierādīt, ka $R \leq \frac{2L}{P}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -228,6 +254,9 @@ Zināms, ka turnīrā ir tikai viens laureāts. Pierādīt, ka viņš uzvarējis
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -256,6 +285,9 @@ Aplūkosim visas ciparu virknes garumā $n$, kas sastāv tikai no nullēm un vie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -284,6 +316,11 @@ Atrast kaut vienu tādu naturālu skaitli $A$, kas vienlaicīgi apmierina šāda
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionType:C: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -300,6 +337,9 @@ Uz $n$ kartītēm uzrakstīts pa vienam pozitīvam skaitlim (starp tiem var būt
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -328,6 +368,9 @@ Pierādīt, ka iesvītroto $4$ rūtiņu kopējais laukums ir $\frac{1}{4}$ no $A
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -369,6 +412,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -399,6 +445,10 @@ Izliektā $n$-stūrī jānovelk $n-3$ diagonāles tā, lai tas sadalītos $n-2$ 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -449,6 +499,9 @@ $4\sin x\cdot\cos x=\operatorname{tg}x+\operatorname{ctg}x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -481,6 +534,10 @@ Pierādīt, ka katram naturālam $n$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -607,6 +664,10 @@ Figūra $CIBA$ sastāv no $4$ vienādiem kubiņiem; daži no tiem saskaras pa sk
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -637,6 +698,9 @@ Konferencē piedalās $25$ zinātnieki; daži no tiem ir pazīstami savā starp�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -671,6 +735,9 @@ Pierādīt: ja $n$ — pāra skaitlis, tad $a_n$ ir naturāla skaitļa kvadrāts
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -775,6 +842,10 @@ Aprēķināt $f(8065)$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -812,6 +883,9 @@ Pierādīt, ka katram naturālam $n$ balto dalītāju nav mazāk nekā melno.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -857,6 +931,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -898,6 +975,9 @@ Trijstūra leņķu lielumi ir $\frac{\pi}{7}$, $\frac{2\pi}{7}$ un $\frac{4\pi}{
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -934,6 +1014,11 @@ Atrisināt uzdevumu, ja
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

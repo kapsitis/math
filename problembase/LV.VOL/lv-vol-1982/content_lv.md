@@ -12,6 +12,10 @@ nav pirmskaitlis.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -30,6 +34,9 @@ Izliektā četrstūrī $ABCD$ punkti $M$, $N$, $K$ un $L$ ir attiecīgi malu $AB
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -46,6 +53,9 @@ Ar cipariem $1; 9; 8; 2$, izmantojot tos katru tieši vienu reizi, kā arī vaja
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -74,6 +84,9 @@ Trijstūrī $\triangle ABC$ novilkta leņķa $\angle A$ bisektrise $AK$. Dots, k
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -90,6 +103,9 @@ Virkni $(a_n)$ definē ar nosacījumiem $a_1=a_2=a_3=1$ un $a_{k+3}=2\cdot a_k+a
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -128,6 +144,9 @@ Dots, ka $A$ un $B$ – naturāli skaitļi. Zināms, ka $A\cdot B$ ir trīscipar
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -144,6 +163,9 @@ Pierādīt, ka kvadrātu var sagriezt $n$ kvadrātos (to izmēri var būt gan da
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -178,6 +200,10 @@ Vai eksistē tāda virkne $(a_n)$, ka vienlaikus ir spēkā šādi divi nosacīj
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -194,6 +220,9 @@ Plaknē doti $n$ punkti, kas nokrāsoti sarkanā krāsā. No katra šī punkta a
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -210,6 +239,9 @@ Riņķis sadalīts $10$ sektoros, katra sektora centra leņķa lielums ir $36^{\
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -230,6 +262,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -264,6 +299,9 @@ Atrast visus tos $x$, kas vienlaikus apmierina nevienādības $0^{\circ}<x<90^{\
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -306,6 +344,10 @@ Pierādīt, ka arī šķēlums ar plakni, kas paralēla $AD$ un $BC$, ir taisnst
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +382,9 @@ Cik un kādi no šiem vektoriem jāizvēlas, lai izraudzīto vektoru summas garu
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -364,6 +409,9 @@ Dots, ka $a$, $b$, $c$, $d$ – naturāli skaitļi. Pierādīt, ka $(a-b)(a-c)(a
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -386,6 +434,9 @@ Atrisināt vienādojumu $\cos^2 x+\cos^2 2x=1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -408,6 +459,9 @@ Izliektā četrstūrī $ABCD$ malu $AB$ un $CD$ pagarinājumi krustojas punktā 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -428,6 +482,9 @@ Divi trijstūri $\triangle ABC$ un $\triangle A_1B_1C_1$ novietoti telpā tā, k
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -452,6 +509,10 @@ $$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -476,6 +537,9 @@ Plaknē doti $n$ punkti. Katri divi no tiem savienoti ar vienu līniju, kas nokr
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -504,6 +568,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -524,6 +591,9 @@ $A, B, C, D, E, F$ ir izliekta sešstūra pēc kārtas ņemtu malu viduspunkti. 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -552,6 +622,9 @@ Vai iespējams ar šaha zirdziņu apiet visus lauciņus uz galdiņa ar izmēriem
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -568,6 +641,9 @@ Riņķa līnijā ievilkts regulārs $10$-stūris un regulārs $9$-stūris, pie t
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -592,6 +668,11 @@ Vai var izrakstīt rindā
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -616,6 +697,9 @@ Skaitļa $1982^{1982}+1$ ciparu summa ir $A$. Skaitļa $A$ ciparu summa ir $B$. 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -638,6 +722,9 @@ Tenisa turnīrā piedalījās $n$ vīrieši $2n$ jaunieši. Katrs dalībnieks ar
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -663,6 +750,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -687,6 +777,9 @@ Vai plaknē var izvietot galīga skaita punktu sistēmu tā, lai katram punktam 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -709,6 +802,9 @@ Vai noteikti var panākt, lai visās $25$ rūtiņās ierakstītie skaitļi vienl
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -725,6 +821,9 @@ Plaknē doti $1982$ punkti, no kuriem nekādi trīs neatrodas uz vienas taisnes.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -745,6 +844,9 @@ Kāds ir mazākais šaurlenķa trijstūru skaits, kādā var sagriezt kvadrātu?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -765,6 +867,9 @@ Taisne $t$ krusto trīs trijstūra piramīdas augstumus. Pierādīt, ka $t$ krus
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -781,6 +886,9 @@ Dots, ka vienādojumam $x^4+ax^3+bx+c=0$ ir četras dažādas reālas saknes. Pi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -797,6 +905,9 @@ Katrā no trim valstīm dzīvo tieši $n$ zinātnieki. Katrs no viņiem sarakst�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

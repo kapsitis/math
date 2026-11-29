@@ -766,6 +766,9 @@ Aprēķināt $S(S(S(2012^{2012})))$.
 * topic:DivisibilityRulesForRemainders
 * topic:NumTheoryInequalityMethod
 * questionType:FindExample
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

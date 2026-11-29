@@ -6,6 +6,9 @@ Cik ir tādu veselu pozitīvu skaitļu $x$, ka $3x+5$ dalās ar $7$ un $x \le 19
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -24,6 +27,9 @@ Dots, ka $ABCD$ – kvadrāts, $M$ – malas $BC$ viduspunkts, $N$ – malas $CD
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -44,6 +50,10 @@ Dota skaitļu virkne $(a_n)$, kurai $a_1=2$, bet katram naturālam $n$ pastāv v
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -70,6 +80,9 @@ Taisnstūris sadalīts kvadrātos tā, kā parādīts zīmējumā. Zināms, ka i
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -116,6 +129,10 @@ Pierādīt, ka, vairākas reizes atkārtojot šādus gājienus, visas konfektes 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -136,6 +153,9 @@ Trijstūra piramīdā $ABCD$ skaldņu $ABC$, $BCD$, $ACD$, $ABD$ mediānu krustp
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -170,6 +190,9 @@ Vai eksistē tāda desmitstūra piramīda, ka var novilkt plakni, kura krusto $1
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -204,6 +227,9 @@ decimālajā pierakstā.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -244,6 +270,10 @@ Ar $R(n)$ apzīmējam naturāla skaitļa $n$ visu ciparu reizinājumu. Piemēram
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -278,6 +308,9 @@ $$x(x+2)(x+4)(x+6)-5^y=1983.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -308,6 +341,9 @@ $$\cos^6\alpha-\sin^6\alpha=\cos 2\alpha\left(1-\frac{1}{4}\sin^2 2\alpha\right)
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -326,6 +362,9 @@ Pierādījums seko no trigonometrisko funkciju pamatidentitātēm.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +393,9 @@ Dots, ka $ABCD$ – paralelograms, $MN \parallel AD$, $KL \parallel AB$. Bez tam
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -370,6 +412,9 @@ Caur trijstūra piramīdas $ABCD$ katras šķautnes viduspunktu perpendikulāri 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -393,6 +438,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -417,6 +465,9 @@ Dots, ka $f(t)$ ir tāda funkcija, ka $\cos 5x=f(\cos x)$. Pierādīt, ka $\sin 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -437,6 +488,9 @@ Regulāra $9$-stūra centrs ir punkts $O$. Cik ir tādu trijstūru, kas pārklā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -469,6 +523,10 @@ Caur sfēras centru novilktas vairākas plaknes. Tām šķeļoties ar sfēras vi
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -490,6 +548,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -532,6 +593,9 @@ Divas dažādas riņķa līnijas savstarpēji pieskaras punktā $P$, pie tam vie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -568,6 +632,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -594,6 +661,9 @@ Caur trijstūra $ABC$ virsotnēm $A$, $B$ un $C$ attiecīgi novilktas paralēlas
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -614,6 +684,9 @@ Dots, ka $n$-ciparu skaitlis $\overline{a_1a_2a_3\ldots a_{n-1}a_n}$, starp kura
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -630,6 +703,9 @@ Kvadrātveida tabula sastāv no $n\times n$ rūtiņām ($n\ge 2$). Katrā rūti�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -650,6 +726,9 @@ Riņķa līnijā novilkta horda $AB$. Atrast uz riņķa līnijas tādu punktu $P
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -672,6 +751,9 @@ Dots, ka $a, b, c$ ir kāda trijstūra malu garumi, kas izteikti centimetros, be
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -696,6 +778,9 @@ Izliektā daudzskaldnī katrai skaldnei ir pāra skaits malu. Pierādīt, ka kat
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -718,6 +803,9 @@ Pierādīt, ka visi šīs virknes locekļi ir veseli skaitļi.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -756,6 +844,9 @@ Plakne sadalīta kvadrātos kā rūtiņu lapa. Dots, ka $ABCDE$ ir izliekts piec
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -790,6 +881,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -816,6 +910,9 @@ Pa apli izrakstīti daži (vismaz trīs) dažādi skaitļi. Katrs skaitlis vien�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -850,6 +947,9 @@ Dots, ka $OA_1B_1C_1D_1$ un $OA_2B_2C_2D_2$ -- divi regulāri piecstūri, kas ka
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -882,6 +982,9 @@ ir $n$ dažādas saknes. Pierādīt, ka starp tām var atrast tādu sakni $r$, k
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -900,6 +1003,9 @@ Pierādīt, ka katram pirmskaitlim $p$ var atrast tādus naturālus skaitļus $x
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -922,6 +1028,9 @@ Telpā doti $3n$ punkti. Nekādi $3$ no tiem neatrodas uz vienas taisnes un nek�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

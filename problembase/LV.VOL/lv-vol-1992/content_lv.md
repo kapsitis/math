@@ -8,6 +8,9 @@ $$x^2+x=\frac{2}{x^2+x+1}.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -24,6 +27,9 @@ Pirmajā martā $10$ veikalos šokolādi “Ezis” pārdeva par vienādu cenu. 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -40,6 +46,9 @@ Jānim ir vairākas apaļas senlaiku monētas; nevienas monētas diametrs nepār
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -68,6 +77,9 @@ Pusriņķa diametrs ir $AB$; uz tā pagarinājuma aiz punkta $B$ ņemts punkts $
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -92,6 +104,9 @@ Doti $n$ akmeņi ar masām $1\ \mathrm{kg}$, $2\ \mathrm{kg}$, $3\ \mathrm{kg}$,
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -112,6 +127,9 @@ Trīs skaitļi veido aritmētisku progresiju, un to kvadrāti arī veido aritmē
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -128,6 +146,9 @@ Dots izliekts četrstūris $ABCD$. Caur diagonāļu $AC$ un $BD$ viduspunktiem v
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -168,6 +189,9 @@ Noskaidrot, vai $a_{1000}$ dalās ar $11$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -184,6 +208,9 @@ Dots fiksēts leņķis ar virsotni $O$. Uz tā malām izvēlamies pa punktam $A$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -214,6 +241,12 @@ Apskatām plaknē slēgtu lauztu līniju, kurai katri divi blakus posmi ir savst
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionType:D: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -250,6 +283,9 @@ eksistē atvasinājums?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -266,6 +302,9 @@ Pierādīt, ka eksistē izliekts sešstūris, kuru var sagriezt tieši $1992$ vi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -286,6 +325,9 @@ Telpā dotas $3$ pa pāriem šķērsas taisnes. Pierādīt, ka var novilkt taisn
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -302,6 +344,9 @@ Funkcijas $f(x)$ argumenti un vērtības ir naturāli skaitļi. Zināms, ka tā 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -320,6 +365,9 @@ Divas riņķa līnijas krustojas punktos $M$ un $N$. Uz vienas riņķa līnijas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -344,6 +392,9 @@ $$\operatorname{tg} x+\operatorname{ctg} x=1.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -366,6 +417,9 @@ Trapecē $ABCD$ (pamati $AD$ un $BC$) zināms, ka $AC=BC+AD$ un leņķis starp d
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -390,6 +444,9 @@ $$(n+1)^k-1=n!.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -414,6 +471,9 @@ Sfēra pieskaras visām trijstūra piramīdas šķautnēm. Pierādīt, ka tie tr
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -430,6 +490,9 @@ Vagonā brauc $9$ cilvēki. Katrs no tiem prot ne vairāk kā $3$ valodas. Jebku
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -454,6 +517,9 @@ Dots, ka $n$ – naturāls skaitlis un $n+1$ dalās ar $24$. Pierādīt, ka skai
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -476,6 +542,9 @@ Vai var plaknē izvēlēties $17$ taisnes tā, lai tām kopā būtu tieši $101$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -502,6 +571,9 @@ Dots, ka $x$ un $y$ – pozitīvi skaitļi un $x^2+y^2=1$. Pierādīt, ka $x^3+y
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -528,6 +600,9 @@ Paralelograma $ABCD$ iekšpusē ņemts punkts $P$. Zināms, ka $\angle ABP=2\ang
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -556,6 +631,10 @@ Kādā pilsētā dzīvo $n$ pļāpas; katrai mājās ir telefons. Pļāpas vienl
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -597,6 +676,9 @@ Izsakiet skaitli $1992$ kā naturālu skaitļu summu tā, lai to reizinājums b�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -629,6 +711,9 @@ ir vesela sakne?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -653,6 +738,9 @@ Vienādsānu trapecē ievilkts rombs; tā virsotnes pa vienai atrodas uz visām 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -675,6 +763,9 @@ Vai naturālos skaitļus no $1$ līdz $1918$ ieskaitot var sadalīt $4$ daļās 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -695,6 +786,10 @@ Kādā pilsētā dzīvo $n$ pļāpas; katrai mājās ir telefons. Pļāpas vienl
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -719,6 +814,9 @@ Riņķī ievilkts četrstūris. Tā diagonāļu krustpunkta projekcijas uz četr
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -753,6 +851,9 @@ eksistē vismaz $2$ atrisinājumi naturālos skaitļos.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -771,6 +872,9 @@ Vai plakni var pārklāt ar septiņstūriem, kam visiem vienāds laukums un vien
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -791,6 +895,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -841,6 +948,10 @@ Kādā pilsētā dzīvo $n$ pļāpas; katrai mājās ir telefons. Pļāpas vienl
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -865,6 +976,9 @@ Pierādīt, ka eksistē bezgalīgi daudz naturālu skaitļu kvadrātu, kurus var
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -881,6 +995,9 @@ Savienojot pēc kārtas izliekta piecstūra malu viduspunktus, iegūst jaunu izl
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -903,6 +1020,9 @@ Pierādīt, ka visi locekļi, sākot ar otro, ir nepāra skaitļi.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -931,6 +1051,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -961,6 +1084,9 @@ Pierādiet, ka profesors Cipariņš var sasniegt savu mērķi, uzdodot ne vairā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

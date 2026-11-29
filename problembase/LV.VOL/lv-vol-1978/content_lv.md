@@ -12,6 +12,9 @@ būtu reālas un dažādas saknes?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -40,6 +43,9 @@ Autobuss pienāk galapunktā $17.00$. Ja tā vidējo ātrumu izmainītu par $10$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -80,6 +86,9 @@ Caur punktu $O$ novilktas divas savstarpēji perpendikulāras taisnes $a$ un $b$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -96,6 +105,9 @@ Vienādsānu trapeces diagonāle ar garāko pamatu veido leņķi $\alpha$, bet a
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -114,6 +126,9 @@ Uz rūtiņu papīra, kura rūtiņas malas garums ir $1$, uzzīmēta riņķa līn
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -130,6 +145,9 @@ Apzīmēsim ar $x+y=a$, $xy=b$. Pierādīt šādu apgalvojumu: ja $n$ ir naturā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -152,6 +170,9 @@ Vai vairāk ir tādu sešciparu skaitļu, kurus var izsacīt kā divu trīscipar
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -174,6 +195,9 @@ Dots, ka $\lim\limits_{x\to\infty}\left(\sqrt{x^2+x+1}-kx-b\right)=0$, $k$ un $b
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -204,6 +228,9 @@ Plaknē no viena punkta iziet trīs stari, kas dala plakni trijos leņķos; katr
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -220,6 +247,9 @@ No visiem četrstūriem ar dotajiem diagonāļu garumiem un doto leņķi starp d
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -248,6 +278,9 @@ Atrisināt vienādojumu $\sin 2x+\operatorname{tg} x=2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -276,6 +309,11 @@ Funkcija jādefinē ar formulu.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionType:C: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -295,6 +333,9 @@ Taisnstūra piramīdas katras šķautnes garums ir $1$ m. Vai iespējams uz pira
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -311,6 +352,9 @@ Izsacīt katru naturālu skaitli no $1$ līdz $20$ (ieskaitot) ar tieši sešu s
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -355,6 +399,9 @@ No punktiem $A$ un $B$ dažādos laika momentos izbrauc viens otram pretī velos
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -371,6 +418,9 @@ Trijstūra piramīdas $ABCD$ augstuma $AH$ pamats ir skaldnes $BCD$ augstumu kru
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -390,6 +440,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -414,6 +467,9 @@ Atrisināt naturālos skaitļos vienādojumu $3\cdot 2^x+1=y^2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -440,6 +496,9 @@ Uz regulāra trijstūra $ABC$ malas $AB$ kā uz diametra konstruēta pusriņķa 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -476,6 +535,9 @@ Dotas $6$ pēc ārējā izskata vienādas monētas. Zināms, ka starp tām nav d
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -510,6 +572,9 @@ Trijstūra $ABC$ malu garumi ir $a$, $b$, $c$, turklāt $a\leq b\leq c$. Trijst�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -538,6 +603,9 @@ Skaitļi $a$, $b$, $c$ ir pozitīvi un mazāki par $1$. Pierādīt, ka vismaz vi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -560,6 +628,9 @@ Atrisināt naturālos skaitļos vienādojumu $x^2+8z=2y^2+3$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -598,6 +669,9 @@ Definēsim jaunu aritmētisku operāciju $*$ (zvaigznīte): $a*b=1-\frac{a}{b}$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -634,6 +708,9 @@ Uz rūtiņu papīra uzzīmēts taisnstūris ar izmēriem $2\cdot 6$ rūtiņas. V
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -654,6 +731,9 @@ Nē, nevar. Aplūkosim $7$ kolonas, kas katra sastāv no $3$ nokrāsotiem punkti
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -682,6 +762,10 @@ Vai eksistē tāds polinoms ar diviem mainīgajiem $P(x,y)$, ka vienlaikus ir sp
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -702,6 +786,9 @@ Atrast pēc iespējas lielāku naturālu skaitli $n$ ar šādu īpašību: natur
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -730,6 +817,9 @@ Pierādīt, ka virknei $(a_n)$ eksistē robeža, un šī robeža ir iracionāls 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -754,6 +844,9 @@ Atrast visus naturālos skaitļus, kurus nevar izsacīt kā dažu (vairāk kā v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -802,6 +895,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -839,6 +935,9 @@ Kādam izliektam daudzskaldnim piemīt šāda īpašība: tā iekšpusē atrodas
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -855,6 +954,9 @@ Parkā ir $4$ taisni celiņi. Nekādi $2$ no tiem nav paralēli un nekādi $3$ n
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -871,6 +973,9 @@ $p$ ir pirmskaitlis, $p>5$. Pierādīt, ka bezgalīgā decimāldaļā $\frac{1}{
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -895,6 +1000,9 @@ Atrast pēc iespējas lielāku naturālu skaitli $n$ ar šādu īpašību: natur
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

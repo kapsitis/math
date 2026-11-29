@@ -6,6 +6,9 @@ Ar kādām parametra $a$ vērtībām vienādojuma $ax^2+(a+2)x+(a+1)=0$ abas sak
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -39,6 +42,9 @@ Vai regulāra trijstūra iekšpusē var atrasties punkts, kura attālumi līdz �
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -55,6 +61,9 @@ Trijstūrī $ABC$ leņķis $\angle ABC=60^{\circ}$. Leņķu $\angle BAC$ un $\an
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -73,6 +82,9 @@ Skaitļi $a_1,a_2,a_3,\ldots,a_{10}$ ir veseli pozitīvi skaitļi un $a_1+a_2+a_
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -105,6 +117,9 @@ Visi naturāli skaitļi, sākot ar $1$, pēc kārtas uzrakstīti “pa spirāli�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +147,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -154,6 +172,10 @@ Atrisināt vienādojumus
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -172,6 +194,9 @@ Aplūkojam skaitļu virkni $(a_n)$, kurā $a_1=1$, $a_2=2$ un visiem naturāliem
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -198,6 +223,10 @@ Doti $n$ dažādi punkti $A_1$, $A_2$, $\ldots$, $A_n$. Tiek aplūkoti visi vekt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -220,6 +249,10 @@ Piecstūra $ABCDE$ iekšpusē ņemts patvaļīgs punkts $M$. Pierādīt, ka punk
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -244,6 +277,9 @@ Pierādīt identitāti $\cos^2\alpha-\sin^2\beta+\cos^2(\alpha-\beta)=2\cos\alph
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -284,6 +320,10 @@ Aprēķināt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -302,6 +342,9 @@ Trijplakņu kaktam konstruētas triju virsotņu leņķu bisektrises. Caur katru 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -318,6 +361,9 @@ Atrast izteiksmes $\frac{a}{b}+\frac{c}{d}$ mazāko iespējamo vērtību, ja $1\
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +386,9 @@ Dota bezgalīga rūtiņu lapa. Katrā rūtiņā jāieraksta viens naturāls skai
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -360,6 +409,9 @@ Atrisināt vienādojumu $(1+\sin2x)(\cos x-\sin x)=1-2\sin^2x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -378,6 +430,9 @@ Trijstūra piramīdas augstumu garumi ir $h_1$, $h_2$, $h_3$, $h_4$, bet piramī
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -402,6 +457,9 @@ Dots, ka $n$ ir naturāls skaitlis. Pierādīt, ka skaitlis $6n+2$ nav naturāla
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -422,6 +480,10 @@ Dots, ka $a_n=\frac{1}{n+1}+\frac{1}{n+2}+\frac{1}{n+3}+\cdots+\frac{1}{2n}$. Pi
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -462,6 +524,9 @@ $A, B, C, D, E, F, G, H$ ir pilsētas, dotajā tabulā ierakstītie skaitļi rā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -478,6 +543,9 @@ Pierādīt, ka bezgalīgi daudziem pirmskaitļiem $p$ var atrast tādus naturāl
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -496,6 +564,9 @@ Cik virsotņu var būt daudzstūrim, kura visas diagonāles ir vienādas? Daudzs
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -512,6 +583,9 @@ Dots, ka $n \geq 2$, $x_1+x_2+\cdots+x_n=1$, $x_1\geq 0$, $x_2\geq 0,\ldots,x_n\
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -532,6 +606,9 @@ Trijstūra $ABC$ laukums ir $1$. Spēlētājs $X$ izvēlas punktu $A_1$ uz malas
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -552,6 +629,9 @@ Maijā klase devās trijos pārgājienos. Katrs skolnieks piedalījās vismaz vi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -570,6 +650,9 @@ Pieņemsim, ka esam pierādījuši, ka katram naturālam $n$ izpildās vienādī
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -589,6 +672,9 @@ Pierādīt, ka eksistē tāds naturāls skaitlis $n$, ka $n^2+1$ dalās ar $5^{1
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -629,6 +715,9 @@ Dota visur definēta un nepārtraukta funkcija $f(x)$, kas nav konstante, un $T_
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -647,6 +736,9 @@ Trijstūris $ABC$ nav regulārs. Tajā ievilktā riņķa līnija pieskaras tā m
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -683,6 +775,9 @@ Punkti $A_1,B_1,C_1$ pieder pie vienas taisnes un $B_1$ ir nogriežņa $A_1C_1$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -706,6 +801,9 @@ Funkcija $f(x)$ ir visur definēta, un tai eksistē atvasinājums visos skaitļu
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -729,6 +827,9 @@ Vai var atrast plaknē $1979$ punktus, no kuriem nekādi $3$ neatrodas uz vienas
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -749,6 +850,9 @@ Pierādīt, ka eksistē bezgalīgi daudz naturālu skaitļu, kas nav izsakāmi k
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -766,6 +870,9 @@ $$(1-p^m)^n+(1-q^n)^m\geq 1.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -784,6 +891,9 @@ Divu cilindru rādiusu garumi ir $1$, augstumu garumi ir $10$, to asis ir perpen
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

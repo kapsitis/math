@@ -10,6 +10,9 @@ Zināms, ka zīmējumā attēlots funkcijas $y=ax^2+bx+c$ grafiks. Noskaidrojiet
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -30,6 +33,9 @@ Kā zīmējumā parādītajā tabulā tukšajās rūtiņās ierakstīt pa skaitl
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -51,6 +57,9 @@ Atrast mazāko naturālo skaitli, kam vienlaicīgi piemīt trīs īpašības: ta
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -67,6 +76,9 @@ Uz kvadrāta $ABCD$ malas $AD$ ņemts punkts $M$, bet uz malas $CD$ – punkts $
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -91,6 +103,9 @@ Nākošajā stundā skolotājs nozīmēja par vienu vadītāju vairāk (starp va
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -113,6 +128,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +150,9 @@ Dots, ka $p$ un $q$ ir dažādi naturāli skaitļi. Pierādīt, ka vismaz vienam
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -162,6 +183,9 @@ Zināms, ka gan $n$, gan $n + 24$ ir īpatnēji skaitļi. Atrast $n$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -200,6 +224,10 @@ Dots, ka $\triangle ACB$ ir vienādsānu ($AC = CB$). Uz malām $AB$, $BC$, $CA$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -304,6 +332,9 @@ Katrs no deviņiem rūķīšiem šogad četras reizes ciemojies pie Sniegbaltīt
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -326,6 +357,9 @@ Dots, ka $a + b + c = 0$. Pierādīt, ka $a^3 + b^3 + c^3 = 3abc$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -349,6 +383,11 @@ Dots, ka $n$ – naturāls skaitlis, bet $5^n+3^n+1$ ir pirmskaitlis. Pierādīt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -373,6 +412,9 @@ Divas riņķa līnijas $\omega_1$ un $\omega_2$ ārēji pieskaras viena otrai pu
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -409,6 +451,9 @@ Atrast mazāko iespējamo $x+y$ vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -463,6 +508,10 @@ Katrā iegūtā režģa virsotnē atrodas pa skudrai. Skudras vienlaicīgi sāk 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -492,6 +541,9 @@ $$2^n < n+1998\ ?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -509,6 +561,9 @@ $$2^x - 3^y = 7.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -559,6 +614,10 @@ Sauksim izliektu daudzskaldni par daudzpusīgu, ja nekādām trim tā skaldnēm 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -587,6 +646,10 @@ $$f(x,y)=f(y,x);$$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -625,6 +688,10 @@ Dots, ka $n$ – nepāra skaitlis, $n \ge 5$. Regulāra $n$-stūra katra mala un
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -648,6 +715,9 @@ $$AC \cdot AN = AB \cdot AM + AD \cdot AK.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -676,6 +746,9 @@ ja $p$ ir pirmskaitlis.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -710,6 +783,9 @@ ja visi skaitļi $a_1,a_2,\ldots,a_n,b_1,b_2,\ldots,b_n$ ir pozitīvi.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -740,6 +816,9 @@ Atrast funkcijas $f$ un $g$ un pierādīt, ka citu bez jūsu atrastajām nav.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -758,6 +837,9 @@ Plakne sadalīta vienādos kvadrātiņos kā rūtiņu lapa. Uz tās novietoja ku
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

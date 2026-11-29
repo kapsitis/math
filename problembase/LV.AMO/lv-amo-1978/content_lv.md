@@ -6,6 +6,9 @@ Kādus ciparus jāieraksta skaitlī $42*7*$ zvaigznīšu vietā, lai iegūtais s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Noskaidrojiet, vai taisnstūri ar izmēriem $7\ \text{cm} \times 9\ \text{cm}$ v
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -38,6 +44,9 @@ Dots kvadrāts ar izmēriem $4 \times 4$ rūtiņas. Ierakstiet tā rūtiņās sk
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -56,6 +65,9 @@ Plkst. $12.00$ gliemezis sāk rāpties stabā, kura augstums ir $3$ m. Gliemezis
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -72,6 +84,9 @@ Cik simetrijas asu ir kubam? Norādiet tās visas! (Pierādījumi nav vajadzīgi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll,QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -88,6 +103,9 @@ Atrisiniet vienādojumu $\frac{2x+1}{3}=\frac{0,5x+2}{5}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -104,6 +122,9 @@ Televīzijas torņa augstums ir $200$ m, tas sver $20\,000$ tonnas. Cik sver š�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -120,6 +141,9 @@ Plaknē doti punkti $A$, $B$, $C$, $D$, $E$. Dots, ka $|AB|=1$ cm, $|BC|=3$ cm, 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -136,6 +160,9 @@ Konstruēt vienādsānu trijstūri, ja dots tā pamata garums un augstuma pret s
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -156,6 +183,9 @@ Noteikt, kāds ir mazākais jautājumu skaits, ar kuru Andris var uzzināt visu 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -177,6 +207,9 @@ $$(-\infty,0)\cup(3,\infty).$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -193,6 +226,9 @@ Atrast divus pēc kārtas sekojošus veselus skaitļus, starp kuriem atrodas izt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -214,6 +250,9 @@ Pierādiet, ka no $10$ pēc kārtas ņemtiem veseliem pozitīviem skaitļiem ne 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -234,6 +273,10 @@ Izliektu $10$-stūri pilnīgi jāpārklāj ar trijstūriem, kas neiziet ārpus $
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -252,6 +295,9 @@ Dota taisne $l$ un uz tās punkts $M$. Dots tikai lineāls, kam abas malas paral
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -274,6 +320,9 @@ Virkni $\left(a_k\right)$ definē ar formulu $a_k=k^2+2k+3$, bet virkni $\left(b
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -290,6 +339,9 @@ Trapecei, kurā ievilkta riņķa līnija ar rādiusu $r$, sānu malas ar vienu n
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -312,6 +364,9 @@ $3.$ zīmējumā parādīts viens no iespējamiem kuba virsmas izklājumiem. Uzz
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -336,6 +391,11 @@ Skaitli sauc par līdzsvarotu, ja kāds tā sākuma fragments decimālajā piera
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveExistence
+* _questionType:C: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -360,6 +420,9 @@ Dots, ka $a>0$, $b>0$, $a^3+b^3=a-b$. Pierādīt, ka $a^2+b^2<1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -377,6 +440,9 @@ $$\left| \begin{matrix} f(x) & h(x) \\ g(x) & v(x) \end{matrix} \right|'=\left| 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -395,6 +461,9 @@ Pierādīt, ka jebkuru trijstūra piramīdu var paralēli projicēt plaknē tā,
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -411,6 +480,9 @@ Attēlot koordinātu plaknē $Oxy$ to punktu $(x,\ y)$ kopu, kas apmierina sakar
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -433,6 +505,10 @@ Virkni $(a_n)$ veido šādi: $a_1$ izvēlas patvaļīgi, bet katram veselam pozi
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -457,6 +533,9 @@ Telpā doti $4$ punkti, kas neatrodas vienā plaknē. Cik ir tādu paralēlskald
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -473,6 +552,9 @@ Atrisināt vienādojumu $1+\sin x+\cos x=0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -503,6 +585,10 @@ Atrast funkcijas $y=x\cdot\cos x$ atvasinājumu,
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -535,6 +621,9 @@ Ar kādām $x$ un $y$ vērtībām pastāv vienādība?
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -555,6 +644,10 @@ Ar $a_n$ apzīmējam skaitlim $\sqrt{2n}$ tuvāko veselo skaitli ($n$ - vesels p
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -583,6 +676,9 @@ Trijstūra piramīdas $ABCD$ katrai virsotnei atrodam $3$ punktus, kas tai simet
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -611,6 +707,9 @@ Atrisināt nevienādību $\sin 2x>\cos^4\frac{x}{2}-\sin^4\frac{x}{2}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -637,6 +736,10 @@ Dotas $k$ aritmētiskas progresijas, $k\geq 2$. Katram $m$ ($m=1,2,\ldots,k$) un
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -661,6 +764,9 @@ $$\left(\log_7 16807-1\right)^{x^5+y^5+z^5+u^5+1}=\left(\frac{\lg 225}{\lg 3+\lg
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -691,6 +797,9 @@ Sadalīt plaknes punktus divās kopās tā, lai katrs šīs plaknes nogrieznis s
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -715,6 +824,10 @@ Gan saules, gan planētas var novietot visizdevīgākajā stāvoklī, lai sauļu
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

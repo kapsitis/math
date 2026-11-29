@@ -6,6 +6,9 @@ Atrast lielāko veselo četrzīmju skaitli, kas dalās ar $6$ un dalījumā dod 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Gar taisnu ceļu vienādos attālumos cits no cita aug koki. Attālums no $1.$ l
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -38,6 +44,9 @@ Pašapkalpošanās veikalā Jānis no stenda paņēma krāsu komplektu par $1$ r
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -60,6 +69,9 @@ un piecas figūras
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -78,6 +90,9 @@ Atzīmēt plaknē sešus punktus tā, lai būtu iespējams novilkt $12$ nogriež
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +113,9 @@ $$4-(3-(2-3(2-x)))=2x.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -114,6 +132,9 @@ Noskaidrot, kuri no skaitļiem $42171$, $68975$, $683$, $1010101$ ir pirmskaitļ
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +153,9 @@ Koordinātu plaknē atzīmēti punkti $A(0;0)$, $B(0;1)$, $C(0;2)$, $D(1;0)$, $E
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -154,6 +178,10 @@ Attēlot koordinātu plaknē punktu kopu $M$, kas sastāv no $20$ punktiem un ap
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -170,6 +198,9 @@ Futbolkomandā ir $11$ spēlētāju. Trijiem no tiem ir uzvārds Alksnis, četri
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -186,6 +217,9 @@ Skolā zilacainu skolēnu skaits attiecas pret brūnacainu skolēnu skaitu kā $
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +236,9 @@ Kvadrātā, kura izmēri ir $4 \times 4$ rūtiņas, iekrāsot $10$ rūtiņas tā
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -220,6 +257,9 @@ Dota taisne $t$ un punkti $A$ un $B$ dažādās pusēs no tās. Izmantojot cirku
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -242,6 +282,9 @@ Ja dota $x$ vērtība, tad $x^5$ vērtību var aprēķināt, izmantojot četras 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -262,6 +305,9 @@ Uzrakstīt skaitļus $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$ rindā tādā kārt�
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -278,6 +324,9 @@ Atrisināt nevienādību $\frac{x-1}{x-3}\geq 0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -294,6 +343,9 @@ $x\in(-\infty,1]\cup(3,\infty)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -320,6 +372,11 @@ Vienādība izpildās, ja $BD\perp AC$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -344,6 +401,9 @@ $$11\left(\frac{1}{(x-1)(x+10)}+\frac{1}{(x-2)(x+9)}+\cdots+\frac{1}{(x-10)(x+1)
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -368,6 +428,9 @@ No vesela pozitīva četrciparu skaitļa atņēma tā ciparu summu, no rezultāt
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -384,6 +447,9 @@ Apgalvojums būs pierādīts, ja mēs pierādīsim, ka ne vēlāk kā pēc $999$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -404,6 +470,9 @@ Attēlot koordinātu plaknē $Oxy$ to punktu $(x,y)$ kopu, kas apmierina nevien�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -422,6 +491,9 @@ Funkcijas $y=x^2$ grafiku krusto divas paralēlas taisnes. Pirmā taisne krusto 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -438,6 +510,9 @@ Pierādīt, ka $31^{11}<17^{14}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -456,6 +531,9 @@ Dots, ka $AEFB$, $BFGC$, $CGHD$ ir kvadrāti (skat. 4. zīm.). Pierādīt, ka $\
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -480,6 +558,11 @@ Skaitļu virknē $(x_n)$ pirmais loceklis $x_1=\frac{1}{1979}$, bet katru nākam
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveExistence,QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -517,6 +600,9 @@ Konstruēt kuba šķēlumu ar plakni, kas iet caur trim dotajiem punktiem uz kub
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -543,6 +629,9 @@ Apskatām taisni $t$, kas pieskaras funkcijas $y=\frac{1}{x}$ grafikam punktā $
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -559,6 +648,9 @@ Kā zināms, lai noskaidrotu, vai skaitlis $N$ dalās ar $3$ vai ar $9$, nav sva
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -579,6 +671,9 @@ Apskatām rūtiņu lapu. Rūtiņas malas garums ir $1$. Atrast minimālo perimet
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -597,6 +692,9 @@ Pierādīt identitāti $\cos^2 x-\cos^2 2x-\cos^2 3x+\cos^2 4x=-2\sin x\sin 2x\c
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -619,6 +717,9 @@ Kvadrāta malas garums ir $1$. Konstruēti četri riņķi ar centriem kvadrāta 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -639,6 +740,10 @@ Dots, ka $\cos x=y$ un $\cos y=x$. Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -661,6 +766,9 @@ Viena trijstūra piramīda atrodas otras iekšpusē. Vai iekšējās piramīdas 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -683,6 +791,10 @@ Pierādīt, ka šajā valstī nav vairāk kā $10$ pilsētu. Vai var būt, ka ta
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -701,6 +813,9 @@ Atrisināt vienādojumu $\sin^4 x+\sin^4 2x+\sin^4 3x=\cos^4 x+\cos^4 2x+\cos^4 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -727,6 +842,9 @@ Atrisināt vienādojumu $x^2=2^x$, ja $x>0$. Cik tam ir atrisinājumu, ja $x \le
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll,QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -747,6 +865,10 @@ Dota rūtiņu papīra lapa, kuras rūtiņas malas garums ir $1$. Aplūkojam trij
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -763,6 +885,9 @@ Naturāliem skaitļiem $a_1,\ a_2,\ldots,\ a_n$ pa pāriem nav kopīgu dalītāj
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -779,6 +904,9 @@ Trijstūra piramīdas iekšpusē ņemts punkts $O$. Caur $O$ paralēli katrai pi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

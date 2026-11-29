@@ -6,6 +6,9 @@ Vai vienādība $a(b+c)+b(c+d)+c(d+a)+d(a+b)=18(a+b+c+d)$ ir spēkā visām iesp
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Kvadrāts sastāv no $6 \times 6$ rūtiņām. Pierādīt, ka tajā var novietot 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -40,6 +46,9 @@ Divciparu skaitli pareizināja vispirms ar tā pirmo ciparu, bet iegūto rezult�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -56,6 +65,9 @@ Pa vienai reizei uzrakstīta katrs veselais pozitīvais skaitlis no $1$ līdz $1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -72,6 +84,9 @@ Doti trīs desmitciparu skaitļi $A$, $B$ un $C$. Andris vispirms saskaitīja $A
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -88,6 +103,9 @@ Koordinātu plaknē atzīmēti $5$ punkti; neviens no tiem neatrodas ne uz viena
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -104,6 +122,9 @@ Atrast divus naturālus skaitļus, kuru lielākais kopīgais dalītājs ir $2$, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -120,6 +141,9 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Parādīt, kā visas $16$ rūtiņa
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +162,9 @@ Uz skaitļu ass atzīmēti ar sarkanu krāsu $10$ veseli punkti, bez tam atzīm�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -156,6 +183,9 @@ Parādīt, ka taisnstūri, kura izmēri ir $5 \times 9$ rūtiņas, var sagriezt 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -174,6 +204,9 @@ Dotas divas funkcijas $f(x)=ax+b$ un $g(x)=cx+d$. Zināms, ka katrai veselai $x$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -190,6 +223,9 @@ Pierādīt, ka ne skaitlis $3599$, ne skaitlis $359999$ nav pirmskaitlis.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -206,6 +242,9 @@ Vai eksistē $12$-stūris, kuru var pārklāt ar diviem trijstūriem? (Trijstūr
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -228,6 +267,9 @@ Cik trijstūros sadalījies sākotnējais trijstūris? Pierādīt, ka atbilde vi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue,QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -248,6 +290,9 @@ Ievai ir $100$ konfekšu kastes: vienā ir viena konfekte, vienā - divas, vien�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -270,6 +315,10 @@ Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -288,6 +337,9 @@ Vienādsānu trapeces $ABCD$ pamati $BC$ un $AD$ katrs sadalīti $4$ vienādās 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -304,6 +356,9 @@ Atrisināt vienādojumu $x^4+2x^3+4x^2+3x-4=0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -320,6 +375,9 @@ Desmit komandas katra ar katru spēlē vienu reizi (neizšķirtu nav). Pēc turn
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -336,6 +394,9 @@ Skaitļi $x_1$; $x_2$; $x_3$;... ; $x_{10}$ visi ir dažādi, un to vērtības i
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +415,9 @@ $$\begin{cases} x^2+y^2=3,\\ x^4+y^4=5. \end{cases}$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -372,6 +436,9 @@ Andris sareizināja $10$ pēc kārtas ņemtus naturālus skaitļus. Vai var būt
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -388,6 +455,9 @@ Kādām naturālām $a$ vērtībām vienādojuma $x^2-ax+9a=0$ saknes ir naturā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -408,6 +478,9 @@ Dots $8$ pēc ārējā izskata vienādas monētas. No tām $4$ ir īstas (visas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -424,6 +497,9 @@ Doti četri punkti. Konstruēti divi dažādi kvadrāti, katram no tiem uz katra
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -440,6 +516,9 @@ Atrisināt vienādojumu sistēmu $\cos x=\cos 2x=\cos 3x=\ldots=\cos nx=0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -456,6 +535,9 @@ Doti $27$ kubiņi, kuru izmēri ir $1 \times 1 \times 1$, deviņi no tiem ir bal
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -474,6 +556,9 @@ Pieci taisni stienīši savienoti ar galiem tā, kā parādīts 38. zīm. Vai ta
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -494,6 +579,9 @@ iegūtajam vienādojumam būtu vismaz viena vesela sakne?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -510,6 +598,9 @@ Koordinātu plaknē $Oxy$ uzzīmēti $100$ kvadrāttrinomu grafiki $y=a_nx^2+b_n
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -528,6 +619,9 @@ Vai eksistē tāds polinoms $P(x)$, kas nav konstante un kas katram $x$ apmierin
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -544,6 +638,9 @@ Apskatīsim $12$ kuba šķautnes un tā skaldņu $12$ diagonāles. Cik no šiem 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -562,6 +659,9 @@ Doti $4$ atsvari; katrs no tiem sver vai nu $9$ g, vai $10$ g. Mūsu rīcībā i
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -582,6 +682,9 @@ Atrast lielāko iespējamo laukumu četrstūrim, kura triju malu garumi ir $1$ m
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -598,6 +701,9 @@ Rindā stāv $15$ ziloņi; katrs no tiem sver veselu skaitu kilogramu. Ja katra 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -618,6 +724,10 @@ Ar kādu ciparu beidzas skaitļi
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -638,6 +748,9 @@ Doti $4$ skaitļi, neviens no tiem nav $0$. Ir zināms, ka tie ir $\sin x$, $\co
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -656,6 +769,9 @@ Jā, var gadīties. Pieņemsim, ka doti skaitļi $\frac{1}{2},\frac{\sqrt{3}}{2}
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -672,6 +788,9 @@ Vai eksistē izliekts daudzskaldnis, kuram eksistē trijstūrveida šķēlums, k
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -688,6 +807,9 @@ Saimniece izcepa torti. Tā jāsagriež gabalos jau pirms viesu atnākšanas. Zi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

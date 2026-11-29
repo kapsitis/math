@@ -6,6 +6,9 @@ Dots, ka $a$ un $b$ – pozitīvi skaitļi. Pierādīt, ka vienādojumam $\frac{
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -37,6 +40,9 @@ Dots, ka $ABC$ – vienādmalu trijstūris, $M$ malas $AB$ iekšējais punkts, $
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -61,6 +67,10 @@ Noskaidrot, kādam lielākajam $n$ eksistē $n$-ciparu naturāls skaitlis, kam v
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -89,6 +99,9 @@ Trapeces $ABCD$ pamatu $AD$ un $BC$ viduspunkti ir atbilstoši $M$ un $N$. Uz ta
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -117,6 +130,9 @@ Kvadrāts sastāv no $7\cdot 7$ rūtiņām. Vienā no tām ievelk krustiņu. Tā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -139,6 +155,9 @@ Sastādīt kaut vienu vienādojumu ar veseliem koeficientiem, kam viena no sakn�
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -155,6 +174,9 @@ Atrast mazāko naturālo $n$ ar īpašību: no katriem dažādiem $n$ veseliem s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -173,6 +195,9 @@ Dots, ka $a$, $b$, $c$ – pozitīvi skaitļi. Pierādīt, ka trijstūris ar mal
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -189,6 +214,9 @@ Uz izliekta četrstūra $ABCD$ malas $BC$ ņemti punkti $M$ un $N$ ($M$ atrodas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -225,6 +253,9 @@ Matemātikas pulciņā darbojas divi Andri, divi Jāņi, divi Pēteri, divi Mār
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -241,6 +272,9 @@ Cik atrisinājumu reālos skaitļos var būt vienādojumam $\left|\left||x-1|-1\
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -263,6 +297,9 @@ Vai pozitīviem skaitļiem $x$, $y$, $z$ var vienlaicīgi izpildīties nevienād
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -296,6 +333,9 @@ Gājiena rezultātā nonākot kādā lauciņā, zirdziņš apēd visus tur esoš
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -314,6 +354,9 @@ Atzīmēsim, ka zirdziņš no melna lauciņa vienmēr pāriet uz baltu, bet no b
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +383,10 @@ Kvadrāts ar izmēriem $4\cdot 4$ sadalīts $16$ rūtiņās ar izmēriem $1\cdot
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -372,6 +419,9 @@ Atrisināt vienādojumu $2\cos x=x^2-2x+3$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -390,6 +440,9 @@ Divas riņķa līnijas $\omega_1$ un $\omega_2$ ar centriem atbilstoši $O_1$ un
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -416,6 +469,9 @@ Trijstūra piramīdā $ABCD$ ievilkta lode. Katrai skaldnei novilkta tai paralē
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -456,6 +512,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -492,6 +551,10 @@ Telpā doti $8$ punkti. Katri divi no tiem savienoti ar līniju, kas neiet caur 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -526,6 +589,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -566,6 +632,9 @@ Ap trijstūriem $AKM$, $BLK$, $CML$ apvilkto riņķu rādiusi ir vienādi. Pier�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -620,6 +689,9 @@ Atrast funkciju $f$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -646,6 +718,9 @@ Kopā $A$ ir $n$ elementi, $n\ge 6$. Dotas kaut kādas sešas dažādas $A$ apak
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -670,6 +745,9 @@ Aprēķināt $a_{1999}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
