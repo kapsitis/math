@@ -3,18 +3,16 @@
 Vai var pa apli izrakstīt naturālos skaitļus no $1$ līdz $12$ katru tieši vienu
 reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 
-**(A)** vismaz $5$,
-
+**(A)** vismaz $5$,  
 **(B)** vismaz $6$?
 
 <small>
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, ProofByContradiction
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -46,11 +44,10 @@ pārklāties un saliktā kvadrāta iekšpusē nedrīkst palikt tukšumi.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * subdomain:DOM_GridCut
 * _hasSolutionConcept: Tiling, LatticeGrid, Polygon, ExistenceVsUniversal
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -85,10 +82,9 @@ vienai reizei ciparus $0;\ 1;\ 2;\ 3;\ 4;\ 5$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRules, DigitRepresentation, LastDigit, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
 * _mistakesFit: medium
@@ -119,10 +115,9 @@ būtu lielāks par visās savās kaimiņu rūtiņās ierakstītajiem?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: ChessboardColoring, Coloring, PositiveIntegers
 * _readingDifficulty: low
-* _domain: Comb,Geom
 * _hasReasoningMethod: ConstructiveExampleForExistence, ColoringArgumentForCoverageOrUnreachability
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier
 * _mistakesFit: medium
@@ -150,10 +145,9 @@ sistēmā?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DigitRepresentation, ExhaustiveCheck, CountingSumRule
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
 * _mistakesFit: medium
@@ -182,10 +176,9 @@ $3 \times 3$ rūtiņām sastāvošā kvadrātā būtu tieši viena melna rūtiņ
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Coloring, LatticeGrid, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, UpperBoundWithoutExample, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -217,10 +210,9 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, LatticeGrid, FiniteSet, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -251,10 +243,9 @@ Vai tas varētu notikt, ja kastu nešanā piedalītos tieši četri rūķīši?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, EvenOddParity
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -287,10 +278,9 @@ nepāra?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, EvenOddParity, CaseAnalysis, ProofByContradiction
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: ProofByContradiction, ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -326,10 +316,9 @@ mazākais iespējamais.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: ProofByContradiction, DivisibilityRelation, WholeIntegers, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -416,18 +405,16 @@ Rindā no sākuma bija uzrakstīti $2009$ vieninieki. Ar vienu gājienu nodzēš
 divus pirmos rindā esošos skaitļus un tās otrā galā pieraksta abu nodzēsto 
 skaitļu summu. Šādus gājienus atkārto, līdz rindā paliek tikai viens skaitlis.
 
-**(A)** cik gājienu tiks izdarīti?
-
+**(A)** cik gājienu tiks izdarīti?  
 **(B)** atrast vienīgo palikušo skaitli.
 
 <small>
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Invariant, FiniteSequenceArrangement
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: FixedInvariantNumeric, MonovariantStrictlyChangingQuantity
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -521,10 +508,9 @@ virzieniem, nebūtu perpendikulāri viens otram?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Geom
 * _hasSolutionConcept: LatticeGrid, Coloring, ParallelPerpendicular, OptimumProofStructure, CaseAnalysis
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis, ProofByContradiction, PigeonholePrinciple
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: high
@@ -579,10 +565,9 @@ Jūsu atrastajiem plāniem.)
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: TruthTellersAndLiars, CaseAnalysis, DecisionTree
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -720,11 +705,10 @@ Atrodiet skaitļa $113^{113}-19^{19}$ pēdējo ciparu.
 
 * topic:PeriodicRemainders
 * topic:CongruenceClasses
-* questionType:
+* questionType: NT
 * domain:
 * _hasSolutionConcept: LastDigit, DigitRepresentation, PeriodicSequence
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: LastDigitAnalysis
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases
 * _mistakesFit: medium
@@ -760,10 +744,9 @@ iepriekšējās reizēs. Pierādiet, ka svari atkal nostāsies līdzsvarā.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: EquationSystem, VariableExpression, SetIntersection, SetDifference
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, SystemOfEquationsAdditionOrSubstitution, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: medium
@@ -798,10 +781,9 @@ $\sphericalangle ABC=20^{\circ}$. Pierādiet, ka $3 \cdot AC>AB$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, Angle, TriangleInequality, CaseAnalysis
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CaseAnalysis, TriangleInequality, EquilateralTriangleConstruction, IsoscelesTriangleProperties
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, UnjustifiedAuxiliaryLineExists
 * _mistakesFit: high
@@ -846,10 +828,9 @@ Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaCounting
 * _newReasoningMethodLabel: PerpendicularShortestDistance
 * _newReasoningMethodDescription: Perpendicular gives the shortest distance from a point to a line
@@ -882,10 +863,9 @@ naturālā skaitļa kvadrātu?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, PerfectSquares, DivisibilityRelation, GCD, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: PositionalNotation, CompleteEnumeration, DivisibilityRules, CoprimeFactorsDivisibility
 * _hasReasoningMistake: UnstatedNumberSetAssumption, WrongDivisibilityDirection
 * _mistakesFit: medium
@@ -916,10 +896,9 @@ un tikai tad, ja $R^{2}+r^{2}=d^{2}$.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, ParallelPerpendicular, PythagoreanTheorem, NecessarySufficient
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: PythagoreanTheorem, AuxiliaryLines
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
 * _mistakesFit: high
@@ -963,10 +942,9 @@ nevienādība $x^{2}+px+q \geq-1$
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: QuadraticEquation, PolynomialAndRoots, QuadraticFunction, PositiveAndNegative
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, WeightedAMGMOrTwoVariableAMGM, FactorAndUseZeroProductRule, NumericalEstimation
 * _hasReasoningMistake: CaseAnalysisIncomplete, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: medium
@@ -995,8 +973,7 @@ Pieņemsim, ka $n \geqq 3$, $n$ - naturāls skaitlis. Aplūkosim patvaļīgu $n$
 cilvēku grupu.
 
 **(A)** pierādīt, ka šajā grupā var atrast divus tādus cilvēkus $A$ un $B$, kam
-starp pārējiem ir vienādi paziņu daudzumi,
-
+starp pārējiem ir vienādi paziņu daudzumi,  
 **(B)** rūķītis Muriburis apgalvo: katriem diviem šīs grupas cilvēkiem $A$ un 
 $B$, kam šajā grupā paziņu daudzumi ir vienādi, var atrast vai nu tādu cilvēku 
 $C$, kas pazīst gan $A$, gan $B$, vai arī tādu cilvēku $D$, kas nepazīst ne 
@@ -1009,10 +986,9 @@ pazīst $Y$, tad arī $Y$ pazīst $X$.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, PigeonholePrinciple, EvenOddParity, Counterexample
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: high

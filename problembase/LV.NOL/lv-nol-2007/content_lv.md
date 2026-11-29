@@ -8,10 +8,9 @@ Strēmelītes nedrīkst pārklāties.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, QuadrilateralFamilies, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -44,10 +43,9 @@ Pierādiet, ka mazākā iespējamā $n$ vērtība ir $13$.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSet, PositiveIntegers, OptimumProofStructure, ExistenceVsUniversal
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: high
@@ -81,10 +79,9 @@ melnas rūtiņas?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Coloring, LatticeGrid, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -116,10 +113,9 @@ pārī meitene garāka par zēnu?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: TotalOrder, OrderedPair, Counterexample, ExistenceVsUniversal
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -165,10 +161,9 @@ dalās ar $61$.
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, OptimumProofStructure, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample
 * _mistakesFit: medium
@@ -192,17 +187,16 @@ mēģinājumu ceļā.
 
 Katrs no trim rūķīšiem Alfa, Beta un Gamma vai nu vienmēr melo, vai vienmēr 
 runā patiesību. Kādu dienu profesors Ciparinš dzirdēja, ka viens no viņiem 
-paziņo: "Alfa un Beta abi ir meli", bet otrs - "Beta un Gamma abi ir meļi" 
+paziņo: "Alfa un Beta abi ir meļi", bet otrs - "Beta un Gamma abi ir meļi" 
 (profesors nedzirdēja, **kuri** rūķīši to sacīja). Cik starp $3$ rūķīšiem ir 
 meļu?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, ProofByContradiction, CaseAnalysis
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
 * _mistakesFit: medium
@@ -240,10 +234,9 @@ $n=11$, **(B)** $n=13$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PerfectSquares, Permutation, ProofByContradiction
 * _readingDifficulty: medium
-* _domain: NT,Comb
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -279,10 +272,9 @@ starpā nedrīkst pārklāties.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, LatticeGrid, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: ProofByExampleForUniversalClaim
 * _mistakesFit: medium
@@ -311,10 +303,9 @@ septītniekus?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRules, DigitSum, PrimeFactorization, PrimeNumbers, DigitRepresentation
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: DivisibilityRules, PrimeFactorization, ProofByContradiction
 * _hasReasoningMistake: WrongDivisibilityRule, PrimeOnePointConfusion
 * _mistakesFit: medium
@@ -340,10 +331,9 @@ vismaz divi no bērniem nopirka vienu un to pašu nosaukumu sieriņus.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSet, SetIntersection, PigeonholePrinciple, ProofByContradiction
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -409,18 +399,16 @@ visas augstākās pakāpes.
 Rindā uzrakstīti $13$ veseli skaitļi (starp tiem var būt arī vienādi), kuru 
 summa ir pozitīva. Katru $3$ pēc kārtas uzrakstīto skaitļu summa ir negatīva.
 
-**(A)** parādīt kaut vienu piemēru, kā to izdarīt,
-
+**(A)** parādīt kaut vienu piemēru, kā to izdarīt,  
 **(B)** pierādīt: vismaz $5$ no uzrakstītajiem skaitļiem ir pozitīvi.
 
 <small>
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: WholeIntegers, PositiveAndNegative, FiniteSequenceArrangement, DivisionWithRemainder, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _newReasoningMethodLabel: GroupingByFixedBlocks
 * _newReasoningMethodDescription: Partitioning a sequence into fixed-size consecutive groups
@@ -449,8 +437,7 @@ pozitīva, jābūt $A>0$.
 Kvadrāts sastāv no $6 \times 6$ rūtiņām. Vai var dažas no tām izkrāsot melnas 
 tā, lai vienlaicīgi būtu apmierinātas šādas prasības:
 
-**(A)** katrā rindiņā un katrā kolonnā ir tieši $4$ melnas rūtiņas,
-
+**(A)** katrā rindiņā un katrā kolonnā ir tieši $4$ melnas rūtiņas,  
 **(B)** no katras melnas rūtiņas var aiziet uz katru citu melnu rūtiņu, ar 
 katru soli šķērsojot kādu divu melnu rūtiņu kopējo malu?
 
@@ -458,10 +445,9 @@ katru soli šķērsojot kādu divu melnu rūtiņu kopējo malu?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Coloring, LatticeGrid, GraphConcept, ConnectedGraph
 * _readingDifficulty: low
-* _domain: Comb,Geom
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -531,10 +517,9 @@ noskaidrot vismaz vienu viltoto monētu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet, ExistenceVsUniversal
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
 * _mistakesFit: high
@@ -567,8 +552,8 @@ viltota; tāpēc $A$ ir viltota.
 # <lo-sample/> LV.NOL.2007.8.1
 
 Kontroldarbu latviešu valodā rakstīja $50$ pirmklasnieki. Daži no viņiem zina 
-visus burtus, izņemot " $l$ ", kuru rakstot izlaiž; pārējie zina visus burtus, 
-izņemot " $d$ ", kuru rakstot izlaiž. Skolotājs lūdza $10$ skolēniem uzrakstīt 
+visus burtus, izņemot "$l$", kuru rakstot izlaiž; pārējie zina visus burtus, 
+izņemot "$d$", kuru rakstot izlaiž. Skolotājs lūdza $10$ skolēniem uzrakstīt 
 vārdu "gads", citiem $18$ skolēniem - vārdu "gals", pārējiem skolēniem - vārdu 
 "galds". Vārdus "gads" un "gals" uzrakstīja pa $15$ skolēniem katru. Cik 
 skolēni pareizi izpildīja sev doto uzdevumu?
@@ -576,10 +561,9 @@ skolēni pareizi izpildīja sev doto uzdevumu?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSet, CountingSumRule, SetPartition
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -606,10 +590,9 @@ $$x^{3}\left(x^{2}-7\right)^{2}-36x=0$$
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, PolynomialAndRoots, DiffOfSquaresFactoring
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, FactorAndUseZeroProductRule, UseStandardIdentities
 * _hasReasoningMistake: RootLossByDivisionByExpression, UnjustifiedCancellationOrCombination, UncheckedConsistencyOfFoundValues
 * _mistakesFit: medium
@@ -636,10 +619,9 @@ un $\sphericalangle OCA=\sphericalangle OAC$?
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, Angle, ProofByContradiction
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: ProofByContradiction, IsoscelesTriangleProperties
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -715,11 +697,10 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * subdomain:DOM_GridColoring
 * _hasSolutionConcept: ChessboardColoring, Coloring, EvenOddParity, Invariant
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -746,10 +727,9 @@ $1;\ 2;\ 3;\ 4;\ 5;\ 6;\ 7;\ 9$, izmantojot katru no tiem tieši vienu reizi?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeNumbers, DigitRepresentation, LastDigit
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: LastDigitAnalysis, PositionalNotation, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -775,10 +755,9 @@ $2x^{2}+2y^{2} \leq 5xy$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, LinearInequality, IrrationalAndReals
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, ProvingByEquivalenceChain, UseStandardIdentities
 * _hasReasoningMistake: CircularReasoningOrAssumingTheConclusion, SignFlipForgottenInInequality, WrongDirectionOfInequalityChain
 * _mistakesFit: medium
@@ -805,10 +784,9 @@ $\triangle ABC$ leņķu lielumus.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, CircleAndDisk, ParallelPerpendicular, TriangleSimilarity
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: SimilarTriangles, AngleAtCenterAndCircumference, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
 * _mistakesFit: high
@@ -834,18 +812,16 @@ Ceļu policijas vienībā ir $7$ policisti. Katru vakaru dežurēt dodas $3$ no
 tiem. Pēc kāda laika izrādījās, ka katri divi policisti kopā dežurējuši tieši 
 $n$ reizes.
 
-**(A)** atrodiet kaut vienu iespējamu $n$ vērtību,
-
+**(A)** atrodiet kaut vienu iespējamu $n$ vērtību,  
 **(B)** vai var būt, ka $n=3$?
 
 <small>
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: UnorderedSelection, FiniteSet, Polygon, Triangle
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, CountingViaSymmetryClasses
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium

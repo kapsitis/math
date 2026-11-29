@@ -10,10 +10,9 @@ $$\mathbf{123456789=19}$$
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,NT
 * _hasSolutionConcept: DigitRepresentation, ExhaustiveCheck, CountingSumRule
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -41,10 +40,9 @@ reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, ProofByContradiction
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -71,8 +69,7 @@ Deju kolektīvā ir $5$ zēni un $5$ meitenes; visu bērnu augumi ir dažādi. D
 "Alfa" bērni sadalīti $5$ pāros tā, ka katrā pārī zēns ir garāks par meiteni.
 
 **(A)** Vai var gadīties, ka dejā "Beta" bērni sadalīti $5$ pāros tā, ka katrā 
-pārī meitene garāka par zēnu?
-
+pārī meitene garāka par zēnu?  
 **(B)** Vai var gadīties, ka dejā "Gamma" bērni sadalīti $5$ pāros tā, ka 
 četros pāros meitene garāka par zēnu?
 
@@ -80,10 +77,9 @@ pārī meitene garāka par zēnu?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: TotalOrder, OrderedPair, Counterexample, ExistenceVsUniversal
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -134,10 +130,9 @@ viena ar otru.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, DivisorsSet, PrimeNumbers
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -165,10 +160,9 @@ virsotnes, kura malas vērstas bultiņu virzienos?
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: LatticeGrid, QuadrilateralFamilies, FiniteSet, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -198,10 +192,9 @@ bija guvušas abas komandas kopā?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: ArithmeticMean, LinearEquation
 * _readingDifficulty: medium
-* _domain: Alg
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
 * _mistakesFit: medium
@@ -230,10 +223,9 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Tiling, LatticeGrid, CountingProductRule
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -257,18 +249,16 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 
 Vai eksistē tādi naturāli skaitļi $x$ un $y$, ka
 
-**(A)** $xy(x-y)=20082007$?
-
+**(A)** $xy(x-y)=20082007$?  
 **(B)** $xy(x-y)=240$?
 
 <small>
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: NT
 * _hasSolutionConcept: EvenOddParity, PositiveIntegers, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: ParityArgument, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
 * _mistakesFit: medium
@@ -295,10 +285,9 @@ $1234567 \ldots$?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DigitRepresentation, PerfectSquares, PositiveIntegers
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -320,8 +309,7 @@ vītņu krāsošanai kopā izmantotas $n$ krāsas. Ir zināms, ka vienlaicīgi i
 šādas divas īpašības:
 
 **(A)** nekādas divas vītnes, kas piestiprinātas vienai lampai, nav vienā 
-krāsā,
-
+krāsā,  
 **(B)** neviena vīne nav piestiprināta lampai ar tādu pašu krāsu.
 
 Kāda ir mazākā iespējamā $n$ vērtība?
@@ -330,10 +318,9 @@ Kāda ir mazākā iespējamā $n$ vērtība?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Coloring, GraphConcept, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -403,10 +390,9 @@ ka Maija noteikti ēd torti sev visizdevīgākajā veidā.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb,Alg
 * _hasSolutionConcept: GamePosition, DecisionTree, CaseAnalysis, Counterexample
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: high
@@ -463,18 +449,16 @@ $17/13$ un $\text{LKD}(13,17)=1$.
 
 Vai eksistē
 
-**(A)** sešstūris, kuru var sagriezt divos trijstūros,
-
+**(A)** sešstūris, kuru var sagriezt divos trijstūros,  
 **(B)** sešstūris, kuru nevar sagriezt divos četrstūros?
 
 <small>
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Polygon, Triangle, QuadrilateralFamilies, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -502,10 +486,9 @@ no otra tieši par $1$. Kāda ir lielākā iespējamā $n$ vērtība?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: EvenOddParity, ChessboardColoring, Invariant, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Geom,NT
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -577,11 +560,10 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * subdomain:DOM_GridColoring
 * _hasSolutionConcept: ChessboardColoring, Coloring, EvenOddParity, Invariant
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -608,10 +590,9 @@ $a^{2}+b^{2}+c^{2} \neq ab+ac+bc$.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, SquareOfSumIdentity, LinearInequality
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: UseTrivialInequalitiesAndAddThem, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: medium
@@ -639,10 +620,9 @@ cepuri viņa valkāja iepriekšējā dienā?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PeriodicSequence, DivisionWithRemainder, FiniteSequenceArrangement
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: PeriodicSequenceForLongIndex
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -673,10 +653,9 @@ $K$. Pierādīt, ka $K$ atrodas uz $\sphericalangle ABC$ bisektrises.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, TriangleCongruence, Angle
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, IsoscelesTriangleProperties, ParallelLinesAngleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
 * _mistakesFit: medium
@@ -706,10 +685,9 @@ $3^{32}-2^{32}$.
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, DiffOfSquaresFactoring, PrimeFactorization
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: FactoringAlgebraicExpressions, PrimeFactorization, CompleteEnumeration
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -734,17 +712,16 @@ $\lfloor \sqrt{401}\rfloor=20$ ieskaitot.)
 
 Trijstūrī $ABC$ ar $h_{a}$, $h_{b}$ un $h_{c}$ apzīmēti to augstumu garumi, kas
 vilkti attiecīgi no virsotnēm $A,\ B,\ C$. Dots, ka 
-$h_{a} \geq 3, h_{b} \geq 4, h_{c} \geq 5$.
+$h_{a} \geq 3$, $h_{b} \geq 4$, $h_{c} \geq 5$.
 
 Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaCounting, PythagoreanTheorem
 * _newReasoningMethodLabel: PerpendicularShortestDistance
 * _newReasoningMethodDescription: Perpendicular gives the shortest distance from a point to a line
@@ -775,18 +752,16 @@ Ceļu policijas vienībā ir $7$ policisti. Katru vakaru dežurēt dodas $3$ no
 tiem. Pēc kāda laika izrādījās, ka katri divi policisti kopā dežurējuši tieši 
 $n$ reizes.
 
-**(A)** atrodiet kaut vienu iespējamu $n$ vērtību,
-
+**(A)** atrodiet kaut vienu iespējamu $n$ vērtību,  
 **(B)** vai var būt, ka $n=3$?
 
 <small>
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: UnorderedSelection, FiniteSet, Polygon, Triangle
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -818,10 +793,9 @@ sakņu kvadrātu summa vienāda ar otrā kvadrāttrinoma sakņu kvadrātu summu.
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VietasFormulas, QuadraticEquation, PolynomialAndRoots, LinearEquation, VariableExpression
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: VietasFormulas, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
 * _mistakesFit: medium
@@ -855,10 +829,9 @@ ceļš, kura garums nav mazāks par $125 ~\mathrm{km}$.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, ArithmeticMean, ExistenceVsUniversal
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: AveragingArgumentForExistenceOfElement, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: DoubleCountingTheSameObject, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium

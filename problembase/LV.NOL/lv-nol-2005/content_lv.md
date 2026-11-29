@@ -13,10 +13,9 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $10$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, Invariant, ProofByContradiction
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -49,10 +48,9 @@ $22$-jam, bet $60$-ais vagoniņš - pretī $86$-jam (skat. 1.zīm.). Atrast $n$.
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PositiveIntegers, FiniteSequenceArrangement, CountingSumRule
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
 * _mistakesFit: medium
@@ -80,10 +78,9 @@ atkārtojot šādus gājienus?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: EvenOddParity, Invariant, StateSpaceProcess, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: high
@@ -116,10 +113,9 @@ Kāds lielākais daudzums krāsu var būt izmantots?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: Coloring, GraphConcept, FiniteSet, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: ProofByContradiction
 * _newReasoningMethodLabel: CountingAdjacencyPairs
 * _newReasoningMethodDescription: Counting required color-adjacency pairs versus available shared edges
@@ -160,10 +156,9 @@ pilsētā $A$ un kura kopgarums ir tieši $863~\mathrm{km}$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, WalkPathCycle, EvenOddParity, Invariant
 * _readingDifficulty: medium
-* _domain: Comb,NT
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: high
@@ -195,10 +190,9 @@ tabulā ierakstīto skaitļu summa?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: OptimumProofStructure, EvenOddParity, PositiveIntegers, LatticeGrid
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -235,10 +229,9 @@ Vai tas iespējams, ja **(A)** $n=2004$, **(B)** $n=2005$?
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, EvenOddParity, ProofByContradiction, CaseAnalysis
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -271,11 +264,10 @@ Gabali var būt novietoti arī citādi.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * subdomain:DOM_GridCut
 * _hasSolutionConcept: Tiling, LinearDiophantine, PositiveIntegers, ExhaustiveCheck
 * _readingDifficulty: medium
-* _domain: Geom,Comb
 * _hasReasoningMethod: CaseAnalysis
 * _newReasoningMethodLabel: LinearDiophantineEquation
 * _newReasoningMethodDescription: Solving integer count equations under positivity constraints
@@ -308,10 +300,9 @@ uzrakstītajiem var izvēlēties tādus divus, kuru reizinājums dalās ar $21$.
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, MultiplesSet, PigeonholePrinciple, OptimumProofStructure
 * _readingDifficulty: low
-* _domain: NT,Comb
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -357,10 +348,9 @@ Pierādīt, ka
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DirectedGraph, BinaryRelation, WalkPathCycle, VertexDegree, ExistenceVsUniversal
 * _readingDifficulty: high
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -426,10 +416,9 @@ vienā punktā?
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: LinearFunction, CoordinatePlane, EquationSystem, OrderedPair
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: ConcreteToGeneralLeap
 * _mistakesFit: low
@@ -461,10 +450,9 @@ veselu malu.
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Tiling, Triangle, EvenOddParity, Invariant
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
 * _mistakesFit: medium
@@ -560,10 +548,9 @@ no iespējām pastāv īstenībā?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -638,10 +625,9 @@ daudzums rūtiņu var būt izcilas?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: LatticeGrid, FiniteSet, ProofByContradiction, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -727,10 +713,9 @@ tādu punktu $C$, ka $A,\ B$ un $C$ ir vienādsānu trijstūra virsotnes?
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, PointLineSegmentRay, ParallelPerpendicular, CircleAndDisk, ExhaustiveCheck
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: CaseAnalysis, PerpendicularBisector, IsoscelesTriangleProperties
 * _hasReasoningMistake: SkippingCaseAnalysis, UnstatedDirectionAssumption, ConcludingFromZeroOrEdgeCase
 * _mistakesFit: high
@@ -757,10 +742,9 @@ $$x^{3}\left(x^{2}-7\right)^{2}-36x=0$$
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, PolynomialAndRoots, DiffOfSquaresFactoring
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: FactorAndUseZeroProductRule, EquivalentTransformationsOfEquationsAndInequalities, SubstitutionForSimplification
 * _hasReasoningMistake: RootLossByDivisionByExpression, UnjustifiedCancellationOrCombination, MissedSolutionsWhenSquareRootOfSquare
 * _mistakesFit: medium
@@ -794,10 +778,9 @@ $$a^{2}-ab+b^{2} \geq 5a+5b-25$$
 <small>
 
 * questionType:
-* domain:
+* domain: Alg
 * _hasSolutionConcept: VariableExpression, IrrationalAndReals, SquareOfSumIdentity
 * _readingDifficulty: low
-* _domain: Alg
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CompleteTheSquareForNonNegativity, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
 * _mistakesFit: medium
@@ -821,10 +804,9 @@ $1;\ 2;\ 3;\ 4;\ 5;\ 6;\ 7;\ 9$, izmantojot katru no tiem tieši vienu reizi?
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: PrimeNumbers, DigitRepresentation, LastDigit, DivisibilityRules
 * _readingDifficulty: low
-* _domain: NT,Comb
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, PrimeOnePointConfusion
 * _mistakesFit: medium
@@ -858,10 +840,9 @@ $A$. Taisne $t$ pieskaras abām riņķa līnijām punktā $A$ un krusto to kopē
 
 * questionType:A:
 * questionType:B:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, PointLineSegmentRay, PythagoreanTheorem
 * _readingDifficulty: medium
-* _domain: Geom
 * _hasReasoningMethod: PythagoreanTheorem
 * _newReasoningMethodLabel: TangentSegmentsFromExternalPoint
 * _newReasoningMethodDescription: Equal tangent segments from the same external point
@@ -897,10 +878,9 @@ diviem, iegūst visus naturālos skaitļus no $1$ līdz $15$ ieskaitot?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: PositiveIntegers, TotalOrder, ProofByContradiction, PigeonholePrinciple
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitAssumptionAboutObjectsBeingDistinct, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium

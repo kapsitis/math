@@ -6,10 +6,9 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vai nu $1$, vai 
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, CircleAndDisk
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
 * _mistakesFit: medium
@@ -38,10 +37,9 @@ Cik ir tādu naturālu skaitļu, kas ir vairāk nekā viena datuma pieraksti And
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: DigitRepresentation, CaseAnalysis, ExhaustiveCheck, CountingSumRule
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
 * _mistakesFit: medium
@@ -71,10 +69,9 @@ diviem iekrāsotiem trijstūrīšiem nebūtu ne kopīga mala, ne kopīgs stūris
 <small>
 
 * questionType:
-* domain:
+* domain: Geom,Comb
 * _hasSolutionConcept: Triangle, Coloring, OptimumProofStructure, SetPartition
 * _readingDifficulty: low
-* _domain: Geom,Comb
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
 * _mistakesFit: high
@@ -103,10 +100,9 @@ būtu tāds, kāds redzams 2.zīm, bet pārējie četri būtu savā starpā vien
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Tiling, DissectionIntoCongruent, LatticeGrid
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod:
 * _hasReasoningMistake: 
 * _mistakesFit: low
@@ -135,10 +131,9 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: OptimumProofStructure, GraphConcept, FiniteSet
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -170,10 +165,9 @@ Vai tas varētu notikt, ja kastu nešanā piedalītos tieši četri rūķīši?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: HandshakeLemma, GraphConcept, VertexDegree, EvenOddParity
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -203,10 +197,9 @@ Vai var atrast tādus veselus skaitļus $a$ un $b$, ka
 <small>
 
 * questionType:
-* domain:
+* domain: NT
 * _hasSolutionConcept: DivisibilityRelation, WholeIntegers, LinearDiophantine, GCD
 * _readingDifficulty: low
-* _domain: NT
 * _hasReasoningMethod: NumberConstruction, DiophantineEquations, PrimeFactorization
 * _hasReasoningMistake: ExampleInsteadOfProof
 * _mistakesFit: medium
@@ -237,10 +230,9 @@ naturālam skaitlim tā, lai vienlaicīgi
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: EvenOddParity, LatticeGrid, ExistenceVsUniversal
 * _readingDifficulty: low
-* _domain: Comb
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
 * _mistakesFit: medium
@@ -268,10 +260,9 @@ Kāds lielākais skolēnu skaits šajā turnīrā var iegūt lielmeistara nosauk
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: OptimumProofStructure, ProofByContradiction, ArithmeticMean, GraphConcept
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
@@ -309,10 +300,9 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: GraphConcept, OptimumProofStructure, Monovariant, FiniteSet
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
 * _mistakesFit: medium
@@ -752,10 +742,9 @@ $R^{2}+r^{2}=d^{2}$
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, ParallelPerpendicular, PythagoreanTheorem, NecessarySufficient
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: PythagoreanTheorem, AuxiliaryLines
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
 * _mistakesFit: high
@@ -796,10 +785,9 @@ $ABC$ malām nav garāka par $ABC$ lielāko augstumu.
 <small>
 
 * questionType:
-* domain:
+* domain: Geom
 * _hasSolutionConcept: Triangle, TriangleSpecialLines, LinearInequality
 * _readingDifficulty: low
-* _domain: Geom
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance
 * _mistakesFit: medium
@@ -834,10 +822,9 @@ iespējamais bērnu skaits?
 <small>
 
 * questionType:
-* domain:
+* domain: Comb
 * _hasSolutionConcept: CircleAndDisk, DivisibilityRelation, PositiveIntegers, OptimumProofStructure
 * _readingDifficulty: medium
-* _domain: Comb
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
 * _mistakesFit: medium
