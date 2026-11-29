@@ -10,6 +10,9 @@ Kopā saliktas divas skalas. Iezīmes, kas uz pirmās skalas atbilst skaitļiem 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -30,6 +33,10 @@ Vai taisne var krustot
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -52,6 +59,9 @@ Skaitlis $A$ ir divciparu skaitlis, un tam ir tieši $6$ dalītāji. Cik dalīt�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -68,6 +78,9 @@ Plaknē novilktas $5$ taisnes, starp kurām nav paralēļu; tās krustojas $10$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -88,6 +101,9 @@ Vai 39.2. zīm. parādītās tabulas rūtiņās var ierakstīt dažādus skaitļ
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -110,6 +126,9 @@ Punkts ar koordinātām $(a,b)$ atrodas tajā koordinātu plaknes ceturtdaļā, 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -128,6 +147,9 @@ Pierādīt, ka $x+y+z=0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -146,6 +168,9 @@ Pa apli izrakstīti $10$ skaitļi: trīs "$-1$" un septiņi "$1$". Ar vienu gāj
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -162,6 +187,9 @@ Pierādīt, ka $10a+b$ dalās ar $7$ tad un tikai tad, ja $a-2b$ dalās ar $7$ (
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -181,6 +209,9 @@ Starp katrām divām no dotām septiņām pilsētām nodibināta ekspresautobusa
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -204,6 +235,9 @@ $$4(3(2x+1)+1)+1=x.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -224,6 +258,9 @@ Pierādīt, ka formula $\frac{1}{2}(x+y+|x-y|)$ izsaka lielāko no skaitļiem $x
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -244,6 +281,9 @@ Taisnā leņķī ievilkta bisektrise. Pēc tam bisektrises ievilktas katrā no r
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -264,6 +304,9 @@ Pirmais skaitlis ir $11$, bet katrs nākošais -- iepriekšējā skaitļa ciparu
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -290,6 +333,9 @@ Melnajās rūtiņās ierakstīti nepāra cipari $1$, $3$, $5$, $7$, $9$. Baltaj�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -312,6 +358,9 @@ $10000\ast000\ast1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -336,6 +385,9 @@ Daļas skaitītājam un saucējam pieskaitot vieninieku, tās vērtība nemainā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -364,6 +416,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -409,6 +464,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -473,6 +531,9 @@ Doti $37$ veseli skaitļi. Pierādīt, ka no tiem var atrast septiņus skaitļus
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -501,6 +562,9 @@ ir kopīga sakne?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -544,6 +608,11 @@ Apskatām 39.1. zīm. doto tabulu.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -568,6 +637,9 @@ Apskatām 39.1. zīm. doto tabulu.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -590,6 +662,9 @@ Plaknē doti $7$ punkti. Novelkam visus nogriežņus, kam galapunkti ir divi no 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -614,6 +689,9 @@ eksistē tāds atrisinājums, kura visu mainīgo vērtības ir dotie skaitļi.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -636,6 +714,9 @@ Konstruēt zīmējumā 39.2. kuba $ABCDA_1B_1C_1D_1$ šķēlumu ar plakni, kas i
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -660,6 +741,9 @@ Vai var atrast $1989$ dažādus naturālus skaitļus tā, lai neviens no šiem s
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -678,6 +762,9 @@ Pierādīt, ka nevar pastāvēt vienādība $x-y=121^{\circ}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -706,6 +793,9 @@ Dots, ka punkti $A$, $K$, $M$ un $C$ atrodas uz vienas riņķa līnijas, un punk
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -738,6 +828,9 @@ Rindā stāv $12$ studenti. No tiem jāizveido komanda (tajā jābūt vismaz vie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -764,6 +857,9 @@ Funkcijas $y=ax^3+bx^2+cx+d$ atvasinājums ir nulle pie trim dažādām $x$ vēr
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -788,6 +884,9 @@ Doti $6$ dažādi naturāli skaitļi; neviens no tiem nepārsniedz $107$. Pierā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -810,6 +909,9 @@ Dots, ka $a^2+b^2=c^2+d^2=e^2+f^2=1$. Pierādīt, ka vismaz viens no skaitļiem 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -840,6 +942,9 @@ Trijstūra $ABC$ iekšpusē ņemts punkts $P$. Dots, ka $AC=AP$, $PB=PC$ un $\an
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -864,6 +969,9 @@ Kādu lielāko daudzumu naturālu skaitļu, kas nepārsniedz $100$ var izvēlēt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -908,6 +1016,9 @@ Dots, ka $a$ un $b$ -- naturāli skaitļi un $a^2+b^2$ dalās ar $3$. Pierādīt
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -932,6 +1043,9 @@ $$\sin^2 x+\sin^2 2x=1.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -958,6 +1072,9 @@ Vai eksistē tāds izliekts daudzskaldnis, kura katrai skaldnei ir vismaz sešas
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -980,6 +1097,9 @@ Plaknē novilktas vairākas taisnes, kurām pavisam kopā ir $n$ krustpunktu. Pi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -998,6 +1118,9 @@ $$\frac{\alpha}{n}\cdot\left(\sin\frac{\alpha}{n}+\sin\frac{2\alpha}{n}+\sin\fra
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

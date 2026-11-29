@@ -10,6 +10,9 @@ Ierakstīt aplīšos veselus skaitļus no $1$ līdz $6$ (katrā aplītī – cit
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -36,6 +39,9 @@ Ierakstīt katrā tukšajā rūtiņā pa skaitlim tā, lai katrās trijās blaku
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -60,6 +66,9 @@ Kuras no 30.3. zīmējumā attēlotajām četrām figūrām salokot, var iegūt 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -86,6 +95,9 @@ Pierādiet, ka to var izdarīt, izmantojot $5$ gājienus. Vai to var izdarīt, i
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence,QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -108,6 +120,9 @@ Uz galda rindā jānovieto pieckapeika, trīskapeika, divkapeika un vienkapeika.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -132,6 +147,9 @@ Kāds ir vislielākais iespējamais svētdienu skaits gadā?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -148,6 +166,9 @@ Dota muca, kurā ir $100l$ ūdens, un divi tukši trauki ar tilpumiem $17l$ un $
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -164,6 +185,9 @@ Atrast visus trīsciparu skaitļus ar dažādiem cipariem (pirmais cipars ir vis
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -196,6 +220,9 @@ Vai to var izdarīt, ja baltā krāsā jānokrāso tieši $7$ virsotnes?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -224,6 +251,9 @@ Vienas rūtiņas nokrāsošanai jāizmanto $1$ g krāsas. Uzzīmēt visus dažā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -264,6 +294,10 @@ $2, 3, 4, 5, 6, 7, 8, 9, 10$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -286,6 +320,9 @@ Futbola turnīrā piedalījās $5$ komandas: $A, B, C, D, E$. Katra ar katru sp�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -308,6 +345,9 @@ Vai kubu var sagriezt $20$ mazākos kubiņos (daži no tiem var būt vienādi, d
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -328,6 +368,9 @@ Kāda var būt lielākā iespējamā $a_3$ vērtība?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -358,6 +401,9 @@ Pierādīt, ka atkārtojot šādu operāciju vairākas reizes, var panākt, lai 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -382,6 +428,10 @@ Vai kvadrātu var sagriezt divos vienādos
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -410,6 +460,9 @@ saknes.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -437,6 +490,9 @@ Divi veidi, kas atšķiras tikai ar tajos ieejošo saskaitāmo kārtību, skait�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -455,6 +511,9 @@ Vai eksistē tāds naturāls skaitlis $n$, ka gan skaitļa $n$, gan skaitļa $n+
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -475,6 +534,9 @@ Uz leņķa virsotnes uzkritis tintes traips (skat. 30.9. zīm.) Izmantojot tikai
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -505,6 +567,9 @@ Divu pozitīvu skaitļu starpība ir $1$, bet to kvadrātu starpība ir $5$. Atr
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -527,6 +592,9 @@ Pierādīt, ka šāda vienādība pastāv katram skaitlim $x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -555,6 +623,9 @@ Jāatrod visas iespējas un jāpierāda, ka citu nav.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -582,6 +653,9 @@ $$\frac{1}{x}+\frac{1}{y}+\frac{1}{z}+\frac{1}{u}+\frac{1}{v}=1?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -623,6 +697,9 @@ Pierādīt, ka iesvītroto laukumu summa ir puse no četrstūra $ABCD$ laukuma.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -656,6 +733,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -683,6 +763,9 @@ Pierādīt, ka šajā progresijā pirmo trīsdesmit locekļu summa ir $0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -713,6 +796,9 @@ Atbildi pamatot.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -741,6 +827,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -771,6 +860,9 @@ Pierādīt, ka tās visas krustojas vienā punktā.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -812,6 +904,10 @@ Pierādīt, ka tās robeža ir $2$,
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -858,6 +954,9 @@ $$x=1;\quad x=2;\quad x=3.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -886,6 +985,9 @@ Pierādīt, ka $S \leq \frac{a+c}{2}\cdot \frac{b+d}{2}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -928,6 +1030,9 @@ Pierādīt, ka neviens no nogriežņiem $NK$, $LS$ un $TM$ nav garāks par abu p
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -980,6 +1085,9 @@ Pierādīt, ka $\alpha$ ir iracionāls skaitlis.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -998,6 +1106,9 @@ Aprēķināt $\operatorname{tg}15^{\circ}$ ar precizitāti līdz $0{,}001$, neli
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1028,6 +1139,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1061,6 +1175,9 @@ Atbildes pamatot.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1097,6 +1214,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1140,6 +1260,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1190,6 +1313,9 @@ ir spēkā visām pozitīvām $x$ vērtībām?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1236,6 +1362,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1272,6 +1401,9 @@ Aprēķināt piramīdas tilpumu.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1324,6 +1456,9 @@ Pierādīt, ka var novilkt taisni, kas krusto vismaz $9$ no šiem nogriežņiem.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1344,6 +1479,9 @@ Atrast maksimālo iespējamo $M$ vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

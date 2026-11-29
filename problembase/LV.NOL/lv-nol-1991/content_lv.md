@@ -6,6 +6,9 @@ Dots, ka $a$ un $b$ ir naturāli skaitļi. Zināms arī, ka $a+b$ ir sešciparu 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -39,6 +42,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -59,6 +65,9 @@ Katru naturālu skaitli no $1$ līdz $1992$ dala ar $7$ ar atlikumu. Kāda ir vi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -75,6 +84,9 @@ Uzzīmēt sešus taisnes nogriežņus tā, lai katrs no tiem krustotos tieši ar
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -95,6 +107,9 @@ Kādā salā dzīvo cilvēki, kas runā tikai taisnību, un cilvēki, kas tikai 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -113,6 +128,9 @@ Uz taisnes atzīmēti $3$ stari, kas šo taisni pilnībā pārklāj. Vai taisnī
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -129,6 +147,9 @@ Vai uz kuba skaldnēm var uzrakstīt skaitļus no $1$ līdz $6$ (uz katras skald
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -145,6 +166,9 @@ Kādā mājā dzīvo tikai ģimenes. Katrā ģimenē ir tēvs, māte un vismaz v
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -161,6 +185,9 @@ Atrodiet kaut vienu tādu naturālu skaitli $n$, ka $n$ dalās ar $6$, $(n+1)$ d
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -183,6 +210,9 @@ Kas uzvar, pareizi spēlējot -- tas, kas izdara pirmo gājienu, vai viņa preti
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -205,6 +235,9 @@ Tagad otrajam ir jāēd $1$ konfekte, paliek divas. Vienu noēd pirmais spēlēt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -229,6 +262,9 @@ Dots, ka 41.2. zīmējumā attēlotie trijstūri $ABF$ un $EDF$ ir vienādi. Pie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -251,6 +287,9 @@ Uzrakstiet vienādību, kas satur burtu $x$ un ir pareiza, ja $x$ ir viencipara 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -269,6 +308,9 @@ Skaitli $A$ pareizinot ar $3$, tā ciparu summa nemainās. Pierādīt, ka $A$ da
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -289,6 +331,9 @@ Pavisam ir $100$ karavīri, kam pakļauti citi. Cik pavisam karavīru ir Ilīrij
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -307,6 +352,9 @@ Atrast visas iespējamās $a$ vērtības.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -325,6 +373,9 @@ Pierādīt, ka arī malas $CD$ viduspunkts atrodas uz šīs pašas taisnes.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -347,6 +398,9 @@ Kādu mazāko daudzumu pirmskaitļu var izveidot no cipariem $1, 2, 3, 4, 5, 6, 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -375,6 +429,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -415,6 +472,11 @@ Katrs posms ir viena rūtiņas mala. Sekojošie posmi ir savstarpēji perpendiku
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -439,6 +501,9 @@ Tabula sastāv no $6\cdot 6$ rūtiņām. Vai var rūtiņās ierakstīt pirmos $3
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -467,6 +532,11 @@ Kas ir lielāks:
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionType:C: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -493,6 +563,9 @@ Trijstūrī $ABC$ no virsotnes $B$ novilkts perpendikuls pret leņķa $A$ bisekt
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -517,6 +590,9 @@ Smaragda karalvalsts šahisti spēlē tikai savā starpā. Par uzvaru piešķir 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -533,6 +609,9 @@ Pieņemsim, ka karaļvalstī ir $n$ šahisti. Katrā partijā kopā tiek izspēl
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -559,6 +638,9 @@ Dots, ka $\sin\alpha+\sin\beta=0$. Pierādiet, ka $\cos2\alpha=\cos2\beta$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -579,6 +661,9 @@ Uz taisnleņķa trijstūra $ABC$ malām kā uz diametriem konstruētas pusriņķ
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -615,6 +700,9 @@ Atrast skaitļu $a_{1991}$ un $a_{1992}$ lielāko kopīgo dalītāju.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -649,6 +737,9 @@ Aprēķināt $f(1991)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -694,6 +785,9 @@ Pierādīt, ka no katras pilsētas uz katru citu var atbraukt, braucot augstāka
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -716,6 +810,9 @@ $$P'(x)=G(x),\quad G'(x)=F(x),\quad F'(x)=P(x)?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -744,6 +841,9 @@ Kā zīmējumā konstruēt piramīdas sānu skaldņu augstumus no virsotnes $S$?
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -768,6 +868,9 @@ Taisnleņķa trijstūrī hipotenūza un mediāna pret vienu no katetēm veido le
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -807,6 +910,10 @@ Jūsu uzdevums:
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -833,6 +940,9 @@ Pierādīt, ka agri vai vēlu pārkrāsošana beigsies. (Rūķīši savas simpā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -853,6 +963,10 @@ Dots, ka $a$ un $n$ -- naturāli skaitļi, $n>1$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -879,6 +993,9 @@ Dots, ka $x>1$ un $y>1$. Pierādīt, ka $\log_x y+\log_y x\ge 2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -907,6 +1024,9 @@ Divas riņķa līnijas $\omega_1$ un $\omega_2$ atrodas viena ārpus otras. Novi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -953,6 +1073,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1027,6 +1150,9 @@ Jānis uz vienas sarkanas un $100$ zilām kartiņām uzrakstījis dažādus natu
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

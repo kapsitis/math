@@ -6,6 +6,9 @@
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -34,6 +37,9 @@ Atrast visus divciparu skaitļus, kuru summa ar skaitli, kas pierakstīts ar tie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -58,6 +64,9 @@ Skaitļi $a^2$, $b^2$, $c^2$ veido aritmētisku progresiju, kuras diference nav 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -84,6 +93,9 @@ Vienādsānu trapeces pamata mala ir $a$, bet diagonāle veido ar pamata malu le
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -126,6 +138,9 @@ Ap regulāru trijstūri $ABC$ apvilkta riņķa līnija ar rādiusu $R$. Cita ri�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -160,6 +175,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -228,6 +246,9 @@ Dota skaitļu virkne $1, 9, 7, 6, 3, \ldots$, kurā katrs nākamais elements, s�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -252,6 +273,9 @@ Riņķa līnijā ievilkta horda $AB$ un tās galapunktos novilktas pieskares $AC
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -296,6 +320,9 @@ Izmantojot tikai lineālu, sadalīt doto trapeci divās daļās, kuru laukumi ir
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +381,9 @@ Dots taisnstūris, kura malas ir $11$ m un $17$ m. Taisnstūra centrā tup pele,
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -377,6 +407,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -405,6 +438,9 @@ eksistē atrisinājums, un atrast šo atrisinājumu.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -431,6 +467,9 @@ Atrast skaitļa $\left(\underbrace{888\cdots 88}_{1976}\right)^{\overbrace{333\c
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -459,6 +498,9 @@ Aprēķināt leņķi starp mediānu un bisektrisi, kas vilktas taisnleņķa trij
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -489,6 +531,9 @@ Dotas $n$ taisnes. Jebkuras divas no tām krustojas. Pierādīt, ka visas dotās
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -515,6 +560,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -543,6 +591,9 @@ Atrisināt vienādojumu $\operatorname{tg}^2 x+\cos 4x=0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -577,6 +628,9 @@ Atrisināt nevienādību $\log_{\frac{1}{2}}(\log_x(x+2))\ge -1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -601,6 +655,9 @@ Dots kubs $ABCDA'B'C'D'$. Caur virsotni $A$, šķautnes $DD'$ viduspunktu un ska
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -623,6 +680,11 @@ $n$ taisnleņķa trijstūros dots pa katetei ar garumiem $a_1,a_2,\ldots,a_n$, b
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal
+* _questionType:B: QTY_FindOptimal
+* _questionType:C: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

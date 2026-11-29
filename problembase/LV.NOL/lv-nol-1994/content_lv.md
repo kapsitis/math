@@ -6,6 +6,9 @@ Kvadrāts sastāv no $6 \cdot 6$ rūtiņām. Parādiet, ka dažās rūtiņās va
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -32,6 +35,9 @@ Vai var tajās ierakstīt skaitļus no $1$ līdz $7$ (dažādās daļās -- daž
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -52,6 +58,9 @@ To var izdarīt, piemēram, tā, kā parādīts 44.5. zīmējumā.
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -70,6 +79,9 @@ Cik naudas šajā notikumā zaudēja pārdevējs?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -88,6 +100,9 @@ Vai var gadīties, ka gada laikā katrs skolnieks šādās maiņās atdevis citi
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -108,6 +123,10 @@ Sadalīt skaitli $173173173$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -128,6 +147,9 @@ Vai kuba šķautnes var sanumurēt ar skaitļiem no $1$ līdz $12$ (katru šķau
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -156,6 +178,10 @@ Atrodiet kaut vienu tādu skaitli $a$, ka vienlaicīgi izpildās sekojošas īpa
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -174,6 +200,9 @@ Parādiet kaut vienu piemēru, kā sākumā Jānis varēja būt novietojis figū
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +231,9 @@ Kvadrāts sastāv no $6 \times 6$ baltām rūtiņām. Kāds mazākais daudzums r
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -228,6 +260,10 @@ pēc kārtas ņemtu veselu skaitļu summa var būt $0$?
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -246,6 +282,9 @@ Tabula sastāv no $3\cdot 5$ rūtiņām. Vai var katrā rūtiņā ierakstīt "$+
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -266,6 +305,9 @@ Vai pastāv tādi viens otram sekojoši naturāli skaitļi, katram no kuriem cip
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -286,6 +328,9 @@ Pierādīt: pietiek ar piecām dienām, lai katrs rūķītis būtu apciemojis ka
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -328,6 +373,9 @@ Kvadrāts sastāv no $8\cdot 8$ baltām rūtiņām. Kāds mazākais daudzums rū
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +402,10 @@ dalot ar $3$?
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -386,6 +438,9 @@ trijiem būtu atrisinājums, bet diviem -- nē. Pietiek uzrādīt vienu piemēru
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -410,6 +465,10 @@ Vai sešstūrim var būt tieši
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -434,6 +493,9 @@ Konferencē piedalās $10$ cilvēki; katrs ir pazīstams ar vismaz $5$ citiem. P
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -450,6 +512,9 @@ Kādu mazāko daudzumu punktu var atzīmēt plaknē tā, lai atrastos nogriežņ
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -474,6 +539,9 @@ var būt atrisinājumi, ja $a$ un $b$ ir dažādi skaitļi?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -502,6 +570,9 @@ Plakne sadalīta vienādos kvadrātos (skat. 44.1. zīm.). Pierādīt, ka punkti
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -531,6 +602,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -547,6 +621,9 @@ Par trīsektoru sauc ierīci, kas jebkuru nogriezni ļauj sadalīt $3$ vienādā
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -567,6 +644,9 @@ Vai var pa apli izrakstīt naturālos skaitļus no $1$ līdz $15$ (katru tieši 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -583,6 +663,9 @@ Kvadrāta $ABCD$ malas garums ir $1$; $M$ ir malas $AD$ viduspunkts. Nogriežņi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -609,6 +692,9 @@ ir tieši trīs dažādas saknes?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -649,6 +735,9 @@ Ar ko vienā pārī ir apvienots skaitlis $1$?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -673,6 +762,10 @@ Rindā nostādīti $10$ zēni un $10$ meitenes. Divus bērnus var mainīt vietā
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -699,6 +792,9 @@ Pierādiet, ka $ZL=ZK$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -729,6 +825,9 @@ Dots, ka $x=y-1$. Pierādiet, ka $(x+y)\cdot(x^2+y^2)\cdot(x^4+y^4)=y^8-x^8$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -752,6 +851,9 @@ Caur punktu $O$ trijstūra iekšpusē novilktas $3$ taisnes, kas paralēlas trij
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -796,6 +898,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -820,6 +925,9 @@ Divas riņķa līnijas krustojas punktos $M$ un $N$. Uz vienas no tām ārpus ot
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -848,6 +956,9 @@ Pierādīt, ka dāvanas var sadalīt (sainīšus neatverot) tā, ka Salaveči t�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -866,6 +977,9 @@ $$\cos x \cdot \cos 2x \cdot \cos 3x = 1.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -890,6 +1004,9 @@ Kādiem naturāliem skaitļiem $n$ skaitlis $\left[\frac{n^2}{4}\right]$ ir pirm
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -946,6 +1063,9 @@ Pierādīt, ka $M$ un $N$ atrodas uz šīs trapeces viduslīnijas.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -968,6 +1088,9 @@ No vienas taisnstūra paralēlskaldņa virsotnes novilktas triju skaldņu diagon
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -994,6 +1117,9 @@ Izliektā daudzstūrī katra mala un katra diagonāle nokrāsota vienā no $3$ k
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

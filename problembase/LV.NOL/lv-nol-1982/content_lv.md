@@ -12,6 +12,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -43,6 +46,9 @@ $\sqrt{2}, \sqrt[3]{3}, \sqrt[4]{4}, \sqrt[5]{6}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -83,6 +89,9 @@ Taisne iet caur trijstūrī ievilktās riņķa līnijas centru un dala trijstūr
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -119,6 +128,9 @@ Atrast $x$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -141,6 +153,9 @@ Vai eksistē $10$ pozitīvi divciparu skaitļi, kas veido augošu aritmētisku p
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -173,6 +188,9 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -213,6 +231,9 @@ Pierādīt, ka vienādsānu trapecē diagonāle garāka par viduslīniju.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -241,6 +262,9 @@ Vai eksistē iracionāls skaitlis, kuru pierakstot kā bezgalīgu decimāldaļu,
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -261,6 +285,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -297,6 +324,9 @@ Traukā $A$ ir $1\ l$ ūdens, traukā $B$ ir $1\ l$ sulas. $\frac{1}{3}\ l$ šķ
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -329,6 +359,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -357,6 +390,9 @@ Dots, ka $f(x)=(1+x)(1+x^2)(1+x^4)(1+x^8)(1+x^{16})$, $x>2$. Aprēķināt $f'(x)
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -390,6 +426,9 @@ Trijstūra piramīdā $ABCD$ pie katras virsotnes esošo triju piramīdas skald�
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -406,6 +445,9 @@ Dots, ka $a^2+b^2=c^2+d^2=e^2+f^2=g^2+h^2=1$, $ac+bd=0$, $eg+fh=0$. Pierādīt, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -436,6 +478,9 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa. Rūtiņas malas garums ir $1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -458,6 +503,9 @@ Riņķī ar rādiusu $R$ ievilkts taisnstūris. Aprēķināt tā lielāko iespē
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -486,6 +534,9 @@ Vai eksistē tāds $x$, ka $0<\sin x<\frac{1}{10}$ un $\sin 3x>\frac{1}{3}$?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -519,6 +570,9 @@ ir pirmskaitļi?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -537,6 +591,9 @@ Pierādīt, ka piramīdas pretējās šķautnes ir pa pāriem vienādas.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -553,6 +610,9 @@ Uzrakstīti divi vārdi latviešu valodā. Jānis aizstāja katru burtu ar cipar
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

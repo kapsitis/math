@@ -6,6 +6,9 @@ Dota $96$ cm gara taisnstūrveida papīra sloksnīte; tās platums nav zināms. 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -28,6 +31,9 @@ Vai var tajās ierakstīt skaitļus no $1$ līdz $7$ (dažādās daļās -- daž
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -50,6 +56,9 @@ Cik ciparu ir skaitļu $36\,812\,439$ un $58\,937\,402$ reizinājumā? Ar kādu 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -76,6 +85,9 @@ Cik dažādu krustpunktu var būt $6$ taisnes nogriežņiem? Uzrādiet visas ies
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -106,6 +118,11 @@ Pa rūtiņu lapas līnijām uzzīmēta noslēgta līnija, kas ne caur vienu punk
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -136,6 +153,9 @@ Par skaitļa $x$ daļveida daļu (apzīmē $\{x\}$) sauc skaitli $x-[x]$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample,QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -172,6 +192,10 @@ Figūras var būt novietotas arī citādi.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -196,6 +220,9 @@ Vai "sarkanajā rindā" ātrāk parādīsies skaitlis $45$ vai piecas reizes pē
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -216,6 +243,9 @@ Vai kuba šķautnes var sanumurēt ar skaitļiem no $1$ līdz $12$ (katru šķau
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -242,6 +272,9 @@ Vai var izrakstīt naturālos skaitļus no $1$ līdz $16$ ieskaitot rindā tād�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -264,6 +297,11 @@ No nenulles cipariem, katru izmantojot tieši $1$ reizi, jāizveido triju trīsc
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -284,6 +322,9 @@ Kāds mazākais daudzums pēc kārtas ņemtu naturālu skaitļu, sākot ar $1$, 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -306,6 +347,9 @@ Tabula sastāv no $3 \times 5$ rūtiņām. Vai var katrā rūtiņā ierakstīt "
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -332,6 +376,9 @@ Kādu mazāko daudzumu mazo trijstūrīšu jāiekrāso 43.3. zīmējumā attēlo
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -356,6 +403,9 @@ Dotas $1993$ pēc ārējā izskata vienādas monētas. No tām $1990$ ir īstas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -376,6 +426,9 @@ Sakārtot pēc lieluma skaitļus $2^{2^2}$; $\left(2^2\right)^2$; $\left(2^{2^2}
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -392,6 +445,9 @@ Vai vienādmalu trijstūri var sagriezt $12$ vienādos trijstūros?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -416,6 +472,9 @@ ir pareizas.
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -450,6 +509,10 @@ Vai sešstūrim var būt tieši
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -474,6 +537,9 @@ Pierādiet, ka skaitļus var pārkārtot tā, lai, ejot pa riņķi no kādas vie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -494,6 +560,9 @@ Cik sakņu var būt vienādojumam $x^2+3px+3q=0$?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -518,6 +587,9 @@ $$3, 3, 3, 3, 3, 3, 3, 5, 6, 6, 6, 6, 6, 6?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -536,6 +608,9 @@ $$x^2+x=y^2.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -554,6 +629,9 @@ $$AB^2+CD^2=AD^2+BC^2.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -610,6 +688,9 @@ Pierādīt, ka ir vismaz viens tāds deputāts, kurš darbojas ne mazāk kā $9$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -630,6 +711,9 @@ $$BC>\frac{AB}{2}.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -650,6 +734,9 @@ ir tieši trīs dažādas saknes?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -696,6 +783,9 @@ Izstrādājiet metodi, kas ļauj mums nopelnīt vismaz $28$ dālderus.
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -716,6 +806,9 @@ Pierādīt, ka $MO$ ir perpendikulārs $CD$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -740,6 +833,9 @@ Pietiek uzrādīt vienu šādu $1328$ skaitļu komplektu.
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -767,6 +863,9 @@ atkarībā no parametru $a$ un $b$ vērtībām?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -790,6 +889,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -821,6 +923,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -847,6 +952,9 @@ ja $a$ un $b$ -- pozitīvi skaitļi, kas lielāki par $1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -871,6 +979,9 @@ Izliektam sešstūrim visas malas ir vienādi garas. Riņķa līnija krusto katr
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -917,6 +1028,9 @@ $$\cos 91x=\cos 39x.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -933,6 +1047,9 @@ Divi vienādi regulāri trijstūri novietoti tā, ka to kopējā daļa ir sešst
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -961,6 +1078,9 @@ lielāko iespējamo vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -985,6 +1105,9 @@ No vienas taisnstūra paralēlskaldņa virsotnes novilktas triju skaldņu diagon
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1011,6 +1134,9 @@ Pavisam ir $7n-2$ vairāku krāsu zīmuļi, $n$ -- naturāls skaitlis. Pierādī
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

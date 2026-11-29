@@ -6,6 +6,9 @@ Uzrakstīt kaut vienu trīsciparu skaitli, kas ar katru no skaitļiem $654$, $25
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -24,6 +27,10 @@ Piemēram, $274$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -54,6 +61,11 @@ var sagriezt tādās figūrās, kāda parādīta 1. zīm.? Rūtiņas malas garum
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -78,6 +90,9 @@ Vai var pa apli izrakstīt naturālos skaitļus no $1$ līdz $9$ (ieskaitot) kat
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -98,6 +113,9 @@ Pasaku meža čempionātā piedalās vairākas komandas, katra ar katru spēlē 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -114,6 +132,9 @@ Dots, ka $a$, $b$, $c$ - naturāli skaitļi. Cik daudzi no skaitļiem $a+b$, $a+
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -136,6 +157,10 @@ Kvadrāta malas garums ir $10\mathrm{m}$. Vai to var sadalīt divās daļās, ku
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -158,6 +183,9 @@ Naturāli skaitļi no $1$ līdz $10$ kaut kādā kārtībā izrakstīti pa apli 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -178,6 +206,9 @@ Kvadrāts sastāv no $7\times 7$ rūtiņām. Vai var katru rūtiņu nokrāsot vi
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -198,6 +229,9 @@ Kuba katra skaldne sadalīta $4$ kvadrātos. Katrā no iegūtajiem kvadrātiem i
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -214,6 +248,9 @@ Neviens no skaitļiem $a$, $b$, $c$, $d$ nav nulle. Ir zināms, ka starp skaitļ
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -234,6 +271,9 @@ Melns kvadrāts ar izmēriem $4 \cdot 4$ sagriezts kaut kādos gabalos. Četras 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -254,6 +294,10 @@ Plaknē uzzīmēti trīs leņķi, kuru kopīgā daļa ir daudzstūris.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -282,6 +326,11 @@ Naturālu skaitli sauc par interesantu, ja tā ciparu summa dalās ar $5$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_FindValue
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -302,6 +351,9 @@ Uz tāfeles uzrakstīti skaitļi $\frac{3}{2}; \frac{4}{5}; \frac{5}{3}$. Ar vie
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -323,6 +375,9 @@ Katrā rūtiņā ieraksta to divu izteiksmju reizinājumu, kas atrodas tabulas �
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -340,6 +395,9 @@ Uz riņķa līnijas atzīmēti $5$ punkti. Kādu lielāko daudzumu hordu ar abie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -369,6 +427,9 @@ Dots, ka $a^3=a+1$. Pierādīt, ka $a^5=a^4+1$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -391,6 +452,9 @@ Zināms, ka $\triangle ABC$ visas malas vienādas. Uz malām $AB$ un $BC$ attiec
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -415,6 +479,10 @@ Tabula sastāv no $n\times n$ rūtiņām. Katrā rūtiņā jāieraksta $0$, $1$ 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -437,6 +505,9 @@ Triju veselu skaitļu summa ir $0$. Vai to kubu summa var būt lielāka par $200
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -453,6 +524,9 @@ Kvadrāts sastāv no $3\cdot 3$ rūtiņām. Tajās ieraksta veselus skaitļus no
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -473,6 +547,9 @@ Dots, ka $AB$ ir riņķa līnijas diametrs, bet $MN$ - tās horda, kas nav diame
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -509,6 +586,10 @@ Uz $5$ kartītēm uzrakstīts pa naturālam skaitlim (starp tiem var būt arī v
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -543,6 +624,10 @@ Vai tas ir iespējams, ja
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -567,6 +652,9 @@ Dots, ka $A$ un $B$ ir trīsciparu naturāli skaitļi, pie tam $A$ simtu cipars 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -603,6 +691,10 @@ Vai to var izdarīt, ja
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -637,6 +729,9 @@ Izliektā piecstūrī $ABCDE$ katra diagonāle paralēla kādai malai. Bez tam $
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -659,6 +754,9 @@ Trapeces $ABDE$ diagonāles ir vienādas, tātad tā ir vienādsānu. Tāpēc $D
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -689,6 +787,9 @@ No pirmajiem $20$ naturālajiem skaitļiem izvēlēti $10$ skaitļi tā, ka to s
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -723,6 +824,9 @@ $$x\cdot [x\cdot [x]]=41$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -743,6 +847,9 @@ Kvadrāts sastāv no $3\times 3$ vienādām kvadrātiskām rūtiņām (skat. 1. 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -759,6 +866,9 @@ Kvadrāts sastāv no $3\times 3$ vienādām kvadrātiskām rūtiņām (skat. 1. 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -781,6 +891,11 @@ Naturāls skaitlis $n$, kas nedalās ar $4$, vienāds ar savu četru mazāko nat
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ConstructExample
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -797,6 +912,9 @@ Kvadrāts sastāv no $n\times n$ vienādām kvadrātiskām rūtiņām, kur $n\ge
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -817,6 +935,10 @@ Skaitļu virknē pirmais un otrais loceklis abi ir $1$, bet katrs nākošais vie
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -836,6 +958,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -852,6 +977,9 @@ Kubs ar šķautnes garumu $3$ sastāv no $27$ kubiņiem ar šķautnes garumu $1$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -872,6 +1000,10 @@ Atrisināt vienādojumu
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindAll
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -892,6 +1024,9 @@ Kas uzvar, pareizi spēlējot?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

@@ -6,6 +6,9 @@ Divu trijstūru laukumi ir $50\ \mathrm{cm}^2$ katrs. Pirmā trijstūra pamats i
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -55,6 +58,9 @@ Trīs skaitļi veido ģeometrisko progresiju. Ja otro skaitli palielina par divi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -104,6 +110,9 @@ Divas riņķa līnijas, kuru rādiusu garumi ir $13\ \mathrm{cm}$ un $14\ \mathr
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +147,9 @@ Dots, ka $a+b+c<0$ un vienādojumam $ax^2+bx+c=0$ nav sakņu. Noteikt $c$ zīmi.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -164,6 +176,9 @@ Vai kvadrātisku papīra loksni ar izmēriem $3\times 3$ var salocīt tādā vei
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -186,6 +201,9 @@ Pierādīt šādu apgalvojumu: ja $n$ ir naturāls skaitlis, tad $n^3+(n+1)^3+(n
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -208,6 +226,9 @@ Pilsētā ielas iet ziemeļu – dienvidu un austrumu – rietumu virzienos. Cik
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -232,6 +253,10 @@ Skaitļu virkne $(x_n)$ definēta ar vispārīgā locekļa formulu $x_n=\frac{2n
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -256,6 +281,9 @@ Trīs vienādas riņķa līnijas krustojas vienā punktā. Jebkuru divu riņķa 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -282,6 +310,9 @@ Dotas divas plaknes $P$ un $Q$, kas šķeļas pa taisni $t$. Plaknē $P$ doti pu
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -298,6 +329,9 @@ Atrast četrciparu skaitli, kas dalās ar $7$ un ir izsakāms kā kāda naturāl
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -314,6 +348,9 @@ Pārveidot par reizinājumu izteiksmi $2+\cos \alpha+\sqrt{3}\sin \alpha$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -330,6 +367,9 @@ Kādam jābūt skaitlim $a$, lai taisne $y=4-x$ būtu parabolas $y=ax-x^2$ piesk
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -354,6 +394,9 @@ Doti skaitļi $a$, $b$, $c$, $d$, $e$, $f$, $g$, $h$. Pierādīt, ka vismaz vien
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -376,6 +419,9 @@ Dotas divas plaknes $P$ un $Q$, kas šķeļas pa taisni $t$. Plaknē $P$ doti pu
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -394,6 +440,9 @@ $$8\sin^6 x+3\cos 2x+2\cos 4x+1>0.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -435,6 +484,9 @@ Dotas divas koncentriskas riņķa līnijas. Iekšējā riņķa līnijā ievilkts
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -471,6 +523,10 @@ Redzam, ka šis lielums nav atkarīgs no punkta $M$ izvietojuma uz lielās riņ�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -497,6 +553,9 @@ ja $n$ – naturāls skaitlis.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -531,6 +590,10 @@ $A$ un $B$ spēlē šādu spēli. $B$ iedomājas $16$ dažādus skaitļus $x_1, 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionType:B: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

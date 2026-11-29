@@ -6,6 +6,9 @@ Atrast lielāko piecciparu skaitli, kas dalās ar $3$ un kam visi cipari dažād
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -24,6 +27,9 @@ $$81=\pm 64\pm 32\pm 16\pm 8\pm 4\pm 2\pm 1\ ?$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -43,6 +49,9 @@ Kādā mēnesī trīs trešdienas bija pāru datumos. Kāda nedēļas diena bija
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -63,6 +72,9 @@ $49$ punkti izvietoti kvadrātiska režģa virsotnēs (skat. 31.1. zīm.) Cik ir
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -91,6 +103,9 @@ Pierādīt, ka kubu var sagriezt $148$ kubos.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -107,6 +122,9 @@ Pierādīt, ka skaitlis $\underbrace{111\ldots 11}_{27\text{ vieninieki}}$ dalā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -125,6 +143,9 @@ Jānim bija vairākas divdesmitkapeiku un vairākas piecpadsmitkapeiku monētas.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -149,6 +170,9 @@ Vai var astoņstūra virsotnēs ierakstīt skaitļus no $1$ līdz $8$ (katrā vi
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -165,6 +189,9 @@ Kā sagriezt kvadrātu $5$ daļās, no kurām viena ir trijstūris, otra – če
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -189,6 +216,9 @@ Ciemā ir $7$ mājas. Tās ar šoseju savieno ceļi, kā parādīts 31.2. zīmē
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -213,6 +243,9 @@ Vai eksistē galīga punktu kopa, kas attēlojas pati par sevi, pagriežot to ap
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -235,6 +268,9 @@ Pēc tam punktus pārbīdīja pa skaitļu asi tā, ka to kārtība nemainījās,
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -269,6 +305,9 @@ Tās novāca nost un pēc tam atkal kaut kā citādi novietoja pa vienai figūra
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -297,6 +336,9 @@ Pierādīt, ka, vairākas reizes atkārtojot šo operāciju, monētas var sakār
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -329,6 +371,9 @@ Dots naturāls skaitlis $n$. Pierādīt, ka abi skaitļi $2n+5$ un $3n+8$ vienla
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -347,6 +392,9 @@ Atrast sākumā doto daļskaitli.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -373,6 +421,9 @@ ja $x$ un $y$ – pozitīvi skaitļi.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -395,6 +446,9 @@ Atrast vislielāko pozitīvo skaitli, ar kuru dalās katrs skaitlis, kas satur v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -413,6 +467,9 @@ Cik virsotņu ir izliektam daudzstūrim, kuram diagonāļu ir $14$ reizes vairā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -431,6 +488,9 @@ Pierādīt, ka var novilkt riņķa līniju, kas iet caur trim no šiem punktiem 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -457,6 +517,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -487,6 +550,9 @@ Aprēķināt šīs progresijas visu $1981$ locekļu summu.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -509,6 +575,9 @@ Izliekta četrstūra diagonāļu garumi ir $d_1$ un $d_2$, bet šaurais leņķis
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -544,6 +613,9 @@ ir divas reālas saknes.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -572,6 +644,10 @@ Tātad polinomam $f(x)$ ir divas reālas saknes; viena -- intervālā $(a,b)$, o
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -594,6 +670,9 @@ Skaitļi $a$, $b$ un $c$ dotajā kārtībā ir pirmais, otrais un trešais locek
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -616,6 +695,9 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -657,6 +739,9 @@ Atrast tā punkta koordinātes, kuram skudra pakāpeniski tuvojas.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -689,6 +774,10 @@ Vai eksistē bezgalīga ciparu virkne $a_1,a_2,a_3,\ldots$, kas vienlaicīgi apm
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -717,6 +806,9 @@ Katru reizi, kad spriedumā tiek izmantota kāda no aksiomām, tas jānorāda.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -761,6 +853,9 @@ Pierādīt, ka attālums starp taisnēm $t_1$ un $t_2$ nepārsniedz $\sqrt{ab}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -783,6 +878,9 @@ $$\cos^2 \alpha+\cos^2(\alpha+120^{\circ})+\cos^2(\alpha-120^{\circ})=\frac{3}{2
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -819,6 +917,9 @@ Kāds ir mazākais iespējamais punktu skaits kopā $M$ ?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -841,6 +942,9 @@ $$|ac-bd+ad+bc|\leq \sqrt{2}.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -873,6 +977,9 @@ $$f(x)=x.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -902,6 +1009,9 @@ $$(\sin(x+y)+1)\cdot(2\sin(2x-y)+1)=6.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -939,6 +1049,9 @@ Regulārā četrstūra piramīdā caur pamata šķautni $AB$ vilkta plakne, kas 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -969,6 +1082,9 @@ $$P(x)=\sin x.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -995,6 +1111,9 @@ ir pirmskaitļi?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1017,6 +1136,9 @@ Kādu vislielāko summas moduli var panākt otrais spēlētājs, ja pirmais spē
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

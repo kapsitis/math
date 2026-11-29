@@ -10,6 +10,10 @@ Iedomāsimies, ka no naturālo skaitļu virknes $1, 2, 3, 4, \ldots$ izsvītroti
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -30,6 +34,9 @@ Balta kuba virsmas nokrāsošanai vajag $1$ kg krāsas. Iedomāsimies, ka tas pa
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -57,6 +64,10 @@ $$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -84,6 +95,9 @@ Andris saskaitīja sešus viens otram sekojošus naturālus skaitļus un ieguva 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -100,6 +114,9 @@ Uz taisnes sēž trīs sienāži. Ik pa brīdim kāds no tiem pārlec pāri vien
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -122,6 +139,9 @@ Dots, ka $|a|\leq 10$, $|b|\leq 10$, $|c|\leq 10$. Kādu vislielāko vērtību v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +158,9 @@ Dotā izteiksme pieņem vislielāko vērtību, ja $a$ un $c$ pieņem vislielāko
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -156,6 +179,9 @@ Rūtiņu lapā uzzīmēts kvadrāts, kas sastāv no $5\cdot 5$ rūtiņām. Uzzī
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -182,6 +208,9 @@ Atrodiet, kāds cipars aizstāts ar zvaigznīti.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -202,6 +231,9 @@ Atrodiet visas iespējas un pierādiet, ka citu, bez jūsu atrastajām, nav.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -218,6 +250,9 @@ Koordinātu plaknē atzīmēti punkti $(1,3)$, $(4,2)$, $(7,4)$, $(4,6)$, $(10,6
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -236,6 +271,9 @@ Vai to var izdarīt?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -262,6 +300,9 @@ Vai to var izdarīt tā, lai nevienam no pārveidojumu gaitā iegūtajiem vienā
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -280,6 +321,9 @@ Vai sienāzis var lēkāt tā, lai katrā no atzīmētajiem punktiem nonāktu ti
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -296,6 +340,9 @@ Pierakstiet katram no skaitļiem $11, \sqrt{45}, \sqrt{121}, \sqrt{5}, \sqrt{80}
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -314,6 +361,9 @@ Izliektā četrstūrī $ABCD$ punkti $M, N, P$ un $K$ ir malu $AB$ un $CD$ un di
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -336,6 +386,9 @@ Pierādīt, ka $2^6+2^4\cdot 7^5+7^{10}$ ir salikts skaitlis.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -356,6 +409,9 @@ Kvadrātiska tabula sastāv no $3\times 3$ rūtiņām. Vai iespējams tās rūti
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -388,6 +444,9 @@ Ar vienu gājienu atļauts mainīt uz pretējām jebkuras divas zīmes. Vai, dau
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -408,6 +467,9 @@ Trijstūrī $ABC$ novilkta mediāna $AM$. Uz tās ņemts tāds punkts $K$, ka $A
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -450,6 +512,11 @@ Pierādīt, ka Juris var panākt, lai Andris pateiktu "Tev ir taisnība", uzdodo
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_ProveExistence
+* _questionType:C: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -480,6 +547,9 @@ Tagad varam uzdot jautājumu par skaitli $3$. Katra no atbildēm viennozīmīgi 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -508,6 +578,9 @@ Pierādīt, ka $-1 \le z \le \frac{13}{3}$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -546,6 +619,9 @@ ja zināms, ka $x \ge 0$ un $y \ge 0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -584,6 +660,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -608,6 +687,9 @@ Vai var atrast $1988$ dažādus naturālus skaitļus tā, lai neviens no šiem s
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -638,6 +720,10 @@ Ja izvilkto skaitļu summa ir pāra skaitlis, uzvar Andris; ja tā ir nepāra sk
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -669,6 +755,9 @@ Atrast četrstūra $MNKL$ laukumu.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -712,6 +801,9 @@ Pierādīt, ka šis trijstūris ir vienādmalu.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -752,6 +844,9 @@ Aprēķināt $\sin(x+y)\cdot\cos(x-y)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -790,6 +885,9 @@ Doti $6$ dažādi naturāli skaitļi; neviens no tiem nepārsniedz $107$. Pierā
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -814,6 +912,9 @@ Pierādīt, ka $\omega_1$ un $\omega_2$ rādiusu attiecība (mazākais pret liel
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -858,6 +959,9 @@ Uz katras no piramīdas $ABCD$ šķautnēm atzīmēts vektors ar garumu $1$. Kā
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -888,6 +992,10 @@ ir identitāte.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -922,6 +1030,9 @@ Regulāra trijstūra $ABC$ iekšpusē ņemts punkts $P$ (skat. 38.2. zīm.). Pie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -946,6 +1057,9 @@ Dots, ka $a$ un $b$ -- naturāli skaitļi un $a^2+b^2$ dalās ar $3$. Pierādīt
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -968,6 +1082,9 @@ Pierādīt, ka tā dala prizmas tilpumu uz pusēm.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1032,6 +1149,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1066,6 +1186,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

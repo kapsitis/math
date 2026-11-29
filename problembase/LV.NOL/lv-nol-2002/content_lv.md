@@ -6,6 +6,9 @@ Vai naturālos skaitļus no $1$ līdz $9$ ieskaitot var sadalīt trijās grupās
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -22,6 +25,9 @@ Klasē mācās vairāki bērni. Katram no tiem ir zilas, brūnas vai pelēkas ac
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -38,6 +44,9 @@ Uz galda atrodas $6$ aizslēgtas kastītes un $6$ dažādas atslēgas. Ir zinām
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -54,6 +63,9 @@ Kvadrāts sastāv no $6 \cdot 6$ vienādām kvadrātiskām rūtiņām. Griežot 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -86,6 +98,9 @@ Ziemassvētkos Andris $5$ reizes iegriezās saldumu veikalā. Katru reizi pārde
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -106,6 +121,9 @@ Dots, ka $a$, $b$ un $c$ - naturāli skaitļi. Pierādiet, ka vismaz viens no sk
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -122,6 +140,9 @@ Velēnu vecītis uzdāvināja Maijai lādīti ar $24$ rubīniem, $24$ smaragdiem
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -138,6 +159,9 @@ Kvadrāts sastāv no $8\cdot 8$ vienādām kvadrātiskām rūtiņām. Griežot p
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -160,6 +184,9 @@ Pa apli izrakstīti $64$ naturāli skaitļi (starp tiem var būt arī vienādi).
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -176,6 +203,9 @@ Sūnu ciemā ir tikai viena taisna iela, uz kuras atrodas autobusu pieturas. Cie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -198,6 +228,9 @@ Dots, ka neviens no skaitļiem $a$, $b$, $c$ nav $0$. Pierādīt, ka vismaz vien
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -214,6 +247,9 @@ Kādu mazāko daudzumu naturālu skaitļu var uzrakstīt uz papīra lapas, lai b
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -232,6 +268,9 @@ Uz tāfeles uzrakstīti naturālie skaitļi no $3$ līdz $10$ ieskaitot, katrs v
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -249,6 +288,9 @@ Vai noteikti eksistē četrstūris, kura malas vienādas ar četriem no šiem se
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -265,6 +307,9 @@ Andris, Jānis un Pēteris sacentās, skrienot pa apļveida trasi vienā virzien
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -289,6 +334,9 @@ $$x^2+(xy-1)^2=0.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -305,6 +353,9 @@ Andris un Jānis spēlē spēli. Viņi pamīšus izdara pa vienam gājienam; sā
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -331,6 +382,10 @@ Vai izrauto lappušu numuru summa var būt $1000$, ja tiek izrautas
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -353,6 +408,9 @@ Trijstūrī $\triangle ABC$ malas $BC$ viduspunkts ir $M$. Taisne, kas caur $M$ 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -383,6 +441,10 @@ Kubs sastāv no $4 \cdot 4 \cdot 4$ vienādiem gaiša koka kubiņiem. Kuba ārpu
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -405,6 +467,9 @@ Jānis uzrakstīja $n$ pēc kārtas sekojošus naturālus skaitļus. Neviens no 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -429,6 +494,9 @@ Pierādīt, ka $C_1D_1-A_1B_1=1$, ja $A_1,B_1,C_1,D_1$ ir to perpendikulu pamati
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -455,6 +523,9 @@ Punkts $C$ ir nogriežņa $AB$ iekšējs punkts. Vienādmalu trijstūri $\triang
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -481,6 +552,9 @@ Ar $p(n)$ apzīmēsim naturāla skaitļa $n$ ciparu reizinājumu. Piemēram, $p(
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -506,6 +580,9 @@ Profesors Cipariņš katru dienu pierāda ne vairāk kā $10$ jaunas teorēmas. 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -535,6 +612,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -563,6 +643,9 @@ Divas riņķa līnijas krustojas punktos $A$ un $B$. Novilkta taisne, kas krusto
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -583,6 +666,9 @@ Naturālu skaitļu $m$ un $n$ lielākais kopīgais dalītājs ir $d$, bet mazāk
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -603,6 +689,9 @@ Pierādīt, ka trijstūru $BMS$ un $DLS$ laukumi ir vienādi.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -629,6 +718,9 @@ Kāds ir mazākais gājienu skaits, ar kuru var apēst visas konfektes?
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -651,6 +743,9 @@ Kādiem naturāliem $k$ skaitlis $k^k+1$ ir pirmskaitlis, kas mazāks par $10^{1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -673,6 +768,9 @@ Andris izvēlējās $5$ dažādus naturālus skaitļus un katriem diviem izvēl�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -697,6 +795,9 @@ Pierādīt, ka taisne $XY$ dala uz pusēm nogriezni $BD$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -718,6 +819,9 @@ $$\left|\sqrt{a^2+b^2}-\sqrt{a^2+c^2}\right|\le |b-c|$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -738,6 +842,9 @@ Izliekta $n$-stūra virsotnēs kaut kādā kārtībā ierakstīti naturāli skai
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -764,6 +871,11 @@ Dots, ka $\sin x$ - racionāls skaitlis. Vai $\sin 2x$ var būt
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -796,6 +908,11 @@ patvaļīgiem reāliem skaitļiem $x$, $y$, $z$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -816,6 +933,9 @@ Rombā $ABCD$ zināms, ka $\angle BAD = 60^{\circ}$. Par paralelogramu $DXYZ$ zi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -840,6 +960,10 @@ Kvadrāts sastāv no $10\times 10$ rūtiņām; katra rūtiņa var būt balta vai
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -870,6 +994,10 @@ Caur trijstūra piramīdas katru virsotni un to triju šķautņu viduspunktiem, 
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

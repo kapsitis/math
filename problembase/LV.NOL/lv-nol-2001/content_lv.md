@@ -6,6 +6,9 @@ Uzrakstīt kaut vienu trīsciparu skaitli, kas ar katru no skaitļiem $654$, $25
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -28,6 +31,9 @@ Pa vienu un to pašu līnijas posmu nedrīkst vilkt ar zīmuli vairāk par vienu
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -48,6 +54,9 @@ Trīs dažādi naturāli skaitļi ir tādi, ka pirmais atšķiras no otrā par t
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -64,6 +73,9 @@ Traukā atrodas vairākas konfektes. Katra no tām ir vai nu salda, vai skāba, 
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -80,6 +92,9 @@ Rindā novietoti $1000$ āboli. Katriem diviem blakus stāvošiem āboliem masas
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -100,6 +115,10 @@ Kvadrāta malas garums ir $10$ m. Vai to var sadalīt divās daļās, kuru perim
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -124,6 +143,9 @@ Kādu lielāko iespējamo daudzumu naturālu skaitļu kvadrātu var uzrakstīt, 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -140,6 +162,9 @@ Velēnu vecītis uzdāvināja Maijai lādīti ar $49$ rubīniem, $49$ smaragdiem
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -158,6 +183,9 @@ Vai tas iespējams, ja kvadrāta izmēri ir $13\cdot 13$?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -180,6 +208,9 @@ Sniegbaltīte uzrakstīja rindā kaut kādā kārtībā visus naturālos skaitļ
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -198,6 +229,9 @@ Divos pēc kārtas sekojošos gados katrā ir $365$ dienas. Pirmajā no tiem ses
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -218,6 +252,10 @@ Plaknē uzzīmēti trīs leņķi, kuru kopīgā daļa ir daudzstūris.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveExistence
+* _questionType:B: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -240,6 +278,9 @@ Kādu mazāko daudzumu naturālu skaitļu var uzrakstīt uz papīra lapas, lai b
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -264,6 +305,9 @@ Kādu lielāko daudzumu semikolu var ievietot starp blakus esošiem cipariem, la
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -284,6 +328,9 @@ Sākumā uz galda vienā kaudzē atrodas $2001$ konfekte. Ar vienu gājienu no t
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -302,6 +349,9 @@ Dots, ka $x+y=z+t$ un $x+z=y+t$. Pierādīt, ka $x\cdot y+z\cdot t=x\cdot z+y\cd
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -319,6 +369,9 @@ Uz riņķa līnijas atzīmēti $5$ punkti. Kādu lielāko daudzumu hordu ar abie
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -349,6 +402,9 @@ Uzrakstiet kaut vienu desmitciparu skaitli, kam visi cipari ir dažādi un kam p
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -367,6 +423,9 @@ Uzrakstiet kaut vienu desmitciparu skaitli, kam visi cipari ir dažādi un kam p
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -383,6 +442,9 @@ Andris un Jānis spēlē spēli. Viņi pamīšus izdara pa vienam gājienam; sā
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -401,6 +463,9 @@ Dots, $n$ – naturāls skaitlis. Pierādiet, ka vismaz viens no skaitļiem $n^3
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -423,6 +488,9 @@ Dots, ka $AB$ ir riņķa līnijas diametrs, bet $MN$ – tās horda, kas nav dia
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -461,6 +529,9 @@ Pierādīt, ka $C_1D_1-A_1B_1=\frac{1}{2}$, ja $A_1$, $B_1$, $C_1$, $D_1$ ir to 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -487,6 +558,9 @@ Izliektā $100$-stūri novilktas vairākas diagonāles, kas to sadala trijstūro
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -517,6 +591,11 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa; rūtiņas malas garums ir $1$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -541,6 +620,9 @@ Dots, ka $A$ un $B$ ir trīsciparu naturāli skaitļi, pie tam $A$ simtu cipars 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -571,6 +653,9 @@ Kvadrāts sastāvēja no $4 \cdot 4$ vienādām kvadrātiskām rūtiņām. Vienu
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -597,6 +682,9 @@ Divas riņķa līnijas krustojas punktos $A$ un $B$. Novilkta taisne, kas krusto
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -623,6 +711,9 @@ vērtību kā galīgu decimāldaļskaitli.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -649,6 +740,9 @@ Volejbola turnīrā katra komanda spēlēja ar katru tieši vienu reizi; neizš�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -685,6 +779,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -707,6 +804,9 @@ Dots, ka $\triangle ABC$ ir vienādsānu trijstūris ($AB=BC$) un $ABMN$ – par
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -727,6 +827,9 @@ Kādiem naturāliem $k$ skaitlis $k^k+1$ ir pirmskaitlis, kas mazāks par $10^{1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -749,6 +852,10 @@ Dots, ka $n\ge 2$ -- naturāls skaitlis. Virkni, kurā pa reizei izrakstīti vis
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -793,6 +900,11 @@ Uz riņķa līnijas atzīmēti $m$ punkti, kas to sadala $m$ vienādos lokos. J�
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -819,6 +931,10 @@ Skaitļu virknē pirmais un otrais loceklis abi ir $1$, bet katrs nākošais vie
 
 * questionType:
 * domain:
+* _questionType:A: QTY_FindValue
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -839,6 +955,9 @@ Divas riņķa līnijas krustojas punktos $A$ un $B$. Pirmās riņķa līnijas ce
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -873,6 +992,11 @@ Pierādīt, ka
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionType:C: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -893,6 +1017,9 @@ Ap apaļu galdu ar seju pret to sēž $4$ dažādu valstu pārstāvji. Ja $A$ un
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -924,6 +1051,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

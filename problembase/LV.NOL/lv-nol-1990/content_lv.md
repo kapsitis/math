@@ -10,6 +10,9 @@ Kopā saliktas divas skalas. Iezīmes, kas uz pirmās skalas atbilst skaitļiem 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -26,6 +29,9 @@ Kādu skaitļu no $1$ līdz $100$ ieskaitot ir vairāk: tādu, kam ciparu summa 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -55,6 +61,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -75,6 +84,9 @@ Uzzīmēt $5$ nogriežņus tā, lai katram no tiem viens galapunkts atrastos kā
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -95,6 +107,9 @@ Glāzē atradās melna kafija. Jānis nodzēra $1$ karoti un pielēja glāzē $1
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -116,6 +131,9 @@ Atbildiet uz jautājumu atkarībā no $a$ un $b$ vērtībām.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -141,6 +159,9 @@ Pierādīt, ka $x+y+z=0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -159,6 +180,9 @@ Kādā mājā dzīvo tikai ģimenes. Katrā ģimenē ir tēvs, māte un vismaz v
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -179,6 +203,9 @@ Atrodiet, pa kādām līnijām var salocīt 40.2. zīmējumā attēloto figūru,
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -205,6 +232,9 @@ Vai var gadīties, ka, dažādos veidos izvēloties šīs $5$ taisnes, visu iera
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -221,6 +251,9 @@ Dots, ka $a^2=b^2(b-c)$. Zināms, ka no skaitļiem $a$, $b$ un $c$ viens ir pozi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -241,6 +274,9 @@ Pierādīt, ka formula $\frac{1}{2}(x+y+|x-y|)$ izsaka lielāko no skaitļiem $x
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal,QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -261,6 +297,9 @@ Vai kādam desmitstūrim $6$ diagonāles var krustoties vienā punktā?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -277,6 +316,9 @@ Skaitli $A$ pareizinot ar $3$, tā ciparu summa nemainās. Pierādīt, ka $A$ da
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -293,6 +335,9 @@ Kvadrāts sastāv no $13\times 13$ rūtiņām. Sagriezt to $5$ taisnstūros tā,
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -313,6 +358,9 @@ Dots četrstūris $ABCD$, kura diagonāles krustojas punktā $O$. Dots, ka trijs
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -335,6 +383,9 @@ Vai no $12$ divniekiem, $14$ trijniekiem un $16$ pieciniekiem var izveidot vair�
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -355,6 +406,9 @@ $$CP^2+PQ^2+CQ^2=\frac{2}{3}AB^2.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -387,6 +441,9 @@ Kādu mazāko daudzumu pirmskaitļu var izveidot no cipariem $1$, $2$, $3$, $4$,
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -405,6 +462,9 @@ Uz tāfeles uzrakstīti $10$ skaitļi. Ar vienu gājienu atļauts nodzēst jebku
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -434,6 +494,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -450,6 +513,9 @@ Izliekta četrstūra diagonāles sadala to četros trijstūros. Trijiem no tiem 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -472,6 +538,9 @@ Trīs pirmskaitļi veido aritmētisku progresiju ar diferenci $20$. Atrast šos 
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -504,6 +573,9 @@ eksistē tāds atrisinājums, kura visu mainīgo vērtības ir dotie skaitļi.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -524,6 +596,9 @@ Tie visi atrodas intervālā no $1$ līdz $132$. Tā kā aplūkojamo skaitļu ko
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -554,6 +629,9 @@ Konstruēt zīmējumā 40.1. kuba $ABCDA_1B_1C_1D_1$ šķēlumu ar plakni, kas i
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -582,6 +660,10 @@ Dots, ka $\sin 17x=0$ un $\sin 3x=0$.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -604,6 +686,9 @@ Atrast skaitļu $a_{1989}$ un $a_{1990}$ lielāko kopīgo dalītāju.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -633,6 +718,9 @@ Dots, ka punkti $A$, $K$, $M$ un $C$ atrodas uz vienas riņķa līnijas, un punk
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -667,6 +755,9 @@ Vai var gadīties, ka pēc vairākkārtējas šādu gājienu izpildes uz tāfele
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -690,6 +781,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -718,6 +812,10 @@ Ne trijstūris $\triangle ABC$, ne punkti $Q$ un $P$ nav mums pieejami. Visas ko
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructProcedure
+* _questionType:B: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -748,6 +846,9 @@ Trijstūra $\triangle ABC$ iekšpusē ņemts punkts $P$. Dots, ka $AC=AP$, $PB=P
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -778,6 +879,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -831,6 +935,9 @@ Pierādīt, ka starp četriem pēc kārtas ņemtiem naturāliem skaitļiem visma
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -847,6 +954,9 @@ Dots, ka $\sin x+\cos x<0$. Pierādīt, ka $\sin^3 x+\cos^3 x<0$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -866,6 +976,9 @@ Dots, ka $a+b=c+d$ un $a^2+b^2=c^2+d^2$. Pierādīt, ka $a^{1990}+b^{1990}=c^{19
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -895,6 +1008,9 @@ Divas riņķa līnijas $\omega_1$ un $\omega_2$ atrodas viena ārpus otras. Novi
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -943,6 +1059,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -965,6 +1084,9 @@ Trijstūra piramīdas visas šķautnes ir vienāda garuma. Katra šķautne ar $2
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 

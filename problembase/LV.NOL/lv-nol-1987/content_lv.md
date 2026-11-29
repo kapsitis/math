@@ -10,6 +10,9 @@ Atrodiet visas iespējas un pierādiet, ka citu bez Jūsu atrastajām nav.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -38,6 +41,9 @@ Aprēķināt izteiksmes $683957 \cdot 46025 + 316043 \cdot 46026$ vērtību.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -69,6 +75,11 @@ Skaitlis $1987$ jāizsaka, neizmantojot neko citu kā vien iekavas, aritmētisko
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ConstructExample
+* _questionType:B: QTY_DecideExistence
+* _questionType:C: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -89,6 +100,9 @@ Doti kaut kādi $4$ dažādi cipari, starp kuriem nav nulles. Pierādīt, ka no 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -119,6 +133,9 @@ Pierādīt, ka ar $2n - 1$ gājieniem noteikti var panākt, lai visas pankūkas 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -147,6 +164,9 @@ Kvadrāts sastāv no $5\cdot 5$ rūtiņām. Atzīmēt daļu no tām tā, lai kat
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -168,6 +188,9 @@ Zināms, ka no katras kastes var izveidot $10$ pilnas paciņas cukura. Cik paci�
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -187,6 +210,9 @@ Vai var būt, ka visu nogriežņu garumu summa ir $24$?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -204,6 +230,9 @@ Atrast $1987$ veselus pozitīvus skaitļus, kuru summa vienāda ar to reizināju
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -238,6 +267,10 @@ Uzrādiet, kā jāspēlē, lai uzvarētu.
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideWinner
+* _questionType:B: QTY_DecideWinner
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -270,6 +303,9 @@ Kvadrāts sastāv no $5 \times 5$ rūtiņām. Atzīmēt tajā $10$ rūtiņas tā
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -290,6 +326,9 @@ Uzzīmēt $8$ taisnes tā, lai tām būtu tieši $13$ krustpunkti. Pietiek uzrā
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructExample
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -310,6 +349,9 @@ Koordinātu plaknē uzzīmēti funkciju $y=x+2$ un $y=-3x+10$ grafiki; tie sadal
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -328,6 +370,9 @@ Sniegbaltīte dažus veselus skaitļus uzskata par laimīgiem. Pie tam zināms, 
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -348,6 +393,9 @@ Vai uz tāfeles kādreiz parādīsies skaitlis $198519861987$?
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -368,6 +416,9 @@ $$\frac{(2x-4)(x-3)}{x-2}=0.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -386,6 +437,9 @@ $$1987\frac{3}{11}\cdot 1988\frac{3}{11}-1986\frac{3}{11}\cdot 1989\frac{3}{11}.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -406,6 +460,9 @@ Pierādīt, ka $MA^2+MC^2=MB^2+MD^2$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -431,6 +488,9 @@ Vai eksistē izliekts piecstūris, kura malu un diagonāļu garumi centimetros i
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -457,6 +517,9 @@ Vai zaķītis var apstaigāt visas $64$ šaha galdiņa rūtiņas tā, lai katrā
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -483,6 +546,9 @@ Trijstūrī $ABC$ novilkta mediāna $AM$. Uz tās ņemts tāds punkts $K$, ka $A
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -513,6 +579,9 @@ Desmit bezgalīgas augošas aritmētiskas progresijas katra sastāv no naturāli
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -532,6 +601,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -565,6 +637,9 @@ Dots, ka $a^2+ab+ac<0$. Pierādīt, ka $b^2>4ac$.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -581,6 +656,9 @@ Divi spēlētāji spēlē šādu spēli. Pirmais uzraksta kādu ciparu; otrais p
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -599,6 +677,9 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 
 * questionType:
 * domain:
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -644,6 +725,10 @@ Ja izvilkto skaitļu summa ir pāra skaitlis, uzvar Andris; ja tā ir nepāra sk
 
 * questionType:
 * domain:
+* _questionType:A: QTY_DecideExistence
+* _questionType:B: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -684,6 +769,9 @@ Sākumā neviena poga-spuldzīte nedeg. Vai var panākt, lai tās visas vienlaic
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -704,6 +792,9 @@ Kvadrāta malas garums ir $1$. Tā iekšpusē atrodas izliekts daudzstūris. Pie
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -754,6 +845,9 @@ $$a\circ b=b\circ a.$$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -814,6 +908,9 @@ Aprēķināt $\sin(x+y)\cdot\cos(x-y)$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -852,6 +949,9 @@ Dots, ka $n$ un $n^3+9$ ir pirmskaitļi. Aprēķināt $n$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindAll
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -876,6 +976,9 @@ Dots, ka $a_6=144$. Aprēķināt $a_7$.
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -916,6 +1019,9 @@ No cik tādiem kubiem, kas vienādi ar $K_0$, sastāv $K_2$? No cik tādiem kubi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -946,6 +1052,9 @@ Desmit rūtiņās ierakstīti katrā pa vienam skaitlim: vienā vieninieks, devi
 
 * questionType:
 * domain:
+* _questionType: QTY_FindOptimal,QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -973,6 +1082,9 @@ $$
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1005,6 +1117,9 @@ Vai var atrast galīgu skaitu ģeometrisku progresiju, kas katra ir bezgalīga u
 
 * questionType:
 * domain:
+* _questionType: QTY_DecideExistence
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1025,6 +1140,9 @@ Nē, nevar. Skaidrs, ka šo progresiju kvocienti ir naturāli skaitļi. Ja progr
 
 * questionType:
 * domain:
+* _questionType: QTY_FindValue
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1063,6 +1181,9 @@ Pierādīt, ka tā dala prizmas tilpumu uz pusēm.
 
 * questionType:
 * domain:
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
@@ -1138,6 +1259,10 @@ $$
 
 * questionType:
 * domain:
+* _questionType:A: QTY_ProveUniversal
+* _questionType:B: QTY_DecideUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
 
 </small>
 
