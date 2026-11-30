@@ -14,6 +14,9 @@ Ar $[x]$ apzīmēsim lielāko veselo skaitli, kas nepārsniedz $x$.
 * _questionType:B: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -53,6 +56,9 @@ Ap trijstūri $ABC$ apvilkta riņķa līnija. Virsotnē $B$ tai novilkta pieskar
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -88,6 +94,9 @@ Novelkam diametru $[BD]$. Tad $KB\perp BD$ pēc pieskares īpašības, $BA\perp 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -127,6 +136,9 @@ Vienādojuma $x^2+ax+b=0$ koeficienti pēc moduļa nepārsniedz $1980$. Vai šim
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -160,6 +172,9 @@ Kvadrātveida tabula, kas satur $5\times 5$ rūtiņas, katrā rūtiņā ierakst�
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -186,6 +201,9 @@ Aprēķināt robežas
 * _questionType:B: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -217,6 +235,9 @@ Vai var būt, ka plkst. $9^{00}$ attālums starp tām bija $36$ km, plkst. $10^{
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -251,6 +272,9 @@ kur “$+$” vai “$-$” zīmi katram konkrētam $n$ var brīvi izvēlēties.
 * _questionType:B: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -280,6 +304,9 @@ Pierādīt, ka no nokrāsotajiem nogriežņiem var izvēlēties trīs, kas nokr�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -307,6 +334,9 @@ Pierādīt, ka nogrieznis $MM_1$ paralēls trim dotajiem nogriežņiem.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -331,6 +361,9 @@ Dots, ka $\sin x+\cos x=a$. Aprēķināt
 * _questionType:B: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -371,6 +404,9 @@ Pierādīt, ka trijstūra piramīdā visu sešu divplakņu kaktu bisektorālās 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -394,6 +430,9 @@ Vai var gadīties tā, ka abos četrstūros ierakstīti vieni un tie paši skait
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -423,6 +462,9 @@ Pierādīt, ka starpība nevarēja būt $123451$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -447,6 +489,9 @@ Vai var izrakstīt ciparus no $0$ līdz $9$ (katru ciparu vienu reizi) pa riņķ
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -477,6 +522,9 @@ Atrisināt vienādojumu $\sin^2 x+\sin^2 2x=1$.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -510,6 +558,9 @@ $AB=CD=10\ \mathrm{cm}$, $AC=BD=11\ \mathrm{cm}$, $AD=BC=15\ \mathrm{cm}$?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -548,6 +599,9 @@ Pierādīt, ka $abc\ge 2R$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -587,6 +641,9 @@ $$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -625,6 +682,9 @@ Pierādīt, ka šajā virknē
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -657,6 +717,9 @@ Pierādīt, ka riņķa līnijas, kas apvilktas ap trijstūriem $AMB$, $BNC$ un $
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -688,6 +751,9 @@ Vai to noteikti var apgalvot, ja tiek izvēlēti $1\ 000\ 000$ skaitļi?
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -718,6 +784,9 @@ Trapeces nedrīkst pārklāties; taisnstūra iekšpusē nedrīkst palikt tukšas
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -741,6 +810,9 @@ Pieņemsim, ka dota kaut kāda tabula, kurā citu pēc cita sāk izdarīt gājie
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -778,6 +850,9 @@ Atbildiet uz šo jautājumu, ja
 * _questionType:C: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -833,6 +908,9 @@ $$|b_{n+1}-a_{n+1}| \leq \frac{|b-a|}{2^n}.$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -869,6 +947,9 @@ Vai izliekta $1980$-stūra piramīda, kurai piemīt īpašības **(A)** un **(B)
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -907,6 +988,9 @@ Aprēķināt $f(x)$, ja
 * _questionType:B: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -962,6 +1046,9 @@ var tā izvēlēties “$+$” un “$-$” zīmes, ka $|s|\le \sqrt{2}$.
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1007,6 +1094,9 @@ Pierādīt, ka vismaz vienam no četrstūriem, kuros sadalīts kvadrāts, virsot
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1073,6 +1163,9 @@ ir tieši viens atrisinājums?
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1104,6 +1197,9 @@ Pierādīt, ka plakne $ABC$ visu laiku iet caur vienu fiksētu taisni.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1127,6 +1223,9 @@ Atrast $a$ un $b$.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1152,6 +1251,9 @@ Vai var uzrakstīt tādu formulu, neizmantojot simbolu $[\,]$?
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1179,6 +1281,9 @@ Pierādīt, ka, izmantojot tikai gaisa satiksmi, ceļotājs var apmeklēt katru 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
