@@ -322,14 +322,16 @@ kura kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi? Atrisināt uzdev
 
 ## Atrisinājums-1
 
-**(A)** Izveidosim tādu skolēnu garumu virkni centimetros tā, lai katriem trim skolēniem $a, b, c$, kuri stāv 
+**(A)** Izveidosim tādu skolēnu garumu virkni tā, lai katriem trim skolēniem $a, b, c$, kuri stāv 
 šajā virknē pēc kārtas, izpildītos nevienādība $a > c$.
 
-$$150;\; 200;\; 149;\; 199;\; 148;\; 198;\; 147, 197;\; 146;\; 196.$$ 
+$$5;\; 10;\; 4;\; 9;\; 3;\; 8;\; 2;\; 7;\; 1;\; 6.$$
 
+Šeit svarīga ir tikai skaitļu secība; ja vēlamies reālus skolēnu garumus centimetros, var visiem skaitļiem 
+pieskaitīt, piemēram, $160$. 
 Esam pamatojuši, ka ir iespējami $10$ skolēni ar dažādiem garumiem, starp kuriem neatrodas skolēns, kura
-kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi, bet pats kreisais skolēns ($150~\mathrm{cm}$) ir īsāks nekā pats 
-labējais skolēns ($196~\mathrm{cm}$).
+kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi, bet pats kreisais skolēns ($5$ vienības garš) ir īsāks nekā pats 
+labējais skolēns ($6$ vienības garš).
 
 
 **(B)** Jā, noteikti atradīsies skolnieks, kura kreisais kaimiņš ir īsāks par labo kaimiņu. 
