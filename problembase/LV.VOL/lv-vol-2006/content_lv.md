@@ -616,6 +616,7 @@ kuras vērtībām ir tādas, kas atšķiras no $0$?
 * questionType:A:
 * questionType:B:
 * domain:
+* sameAs: LV.VOL.1982.11.4
 * _subdomain: DOM_FunctionalEquationsReal
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence

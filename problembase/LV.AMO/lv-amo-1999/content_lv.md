@@ -1079,6 +1079,7 @@ Atrast visas šādas funkcijas $f(x)$ un pierādīt, ka citu bez atrastajām nav
 
 * questionType:
 * domain:
+* seeAlso: LV.NOL.1981.10.5
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -1121,6 +1121,7 @@ $$x^{3}+x^{2}+1=0?$$
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1999.12.1
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
