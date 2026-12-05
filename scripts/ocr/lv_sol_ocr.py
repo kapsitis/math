@@ -36,6 +36,12 @@ Optional config keys (used by lv_vol.yaml):
                 selection contest -> LV.TST.<year>.<group>.<n>); each one is assembled by one
                 request into work/grades/<name>.md and appended to content_lv.md
   figures.grow_gap / grow_max   grow cut figures over nearby ink (labels the detector missed)
+  kinds         a single kind (e.g. [all]) for years with ONE PDF holding problems and solutions
+                (LV.TST, lv_tst.yaml); the prompts get {<kind>_file} and {<kind>_md} of every kind
+  kind_texts    what each kind is, for the page prompt (default: uzd = problems, else solutions)
+  grades        fixed list of "grades" (e.g. ['9_12']) instead of detecting the grade headings
+A figure token edited by hand to [[FIG <stem>-p001-raw-x0,y0,x1,y1]] (0..1000 of the page PNG)
+is cut exactly there, without snapping (e.g. several small figures together with their captions).
 Figures the model locates itself ([[FIG x0,y0,x1,y1]]) are snapped to the PDF vector drawings
 inside the estimate, then grown over nearby labels.
 """
@@ -202,6 +208,8 @@ class YearJob:
         return "\n\n".join(parts)
 
     def grades(self):
+        if self.cfg.get("grades"):          # fixed groups, e.g. ['9_12'] (LV.TST)
+            return list(self.cfg["grades"])
         override = (self.cfg.get("grades_override") or {}).get(self.year)
         if override:
             return list(override)
@@ -227,8 +235,20 @@ class YearJob:
 
     def extra_parts(self):
         """Extra parts (config extra_parts) present in this year's problems file."""
+        if not self.cfg.get("extra_parts"):
+            return []
         text = self.kind_md("uzd")
         return [p for p in self.cfg.get("extra_parts") or [] if re.search(p["detect_regex"], text)]
+
+    def kind_fields(self):
+        """{uzd_file}, {atr_file}, ... for the prompts ({<kind>_md} is inserted separately)."""
+        return {f"{k}_file": pdf.path.name for k, pdf in self.pdfs.items()}
+
+    def insert_md(self, text):
+        """Insert the transcriptions after the template is filled (they may contain braces)."""
+        for k in self.pdfs:
+            text = text.replace("{" + k + "_md}", self.kind_md(k))
+        return text
 
     def grade_md(self, grade):
         """work/grades/<grade>.md, or work/grades/<name>.md for an extra part."""
@@ -290,7 +310,8 @@ def run_parallel(tasks, workers, label):
 
 def ocr_page(llm, cfg, pdf: Pdf, page_no):
     p = cfg["prompts"]
-    kind_text = "problems" if pdf.kind == "uzd" else "solutions"
+    kind_text = (cfg.get("kind_texts") or {}).get(
+        pdf.kind, "problems" if pdf.kind == "uzd" else "solutions")
     user = fill(p["ocr_page"], page=page_no, file=pdf.path.name, kind_text=kind_text,
                 school_year=pdf.job.school_year)
     # image 1: the clean page (for reading); image 2: the same page with numbered figure boxes
@@ -327,12 +348,11 @@ def example_text(cfg):
 
 def assemble_grade(llm, cfg, job: YearJob, grade, grades):
     p = cfg["prompts"]
-    user = fill(p["assemble_grade"], uzd_file=job.pdfs["uzd"].path.name,
-                atr_file=job.pdfs["atr"].path.name, school_year=job.school_year,
-                grades=", ".join(map(str, grades)), grade=grade, id_prefix=job.id_prefix,
-                example=example_text(cfg))
+    user = fill(p["assemble_grade"], **job.kind_fields(), school_year=job.school_year,
+                year=job.year, grades=", ".join(map(str, grades)), grade=grade,
+                id_prefix=job.id_prefix, example=example_text(cfg))
     # the transcriptions may contain braces: insert them after the template is filled
-    user = user.replace("{uzd_md}", job.kind_md("uzd")).replace("{atr_md}", job.kind_md("atr"))
+    user = job.insert_md(user)
     md = llm.ask(p["assemble_system"], user, what=f"{job} grade {grade}")
     out = job.grade_md(grade)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -342,10 +362,9 @@ def assemble_grade(llm, cfg, job: YearJob, grade, grades):
 def assemble_extra(llm, cfg, job: YearJob, part):
     """One request for a whole extra part (e.g. the LV.VOL team selection contest)."""
     p = cfg["prompts"]
-    user = fill(p[part["prompt"]], uzd_file=job.pdfs["uzd"].path.name,
-                atr_file=job.pdfs["atr"].path.name, school_year=job.school_year, year=job.year,
+    user = fill(p[part["prompt"]], **job.kind_fields(), school_year=job.school_year, year=job.year,
                 id_prefix=fill(part["id_prefix"], year=job.year), example=example_text(cfg))
-    user = user.replace("{uzd_md}", job.kind_md("uzd")).replace("{atr_md}", job.kind_md("atr"))
+    user = job.insert_md(user)
     md = llm.ask(p["assemble_system"], user, what=f"{job} {part['name']}")
     out = job.grade_md(part["name"])
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -363,6 +382,17 @@ def crop_token(job: YearJob, token: str, tokens: dict):
     info = pdf.boxes(page)
     img = Image.open(pdf.page_png(page)).convert("RGB")
     rest = m.group(2)
+    if rest.startswith("raw-"):     # set by hand: exactly this box (0..1000), e.g. with captions
+        try:
+            x0, y0, x1, y1 = (int(v) for v in rest[4:].split(","))
+        except ValueError:
+            return None
+        part = img.crop((img.width * x0 // 1000, img.height * y0 // 1000,
+                         img.width * x1 // 1000 + 1, img.height * y1 // 1000 + 1))
+        mask = ImageOps.invert(part.convert("L")).point(lambda v: 255 if v > 10 else 0)
+        if mask.getbbox():
+            part = part.crop(mask.getbbox())
+        return part, part.width / info["scale"]
     if rest.startswith("bbox-"):
         try:
             x0, y0, x1, y1 = (int(v) for v in rest[5:].split(","))
@@ -716,7 +746,7 @@ def main(default_config="lv_sol.yaml", description="LV.SOL archive PDFs -> conte
 
     # 4. figures + content_lv.md
     for job in jobs:
-        report = [f"{job}: {job.pdfs['uzd'].path.name}, {job.pdfs['atr'].path.name}"]
+        report = [f"{job}: " + ", ".join(pdf.path.name for pdf in job.pdfs.values())]
         finalize(job, year_grades[job.year], report)
         (job.work / "report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
         log("\n".join(report))
