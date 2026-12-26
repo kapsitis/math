@@ -9,7 +9,8 @@ Pierādīt, ka katrai no šīm kvadrātfunkcijām minimālā vērtība ir nulle!
 * questionType:
 * domain:
 * _subdomain: DOM_Extremes
-* _hasSolutionConcept: QuadraticFunction, QuadraticEquation, PolynomialAndRoots, OptimumProofStructure
+* solutionConcept:1:TRM_QuadraticFunction,TRM_QuadraticEquation,TRM_PolynomialAndRoots
+* solutionConcept:2:TRM_QuadraticFunction
 
 </small>
 
@@ -69,7 +70,7 @@ vismaz divi dod vienādus atlikumus!
 * questionType:Prove
 * domain:NT
 * _subdomain: DOM_Congruences
-* _hasSolutionConcept: DivisionWithRemainder, PigeonholePrinciple, CaseAnalysis
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_PigeonholePrinciple,TRM_CaseAnalysis
 
 </small>
 
@@ -112,7 +113,8 @@ būs kaimiņi arī jaunajā izvietojumā?
 * questionType:
 * domain:
 * _subdomain: DOM_GridReorder
-* _hasSolutionConcept: LatticeGrid, GraphConcept, FiniteSet, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_ProofByContradiction
+* solutionConcept:2:TRM_LatticeGrid,TRM_GraphConcept
 
 </small>
 
@@ -156,7 +158,8 @@ $BMC$ laukumu!
 * questionType:
 * domain:
 * _subdomain: DOM_Area
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, PythagoreanTheorem, TriangleCongruence, TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PythagoreanTheorem
+* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PythagoreanTheorem,TRM_TriangleCongruence,TRM_TriangleSimilarity
 
 </small>
 
@@ -208,7 +211,7 @@ kaudzītē?
 * questionType:
 * domain:
 * _subdomain: DOM_MakingMoves
-* _hasSolutionConcept: FiniteSequenceArrangement, Invariant, SetPartition
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_SetPartition
 
 </small>
 
@@ -238,7 +241,7 @@ x+2y<\frac{15}{2}
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerConditions
-* _hasSolutionConcept: WholeIntegers, EquationSystem, LinearInequality, QuadraticFunction, CaseAnalysis, ExhaustiveCheck
+* solutionConcept:1:TRM_WholeIntegers,TRM_EquationSystem,TRM_LinearInequality,TRM_QuadraticFunction,TRM_CaseAnalysis,TRM_ExhaustiveCheck
 
 </small>
 
@@ -276,7 +279,7 @@ Aprēķināt $AD$ garumu, ja $AK=6,\ AM=3$ un $\sphericalangle KAM=60^{\circ}$.
 * questionType:
 * domain:
 * _subdomain: DOM_MetricRelations
-* _hasSolutionConcept: ParallelogramProperties, Triangle, TriangleSimilarity, PythagoreanTheorem, TriangleSpecialLines
+* solutionConcept:1:TRM_ParallelogramProperties,TRM_Triangle,TRM_TriangleSimilarity,TRM_PythagoreanTheorem,TRM_TriangleSpecialLines
 
 </small>
 
@@ -334,9 +337,10 @@ lielāks nekā $10$.
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor3And9
 * topic:NotationInsert
-* concepts:sum-of-digits
+* statementConcept:TRM_DigitSum
 * _subdomain: DOM_NumeralSystems
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, DigitSum, DigitRepresentation, ArithmeticProgression
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
 
 </small>
 
@@ -389,7 +393,7 @@ vismaz viens *karaliskais neizšķirts*, **(B)** vismaz divi
 * questionType:
 * domain:
 * _subdomain: DOM_Graphs
-* _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, ExistenceVsUniversal, Counterexample
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_ExistenceVsUniversal,TRM_Counterexample
 
 </small>
 
@@ -425,7 +429,7 @@ mazākais).
 * questionType:
 * domain:
 * _subdomain: DOM_NumericSets
-* _hasSolutionConcept: PositiveIntegers, UnorderedSelection, FiniteSet, PigeonholePrinciple, ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_UnorderedSelection,TRM_FiniteSet,TRM_PigeonholePrinciple,TRM_ProofByContradiction
 
 </small>
 
@@ -500,7 +504,8 @@ Atrisināt nevienādību $|||x-2|-3|-7|<5$.
 * questionType:
 * domain:
 * _subdomain: DOM_Inequalities
-* _hasSolutionConcept: PositiveAndNegative, VariableExpression, LinearInequality, CaseAnalysis, FunctionConcept
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_LinearInequality,TRM_CaseAnalysis
+* solutionConcept:2:TRM_FunctionConcept
 
 </small>
 
@@ -550,7 +555,7 @@ ka $AO \perp BE$ !
 * questionType:
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
-* _hasSolutionConcept: Triangle, ParallelPerpendicular, TriangleSpecialLines, TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_TriangleSpecialLines,TRM_TriangleSimilarity
 
 </small>
 
@@ -588,7 +593,7 @@ lielāks nekā $10$.
 * questionType:FindExample,Prove
 * domain:NT
 * _subdomain: DOM_NumericConstructions
-* _hasSolutionConcept: PositiveIntegers, DigitSum, DivisibilityRelation, DivisibilityRules, ArithmeticProgression
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_ArithmeticProgression
 
 </small>
 
@@ -642,7 +647,7 @@ z^{3}+4z=5x
 * questionType:
 * domain:
 * _subdomain: DOM_EquationSystems
-* _hasSolutionConcept: EquationSystem, PolynomialAndRoots, FunctionConcept
+* solutionConcept:1:TRM_EquationSystem,TRM_PolynomialAndRoots,TRM_FunctionConcept
 
 </small>
 
@@ -676,7 +681,7 @@ jau atrodas. Vai, veicot šādus gājienus, iespējams iztukšot **(A)** vienu m
 * questionType:
 * domain:
 * _subdomain: DOM_MakingMoves
-* _hasSolutionConcept: Invariant, DivisibilityRelation, PositiveIntegers
+* solutionConcept:1:TRM_Invariant,TRM_DivisibilityRelation,TRM_PositiveIntegers
 
 </small>
 
@@ -722,7 +727,7 @@ $\frac{a-b}{c}+\frac{b-c}{a}+\frac{c-a}{b}$ vērtību!
 * questionType:
 * domain:
 * _subdomain: DOM_AlgebraicOperations
-* _hasSolutionConcept: VariableExpression
+* solutionConcept:1:TRM_VariableExpression
 
 </small>
 
@@ -748,7 +753,7 @@ punktos $P$ un $R$. Pierādīt, ka $DP=PR=RF$.
 * questionType:
 * domain:
 * _subdomain: DOM_MetricRelations
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, TriangleSimilarity, ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleSimilarity,TRM_ParallelPerpendicular
 
 </small>
 
@@ -782,7 +787,7 @@ Atrisināt veselos skaitļos vienādojumu $x^{6}+3x^{3}+1=y^{4}$.
 * questionType:FindAll
 * domain:NT
 * _subdomain: DOM_IntegerEquations
-* _hasSolutionConcept: WholeIntegers, PerfectCubes, PerfectSquares, CaseAnalysis, ProofByContradiction
+* solutionConcept:1:TRM_WholeIntegers,TRM_PerfectCubes,TRM_PerfectSquares,TRM_CaseAnalysis,TRM_ProofByContradiction
 
 </small>
 
@@ -819,7 +824,7 @@ dalās ar $6$.
 * domain:
 * subdomain:DOM_GridCut
 * _subdomain: DOM_GridCut
-* _hasSolutionConcept: DivisibilityRelation, Tiling, Coloring, Invariant
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_Tiling,TRM_Coloring,TRM_Invariant
 
 </small>
 
@@ -865,7 +870,7 @@ Pierādīt, ka, veicot šādus gājienus, vienmēr iespējams iztukšot vienu no
 * questionType:
 * domain:
 * _subdomain: DOM_NumericGamesAndAlgorithms
-* _hasSolutionConcept: PositiveIntegers, DivisionWithRemainder, StateSpaceProcess, Monovariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_StateSpaceProcess,TRM_Monovariant
 
 </small>
 

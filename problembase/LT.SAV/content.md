@@ -416,7 +416,7 @@ kuriems reiškiniai apibrėžti.)
 
 <small>
 
-* concepts:real-number,natural-number,right-triangle,leg-Geom
+* statementConcept:TRM_IrrationalAndReals,TRM_PositiveIntegers,TRM_SpecialTriangles
 
 </small>
 
@@ -501,7 +501,7 @@ yra iracionalusis skaičius.
 
 <small>
 
-* concepts:real-number,irrational-number,full-square,square-root
+* statementConcept:TRM_IrrationalAndReals,TRM_PerfectSquares,TRM_SquareRoot
 
 </small>
 

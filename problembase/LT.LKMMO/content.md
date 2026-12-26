@@ -1270,7 +1270,7 @@ Atsakymą pagrįskite.
 * questionType:ProveDisprove
 * domain:NT
 * genre:IntegerEquation
-* concepts:full-square
+* statementConcept:TRM_PerfectSquares
 
 </small>
 
@@ -1302,7 +1302,7 @@ o jų sandauga $abc$ įgytų didžiausią galimą reikšmę.
 * questionType:FindAll
 * domain:Alg
 * genre:Optimization
-* concepts:linear-expression
+* statementConcept:TRM_LinearDiophantine
 
 </small>
 
@@ -1367,7 +1367,7 @@ $90$ skaičių nebūtų galima surasti $10$-elementės aritmetinės progresijos?
 * questionType:ProveDisprove
 * domain:Comb
 * genre:FillInTable
-* concepts:arithmetic-progression
+* statementConcept:TRM_ArithmeticProgression
 
 </small>
 
@@ -1394,7 +1394,7 @@ nesuprastinamų trupmenų su vardikliais $600$ bei $700$ suma.
 
 * questionType:FindOptimal
 * domain:NT
-* concepts:gcd
+* statementConcept:TRM_RationalNumbers
 
 </small>
 
@@ -1422,7 +1422,7 @@ $$f(2009) – f(2000).$$
 
 * questionType:FindAll
 * domain:NT
-* concepts:linear-expression
+* statementConcept:TRM_LinearDiophantine
 
 </small>
 
@@ -1481,7 +1481,7 @@ lyginis skaitmuo.
 
 * questionType:FindExample,ProveDisprove,FindOptimal
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 
 </small>
 
@@ -1508,7 +1508,7 @@ pirminį daliklį;
 
 * questionType:FindExample,FindOptimal
 * domain:NT
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 
 </small>
 
@@ -1563,7 +1563,7 @@ kurio skaitmenų suma lygi $n$.
 
 * questionType:FindAll
 * domain:NT
-* concepts:sum-of-digits
+* statementConcept:TRM_DigitSum
 
 </small>
 
@@ -1634,7 +1634,7 @@ serbiškoji lentelė, kai
 * questionType:ProveDisprove
 * domain:NT
 * genre:FillInTable
-* concepts:remainder,square
+* statementConcept:TRM_DivisionWithRemainder,TRM_TableConcept
 
 </small>
 
@@ -1657,7 +1657,7 @@ $n^2 - 7n + 10$ dalijasi iš $n – 3$.
 
 * questionType:FindAll
 * domain:NT
-* concepts:integer-polynomial,divisibility
+* statementConcept:TRM_VariableExpression,TRM_DivisibilityRelation
 
 </small>
 
@@ -1688,7 +1688,7 @@ skaičių sumų. Ar galima tokiu būdu gauti dešimt skirtingų pirminių skaič
 
 * questionType:ProveDisprove,ProveDisprove
 * domain:NT
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 
 </small>
 
@@ -1771,7 +1771,7 @@ $$ia_j \leq ja_i.$$
 
 * questionType:Prove
 * domain:NT
-* concepts:absolute-value
+* statementConcept:TRM_AbsoluteValue
 
 </small>
 
@@ -1836,7 +1836,7 @@ dar nematęs pavyzdžio $6\,666\,668 \cdot 2 = 13\,333\,336$.)
 
 * questionType:FindOptimal
 * domain:NT
-* concepts:sum-of-digits
+* statementConcept:TRM_DigitSum
 
 </small>
 
@@ -1890,7 +1890,7 @@ ir sąlygą $x > y > z$.
 * questionType:FindAll
 * domain:NT
 * genre:IntegerEquation
-* concepts:power,inequality
+* statementConcept:TRM_PowerConcept,TRM_InequalityRelation
 
 </small>
 
@@ -1921,7 +1921,7 @@ Kiek daugiausiai elementų gali būti tokiame poaibyje $M$?
 
 * questionType:FindOptimal
 * domain:NT
-* concepts:subset,divisibility
+* statementConcept:TRM_SubsetConcept,TRM_DivisibilityRelation
 
 </small>
 
@@ -1949,7 +1949,7 @@ sveikojo skaičiaus kvadratas $S = n^2$.
 
 * questionType:FindAll,FindCount
 * domain:NT
-* concepts:divisibility,full-square
+* statementConcept:TRM_DivisibilityRelation,TRM_PerfectSquares
 
 </small>
 
@@ -1985,7 +1985,7 @@ $6^6$, $8^8$ ir $k$ kartotinis lygus $12^{12}$?
 
 * questionType:FindCount
 * domain:NT
-* concepts:lcm,power
+* statementConcept:TRM_LCM,TRM_PowerConcept
 
 </small>
 
@@ -2011,7 +2011,7 @@ Kiekvieno iš skaičių $n$ ir $n+1$ skaitmenų suma dalijasi iš $101$.
 
 * questionType:FindExample,FindOptimal
 * domain:NT
-* concepts:sum-of-digits
+* statementConcept:TRM_DigitSum
 
 </small>
 
@@ -2035,7 +2035,7 @@ natūraliuosius daliklius, neviršijančius **(A)** $9$; **(B)** $99$.
 
 * questionType:FindAll,FindAll
 * domain:NT
-* concepts:power,divisibility
+* statementConcept:TRM_PowerConcept,TRM_DivisibilityRelation
 
 </small>
 
@@ -2061,7 +2061,7 @@ tai sandauga $abc$ yra sveikojo skaičiaus kubas.
 
 * questionType:Prove
 * domain:NT
-* concepts:full-power
+* statementConcept:TRM_PerfectCubes
 
 </small>
 
@@ -2088,7 +2088,7 @@ Kiek yra tokių keturženklių skaičių?
 
 * questionType:FindCount
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 
 </small>
 
@@ -2142,7 +2142,7 @@ $3^{2n+1} - 4^{n+1} + 6n$ yra pirminis.
 
 * questionType:FindAll
 * domain:NT
-* concepts:prime,power
+* statementConcept:TRM_PrimeNumbers,TRM_PowerConcept
 
 </small>
 
@@ -2172,7 +2172,7 @@ einančių natūraliųjų skaičių negali būti visi neprilygstami.
 
 * questionType:Prove
 * domain:NT
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 * genre:SpecialNumbers
 
 </small>
@@ -2197,7 +2197,7 @@ $(99!)^{100!}\cdot(100!)^{99!}$?
 * questionType:FindAll
 * domain:Alg
 * genre:Comparison
-* concepts:factorial
+* statementConcept:TRM_Factorial
 
 </small>
 
@@ -2228,7 +2228,7 @@ gavo ne daugiau nei du kartus.
 
 * questionType:Prove
 * domain:Alg
-* concepts:arithmetic-mean
+* statementConcept:TRM_ArithmeticMean
 
 </small>
 
@@ -2256,7 +2256,7 @@ dalijasi iš $12^k$?
 
 * questionType:FindOptimal,FindOptimal
 * domain:NT
-* concepts:valuation,power,factorial
+* statementConcept:TRM_PowerConcept,TRM_Factorial
 
 </small>
 
@@ -2286,7 +2286,7 @@ skaičių su nenuliniais skaitmenimis?
 * questionType:FindCount
 * domain:NT
 * genre:DigitManipulation
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 
 </small>
 
@@ -2332,7 +2332,7 @@ $$1 - \frac{1}{p} - \frac{1}{q} - \frac{1}{r} - \frac{1}{s} = \frac{1}{pqrs}.$$
 * questionType:FindAll
 * domain:NT
 * genre:IntegerEquation
-* concepts:prime
+* statementConcept:TRM_PrimeNumbers
 
 </small>
 
@@ -2424,7 +2424,7 @@ Kuris žaidėjas turi pergalės strategiją, jei pirmąjį ėjimą atlieka Jaunu
 
 * questionType:ProveDisprove
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 
 </small>
 
@@ -2449,7 +2449,7 @@ mažiau nei $8$ (teigiamus) daliklius (įskaitant $1$ ir patį skaičių).
 
 * questionType:FindAll
 * domain:NT
-* concepts:divisibility,prime
+* statementConcept:TRM_DivisibilityRelation,TRM_PrimeNumbers
 
 </small>
 
@@ -2491,7 +2491,7 @@ yra skaičiaus $t$ trupmeninė dalis.
 * questionType:FindAll
 * domain:Alg
 * genre:IntegerEquation
-* concepts:floor
+* statementConcept:TRM_IntegerPartFloor
 
 </small>
 
@@ -2515,7 +2515,7 @@ natūraliuosius sprendinius $(x, y)$.
 * questionType:FindAll
 * domain:NT
 * genre:integer-equation
-* concepts:square-root
+* statementConcept:TRM_SquareRoot
 
 </small>
 
@@ -2571,7 +2571,7 @@ kad $n^m − m^n$ dalijasi iš $n + m$.
 
 * questionType:Prove
 * domain:NT
-* concepts:power,inequality,divisibility
+* statementConcept:TRM_PowerConcept,TRM_InequalityRelation,TRM_DivisibilityRelation
 
 </small>
 
@@ -2612,7 +2612,7 @@ ar jis visada gali laimėti, kaip bežaistų Gervazas)?
 
 * questionType:ProveDisprove
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * seeAlso:LV.NO.2019.7.5
 
 </small>
@@ -2638,7 +2638,7 @@ suma. Įrodykite, kad $p − 7$ dalijasi iš $36$.
 
 * questionType:Prove
 * domain:NT
-* concepts:square,primes,arithmetic-progression,divisibility
+* statementConcept:TRM_PerfectSquares,TRM_PrimeNumbers,TRM_ConsecutiveIntegers,TRM_DivisibilityRelation
 
 </small>
 
@@ -2672,7 +2672,7 @@ $x + y \in \mathbb{Z}$ ir $ax + by \in \mathbb{Z}$?
 
 * questionType:ProveDisprove,ProveDisprove
 * domain:NT
-* concepts:real-numbers,parity
+* statementConcept:TRM_IrrationalAndReals,TRM_EvenOddParity
 
 </small>
 
@@ -2748,7 +2748,7 @@ $d + 2$ yra pirminis. Kiek daugiausiai teigiamų daliklių gali turėti $N$?
 
 * questionType:FindOptimal
 * domain:NT
-* concepts:prime,divisibility
+* statementConcept:TRM_PrimeNumbers,TRM_DivisibilityRelation
 
 </small>
 
@@ -2775,7 +2775,7 @@ dalytųsi iš $192$?
 
 * questionType:FindOptimal
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 
 </small>
 
@@ -2830,7 +2830,7 @@ kad bent vienas iš skaičių $ab, bc, ca$ yra natūraliojo skaičiaus kvadratas
 
 * questionType:Prove
 * domain:NT
-* concepts:full-square,power
+* statementConcept:TRM_PerfectSquares,TRM_PowerConcept
 
 </small>
 
@@ -2925,7 +2925,7 @@ nelaimėjo, tai laimi Rytis. Kuris iš žaidėjų turi pergalės strategiją?
 
 * questionType:ProveDisprove
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 
 </small>
 

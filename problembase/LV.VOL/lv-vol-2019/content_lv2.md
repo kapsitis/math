@@ -8,7 +8,7 @@ var būt $\frac{4a^{2}+7b^{2}}{ab}$ vērtība?
 * questionType:
 * domain:
 * _subdomain: DOM_AlgebraicOperations
-* _hasSolutionConcept: IrrationalAndReals, VariableExpression, QuadraticEquation, SquareOfSumIdentity, CaseAnalysis
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_VariableExpression,TRM_QuadraticEquation,TRM_SquareOfSumIdentity,TRM_CaseAnalysis
 
 </small>
 
@@ -53,7 +53,7 @@ ja $S(AMP)=S(BNP)=8$ un $S(NMP)=4$.
 * questionType:
 * domain:
 * _subdomain: DOM_Area, DOM_Triangles
-* _hasSolutionConcept: Triangle, TriangleSimilarity, ParallelPerpendicular, PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSimilarity,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
 
 </small>
 
@@ -100,7 +100,7 @@ Vai naturāla skaitļa kvadrāta ciparu summa var būt **(A)** $19$, **(B)** $20
 * questionType:ProveDisprove
 * domain:NT
 * _subdomain: DOM_NumeralSystems
-* _hasSolutionConcept: PerfectSquares, DigitSum, DivisibilityRules, DivisibilityRelation
+* solutionConcept:1:TRM_PerfectSquares,TRM_DigitSum,TRM_DivisibilityRules,TRM_DivisibilityRelation
 
 </small>
 
@@ -131,7 +131,7 @@ tukšo rūtiņu skaits?
 * questionType:
 * domain:
 * _subdomain: DOM_CombinatorialStructures
-* _hasSolutionConcept: LatticeGrid, ChessboardColoring, Invariant, OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_ChessboardColoring,TRM_Invariant,TRM_OptimumProofStructure
 
 </small>
 
@@ -170,7 +170,7 @@ $x_{1}^{2}+x_{2}^{2}+\ldots+x_{16}^{2}=y_{1}^{2}+y_{2}^{2}+\ldots+y_{16}^{2}$
 * questionType:
 * domain:
 * _subdomain: DOM_CombinatorialStructures
-* _hasSolutionConcept: GraphConcept, VariableExpression, Invariant
+* solutionConcept:1:TRM_GraphConcept,TRM_VariableExpression,TRM_Invariant
 
 </small>
 
@@ -206,9 +206,10 @@ pirmskaitļa un salikta skaitļa summu!
 * questionType:Prove
 * domain:NT
 * topic:ModularParity
-* concepts:prime
+* statementConcept:TRM_PrimeNumbers
 * _subdomain: DOM_NumberRepresentation
-* _hasSolutionConcept: PrimeNumbers, EvenOddParity, NumberPartitions, PositiveIntegers
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_NumberPartitions,TRM_PositiveIntegers
+* solutionConcept:2:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_NumberPartitions
 
 </small>
 
@@ -251,7 +252,7 @@ Pierādīt, ka taisne $BH$ sadala nogriezni $CD$ uz pusēm!
 * questionType:
 * domain:
 * _subdomain: DOM_Quadrilaterals
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, TriangleSpecialLines, TriangleCongruence
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
 
 </small>
 
@@ -302,9 +303,9 @@ vērtība nav naturāla skaitļa kvadrāts!
 * domain:NT
 * topic:PeriodicRemainders
 * topic:DivisibilityRulesOther
-* concept:full-square
+* statementConcept:TRM_PerfectSquares
 * _subdomain: DOM_SpecialNumbers
-* _hasSolutionConcept: PositiveIntegers, DivisionWithRemainder, ModularArithmetic, PerfectSquares
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_ModularArithmetic,TRM_PerfectSquares
 
 </small>
 
@@ -340,7 +341,7 @@ locekļiem varētu atrast divus, kas savā starpā sarokojušies?
 * questionType:
 * domain:
 * _subdomain: DOM_Graphs
-* _hasSolutionConcept: GraphConcept, VertexDegree, OptimumProofStructure, ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_OptimumProofStructure,TRM_ProofByContradiction
 
 </small>
 
@@ -390,7 +391,7 @@ $\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \leq \frac{1}{1000}$
 * questionType:
 * domain:
 * _subdomain: DOM_ProvingInequalities
-* _hasSolutionConcept: NumberSequence, RationalNumbers, ArithmeticMean, TotalOrder
+* solutionConcept:1:TRM_NumberSequence,TRM_RationalNumbers,TRM_ArithmeticMean,TRM_TotalOrder
 
 </small>
 
@@ -434,7 +435,7 @@ ka ir tāda pilsēta, kurā ir vismaz $9$ biroji!
 * domain:Comb
 * method:MTH_PigeonholePrincipleBasic
 * _subdomain: DOM_Graphs
-* _hasSolutionConcept: GraphConcept, PigeonholePrinciple, FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_PigeonholePrinciple,TRM_FiniteSet
 
 </small>
 
@@ -463,7 +464,7 @@ kas apvilktas ap trijstūriem $AMD$ un $DNC$, pieskaras viena otrai!
 * questionType:
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
-* _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, InscribedCentralAngle, ParallelPerpendicular, Triangle
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_InscribedCentralAngle,TRM_ParallelPerpendicular,TRM_Triangle
 
 </small>
 
@@ -501,7 +502,7 @@ $13^{n}+10^{n}+7^{n}+3^{n}$ vērtība nav naturāla skaitļa kvadrāts!
 * questionType:Prove
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
-* _hasSolutionConcept: PerfectSquares, DivisionWithRemainder, CaseAnalysis, ProofByContradiction
+* solutionConcept:1:TRM_PerfectSquares,TRM_DivisionWithRemainder,TRM_CaseAnalysis,TRM_ProofByContradiction
 
 </small>
 
@@ -549,7 +550,7 @@ var būt vienāds ar $100a_{1}$?
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerSequences
-* _hasSolutionConcept: PositiveIntegers, NumberSequence, FibonacciLikeSequence, LinearDiophantine
+* solutionConcept:1:TRM_PositiveIntegers,TRM_NumberSequence,TRM_FibonacciLikeSequence,TRM_LinearDiophantine
 
 </small>
 
@@ -594,7 +595,7 @@ virsotnēm šajos punktos mediānu krustpunkta koordinātas arī ir veseli skait
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerLattices
-* _hasSolutionConcept: WholeIntegers, Triangle, TriangleSpecialLines, DivisibilityRelation, ModularArithmetic, PigeonholePrinciple
+* solutionConcept:1:TRM_WholeIntegers,TRM_Triangle,TRM_TriangleSpecialLines,TRM_DivisibilityRelation,TRM_ModularArithmetic,TRM_PigeonholePrinciple
 
 </small>
 
@@ -689,7 +690,8 @@ $x_{1}^{3}+x_{2}^{3}+x_{3}^{3}$ vērtība?
 * questionType:
 * domain:
 * _subdomain: DOM_ParametrizedEquations
-* _hasSolutionConcept: PolynomialAndRoots, VietasFormulas, PositiveIntegers
+* solutionConcept:1:TRM_PolynomialAndRoots,TRM_VietasFormulas
+* solutionConcept:2:TRM_PolynomialAndRoots,TRM_VietasFormulas
 
 </small>
 
@@ -763,7 +765,8 @@ $OE^{2}=OB^{2}+2 \cdot OB \cdot BE$.
 * questionType:
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
-* _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, Triangle, PythagoreanTheorem
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_Triangle
+* solutionConcept:2:TRM_CircleAndDisk,TRM_Triangle,TRM_PythagoreanTheorem
 
 </small>
 
@@ -842,7 +845,7 @@ vērtība nav naturāla skaitļa kvadrāts!
 * questionType:Prove
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
-* _hasSolutionConcept: PositiveIntegers, PerfectSquares, ModularArithmetic, PeriodicSequence
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PerfectSquares,TRM_ModularArithmetic,TRM_PeriodicSequence
 
 </small>
 
@@ -903,7 +906,7 @@ ir iracionāli!
 * domain:Alg
 * method:MTH_PigeonholePrincipleBasic
 * _subdomain: DOM_NumberRepresentation
-* _hasSolutionConcept: IrrationalAndReals, GraphConcept, PigeonholePrinciple, ProofByContradiction
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_GraphConcept,TRM_PigeonholePrinciple,TRM_ProofByContradiction
 
 </small>
 
@@ -947,7 +950,7 @@ nenegatīvi veseli skaitļi, ir $2019$.
 * questionType:FindExample,FindExample
 * domain:NT
 * _subdomain: DOM_NumericConstructions
-* _hasSolutionConcept: PositiveIntegers, EvenOddParity, PrimeNumbers, DivisibilityRelation, CoprimeIntegers, FrobeniusType
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_FrobeniusType
 
 </small>
 

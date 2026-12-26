@@ -270,7 +270,7 @@ liekanų skaičių pažymėkime $d$.
 <small>
 
 * question:Prove
-* concepts:remainder,sum
+* statementConcept:TRM_DivisionWithRemainder,TRM_SumConcept
 
 </small>
 

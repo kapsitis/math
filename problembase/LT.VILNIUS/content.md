@@ -282,7 +282,7 @@ iš $p$. Įrodykite, kad $p+q+1$ – sudėtinis skaičius.
 
 <small>
 
-* concepts:prime,composite-number,divisibility
+* statementConcept:TRM_PrimeNumbers,TRM_CompositeNumbers,TRM_DivisibilityRelation
 
 </small>
 

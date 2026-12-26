@@ -61,7 +61,7 @@ Pierādīt, ka šajā virknē nav skaitļa $5$.
 * questionType:QTY_Prove
 * domain:NT
 * sameAs:LV.OTHER.TST.1986.10.1
-* concepts:recurrent-sequence,primes,divisibility
+* statementConcept:TRM_RecurrentSequence,TRM_PrimeNumbers,TRM_DivisibilityRelation
 
 </small>
 
@@ -153,7 +153,6 @@ ka kopā ir $1961$ lapiņa. Pierādiet, ka zēns ir kļūdījies.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:recurrent-sequence
 
 </small>
 
@@ -172,7 +171,7 @@ nav vienādu locekļu, kuri ir lielāki par $1$.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:recurrent-sequence
+* statementConcept:TRM_RecurrentSequence
 
 </small>
 
@@ -191,7 +190,7 @@ Pierādiet, ka neviens naturāls skaitlis nepieder abām virknēm.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:recurrent-sequence
+* statementConcept:TRM_RecurrentSequence
 
 </small>
 
@@ -210,7 +209,7 @@ kur pēc kārtas ir uzrakstīti cipari $1, 2, 3, 4$?
 
 * questionType:QTY_Decide
 * domain:NT
-* concepts:recurrent-sequence
+* statementConcept:TRM_RecurrentSequence
 
 </small>
 
@@ -228,7 +227,7 @@ locekļu ar Fibonači virkni.
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* concepts:fibonacci-sequence,arithmetic-progression
+* statementConcept:TRM_FibonacciLikeSequence,TRM_ArithmeticProgression
 
 </small>
 
@@ -250,7 +249,7 @@ Apgalvojumu pamatot.
 
 * questionType:QTY_Decide
 * domain:NT
-* concepts:recurrent-sequence
+* statementConcept:TRM_RecurrentSequence
 
 </small>
 
@@ -268,7 +267,7 @@ nav nekāda naturāla skaitļa kvadrāts.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:primes,full-square,power
+* statementConcept:TRM_PerfectSquares,TRM_PowerConcept
 
 </small>
 
@@ -285,7 +284,7 @@ nav naturāla skaitļa pakāpe ar kāpinātāju, lielāku par $1$.
 * questionType:QTY_Prove
 * domain:NT
 * sameAs:LV.OTHER.TST.1986.10.1
-* concepts:primes,full-power
+* statementConcept:TRM_PrimeNumbers,TRM_PerfectPowers
 
 </small>
 
@@ -318,7 +317,7 @@ ir bezgalīgi daudz saliktu skaitļu.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:power
+* statementConcept:TRM_PowerConcept
 
 </small>
 
@@ -339,7 +338,7 @@ ir salikti skaitļi.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:power
+* statementConcept:TRM_PowerConcept
 
 </small>
 
@@ -357,7 +356,7 @@ ir salikts skaitlis.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:power
+* statementConcept:TRM_PowerConcept
 
 </small>
 
@@ -373,7 +372,7 @@ $n \in \mathbb{N}$ ir bezgalīgi daudz saliktu skaitļu.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:power
+* statementConcept:TRM_PowerConcept
 
 </small>
 
@@ -390,7 +389,7 @@ Pierādiet, ka šajā virknē ir bezgalīgi daudz saliktu skaitļu.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:composite-numbers
+* statementConcept:TRM_CompositeNumbers
 
 </small>
 
@@ -415,7 +414,7 @@ ir savā starpā vienādi.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:arithmetic-mean
+* statementConcept:TRM_ArithmeticMean
 
 </small>
 
@@ -436,7 +435,7 @@ skaitļu virkni, kas sastāv tikai no nullēm.
 
 * questionType:QTY_Prove
 * domain:NT
-* concepts:power,absolute-value
+* statementConcept:TRM_PowerConcept,TRM_AbsoluteValue
 
 </small>
 
