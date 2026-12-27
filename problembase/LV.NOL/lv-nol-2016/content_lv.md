@@ -8,6 +8,7 @@ $$\frac{5}{16}; \frac{\square}{5}; \frac{3}{4}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_LCM,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -44,6 +45,7 @@ Kāds ir mazākais iegūtais skaitlis, kas dalās ar **(A)** $8$; **(B)** $18$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_EvenOddParity,TRM_CoprimeIntegers
 * _readingDifficulty: low
@@ -85,6 +87,7 @@ malas garums ir $1~\mathrm{cm}$, ir nepieciešami, lai aplīmētu visu šo figū
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_BasicSolids,TRM_Tiling
 * solutionConcept:2:TRM_BasicSolids,TRM_Tiling
@@ -133,6 +136,7 @@ $$\begin{aligned}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EquationSystem,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -162,6 +166,7 @@ dalījuma līnijas ietu pa rūtiņu līnijām!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Tiling,TRM_QuadrilateralFamilies,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -193,6 +198,7 @@ Olafam. Cik naudas ir katram brālim?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -236,6 +242,7 @@ Kāds ir mazākais iegūtais skaitlis, kas dalās ar **(A)** $9$; **(B)** $24$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_CoprimeIntegers
 * _readingDifficulty: low
@@ -276,6 +283,7 @@ $3;\ 4;\ 5;\ 6;\ 7;\ 8;\ 9;\ 10$ vienības!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Polygon,TRM_LatticeGrid,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -307,6 +315,7 @@ vieglāko, gan pašu smagāko monētu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TotalOrder,TRM_SetPartition,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -357,6 +366,7 @@ pareizu reizināšanas piemēru! Neviens skaitlis tajā nedrīkst sākties ar $0
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -406,6 +416,7 @@ nekā Bruno, Cildai ir vairāk naudas nekā Aivaram, Dainai - vairāk nekā Cild
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_TotalOrder,TRM_Counterexample
 * _readingDifficulty: low
@@ -448,6 +459,7 @@ kas dalās ar $99$.
 * topic:DivisibilityRuleFor11
 * topic:DivisibilityRulesOther
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum,TRM_CoprimeIntegers
 * _readingDifficulty: low
@@ -492,6 +504,7 @@ sakrīt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_AxialSymmetry,TRM_Polygon,TRM_Rotation
 * _readingDifficulty: low
@@ -524,6 +537,7 @@ pārējām? Pašu monētu atrast nav nepieciešams.
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * seeAlso:LV.NOL.2019.7.2
 * seeAlso:LV.SOL.2020.9.3
@@ -576,6 +590,7 @@ izpildās vienādības $a+b=cd$ un $ab=c+d$ ?
 * topic:NumTheoryExtremeElement
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_WholeIntegers,TRM_ExistenceVsUniversal
 * solutionConcept:2:TRM_EquationSystem,TRM_ExistenceVsUniversal
@@ -629,6 +644,7 @@ Aprēķini izteiksmes $\sqrt{a-b}+\sqrt{b-c}+\sqrt{c-d}+\sqrt{d-a}$ vērtību!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_LinearInequality,TRM_TotalOrder
 * _readingDifficulty: low
@@ -665,6 +681,7 @@ $104$. Pierādi, ka otrais skaitlis $BURBUĻUVANNA$ nedalās ar $56$.
 
 * topic:DivisibilityRulesFor2And4
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation
@@ -722,6 +739,7 @@ $P$ atrodas uz $AD,\ Q$ - uz $BC$ un $PQ=QD$. Pierādīt, ka $DP=2AP$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_TriangleSpecialLines
 * _readingDifficulty: low
@@ -758,6 +776,7 @@ pati sevi krustot vai pieskarties.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * method:1:MTH_AuxiliaryColoring
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Polygon
@@ -805,6 +824,7 @@ tieši $3$ centi nevar iegūt pēc PVN pievienošanas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_FunctionConcept,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -847,6 +867,7 @@ koordinātas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_InverseProportion,TRM_QuadraticEquation,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -892,6 +913,7 @@ vairākus (vismaz divus), kuru summa dalās ar $4$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,NT
 * solutionConcept:1:TRM_ModularArithmetic,TRM_DivisionWithRemainder,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -953,6 +975,7 @@ Aprēķināt $\sphericalangle BAC$ lielumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
@@ -1002,6 +1025,7 @@ Cik partijas izspēlēja Uzrocis?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_Counting
 * solutionConcept:1:TRM_EvenOddParity,TRM_FiniteSequenceArrangement
@@ -1041,6 +1065,7 @@ vērtība būtu $0$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PerfectSquares,TRM_DivisibilityRelation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -1089,6 +1114,7 @@ $1 \cdot 4+2 \cdot 7+3 \cdot 10+\cdots+n \cdot(3n+1)=n(n+1)^{2}$.
 * topic:SequenceGaps
 * topic:NumTheoryMathInduction
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * method:3:MTH_InductionStepOne
@@ -1170,6 +1196,7 @@ tā, ka to summa vai starpība dalās ar $5$.
 * topic:ModularArithmetic
 * topic:NumTheoryPigeonhole
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1209,6 +1236,7 @@ punktā $S$. Pierādīt, ka $PS=SQ$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1244,6 +1272,7 @@ Uzrocis - $17$. Kurš zaudēja sestajā partijā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1272,6 +1301,7 @@ pēc kārtas ir $n;\ n+1;\ n+2;\ n+3;\ n+4;\ n+5;\ n+6;\ n+7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1304,6 +1334,7 @@ Atrisināt nevienādību $x^{2}+3kx-k>0$ visām parametra $k$ vērtībām!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1345,6 +1376,7 @@ divus tādus, ka to summa vai starpība dalās ar $13$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_PigeonholeBasic
 * _questionType: QTY_ProveUniversal
@@ -1398,6 +1430,7 @@ trijstūri $ABF$ un $CDF$ ir līdzīgi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1436,6 +1469,7 @@ atdod savu vietu tam, kurš iepriekšējo partiju nespēlēja. Beigās izrādij�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1470,6 +1504,7 @@ vienmēr var panākt, lai iegūtajam vienādojumam ir vismaz viena vesela sakne?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1497,6 +1532,7 @@ Noteikt funkcijas $y=\sqrt{5 \cdot 2^{x}-3^{x}}$ definīcijas kopu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1524,6 +1560,7 @@ $b$ ir pirmskaitļi, lielāko kopīgo dalītāju!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1590,6 +1627,7 @@ $\sphericalangle ABD+\sphericalangle BDC=90^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1633,6 +1671,7 @@ Uzrocis - $14$ partijās. Cik partijas izspēlēja katrs no viņiem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1668,6 +1707,7 @@ Kurš skaitlis ir lielāks: $\log _{2015} 2016$ vai $\log _{2016} 2017$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -11,7 +11,8 @@ Skaitlis $2022$ dalās ar savu ciparu summu. Šī īpašība piemīt arī skaitl
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -41,7 +42,8 @@ Skaitlis $100^{100}$ ir
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -67,7 +69,8 @@ Ja katru kvadrāta malu pagarināsim par $10\%$, tad
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -95,7 +98,8 @@ Vismaz viens perpendikulāru diagonāļu pāris ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -135,7 +139,8 @@ Skaitli $18$ var izteikt kā summu
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -163,7 +168,8 @@ Punkts $P$ atrodas vienādmalu trijstūra $ABC$ iekšpusē, turklāt izpildās v
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -197,7 +203,8 @@ Eksistē tāds reāls skaitlis $x$, ka nekādi divi no skaitļiem $x$, $x^2$, $x
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -227,7 +234,8 @@ Kvadrātu $5\times 5$ var sagriezt taisnstūros, no kuriem katra izmēri ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -259,7 +267,8 @@ Punkts $P$ atrodas četrstūra $ABCD$ iekšpusē, turklāt trijstūri $ABP$ un $
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -297,7 +306,8 @@ Naturālam skaitlim $m$ ir tieši $3$ pozitīvi dalītāji, bet naturālam skait
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -327,7 +337,8 @@ Daļu, kuras skaitītājs ir $1$, bet saucējs ir pozitīvs vesels skaitlis, sau
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -349,7 +360,8 @@ Tieši septiņas kāda kuba šķautnes nokrāsoja sarkanā krāsā. No tā izrie
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -391,7 +403,8 @@ Eksistē tādi pozitīvi veseli skaitļi $a$, $b$, $c$, kuriem skaitļi $a+b$, $
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -425,7 +438,8 @@ Badmintona turnīrā piedalījās $6$ cilvēki, katri divi cilvēki izspēlēja 
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -457,7 +471,8 @@ Nogriežņi $AC$ un $BD$ krustojas punktā $P$, turklāt $AP<CP$ un $BP<DP$. No 
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

@@ -5,6 +5,7 @@ Atrast $7$ saliktus trīsciparu skaitļus, katram no kuriem ciparu reizinājums 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Vai var uzzīmēt plaknē $7$ starus tā, lai katrs no tiem krustotu tieši divu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -56,6 +58,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -80,6 +83,7 @@ Pierādīt, ka naturālos skaitļus no $1$ līdz $29$ ieskaitot var tā uzrakst�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -106,6 +110,7 @@ Uz tāfeles uzrakstīti skaitļi $2$; $4$; $6$. Ar vienu gājienu atļauts nodz�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -137,6 +142,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -166,6 +172,7 @@ Vai naturālos skaitļus no $1$ līdz $25$ ieskaitot var izrakstīt rindā katru
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -190,6 +197,7 @@ Uzzīmēt a) desmitstūri, b) piecpadsmitstūri ar īpašību: uz katras taisnes
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -222,6 +230,7 @@ Cik no iedomātajiem skaitļiem var būt dažādi?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -248,6 +257,7 @@ Naturālā skaitlī $x$ katrs nākošais cipars ir lielāks par iepriekšējo. P
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -286,6 +296,7 @@ $$(a-b)^3+(b-c)^3+(c-a)^3.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -315,6 +326,7 @@ Pierādīt: ja $n \ge 7$ un $n$ – nepāra skaitlis, tad skaitli $n^2$ var izsa
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -341,6 +353,7 @@ Trīs smagākās loma zivis kopā svēra $35\%$ no visa loma. Pēc to pārdošan
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -371,6 +384,7 @@ Pierādīt, ka trijstūros $AMK$, $BNM$, $CKN$ ievilkto riņķa līniju centri a
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -399,6 +413,7 @@ No $10$ cilvēkiem katrs ir ienaidā ar augstākais $4$ citiem. Pierādīt, ka c
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -430,6 +445,7 @@ Pierādīt, ka $x \cdot y<a \cdot b$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -457,6 +473,7 @@ Pierādīt, ka otrais trijstūris ir šaurleņķu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -489,6 +506,7 @@ Kādi skaitļi bija uzrakstīti uz lapiņām?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -517,6 +535,7 @@ Pierādīt, ka ap trijstūriem $ABC$ un $ABH$ apvilkto riņķa līniju rādiusi 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -549,6 +568,7 @@ Taisnstūris sastāv no $5\cdot 15$ vienādām kvadrātiskām rūtiņām. Pierā
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -577,6 +597,7 @@ No $8$ policistiem jāizveido $4$ pāri nakts dežūrai. Cik dažādu sadalījum
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -603,6 +624,7 @@ Pierādīt, ka taisnes $AM$, $BN$ un $CK$ krustojas vienā punktā.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -641,6 +663,7 @@ Kādiem naturāliem skaitļiem $n$ piemīt īpašība: jebkuriem divu $n$ dalīt
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -675,6 +698,7 @@ $$x^2y^2\left(x^2+y^2-3\right)\ge -1.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -711,6 +735,7 @@ Pierādiet, ka otrais spēlētājs var panākt, lai pirmais neuzvarētu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -743,6 +768,7 @@ b) Dots, ka $\sin x=\sin y$. Vai noteikti $\sin 4x=\sin 4y$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -779,6 +805,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -826,6 +853,7 @@ dalās ar $323$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -882,6 +910,7 @@ Dots vienādsānu trijstūris $ABC$, kur $AB=AC$. Tā iekšpusē ņemts punkts $
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -918,6 +947,7 @@ Regulāra $2n$-stūra virsotnēs ierakstīti naturāli skaitļi no $1$ līdz $2n
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

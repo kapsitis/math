@@ -11,7 +11,8 @@ Spēļu kauliņš ir kubs, un uz katras tā skaldnes ir cits punktu skaits no 1 
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -37,7 +38,8 @@ Kāda vienādsānu trijstūra iekšējā leņķa lielums ir $45^\circ$. No tā i
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -65,7 +67,8 @@ Skaitļi $a$ un $b$ ir pozitīvi, turklāt skaitlis $a$ ir vesels, bet skaitlis 
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -91,7 +94,8 @@ Eksistē tāds skaitļa 2025 pozitīvs dalītājs, kas ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -117,7 +121,8 @@ Trijstūrī $ABC$ malas $AB$ garums ir 1. No virsotnes $C$ pret taisni $AB$ novi
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -155,7 +160,8 @@ Dots kvadrāts $ABCD$ ar malas garumu 1. Šī kvadrāta diagonāles krustojas pu
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -187,7 +193,8 @@ Mareka akvārijā katra zivtiņa ir vienā no trim krāsām: zelta, sarkanā vai
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -215,7 +222,8 @@ Eksistē skaitļa 21 vesels daudzkārtnis, kura decimālajā pierakstā
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -247,7 +255,8 @@ Eksistē taisnleņķa trijstūris ar malu garumiem $a$, $b$, $c$, kurā
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -277,7 +286,8 @@ Naturālos skaitļus no 1 līdz 6 uzrakstīja uz kuba skaldnēm, katru uz citas 
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -303,7 +313,8 @@ Skaitļi $a$, $b$ ir pozitīvi un mazāki nekā 1. No tā izriet, ka
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -329,7 +340,8 @@ Eksistē divas dažādas skaitļa 3 pakāpes ar pozitīviem veseliem kāpinātā
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -359,7 +371,8 @@ Dots trijstūris $ABC$, kurā $BC=2\cdot AC$. Punkts $D$ atrodas šī trijstūra
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -401,7 +414,8 @@ Pozitīvam veselam skaitlim $n$ ir šāda īpašība: $n$-ciparu skaitlis, kura 
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -437,7 +451,8 @@ b) punktā piemērs $n=1$ ir vienīgais. Var pierādīt, ka, ja skaitlis $n$ apm
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

@@ -5,6 +5,7 @@ Punkti $A$ un $B$ atrodas uz vienas upes. Plosts aizpeld no $A$ uz $B$ $24$ stun
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -73,6 +74,7 @@ Trijstūra $ABC$ malu garumi ir $a$, $b$, $c$. Tā iekšpusē ņemts punkts $P$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -106,6 +108,7 @@ Dots, ka $n$ -- naturāls skaitlis. Pierādīt, ka $3n+2$ un $7n+5$ ir savstarp�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -128,6 +131,7 @@ Plaknē novilktas četras taisnes, starp kurām nekādas divas taisnes nav paral
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -154,6 +158,7 @@ Dotas deviņas monētas, astoņas no tām vienāda svara, bet devītā -- smagā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -182,6 +187,7 @@ No daļu pāra $\left(\frac{a}{b}, \frac{c}{d}\right)$ ir iespējams iegūt jebk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -208,6 +214,7 @@ Dots izliekts piecstūris. Tā diagonāles nošķeļ no piecstūra trijstūrus, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -254,6 +261,7 @@ Pierādīt, ka vienādojumam $x^2-6y^2=1$ ir bezgalīgi daudz atrisinājumu natu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -276,6 +284,7 @@ Doti $20$ punkti, no kuriem nekādi $3$ punkti neatrodas uz vienas taisnes. Daž
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -305,6 +314,7 @@ Naturālie skaitļi no $1$ līdz $65$ kaut kādā kārtībā uzrakstīti rindā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -347,6 +357,7 @@ Volejbola turnīrā piedalījās $14$ komandas. Katra ar katru spēlēja vienu r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -371,6 +382,7 @@ Aprēķināt $f\left(\frac{1}{m}\right)+f\left(\frac{2}{m}\right)+\cdots+f\left(
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -407,6 +419,7 @@ Kubs, kura šķautnes garums ir $a$, rotē ap savu diagonāli. Aprēķināt rot�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -429,6 +442,7 @@ Dots lineāls, kuram ir tikai viena taisna mala un tās garums nepārsniedz $1$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -451,6 +465,7 @@ Pierādīt, ka eksistē tikai galīgs skaits tādu naturālu skaitļu $n$, ka sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

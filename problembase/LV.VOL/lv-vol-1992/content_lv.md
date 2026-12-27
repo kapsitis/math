@@ -7,6 +7,7 @@ $$x^2+x=\frac{2}{x^2+x+1}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Pirmajā martā $10$ veikalos šokolādi “Ezis” pārdeva par vienādu cenu. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -51,6 +53,7 @@ Jānim ir vairākas apaļas senlaiku monētas; nevienas monētas diametrs nepār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -85,6 +88,7 @@ Pusriņķa diametrs ir $AB$; uz tā pagarinājuma aiz punkta $B$ ņemts punkts $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -115,6 +119,7 @@ Doti $n$ akmeņi ar masām $1\ \mathrm{kg}$, $2\ \mathrm{kg}$, $3\ \mathrm{kg}$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -141,6 +146,7 @@ Trīs skaitļi veido aritmētisku progresiju, un to kvadrāti arī veido aritmē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -163,6 +169,7 @@ Dots izliekts četrstūris $ABCD$. Caur diagonāļu $AC$ un $BD$ viduspunktiem v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +216,7 @@ Noskaidrot, vai $a_{1000}$ dalās ar $11$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -231,6 +239,7 @@ Dots fiksēts leņķis ar virsotni $O$. Uz tā malām izvēlamies pa punktam $A$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -267,6 +276,7 @@ Apskatām plaknē slēgtu lauztu līniju, kurai katri divi blakus posmi ir savst
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -312,6 +322,7 @@ eksistē atvasinājums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -334,6 +345,7 @@ Pierādīt, ka eksistē izliekts sešstūris, kuru var sagriezt tieši $1992$ vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -360,6 +372,7 @@ Telpā dotas $3$ pa pāriem šķērsas taisnes. Pierādīt, ka var novilkt taisn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -382,6 +395,7 @@ Funkcijas $f(x)$ argumenti un vērtības ir naturāli skaitļi. Zināms, ka tā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -406,6 +420,7 @@ Divas riņķa līnijas krustojas punktos $M$ un $N$. Uz vienas riņķa līnijas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -436,6 +451,7 @@ $$\operatorname{tg} x+\operatorname{ctg} x=1.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -464,6 +480,7 @@ Trapecē $ABCD$ (pamati $AD$ un $BC$) zināms, ka $AC=BC+AD$ un leņķis starp d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -494,6 +511,7 @@ $$(n+1)^k-1=n!.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -524,6 +542,7 @@ Sfēra pieskaras visām trijstūra piramīdas šķautnēm. Pierādīt, ka tie tr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -546,6 +565,7 @@ Vagonā brauc $9$ cilvēki. Katrs no tiem prot ne vairāk kā $3$ valodas. Jebku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

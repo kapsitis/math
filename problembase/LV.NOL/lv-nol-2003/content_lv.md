@@ -5,6 +5,7 @@ Vai naturālos skaitļus no $1$ līdz $20$ ieskaitot var sadalīt $2$ grupās pa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Kvadrāts sastāv no $6 \times 6$ vienādām kvadrātiskām rūtiņām. Griežot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -67,6 +69,7 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $5$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -96,6 +99,7 @@ Vai tukšajās rūtiņās var ierakstīt pa vienam naturālam skaitlim tā, lai 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -122,6 +126,7 @@ Turnīrā katrs dalībnieks ar katru citu sacentās tieši vienu reizi. Par uzva
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -144,6 +149,7 @@ Rindā stāv vairāki zēni. Pēteris stāv tieši rindas vidū. Jānis stāv ai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -166,6 +172,7 @@ Kvadrāts sastāv no $8 \cdot 8$ vienādām kvadrātiskām rūtiņām. Griežot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -194,6 +201,7 @@ Rindā izrakstīti visi $10$ cipari, katrs vienu reizi (pirmais cipars nav $0$).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -224,6 +232,7 @@ Vai tukšajās rūtiņās var ierakstīt pa vienam naturālam skaitlim tā, lai 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -254,6 +263,7 @@ Tabula sastāv no $4 \cdot 4$ vienādām kvadrātiskām rūtiņām. Katrā rūti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -283,6 +293,7 @@ Koordinātu plaknē atzīmēti $4$ punkti. Vai var gadīties, ka katriem diviem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -305,6 +316,7 @@ Sešu nogriežņu garumi visi ir dažādi un katrs izsakās ar veselu skaitu cen
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -327,6 +339,7 @@ Piecu pēc ārējā izskata vienādu monētu masas ir $1$ g, $2$ g, $3$ g, $5$ g
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -349,6 +362,7 @@ Kādu mazāko daudzumu no skaitļiem $1$; $2$; $3$; ...; $12$; $13$ var izsvītr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -375,6 +389,7 @@ Valstī ir $p$ politiķi un $z$ žurnāli. Kādu rītu katrs žurnāls rakstīja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -404,6 +419,7 @@ Dots, ka $x+y=z+t$ un $x+z=y+t$. Pierādīt, ka $x^2+z=t^2+y$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -432,6 +448,7 @@ Plāksnītes drīkst saskarties, bet nedrīkst pārklāties.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -461,6 +478,7 @@ Kādu mazāko daudzumu no naturāliem skaitļiem $1; 2; 3; \ldots; 12$ var izsv�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -489,6 +507,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -511,6 +530,7 @@ Uz tāfeles sākotnēji uzrakstīti pozitīvi skaitļi $a$ un $b$. Jebkurā brī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -533,6 +553,7 @@ Jānis uzrakstīja $n$ pēc kārtas sekojošus naturālus skaitļus. Neviens no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -557,6 +578,7 @@ Dots, ka $ABCD$ un $AEFG$ ir paralelogrami; punkti $B$, $D$, $E$, $G$ atrodas uz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -579,6 +601,7 @@ Dots, ka $a$ un $b$ – kaut kādi skaitļi. Pierādīt, ka $a^2+ab+b^2 \geq 6(a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -625,6 +648,7 @@ Dots kvadrāts, kas sastāv no $5 \times 5$ vienādām kvadrātiskām rūtiņām
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveUniversal
@@ -672,6 +696,7 @@ Kas uzvar, pareizi spēlējot, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner
@@ -703,6 +728,7 @@ Dots, ka $x$ un $y$ – naturāli skaitļi. Vai var gadīties, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -730,6 +756,7 @@ $$|x-1|+|x+1|+\bigl||x-1|-|x+1|\bigr|=2(|x|+1)$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -764,6 +791,7 @@ Ievērojam, ka $a+b+|a-b|=2\cdot\max(a,b)$. Tāpēc vienādības kreisajā pusē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -802,6 +830,7 @@ Vai to var izdarīt, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -827,6 +856,7 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa. Tajā uzzīmēts daudzstūris,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -855,6 +885,7 @@ Andris izvēlējās $5$ dažādus naturālus skaitļus un katriem diviem izvēl�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -884,6 +915,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -911,6 +943,7 @@ Dots, ka $ABC$ – šaurleņķu trijstūris, bet $BEFC$ un $ACMN$ – kvadrāti,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -941,6 +974,7 @@ Ir zināms, ka skaitlis $38$ ir mazākais naturālais skaitlis, kura kvadrāts b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_FindOptimal
@@ -971,6 +1005,7 @@ Lai iekļūtu pilī, kurā ļaunais burvis tur nolaupīto Sniegbaltīti, jāatbi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -997,6 +1032,7 @@ Skaitļu virknē pirmais un otrais loceklis abi ir $1$, bet katrs nākošais vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -1025,6 +1061,7 @@ Taisnleņķa trijstūrī $ABC$ no taisnā leņķa virsotnes novilkts augstums $C
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1065,6 +1102,7 @@ Dots, ka $a$, $b$, $c$, $d$ – reāli skaitļi, kam pastāv sakarības $a^2 + b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1095,6 +1133,7 @@ Plakne sadalīta vienādās kvadrātiskās rūtiņās ar malas garumu $1$; rūti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1126,6 +1165,7 @@ Vai eksistē tādas $12$ ģeometriskas progresijas, kas sastāv no reāliem skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

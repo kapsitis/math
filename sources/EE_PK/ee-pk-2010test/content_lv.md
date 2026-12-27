@@ -4,8 +4,9 @@ Skaitlis $a$ veido $2000\%$ no skaitļa $b$. Atrodi dalījumu $b : a$.
 
 <small>
 
-* answer:$1:20$
-* questionType:ShortAnswer
+* answer:1/20
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -20,8 +21,9 @@ Skaitļus $-\frac{1}{6}$, $\frac{1}{7}$, $-\frac{1}{4}$, $\frac{1}{5}$ un $-\fra
 
 <small>
 
-* answer:$-\frac{1}{6}$
-* questionType:ShortAnswer
+* answer:-1/6
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -36,8 +38,9 @@ No gadskaitļa $2010$ pirmajiem diviem cipariem veidotais skaitlis $20$ ir tieš
 
 <small>
 
-* answer:$2211$
-* questionType:ShortAnswer
+* answer:2211
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -52,8 +55,9 @@ Atrodi mazāko naturālo skaitli, ar kuru reizinot skaitli $600$, iegūst kāda 
 
 <small>
 
-* answer:$6$
-* questionType:ShortAnswer
+* answer:6
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -70,8 +74,9 @@ Rūtiņu tīklā ieraksta naturālos skaitļus no $1$ līdz $10$, kā parādīts
 
 <small>
 
-* answer:$21$
-* questionType:ShortAnswer
+* answer:21
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -97,8 +102,10 @@ Uz vienādsānu trijstūra $ABC$ pamata $BC$ izvēlas punktu $D$, un uz sānu ma
 
 <small>
 
-* answer:$80^\circ$
-* questionType:ShortAnswer
+* answer:80
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -115,8 +122,10 @@ Atrodi burta $N$ laukumu, ja vienas rūtiņas laukums ir $1$ laukuma vienība.
 
 <small>
 
-* answer:$18$ laukuma vienības
-* questionType:ShortAnswer
+* answer:18
+* answerUnit:laukuma vienības
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -134,7 +143,8 @@ Taisnleņķa trijstūra $ABC$ virsotnes $A$ koordinātas ir $(-3;1)$, taisnā le
 <small>
 
 * answer:$(-3;1)$, $(-2;-2)$ un $(4;0)$
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -155,8 +165,10 @@ Riņķa rādiusi $OA$ un $OB$ ir perpendikulāri, un punkts $C$ dala rādiusu $O
 
 <small>
 
-* answer:$(\pi-1)\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:$\pi-1$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -173,8 +185,10 @@ Kvadrāts ar horizontālu līniju sadalīts uz pusēm. Katra puse savukārt sada
 
 <small>
 
-* answer:$60$ cm
-* questionType:ShortAnswer
+* answer:60
+* answerUnit:cm
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -189,8 +203,9 @@ Kurš no skaitļiem $a$, $b$, $c$, $d$, $e$ ir lielākais, ja $a = \frac{1}{3} +
 
 <small>
 
-* answer:$d$
-* questionType:ShortAnswer
+* answer:d
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerChoice
 
 </small>
 
@@ -206,7 +221,8 @@ Gadskaitlim 2010 ir šāda īpašība: pirmais cipars ir lielāks par otro, otra
 <small>
 
 * answer:1098
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -222,7 +238,8 @@ Atrodi mazāko naturālo skaitli, ar kuru skaitlis 2520 nedalās.
 <small>
 
 * answer:11
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -240,7 +257,8 @@ Rūtiņu tīklā ieraksta naturālos skaitļus no 1 līdz 9, kā parādīts zīm
 <small>
 
 * answer:15
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -262,8 +280,10 @@ Cik liels ir leņķis, kas veido 25% no sava blakusleņķa?
 
 <small>
 
-* answer:$36^\circ$
-* questionType:ShortAnswer
+* answer:36
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -280,8 +300,10 @@ Uz vienādmalu trijstūra malām konstruēti taisnstūri. Atrodi ar lociņu atz�
 
 <small>
 
-* answer:$360^\circ$
-* questionType:ShortAnswer
+* answer:360
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -298,8 +320,10 @@ Taisnstūra $ABCD$ diagonāle ir taisnstūra $ACEF$ mala, un punkts $D$ atrodas 
 
 <small>
 
-* answer:$90\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:90
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -321,7 +345,8 @@ Vienādsānu trapeces $ABCD$ pamata $AB$ galapunktu koordinātas ir $A(-3;-1)$ u
 <small>
 
 * answer:$(-3;-1)$, $(1;3)$, $(5;3)$, $(-3;-5)$
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -342,8 +367,10 @@ Uz riņķa rādiusa $OA$ konstruēts pusriņķis. Atrodi tumši iekrāsotās fig
 
 <small>
 
-* answer:$(14\pi + 6)\ \mathrm{cm}$
-* questionType:ShortAnswer
+* answer:$14\pi + 6$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -360,8 +387,10 @@ Kvadrāts sadalīts četros vienādos kvadrātos, no kuriem katrs savukārt sada
 
 <small>
 
-* answer:$120\ \mathrm{cm}$
-* questionType:ShortAnswer
+* answer:120
+* answerUnit:cm
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -377,7 +406,8 @@ Cik reizes vismaz pēc kārtas jāuzraksta skaitlis $2010$, lai izveidotos skait
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -393,7 +423,8 @@ Atrodi skaitļu $1 \cdot 2 \cdot 3 \cdot 4 \cdot 5 \cdot 6$ un $6^3$ lielāko ko
 <small>
 
 * answer:72
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -409,7 +440,8 @@ Atrodi pozitīvu skaitli $n$, kuram $2009 \cdot 2011 + 1 = n^2$.
 <small>
 
 * answer:2010
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -427,7 +459,8 @@ Rūtiņu tīklā ieraksta naturālos skaitļus no $1$ līdz $10$, kā parādīts
 <small>
 
 * answer:24
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -449,8 +482,10 @@ Cik liels ir vienādsānu trijstūra virsotnes leņķis, ja tas veido $1600\%$ n
 
 <small>
 
-* answer:$160^\circ$
-* questionType:ShortAnswer
+* answer:160
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -467,8 +502,10 @@ Uz riņķa līnijas ar centru $O$ atrodas punkti $A$, $B$, $C$ un $D$, turklāt 
 
 <small>
 
-* answer:$70^\circ$
-* questionType:ShortAnswer
+* answer:70
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -489,8 +526,10 @@ Atrodi ar lociņiem atzīmēto sešu leņķu lielumu summu.
 
 <small>
 
-* answer:$1440^\circ$
-* questionType:ShortAnswer
+* answer:1440
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -508,7 +547,8 @@ Rombam triju virsotņu koordinātas ir $(-1; 0)$, $(1; 2)$ un $(2; -1)$. Uzrakst
 <small>
 
 * answer:$(-2;3)$
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -533,8 +573,10 @@ Uz trijstūra $ABC$ malām $AB$ un $BC$ ņem punktus $M$ un $N$ tā, ka $|AM| = 
 
 <small>
 
-* answer:$36\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:36
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -551,8 +593,10 @@ Zīmējumā parādīts taisnstūra paralēlskaldņa virsmas izklājums, kurā ka
 
 <small>
 
-* answer:$240\ \mathrm{cm}^3$
-* questionType:ShortAnswer
+* answer:240
+* answerUnit:cm^3
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

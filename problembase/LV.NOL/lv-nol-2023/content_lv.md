@@ -11,6 +11,7 @@ vienu veidu, kā to var izdarīt.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_PeriodicSequence,TRM_FiniteSequenceArrangement,TRM_VariableExpression,TRM_ArithmeticMean
 * _readingDifficulty: medium
@@ -66,6 +67,7 @@ taciņas var krustoties. Vai iespējams, ka no mājiņām iziet attiecīgi:
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
@@ -110,6 +112,7 @@ ja tās var uzlikt vienu uz otras tā, ka abas figūras sakrīt
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation
@@ -142,6 +145,7 @@ summu tā, lai katru divu šo skaitļu summa dalītos ar trešo skaitli!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_NumberPartitions,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -180,6 +184,7 @@ sarkanās un zilās monētas, ja sākumā ir dota viena sarkana monēta?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * method:1:MTH_InvariantFixed
@@ -221,6 +226,7 @@ būtu patiesa!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_ContinuedFractions,TRM_PositiveIntegers,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -262,6 +268,7 @@ krustoties. Vai iespējams, ka no mājiņām iziet attiecīgi:
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
@@ -305,6 +312,7 @@ otras tā, ka abas figūras pilnīgi sakrīt (figūras var pagriezt un apmest ot
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Rotation,TRM_AxialSymmetry,TRM_LatticeGrid
@@ -338,6 +346,7 @@ ar atlikušo skaitli?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_NumberPartitions,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -385,6 +394,7 @@ Vai, vairākkārt izpildot šādus gājienus, no skaitļa $17$ var iegūt:
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_FixedInvariant
 * method:1:MTH_InvariantFixed
@@ -438,6 +448,7 @@ būtu ierakstīti rūtiņās ar kopīgu malu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_LatticeGrid,TRM_GraphConcept,TRM_WalkPathCycle,TRM_HamiltonianPath
 * _readingDifficulty: medium
@@ -470,6 +481,7 @@ $5$ citām lampiņām?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_SetPartition
@@ -515,6 +527,7 @@ un $AD=3$. Pierādīt, ka $CD>2$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_Polygon
@@ -554,6 +567,7 @@ ir tikpat ciparu, cik skaitlim $n^{3}$?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_PerfectSquares,TRM_PerfectCubes
 * _readingDifficulty: low
@@ -605,6 +619,7 @@ ja sākumā kastē atrodas:
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * method:1:MTH_InvariantPeriodic
@@ -655,6 +670,7 @@ Pietiek parādīt vienu veidu, kā to var izdarīt.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PeriodicSequence,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -714,6 +730,7 @@ nedraudzējas. Vai var gadīties, ka **(A)** $m=11$, **(B)** $m=10$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_BipartiteGraph
@@ -768,6 +785,7 @@ ka $AM = AK = AC$. Zināms, ka $AK \perp MC$. Aprēḳināt trijstūra $ABC$ le�
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
@@ -817,6 +835,7 @@ pagriezt un apmest otrādi).
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation,TRM_AxialSymmetry
@@ -852,6 +871,7 @@ Cik bieži Mārtiņš satiek Sandri?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DirectProportion,TRM_VariableExpression
 * solutionConcept:2:TRM_DirectProportion,TRM_LCM
@@ -922,6 +942,7 @@ $x$; $x+2$; $x+4$; $x+6$; $x+8$ vienlaicīgi var būt pirmskaitḷi?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_LastDigit
 * _readingDifficulty: low
@@ -974,6 +995,7 @@ katram rūķim ir tieši $9$ draugi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
@@ -1008,6 +1030,7 @@ Zināms, ka $CD \| BX$. Aprēķināt $AD$ garumu, ja $BX=3, BC=7$ un $CD=6$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
@@ -1055,6 +1078,7 @@ $$\left(x^{4}+1\right)\left(y^{4}+1\right)=4 x^{2} y^{2}$$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * solutionConcept:1:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_NecessarySufficient
@@ -1129,6 +1153,7 @@ negaisa?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -1180,6 +1205,7 @@ ir racionāls vai iracionāls!
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1225,6 +1251,7 @@ kas var būt atzīmēti uz papīra lapas?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1265,6 +1292,7 @@ Aprēḳināt četrstūra $ABHC$ laukumu, ja $AH = BC = 8$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * method:2:MTH_AuxiliaryElement
@@ -1316,6 +1344,7 @@ $p<N$ skaitlis $N+2p$ arī ir pirmskaitlis!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1356,6 +1385,7 @@ Kāds var būt komandu skaits, kas piedalījās šajā turnīrā?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1419,6 +1449,7 @@ Pierādīt, ka $x^{2}+y^{2}+\frac{1}{2} \geq x+y$ visiem reāliem $x$ un $y$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1470,6 +1501,7 @@ trīs rūḳus, kas visi savā starpā draudzējas, ja šajā zemē ir
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionNonexistence,MTH_PigeonholeBasic
 * _questionType:A: QTY_DecideUniversal
@@ -1528,6 +1560,7 @@ ja $\frac{AE}{EB}=\frac{2}{5}$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:2:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
@@ -1582,6 +1615,7 @@ nav izsakāms formā $36n+8$, kur $n$ ir naturāls skaitlis!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ContradictionNonexistence
 * method:2:MTH_ContradictionNonexistence
@@ -1663,6 +1697,7 @@ naturālo skaitļu permutācijas!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1719,6 +1754,7 @@ $$x^{2}+y^{2}+z^{2}+a \geq x + 2y + 3z$$
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_FindOptimal
@@ -1765,6 +1801,7 @@ visas $3$ partijas, vai nevienu partiju, ja turnīrā piedalās
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * _questionType:A: QTY_DecideUniversal
@@ -1812,6 +1849,7 @@ un $E$. Pierādīt, ka $AD < 2AE$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1863,6 +1901,7 @@ formā $27n+11$, kur $n$ ir naturāls skaitlis.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1946,6 +1985,7 @@ ka visas kastes ir tukšas?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure

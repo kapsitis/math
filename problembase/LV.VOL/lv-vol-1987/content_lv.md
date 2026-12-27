@@ -15,6 +15,7 @@ ir atrisinājums.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -41,6 +42,7 @@ Trapecē $ABCD$ mala $AD$ ir pamats. Dots, ka $AB=BC$, $AC=CD$, $AD=BC+CD$. Apr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -79,6 +81,7 @@ Tā kā $ACD$ ir vienādsānu trijstūris, tad $\angle CDE = \angle CAD = \alpha
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -112,6 +115,7 @@ Katrs plaknes punkts var būt nokrāsots baltā vai melnā krāsā. Punktu krās
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -142,6 +146,7 @@ Kādiem naturāliem $n$ skaitlis $\underbrace{144444\ldots 44}_{n}$ ir naturāla
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +178,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -212,6 +218,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindAll
@@ -241,6 +248,7 @@ Izliektā sešstūrī $ABCDEF$ dots, ka $AB\parallel CF$, $CD\parallel BE$, $EF\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -280,6 +288,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -306,6 +315,7 @@ Identitāti pierāda, pakāpeniski konstruējot vienādības labajā un kreisaj�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -338,6 +348,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -370,6 +381,7 @@ Dotas četras monētas: $1$, $2$, $3$ un $5$ kap. Zināms, ka tieši viena no t�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -400,6 +412,7 @@ Izliektā četrstūrī $ABCD$ pastāv vienādība $AB=CD$; turklāt diagonāļu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -432,6 +445,7 @@ Dots, ka $a>0$, $a+b\geq 0$, $a+b+c\geq 0$, $a+b+c+d\geq 0$. Pierādīt, ka vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -460,6 +474,7 @@ Klases vakarā neviens zēns nedejoja ar visām meitenēm, bet katra meitene dej
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -487,6 +502,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -521,6 +537,7 @@ Riņķa līnija neiet ne caur vienu izliekta $1987$-stūra virsotni, un tai ar k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -549,6 +566,7 @@ $1987$ vieninieki uzrakstīti rindā. Pirmos divus skaitļus nosvītro un rindas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -577,6 +595,7 @@ Vai, šķeļot ar plakni daudzskaldni, kuram ir $6$ virsotnes, var šķēlumā i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -599,6 +618,7 @@ Pēc klases vakara skolēni steidzās mājās un steigā sajauca cepures. Savu k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

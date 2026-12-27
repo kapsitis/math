@@ -13,6 +13,7 @@ Aprēķināt $f(8065)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -57,6 +58,7 @@ Pierādīt, ka katram naturālam $n$ balto dalītāju nav mazāk nekā melno.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -108,6 +110,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +158,7 @@ Trijstūra leņķu lielumi ir $\frac{\pi}{7}$, $\frac{2\pi}{7}$ un $\frac{4\pi}{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -197,6 +201,7 @@ Atrisināt uzdevumu, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

@@ -9,7 +9,8 @@ $$
 <small>
 
 * answer:8
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -42,7 +43,8 @@ $$
 <small>
 
 * answer:$((1 + 2)\cdot 3 - 4) : 5 = 1$
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -58,7 +60,8 @@ Skaitli 222000000999 dala ar skaitli 111. Cik ciparu ir dalījumā?
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -74,7 +77,8 @@ Sareizina visus nepāra skaitļus, sākot ar skaitli 1 un beidzot ar skaitli 200
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -91,8 +95,10 @@ Dots $\angle AOB = 58^\circ$ un $\angle AOC = 24^\circ$ (sk. zīmējumu). $OB_1$
 
 <small>
 
-* answer:$17^\circ$
-* questionType:ShortAnswer
+* answer:17
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -109,8 +115,10 @@ Kvadrāta katra mala sadalīta trīs vienādās daļās. Tumši iekrāsotā čet
 
 <small>
 
-* answer:10 cm
-* questionType:ShortAnswer
+* answer:10
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -130,7 +138,8 @@ Punkti $A$, $B$ un $C$ atrodas uz vienas taisnes, un punkti $K$ un $L$ atrodas �
 <small>
 
 * answer:16
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -148,7 +157,8 @@ Uz rūtiņu papīra atzīmēti 13 punkti, kā parādīts zīmējumā. Cik ir kva
 <small>
 
 * answer:11
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -175,7 +185,8 @@ Jaunajā kompaktdiskā ir dziesmas gan igauņu, gan krievu valodā. Vairāk nek�
 <small>
 
 * answer:21
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -193,7 +204,8 @@ No kuba ar izmēriem $3 \times 3 \times 3$ izņemti daži vienības kubi un ieg�
 <small>
 
 * answer:15
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -209,7 +221,8 @@ Skaitļi $A$, $B$, $C$, $D$ un $E$ ir pieci pēc kārtas sekojoši naturāli ska
 <small>
 
 * answer:42
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -227,7 +240,8 @@ $$1 : 2 + 3 : 4 : 5 = 4.$$
 <small>
 
 * answer:$1 : ((2 + 3) : 4 : 5) = 4$
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -242,8 +256,10 @@ Juku, kārtojot drēbju skapi, atklāja, ka pusei no viņa kreisās rokas cimdie
 
 <small>
 
-* answer:60%
-* questionType:ShortAnswer
+* answer:60
+* answerUnit:%
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -259,7 +275,8 @@ Visus pirmskaitļus, kas nav lielāki par 2009, sareizina. Atrodi reizinājuma v
 <small>
 
 * answer:0
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -275,7 +292,8 @@ Cik ir tādu naturālu skaitļu $m$, ka kādam naturālam skaitlim $n$ izpildās
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -292,8 +310,10 @@ Divi kvadrāti pārklājas, kā parādīts zīmējumā. Atrodi leņķu $x$ un $y
 
 <small>
 
-* answer:$180^\circ$
-* questionType:ShortAnswer
+* answer:180
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -314,8 +334,10 @@ Kvadrāta katra mala sadalīta piecās vienādās daļās. Tumši iekrāsotā č
 
 <small>
 
-* answer:10 cm
-* questionType:ShortAnswer
+* answer:10
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -338,8 +360,10 @@ Nogrieznis sadalīts četrās daļās tā, ka pirmās daļas garums ir vienāds 
 
 <small>
 
-* answer:12 cm
-* questionType:ShortAnswer
+* answer:12
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -357,7 +381,8 @@ Uz rūtiņu papīra atzīmēti 9 punkti, kā parādīts zīmējumā. Cik ir tād
 <small>
 
 * answer:28
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -384,7 +409,8 @@ No kuba ar izmēriem $3 \times 3 \times 3$ izņemti daži vienības kubi un ieg�
 <small>
 
 * answer:48
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -404,7 +430,8 @@ Skaitļi $A$, $B$, $C$, $D$ un $E$ ir pieci pēc kārtas sekojoši naturāli ska
 <small>
 
 * answer:42
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -420,7 +447,8 @@ Atrodi pirmo 2009 pozitīvo nepāra skaitļu vidējo aritmētisko.
 <small>
 
 * answer:2009
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -436,7 +464,8 @@ Pirmskaitļiem $p$ un $q$ ir spēkā vienādība $4p + 11q = 66$. Atrodi skaitļ
 <small>
 
 * answer:13
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -452,7 +481,8 @@ Cik ir tādu veselu skaitļu $m$, ka kādam veselam skaitlim $n$ izpildās $m^n 
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -468,7 +498,8 @@ Izteiksmē $(a + b + c + d)(a + b - c - d)$ atver iekavas un savelk līdzīgos l
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -484,7 +515,8 @@ No vienā reklāmas pauzē parādītajiem klipiem mazāk nekā 50%, bet vairāk 
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -501,8 +533,10 @@ Divi kvadrāti pārklājas, kā parādīts zīmējumā. Atrodi leņķu $x$ un $y
 
 <small>
 
-* answer:$270^\circ$
-* questionType:ShortAnswer
+* answer:270
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -526,7 +560,8 @@ Kvadrāta katra mala sadalīta četrās vienādās daļās. Tumši iekrāsoto tr
 <small>
 
 * answer:11 : 5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -543,8 +578,10 @@ Uz pusriņķa līnijas ar diametru $KL$ un centru $O$ atrodas punkti $A$ un $B$ 
 
 <small>
 
-* answer:$55^\circ$
-* questionType:ShortAnswer
+* answer:55
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -566,7 +603,8 @@ Cik ir tādu taisnleņķa trijstūru, kuru visas virsotnes atrodas dotā kuba vi
 <small>
 
 * answer:48
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

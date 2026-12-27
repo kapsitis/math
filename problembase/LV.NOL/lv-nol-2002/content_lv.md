@@ -5,6 +5,7 @@ Vai naturālos skaitļus no $1$ līdz $9$ ieskaitot var sadalīt trijās grupās
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Klasē mācās vairāki bērni. Katram no tiem ir zilas, brūnas vai pelēkas ac
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ Uz galda atrodas $6$ aizslēgtas kastītes un $6$ dažādas atslēgas. Ir zinām
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +74,7 @@ Kvadrāts sastāv no $6 \cdot 6$ vienādām kvadrātiskām rūtiņām. Griežot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -109,6 +113,7 @@ Ziemassvētkos Andris $5$ reizes iegriezās saldumu veikalā. Katru reizi pārde
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -135,6 +140,7 @@ Dots, ka $a$, $b$ un $c$ - naturāli skaitļi. Pierādiet, ka vismaz viens no sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -157,6 +163,7 @@ Velēnu vecītis uzdāvināja Maijai lādīti ar $24$ rubīniem, $24$ smaragdiem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -179,6 +186,7 @@ Kvadrāts sastāv no $8\cdot 8$ vienādām kvadrātiskām rūtiņām. Griežot p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -207,6 +215,7 @@ Pa apli izrakstīti $64$ naturāli skaitļi (starp tiem var būt arī vienādi).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +238,7 @@ Sūnu ciemā ir tikai viena taisna iela, uz kuras atrodas autobusu pieturas. Cie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -257,6 +267,7 @@ Dots, ka neviens no skaitļiem $a$, $b$, $c$ nav $0$. Pierādīt, ka vismaz vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -279,6 +290,7 @@ Kādu mazāko daudzumu naturālu skaitļu var uzrakstīt uz papīra lapas, lai b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +315,7 @@ Uz tāfeles uzrakstīti naturālie skaitļi no $3$ līdz $10$ ieskaitot, katrs v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -326,6 +339,7 @@ Vai noteikti eksistē četrstūris, kura malas vienādas ar četriem no šiem se
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -348,6 +362,7 @@ Andris, Jānis un Pēteris sacentās, skrienot pa apļveida trasi vienā virzien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -378,6 +393,7 @@ $$x^2+(xy-1)^2=0.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -400,6 +416,7 @@ Andris un Jānis spēlē spēli. Viņi pamīšus izdara pa vienam gājienam; sā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -432,6 +449,7 @@ Vai izrauto lappušu numuru summa var būt $1000$, ja tiek izrautas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -461,6 +479,7 @@ Trijstūrī $\triangle ABC$ malas $BC$ viduspunkts ir $M$. Taisne, kas caur $M$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -497,6 +516,7 @@ Kubs sastāv no $4 \cdot 4 \cdot 4$ vienādiem gaiša koka kubiņiem. Kuba ārpu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -526,6 +546,7 @@ Jānis uzrakstīja $n$ pēc kārtas sekojošus naturālus skaitļus. Neviens no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -556,6 +577,7 @@ Pierādīt, ka $C_1D_1-A_1B_1=1$, ja $A_1,B_1,C_1,D_1$ ir to perpendikulu pamati
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -588,6 +610,7 @@ Punkts $C$ ir nogriežņa $AB$ iekšējs punkts. Vienādmalu trijstūri $\triang
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -620,6 +643,7 @@ Ar $p(n)$ apzīmēsim naturāla skaitļa $n$ ciparu reizinājumu. Piemēram, $p(
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -651,6 +675,7 @@ Profesors Cipariņš katru dienu pierāda ne vairāk kā $10$ jaunas teorēmas. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -686,6 +711,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -720,6 +746,7 @@ Divas riņķa līnijas krustojas punktos $A$ un $B$. Novilkta taisne, kas krusto
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -746,6 +773,7 @@ Naturālu skaitļu $m$ un $n$ lielākais kopīgais dalītājs ir $d$, bet mazāk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -772,6 +800,7 @@ Pierādīt, ka trijstūru $BMS$ un $DLS$ laukumi ir vienādi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -804,6 +833,7 @@ Kāds ir mazākais gājienu skaits, ar kuru var apēst visas konfektes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -832,6 +862,7 @@ Kādiem naturāliem $k$ skaitlis $k^k+1$ ir pirmskaitlis, kas mazāks par $10^{1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -860,6 +891,7 @@ Andris izvēlējās $5$ dažādus naturālus skaitļus un katriem diviem izvēl�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -890,6 +922,7 @@ Pierādīt, ka taisne $XY$ dala uz pusēm nogriezni $BD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -917,6 +950,7 @@ $$\left|\sqrt{a^2+b^2}-\sqrt{a^2+c^2}\right|\le |b-c|$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -943,6 +977,7 @@ Izliekta $n$-stūra virsotnēs kaut kādā kārtībā ierakstīti naturāli skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -975,6 +1010,7 @@ Dots, ka $\sin x$ - racionāls skaitlis. Vai $\sin 2x$ var būt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1015,6 +1051,7 @@ patvaļīgiem reāliem skaitļiem $x$, $y$, $z$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1043,6 +1080,7 @@ Rombā $ABCD$ zināms, ka $\angle BAD = 60^{\circ}$. Par paralelogramu $DXYZ$ zi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1073,6 +1111,7 @@ Kvadrāts sastāv no $10\times 10$ rūtiņām; katra rūtiņa var būt balta vai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1110,6 +1149,7 @@ Caur trijstūra piramīdas katru virsotni un to triju šķautņu viduspunktiem, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal

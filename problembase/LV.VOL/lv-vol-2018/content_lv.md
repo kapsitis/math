@@ -7,6 +7,7 @@ Pierādīt, ka katrai no šīm kvadrātfunkcijām minimālā vērtība ir nulle!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Extremes
 * solutionConcept:1:TRM_QuadraticFunction,TRM_QuadraticEquation,TRM_PolynomialAndRoots
@@ -74,6 +75,7 @@ vismaz divi dod vienādus atlikumus!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Congruences
 * solutionConcept:1:TRM_DivisionWithRemainder
@@ -123,6 +125,7 @@ būs kaimiņi arī jaunajā izvietojumā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_GridReorder
 * solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept
@@ -174,6 +177,7 @@ $BMC$ laukumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Area
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
@@ -233,6 +237,7 @@ kaudzītē?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * method:1:MTH_InductionConstruction
@@ -270,6 +275,7 @@ x+2y<\frac{15}{2}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerConditions
 * solutionConcept:1:TRM_WholeIntegers,TRM_EquationSystem,TRM_LinearInequality,TRM_QuadraticFunction
@@ -314,6 +320,7 @@ Aprēķināt $AD$ garumu, ja $AK=6,\ AM=3$ un $\sphericalangle KAM=60^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
@@ -377,6 +384,7 @@ lielāks nekā $10$.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor3And9
@@ -449,6 +457,7 @@ vismaz viens *karaliskais neizšķirts*, **(B)** vismaz divi
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_ExistenceVsUniversal,TRM_Counterexample
@@ -492,6 +501,7 @@ mazākais).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumericSets
 * solutionConcept:1:TRM_PositiveIntegers,TRM_UnorderedSelection,TRM_FiniteSet
@@ -573,6 +583,7 @@ Atrisināt nevienādību $|||x-2|-3|-7|<5$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Inequalities
 * solutionConcept:1:TRM_PositiveAndNegative,TRM_LinearInequality
@@ -630,6 +641,7 @@ ka $AO \perp BE$ !
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_TriangleSpecialLines
@@ -675,6 +687,7 @@ lielāks nekā $10$.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_ArithmeticProgression
@@ -736,6 +749,7 @@ z^{3}+4z=5x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * solutionConcept:1:TRM_EquationSystem,TRM_PolynomialAndRoots,TRM_FunctionConcept
@@ -777,6 +791,7 @@ jau atrodas. Vai, veicot šādus gājienus, iespējams iztukšot **(A)** vienu m
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * method:1:MTH_InvariantFixed
@@ -831,6 +846,7 @@ $\frac{a-b}{c}+\frac{b-c}{a}+\frac{c-a}{b}$ vērtību!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AlgebraicOperations
 * solutionConcept:1:TRM_VariableExpression
@@ -863,6 +879,7 @@ punktos $P$ un $R$. Pierādīt, ka $DP=PR=RF$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
@@ -903,6 +920,7 @@ Atrisināt veselos skaitļos vienādojumu $x^{6}+3x^{3}+1=y^{4}$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * solutionConcept:1:TRM_WholeIntegers,TRM_PerfectCubes,TRM_PerfectSquares
@@ -945,6 +963,7 @@ dalās ar $6$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * method:1:MTH_AuxiliaryColoring
@@ -998,6 +1017,7 @@ Pierādīt, ka, veicot šādus gājienus, vienmēr iespējams iztukšot vienu no
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumericGamesAndAlgorithms
 * method:1:MTH_InvariantMonovariant

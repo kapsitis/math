@@ -6,6 +6,7 @@ $640000$ dalītāji.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindAll
@@ -38,6 +39,7 @@ $f(q) \leq 0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Inequalities
 * _questionType: QTY_ProveUniversal
@@ -83,6 +85,7 @@ Pierādīt, ka $A_{1}A_{2}+B_{1}B_{2}+C_{1}C_{2}=AB+BC+CA$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -114,6 +117,7 @@ lielākais iespējamais skolēnu skaits?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_FindOptimal
@@ -150,6 +154,7 @@ traukā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindValue
@@ -195,6 +200,7 @@ ka ir tāda pilsēta, kurā ir vismaz $9$ biroji.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * _questionType: QTY_ProveExistence
@@ -223,6 +229,7 @@ $p+6,\ p+10,\ q+4,\ q+10$ un $p+q+1$ arī ir pirmskaitļi?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_FindAll
@@ -256,6 +263,7 @@ $\sphericalangle AMB=\sphericalangle CMD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -303,6 +311,7 @@ $\frac{1}{\sqrt{1}+\sqrt{2}}+\frac{1}{\sqrt{3}+\sqrt{4}}+\frac{1}{\sqrt{5}+\sqrt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -339,6 +348,7 @@ var būt arī savā starpā vienādas)?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_NumericSets
 * _questionType: QTY_FindOptimal
@@ -386,6 +396,7 @@ $$\frac{m}{b}=\frac{n(n-1)}{a(a-1)}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CountingObjects
 * _questionType: QTY_ProveUniversal
@@ -420,6 +431,7 @@ pieņemt $a_{2006}$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_RealSequences
 * _questionType: QTY_FindAll
@@ -448,6 +460,7 @@ Atrisināt naturālos skaitļos vienādojumu $(x+y)(xy+1)=2^{z}$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll
@@ -497,6 +510,7 @@ diametrs.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -546,6 +560,7 @@ būtu ierakstīti vienādi skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_FindAll
@@ -578,6 +593,7 @@ $\left(1+\mbox{tg}\ 1^{\circ}\right)\left(1+\mbox{tg}\ 2^{\circ}\right)\left(1+\
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_ProveUniversal
@@ -615,6 +631,7 @@ kuras vērtībām ir tādas, kas atšķiras no $0$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * sameAs: LV.VOL.1982.11.4
 * _subdomain: DOM_FunctionalEquationsReal
@@ -668,6 +685,7 @@ līnijai, krusto taisni $AB$ punktā $G$. Pierādīt, ka $GS \perp CI$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles, DOM_Triangles
 * _questionType:A: QTY_ProveUniversal
@@ -707,6 +725,7 @@ $n+3$. Kādas ir iespējamās $n$ vērtības?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindAll
@@ -776,6 +795,7 @@ skaldne, kuras kontūru var apiet, ejot pa malām bultiņu norādītajos virzien
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * _questionType:A: QTY_ProveUniversal

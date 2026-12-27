@@ -5,6 +5,7 @@ Trīs meitenēm kopā bija 120 konfektes. No sākuma Jūlija iedeva Nellijai un 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Jānītis vēlas 1. att. redzamo figūru sadalīt 4 vienādos daudzstūros, grie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -59,6 +61,7 @@ Uzrakstiet tādu deviņciparu skaitli, kuram visi cipari ir dažādi un katrs sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -98,6 +101,7 @@ Alise mežā satika 5 rūķīšus. Katrs no viņiem vai nu vienmēr saka paties�
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -126,6 +130,7 @@ Kādu mazāko skaitu mazo trijstūrīšu var nokrāsot melnus tā, lai katram ma
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -150,6 +155,7 @@ $4 \times 4$ rūtiņu tabulā ierakstīti 16 veseli skaitļi (ne obligāti daž�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -186,6 +192,7 @@ Figūras var būt arī pagrieztas vai apmestas otrādi, bet tās nevar pārklāt
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -223,6 +230,7 @@ Pēc sacensībām izrādījās, ka neviens no ekspertiem nav kļūdījies. Kād�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -258,6 +266,7 @@ Divi $n$-ciparu skaitļi katrs satur visus ciparus no $1$ līdz $n$ ieskaitot. V
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -284,6 +293,7 @@ Kādu taisnstūru ar veseliem malu garumiem ir vairāk: ar perimetru 2024 vai ar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -313,6 +323,7 @@ $4 \times 4$ rūtiņu tabulā ierakstīti 16 veseli skaitļi (ne obligāti daž�
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -351,6 +362,7 @@ Vai iespējams noklāt 9. att. redzamās figūras ar 8. att. redzamajām figūr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -381,6 +393,7 @@ Piecās kastēs kopā ir 21 bumbiņa, bumbiņu skaits jebkurās divās kastēs i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -411,6 +424,7 @@ $3 \times 3$ punktu režģī (skat. 12. att.) 5 no punktiem nokrāsoti sarkani. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -449,6 +463,7 @@ Kādu lielāko skaitu dažādu naturālu skaitļu var uzrakstīt uz tāfeles tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -481,6 +496,7 @@ Dots izliekts četrstūris $ABCD$, tā diagonāles krustojas punktā $O$, zinām
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -510,6 +526,7 @@ Vai iespējams noklāt 18. att. redzamās figūras ar 17. att. redzamajām figū
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -539,6 +556,7 @@ Doti naturāli skaitļi $a$ un $b$, kuriem ir spēkā $34a = 43b$. Pierādīt, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -564,6 +582,7 @@ Viens aiz otra uzrakstīti 9 veseli (ne noteikti dažādi) skaitļi. Zināms, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -612,6 +631,7 @@ Sākumā uz tāfeles ir uzrakstīts skaitlis 1234. Pēteris un Lote spēlē spē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -636,6 +656,7 @@ Uz paralelograma $ABCD$ malas $AB$ atlikts punkts $E$ tāds, ka $AE : EB = 1 : 2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -661,6 +682,7 @@ Vai izteiksmi $(2 + 1)(2^2 + 1)(2^4 + 1)(2^8 + 1) ... (2^{128} + 1)$ var izteikt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -696,6 +718,7 @@ Dots naturāls skaitlis $N$. Elza kartē uzzīmēja 99 pilsētas un savienoja t�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -726,6 +749,7 @@ Atrast visus tādus naturālos skaitļus $n$, ka **(A)** $n! - 8$; **(B)** $n! -
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -789,6 +813,7 @@ Dots trijstūris $ABC$ ar $\angle A = 120^\circ$. Uz $\angle BAC$ bisektrises at
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -816,6 +841,7 @@ Dots taisnleņķa trijstūris $ABC$ ar leņķiem $\angle C = 90^\circ$ un $\angl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -841,6 +867,7 @@ Māris izvēlējās trīs dažādus pozitīvus reālus skaitļus $a, b, c$ un uz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -894,6 +921,7 @@ No 24 melniem un 25 baltiem kubiņiem ir izveidots “tornis”, saliekot kubiņ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -920,6 +948,7 @@ Dots izliekts četrstūris $ABCD$, kuram $\angle CBD = 2 \angle CAD$ un $\angle 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -956,6 +985,7 @@ Atrast visus naturālos skaitļus $n$, kuriem vienlaicīgi izpildās šādas div
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -985,6 +1015,7 @@ Uz šaurleņķu trijstūra $ABC$ malas $AB$ atlikts punkts $D$, un uz malas $AC$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1018,6 +1049,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1045,6 +1077,7 @@ Secinām, ka $x = 1$, no pirmā vienādojuma izriet, ka $y = 1$ un no otrā vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1073,6 +1106,7 @@ Rūtiņu tabulā $2026 \times 2026$ atzīmētas 2026 rūtiņas tā, ka katrā ri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1105,6 +1139,7 @@ Doti naturāli skaitļi $a$ un $b$ ar īpašību, ka $a + d(a) = b^2 + 2$, kur $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1132,6 +1167,7 @@ Dots kvadrāts $ABCD$, kura malas garums ir 12. Uz malas $AB$ atlikts punkts $E$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1165,6 +1201,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1228,6 +1265,7 @@ Atrast visus tādus naturālos skaitļus $n$, ka $n! - 144$ ir naturāla skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1278,6 +1316,7 @@ Doti sviras svari un 30 atsvari, kuru svars ir 1 kg, 2 kg, 3 kg, ..., 30 kg. Alf
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * topic: WeighingBalanceEquations
 * topic: Games
@@ -1305,6 +1344,7 @@ Tagad pierādīsim, ka Alfrēds var garantēt, ka $S$ nepārsniegs 45. Viņam j�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

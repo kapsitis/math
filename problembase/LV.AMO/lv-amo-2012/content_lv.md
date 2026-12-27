@@ -7,6 +7,7 @@ gadīties, ka viens skaitlis ir tieši septiņas reizes lielāks nekā otrs skai
 
 * topic:ExhaustionMethod
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -40,6 +41,7 @@ platleņķa trijstūri, ja tam ir viens plats leņķis un divi šauri leņķi.)
 * topic:CircleInscribedAngles
 * sameAs:LV.AMO.2011.5.3
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * statementConcept:TRM_SquareFigure,TRM_Triangle
 * solutionConcept:1:TRM_SquareFigure,TRM_Triangle,TRM_Polygon
@@ -74,6 +76,7 @@ $2$ baltas, vai $3$ zaļas, vai $4$ sarkanas pogas.
 
 * topic:NumTheoryPigeonholeNewSets
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: medium
@@ -108,6 +111,7 @@ mājā. (Lifts nevar uzbraukt augstāk par 24. stāvu un zemāk par 1. stāvu.)
 
 * topic:NumTheoryMathInduction
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_Procedure
 * solutionConcept:1:TRM_LinearDiophantine,TRM_StateSpaceProcess
@@ -147,6 +151,7 @@ saucam par vienādām figūrām.)
 
 * topic:SquareGridCutting
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_AxialSymmetry
 * _readingDifficulty: low
@@ -188,6 +193,7 @@ viens un tas pats skaitlis. Kāds tas ir?
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_Invariant
 * solutionConcept:1:TRM_PositiveIntegers,TRM_StateSpaceProcess
@@ -226,6 +232,7 @@ Sadali kvadrātu divos vienādos **(A)** sešstūros, **(B)** septiņstūros.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Polygon
 * _readingDifficulty: low
@@ -260,6 +267,7 @@ būtu vismaz viena zaļa rūtiņa?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -301,6 +309,7 @@ pirmskaitļi būtu dažādi?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_FiniteSequenceArrangement
@@ -344,6 +353,7 @@ palikt pāri)?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_FrobeniusType,TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
@@ -384,6 +394,7 @@ $ab(3a+5b)=1234567$?
 
 * topic:ModularParity
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_EquationConcept
 * subdomain:DOM_IntegerEquations
@@ -422,6 +433,7 @@ ir viens vesels nogrieznis)?
 
 * statementConcept:TRM_Triangle,TRM_PointLineSegmentRay
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * solutionConcept:1:TRM_Triangle,TRM_FiniteSet,TRM_UnorderedSelection
@@ -464,6 +476,7 @@ vienlaicīgi ar to, ja sarkanās automašīnas ātrums bija
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * solutionConcept:1:TRM_DirectProportion,TRM_LinearEquation
@@ -508,6 +521,7 @@ atšķirīgi)?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridOther
 * solutionConcept:1:TRM_BasicSolids,TRM_DissectionIntoCongruent,TRM_ExistenceVsUniversal
@@ -545,6 +559,7 @@ iet.
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Geom,Comb
 * subdomain:DOM_MakingMoves
 * solutionConcept:1:TRM_LatticePath,TRM_LatticeGrid,TRM_RecurrentSequence
@@ -587,6 +602,7 @@ būtu **(A)** $13$, **(B)** $14$.
 * topic:AlgorithmsOnSyntaxTrees
 * questionType:A: QTY_ConstructExample
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_ExpressionBuilding
 * solutionConcept:1:TRM_WholeIntegers,TRM_FiniteSequenceArrangement
@@ -620,6 +636,7 @@ $P$ līdz dotā trijstūra virsotnēm ir lielāka nekā puse no trijstūra perim
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * solutionConcept:1:TRM_Triangle
@@ -659,6 +676,7 @@ olimpiādē?
 * topic:BaricenterCoordinates
 * topic:NumTheoryInequalityMethod
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers
@@ -702,6 +720,7 @@ dalās ar $5$. Pierādi, ka visi uzrakstītie skaitļi dalās ar $5$.
 
 * topic:PeriodicRemainders
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * statementConcept:TRM_SumConcept,TRM_DivisibilityRelation
@@ -780,6 +799,7 @@ pret šo diagonāli ierakstīti vienādi skaitļi.)
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * method:1:MTH_ModularParity,MTH_SymmetryConfiguration
@@ -817,6 +837,7 @@ Atrodi vienu skaitli, kuram ir tieši $12$ veseli pozitīvi dalītāji.
 * topic:ModularArithmetic
 * topic:ModularArithmetic
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DivisorsSet
 * subdomain:DOM_Divisibility
@@ -851,6 +872,7 @@ $\sphericalangle BAC=\sphericalangle BMN$
 
 * topic:TriangleCongruence
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * statementConcept:TRM_Triangle
@@ -891,6 +913,7 @@ pirmskaitļi. Aprēķini $a$ skaitlisko vērtību.
 * topic:ModularArithmetic
 * topic:ModularArithmetic
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT,Alg
 * subdomain:DOM_ParametrizedEquations
 * statementConcept:TRM_QuadraticEquation,TRM_PrimeNumbers
@@ -929,6 +952,7 @@ ar $37$. Vai Pēteris vienmēr var uzvarēt?
 * topic:ModularArithmetic
 * topic:ModularArithmetic
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumericGamesAndAlgorithms
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
@@ -970,6 +994,7 @@ piecos vienlielos trijstūros.
 * topic:TriangleAreaBaseHeight
 * topic:Trapezoids
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * sameAs:LV.AMO.2013.9.1
 * subdomain:DOM_Quadrilaterals,DOM_CuttingCoversColoring
@@ -1009,6 +1034,7 @@ Pierādi: ja $p$ un $14p^{2}+1$ ir pirmskaitļi, tad $14p^{2}-1$ ir naturāla sk
 * topic:ModularArithmetic
 * topic:ModularArithmetic
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_PrimeNumbers
 * _questionType: QTY_ProveUniversal
@@ -1047,6 +1073,7 @@ Dots izliekts četrstūris $ABCD$, leņķi $DAB$ un $BCD$ ir plati. Pierādi, ka
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1075,6 +1102,7 @@ $x_{2}$ (t.i., $x_{1} \leq x_{3} \leq x_{2}$ vai $x_{2} \leq x_{3} \leq x_{1}$).
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1110,6 +1138,7 @@ $2^{\circ}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1146,6 +1175,7 @@ kopīgs tikai galapunkts, tie nekrustojas.)
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom,Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1177,6 +1207,7 @@ Pierādi, ka nav tāda naturāla skaitļa $n$, ka skaitlis $n^{2}-3n-1$ dalās a
 
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1204,6 +1235,7 @@ paralēls $B_{1}C$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1253,6 +1285,7 @@ $$\begin{aligned}
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1292,6 +1325,7 @@ Pierādi, ka izliektu $2012$-stūri nevar sadalīt $200$ izliektos $12$-stūros.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1326,6 +1360,7 @@ kuram visas virsotnes ir atzīmētie punkti?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom,Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1371,6 +1406,7 @@ no $1$ līdz $7$. Pierādi, ka $A$ nedalās ar $B$.
 
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1407,6 +1443,7 @@ ka $NQ$ iet caur trijstūriem $AMQ$ un $APN$ apvilkto riņķa līniju krustpunkt
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1443,6 +1480,7 @@ Atrisini vienādojumu $\lg x \cdot \lg (4-x)=\frac{1}{4}$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1472,6 +1510,7 @@ plaknē?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1502,6 +1541,7 @@ otrs nē?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

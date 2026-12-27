@@ -7,7 +7,8 @@ $$\frac{\frac{2}{3} + \frac{4}{5}}{\frac{2}{5} + \frac{1}{3}} =$$
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -23,7 +24,8 @@ Skaitļi $a$, $b$, $c$ un $d$ ir tādi, ka $a + b = 4$, $b + c = 5$ un $c + d = 
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -39,7 +41,8 @@ Ja gadskaitlī 2001 pirmos divus ciparus atdala no pārējiem ar punktu, to vara
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -55,7 +58,8 @@ Atrodi visus ciparus $x$, kuriem trīsciparu skaitlis $\overline{x0x}$ ir skait�
 <small>
 
 * answer:1, 2, 4, 5
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -70,8 +74,10 @@ Paipalas olas baltums veido 55% no olas masas, dzeltenums 33%, bet atlikusī da�
 
 <small>
 
-* answer:8,8 grami
-* questionType:ShortAnswer
+* answer:8.8
+* answerUnit:g
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -88,8 +94,10 @@ Paipalas olas čaumala ar masu 1,2 grami saskaņā ar uzdevuma nosacījumiem vei
 
 <small>
 
-* answer:$121^\circ$
-* questionType:ShortAnswer
+* answer:121
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -110,8 +118,10 @@ Skriešanas trase iet apkārt taisnstūrim $ABCD$ pa taisnstūra malām, turklā
 
 <small>
 
-* answer:0,75 km
-* questionType:ShortAnswer
+* answer:0.75
+* answerUnit:km
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -130,8 +140,10 @@ Bultas sākumpunkts atrodas riņķa centrā. Bultu pagriež ap šī riņķa cent
 
 <small>
 
-* answer:$140^\circ$
-* questionType:ShortAnswer
+* answer:140
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -148,8 +160,10 @@ Zīmējumā ir kvadrāts ar izmēriem 7 cm × 7 cm. Šī kvadrāta iekšpusē tu
 
 <small>
 
-* answer:$24\text{ cm}^2$
-* questionType:ShortAnswer
+* answer:24
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -169,7 +183,8 @@ Zināms, ka uz kauliņa skaldnēm ir visi punktu skaiti no 1 līdz 6, taču uz p
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -187,8 +202,9 @@ $$
 
 <small>
 
-* answer:$2$
-* questionType:ShortAnswer
+* answer:2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -210,8 +226,10 @@ Cepetis ir 2 reizes dārgāks par desertu, bet dzēriens 2 reizes lētāks par d
 
 <small>
 
-* answer:4 eiro
-* questionType:ShortAnswer
+* answer:4
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -226,8 +244,9 @@ Atrodi skaitļa 2020 lielākā un mazākā pirmreizinātāja dalījumu.
 
 <small>
 
-* answer:$50,5$
-* questionType:ShortAnswer
+* answer:50.5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -242,8 +261,9 @@ Cik skaitlim $2^8$ ir tādu naturālu dalītāju, no kuriem katrs ir kāda vesel
 
 <small>
 
-* answer:$5$
-* questionType:ShortAnswer
+* answer:5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -258,8 +278,9 @@ Ir trīs kārtis, uz katras kārts abām pusēm uzrakstīts pa vienam skaitlim. 
 
 <small>
 
-* answer:$4$
-* questionType:ShortAnswer
+* answer:4
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -278,8 +299,10 @@ Par zīmējumā apzīmētajiem leņķiem zināma vienādība $\alpha+\beta+\gamm
 
 <small>
 
-* answer:$55^\circ$
-* questionType:ShortAnswer
+* answer:55
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -296,8 +319,10 @@ Liels taisnstūris ar perimetru 60 cm sadalīts vienā kvadrātā un vienā tais
 
 <small>
 
-* answer:$189\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:189
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -316,8 +341,9 @@ Jüri ir universāls kalendārs, kas sastāv no pamatnes, kas rāda mēneša nos
 
 <small>
 
-* answer:$48$
-* questionType:ShortAnswer
+* answer:48
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -336,8 +362,10 @@ Zīmējumā ir kvadrāts ar izmēriem 8 cm $\times$ 8 cm. Šī kvadrāta iekšpu
 
 <small>
 
-* answer:$28\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:28
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -356,8 +384,10 @@ Augšējais ķermenis izveidots no 9 vienāda lieluma kubiem, un tā pilnas virs
 
 <small>
 
-* answer:$170\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:170
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -377,7 +407,8 @@ $$
 <small>
 
 * answer:-2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -395,8 +426,9 @@ Skaitļi $a$ un $b$ ir tādi, ka $a^2 + b^2 = 2ab$ un $a + b = 2,2$. Atrodi $a$.
 
 <small>
 
-* answer:1,1
-* questionType:ShortAnswer
+* answer:1.1
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -412,7 +444,8 @@ Nosacījums $a^2 + b^2 = 2ab$ ir ekvivalents vienādībai $a^2 - 2ab + b^2 = 0$ 
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -428,7 +461,8 @@ Cik skaitlim $9^9$ ir tādu naturālu dalītāju, no kuriem katrs ir kāda vesel
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -444,7 +478,9 @@ Olas dzeltenuma masa veido 50% no olas baltuma masas. Savukārt olas baltuma mas
 <small>
 
 * answer:40
-* questionType:ShortAnswer
+* answerUnit:%
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -461,8 +497,10 @@ Punkti $A$ un $D$ atrodas uz riņķa līnijas, kuras diametrs ir $BC$. Atrodi le
 
 <small>
 
-* answer:35°
-* questionType:ShortAnswer
+* answer:35
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -480,7 +518,8 @@ Zīmējumā ir divu riņķu ar kopīgu centru sektori, kuru centra leņķu atbil
 <small>
 
 * answer:75%
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -498,7 +537,8 @@ Uz stara $AB$ atzīmētie secīgie punkti atrodas $1$ cm attālumā viens no otr
 <small>
 
 * answer:4041
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -515,8 +555,10 @@ Diviem kvadrātiem ar malu garumiem attiecīgi $2$ cm un $5$ cm ir tieši viens 
 
 <small>
 
-* answer:8 cm^2
-* questionType:ShortAnswer
+* answer:8
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -538,7 +580,8 @@ Katrs no atzīmētajiem punktiem $A$, $B$, $C$, $D$, $E$ un $F$ ir kādu divu r�
 <small>
 
 * answer:C
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerChoice
 
 </small>
 

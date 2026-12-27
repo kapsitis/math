@@ -13,6 +13,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -47,6 +48,7 @@ Dots, ka $a$, $b$ un $c$ – reāli skaitļi, un visiem $x$ no intervāla $[0; 1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -91,6 +93,7 @@ Kādas ir mazākās apmācības izmaksas, ar kurām var garantēt, ka katru dien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -123,6 +126,7 @@ Kādam punkta $M$ stāvoklim uz $\omega$ nogriežņa $KN$ garums ir maksimālais
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -151,6 +155,7 @@ Cik nogriežņu izdosies novilkt? Vai novilkto nogriežņu skaits var būt atkar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -177,6 +182,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -201,6 +207,7 @@ Ja $a_1, a_2, a_3, \ldots, a_n, \ldots$ ir skaitļu virkne, tad apzīmēsim $s_n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +236,7 @@ Vai eksistē tāds izliekts daudzskaldnis, kura katrai skaldnei ir vismaz $6$ š
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -260,6 +268,7 @@ Joslā starp divām paralēlām taisnēm $t_1$ un $t_2$ doti četri punkti $A$, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -282,6 +291,7 @@ Uz lapas, kuras laukums ir $1$, uzkrituši $5$ dažādu krāsu traipi. Neviena t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -322,6 +332,7 @@ Dots, ka $m$ un $n$ naturāli skaitļi, $m>n$, $x$ – pozitīvs skaitlis, kas n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -352,6 +363,7 @@ Katra no izliekta četrstūra malām sadalīta trīs vienādās daļās. Pretēj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -388,6 +400,7 @@ Pierādīt, ka pēc turnīra nobeiguma var atrast vai nu trīs tādas komandas, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -414,6 +427,7 @@ Rūtiņu lapā uzzīmēts daudzstūris, kura malas iet pa rūtiņu līnijām. Ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -440,6 +454,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

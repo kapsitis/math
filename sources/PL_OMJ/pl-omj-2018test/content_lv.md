@@ -11,7 +11,8 @@ Veikalā „U Bronka” bikšu cena bija vienāda ar kleitas cenu. Bikšu cenu v
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -39,7 +40,8 @@ Skaitlis $6^6\cdot 12^{12}$ dalās ar
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -72,7 +74,8 @@ Eksistē tāds reāls skaitlis $x$, ka
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -98,7 +101,8 @@ Visas izliekta piecstūra $ABCDE$ malas ir vienāda garuma. No tā izriet, ka
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -130,7 +134,8 @@ Eksistē pozitīvs vesels skaitlis ar ciparu summu $2$, kas dalās ar
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -156,7 +161,8 @@ Vesels skaitlis $a$ dalās ar $6$, bet vesels skaitlis $b$ dalās ar $10$. No t�
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -184,7 +190,8 @@ Eksistē tāds vesels skaitlis $n$, ka skaitļa $n^2$ pēdējie divi cipari ir
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -210,7 +217,8 @@ Vienādmalu trijstūri var sagriezt
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -248,7 +256,8 @@ $6$ cilvēku grupas tikšanās laikā notika tieši $9$ rokasspiedieni, turklāt
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -288,7 +297,8 @@ Eksistē tādi reāli skaitļi $a$, $b$, $c$, ka starp skaitļiem $a\cdot b$, $b
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -322,7 +332,8 @@ Tieši $70\%$ kādas klases skolēnu mācās angļu valodu, tieši $50\%$ mācā
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -356,7 +367,8 @@ Eksistē tāds izliekts četrstūris, ka katra tā diagonāle sadala to divos
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -386,7 +398,8 @@ Pozitīva vesela skaitļa $n$ ciparu summa ir vienāda ar skaitļa $n$ ciparu sk
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -412,7 +425,8 @@ No kuba virsotnēm izvēlējās piecas. No tā izriet, ka starp izvēlētajiem p
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -444,7 +458,8 @@ Pozitīvi veseli skaitļi $a$, $b$, $c$ ir tādi, ka skaitļi $2^a$, $2^b$, $2^c
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

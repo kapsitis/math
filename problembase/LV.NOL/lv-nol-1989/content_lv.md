@@ -9,6 +9,7 @@ Kopā saliktas divas skalas. Iezīmes, kas uz pirmās skalas atbilst skaitļiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -35,6 +36,7 @@ Vai taisne var krustot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -64,6 +66,7 @@ Skaitlis $A$ ir divciparu skaitlis, un tam ir tieši $6$ dalītāji. Cik dalīt�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -86,6 +89,7 @@ Plaknē novilktas $5$ taisnes, starp kurām nav paralēļu; tās krustojas $10$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -112,6 +116,7 @@ Vai 39.2. zīm. parādītās tabulas rūtiņās var ierakstīt dažādus skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -140,6 +145,7 @@ Punkts ar koordinātām $(a,b)$ atrodas tajā koordinātu plaknes ceturtdaļā, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -164,6 +170,7 @@ Pierādīt, ka $x+y+z=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -188,6 +195,7 @@ Pa apli izrakstīti $10$ skaitļi: trīs "$-1$" un septiņi "$1$". Ar vienu gāj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -210,6 +218,7 @@ Pierādīt, ka $10a+b$ dalās ar $7$ tad un tikai tad, ja $a-2b$ dalās ar $7$ (
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -235,6 +244,7 @@ Starp katrām divām no dotām septiņām pilsētām nodibināta ekspresautobusa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -264,6 +274,7 @@ $$4(3(2x+1)+1)+1=x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -290,6 +301,7 @@ Pierādīt, ka formula $\frac{1}{2}(x+y+|x-y|)$ izsaka lielāko no skaitļiem $x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -316,6 +328,7 @@ Taisnā leņķī ievilkta bisektrise. Pēc tam bisektrises ievilktas katrā no r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -342,6 +355,7 @@ Pirmais skaitlis ir $11$, bet katrs nākošais -- iepriekšējā skaitļa ciparu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -374,6 +388,7 @@ Melnajās rūtiņās ierakstīti nepāra cipari $1$, $3$, $5$, $7$, $9$. Baltaj�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -402,6 +417,7 @@ $10000\ast000\ast1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -432,6 +448,7 @@ Daļas skaitītājam un saucējam pieskaitot vieninieku, tās vērtība nemainā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -466,6 +483,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -517,6 +535,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -587,6 +606,7 @@ Doti $37$ veseli skaitļi. Pierādīt, ka no tiem var atrast septiņus skaitļus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -621,6 +641,7 @@ ir kopīga sakne?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -670,6 +691,7 @@ Apskatām 39.1. zīm. doto tabulu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveUniversal
@@ -702,6 +724,7 @@ Apskatām 39.1. zīm. doto tabulu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -730,6 +753,7 @@ Plaknē doti $7$ punkti. Novelkam visus nogriežņus, kam galapunkti ir divi no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -760,6 +784,7 @@ eksistē tāds atrisinājums, kura visu mainīgo vērtības ir dotie skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -788,6 +813,7 @@ Konstruēt zīmējumā 39.2. kuba $ABCDA_1B_1C_1D_1$ šķēlumu ar plakni, kas i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -818,6 +844,7 @@ Vai var atrast $1989$ dažādus naturālus skaitļus tā, lai neviens no šiem s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -842,6 +869,7 @@ Pierādīt, ka nevar pastāvēt vienādība $x-y=121^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -876,6 +904,7 @@ Dots, ka punkti $A$, $K$, $M$ un $C$ atrodas uz vienas riņķa līnijas, un punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -914,6 +943,7 @@ Rindā stāv $12$ studenti. No tiem jāizveido komanda (tajā jābūt vismaz vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -946,6 +976,7 @@ Funkcijas $y=ax^3+bx^2+cx+d$ atvasinājums ir nulle pie trim dažādām $x$ vēr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -976,6 +1007,7 @@ Doti $6$ dažādi naturāli skaitļi; neviens no tiem nepārsniedz $107$. Pierā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1004,6 +1036,7 @@ Dots, ka $a^2+b^2=c^2+d^2=e^2+f^2=1$. Pierādīt, ka vismaz viens no skaitļiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1040,6 +1073,7 @@ Trijstūra $ABC$ iekšpusē ņemts punkts $P$. Dots, ka $AC=AP$, $PB=PC$ un $\an
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1070,6 +1104,7 @@ Kādu lielāko daudzumu naturālu skaitļu, kas nepārsniedz $100$ var izvēlēt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1120,6 +1155,7 @@ Dots, ka $a$ un $b$ -- naturāli skaitļi un $a^2+b^2$ dalās ar $3$. Pierādīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1150,6 +1186,7 @@ $$\sin^2 x+\sin^2 2x=1.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1182,6 +1219,7 @@ Vai eksistē tāds izliekts daudzskaldnis, kura katrai skaldnei ir vismaz sešas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1210,6 +1248,7 @@ Plaknē novilktas vairākas taisnes, kurām pavisam kopā ir $n$ krustpunktu. Pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1234,6 +1273,7 @@ $$\frac{\alpha}{n}\cdot\left(\sin\frac{\alpha}{n}+\sin\frac{2\alpha}{n}+\sin\fra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

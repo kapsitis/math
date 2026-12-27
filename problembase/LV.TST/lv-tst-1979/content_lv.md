@@ -5,6 +5,7 @@ Pierādīt, ka bezgalīgi daudziem pirmskaitļiem $p$ var atrast tādus naturāl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Cik virsotņu var būt daudzstūrim, kura visas diagonāles ir vienādas? Daudzs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -51,6 +53,7 @@ Dots, ka $n \geq 2$, $x_1+x_2+\cdots+x_n=1$, $x_1\geq 0$, $x_2\geq 0,\ldots,x_n\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -77,6 +80,7 @@ Trijstūra $ABC$ laukums ir $1$. Spēlētājs $X$ izvēlas punktu $A_1$ uz malas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -103,6 +107,7 @@ Maijā klase devās trijos pārgājienos. Katrs skolnieks piedalījās vismaz vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +132,7 @@ Pieņemsim, ka esam pierādījuši, ka katram naturālam $n$ izpildās vienādī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -152,6 +158,7 @@ Pierādīt, ka eksistē tāds naturāls skaitlis $n$, ka $n^2+1$ dalās ar $5^{1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -198,6 +205,7 @@ Dota visur definēta un nepārtraukta funkcija $f(x)$, kas nav konstante, un $T_
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -222,6 +230,7 @@ Trijstūris $ABC$ nav regulārs. Tajā ievilktā riņķa līnija pieskaras tā m
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -264,6 +273,7 @@ Punkti $A_1,B_1,C_1$ pieder pie vienas taisnes un $B_1$ ir nogriežņa $A_1C_1$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -293,6 +303,7 @@ Funkcija $f(x)$ ir visur definēta, un tai eksistē atvasinājums visos skaitļu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -322,6 +333,7 @@ Vai var atrast plaknē $1979$ punktus, no kuriem nekādi $3$ neatrodas uz vienas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -348,6 +360,7 @@ Pierādīt, ka eksistē bezgalīgi daudz naturālu skaitļu, kas nav izsakāmi k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -371,6 +384,7 @@ $$(1-p^m)^n+(1-q^n)^m\geq 1.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -395,6 +409,7 @@ Divu cilindru rādiusu garumi ir $1$, augstumu garumi ir $10$, to asis ir perpen
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

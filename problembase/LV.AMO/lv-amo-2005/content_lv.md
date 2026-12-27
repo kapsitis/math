@@ -13,6 +13,7 @@ ir jautājuma zīme?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -48,6 +49,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
@@ -96,6 +98,7 @@ rindiņā - nepāra skaits zvaigznīšu?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_CountingDouble,MTH_ModularParity
 * solutionConcept:1:TRM_FiniteSet,TRM_EvenOddParity
@@ -135,6 +138,7 @@ kopējais zelta daudzums tajā.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContinuityIntermediateValue
 * solutionConcept:1:TRM_FiniteSet,TRM_FiniteSequenceArrangement,TRM_SetPartition
@@ -174,6 +178,7 @@ ar formu ![](LV.AMO.2005.5.5_2.png)?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Counterexample
 * _readingDifficulty: medium
@@ -204,6 +209,7 @@ $200520052005 \times 20042004$ ir lielāks?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DigitRepresentation,TRM_ArithmeticOperations
 * _readingDifficulty: low
@@ -235,6 +241,7 @@ divas kaudzītes, kurās kopā ir tieši $15$ sērkociņu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, RuleOfSumDisjointCases
@@ -266,6 +273,7 @@ svēršanām var noteikt katra atsvara masu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -312,6 +320,7 @@ visas vienādas savā starpā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ModularSelection
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_FiniteSet,TRM_SetPartition
@@ -350,6 +359,7 @@ garums ir $1$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_ChessboardColoring
 * _readingDifficulty: medium
@@ -399,6 +409,7 @@ Pierādīt, ka $AB=BK$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: medium
@@ -434,6 +445,7 @@ ir nesaīsināmas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_RationalNumbers,TRM_DivisibilityRelation,TRM_CoprimeIntegers
 * _readingDifficulty: medium
@@ -469,6 +481,7 @@ Pankūku nomaiņai laiks nav jāparedz.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_LatinSquareSudoku
 * _readingDifficulty: medium
@@ -508,6 +521,7 @@ var beigties šo skaitļu reizinājums?
 * topic:ModularArithmetic
 * statementConcept:TRM_DigitRepresentation
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * seeAlso:LT.VILNIUS.2008.12.1
 * solutionConcept:1:TRM_PrimeFactorization,TRM_DivisibilityRelation
@@ -561,6 +575,7 @@ kaimiņiem.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ContradictionExistence
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_ExistenceVsUniversal
@@ -610,6 +625,7 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression
 * _readingDifficulty: low
@@ -644,6 +660,7 @@ skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * method:1:MTH_ExtremalElement
 * solutionConcept:1:TRM_FibonacciLikeSequence,TRM_RecurrentSequence
@@ -679,6 +696,7 @@ reizinājumu?
 * statementConcept:TRM_SetPartition
 * subdomain:DOM_NumericSets
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_PositiveIntegers,TRM_SetPartition
@@ -754,6 +772,7 @@ Aprēķināt
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: low
@@ -806,6 +825,7 @@ Kāda ir lielākā iespējamā $n$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -847,6 +867,7 @@ neizmanto nevienu no cipariem $3;\ 4;\ 5;\ 6;\ 7;\ 8;\ 9$.
 
 * statementConcept:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
@@ -878,6 +899,7 @@ $\sphericalangle BAC=2 \sphericalangle CBA$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: high
@@ -922,6 +944,7 @@ rūķīšus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection
 * _readingDifficulty: high
@@ -960,6 +983,7 @@ izteiksmes $x+y+z$ lielāko un mazāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_EquationSystem
 * _readingDifficulty: low
@@ -1027,6 +1051,7 @@ $C$ tādā pašā kārtībā, kādā tie sākotnēji atradās uz stienīša $A$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_RecurrentSequence,TRM_FiniteSequenceArrangement
 * _readingDifficulty: high
@@ -1071,6 +1096,7 @@ Vai noteikti $x+\frac{9}{x}>y+\frac{9}{y}$, ja
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1102,6 +1128,7 @@ hordas $MN$ garuma, nevis no tās novietojuma.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1133,6 +1160,7 @@ pirmskaitļi?
 
 * statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1168,6 +1196,7 @@ visi skaitļi $|f(x)-x|,\ x=1;\ 2;\ \ldots;\ n$, ir dažādi, ja
 * statementConcept:TRM_FunctionConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1224,6 +1253,7 @@ visas $4$ krāsas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1268,6 +1298,7 @@ $$P(x)=\sin x+2005?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1297,6 +1328,7 @@ virsotnes $C$ un $D$ atrodas uz vienas riņķa līnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1331,6 +1363,7 @@ pārējām zaudējusi vismaz vienai no izvēlētajām $n$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1374,6 +1407,7 @@ $\sqrt{d}-\sqrt{a} \leq 1$. Pierādīt, ka $a$ ir vesela skaitļa kvadrāts.
 
 * statementConcept:TRM_PerfectSquares
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1414,6 +1448,7 @@ rūtiņa $R$ nebūs pārklāta.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1470,6 +1505,7 @@ dalītāju, kas dod atlikumu $2$, dalot ar $3$?
 * seeAlso:LV.AMO.2003.12.2
 * statementConcept:TRM_DivisibilityRelation,TRM_DivisionWithRemainder
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1500,6 +1536,7 @@ starp vienas parabolas zariem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1528,6 +1565,7 @@ $AA_{1}^{2}+CC_{1}^{2}=BB_{1}^{2}+DD_{1}^{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1573,6 +1611,7 @@ ir identiski patiesa.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1636,6 +1675,7 @@ Kurš spēlētājs uzvar, pareizi spēlējot?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1

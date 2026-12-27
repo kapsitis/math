@@ -5,6 +5,7 @@ Dota $96$ cm gara taisnstūrveida papīra sloksnīte; tās platums nav zināms. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Vai var tajās ierakstīt skaitļus no $1$ līdz $7$ (dažādās daļās -- daž
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ Cik ciparu ir skaitļu $36\,812\,439$ un $58\,937\,402$ reizinājumā? Ar kādu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -93,6 +96,7 @@ Cik dažādu krustpunktu var būt $6$ taisnes nogriežņiem? Uzrādiet visas ies
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -129,6 +133,7 @@ Pa rūtiņu lapas līnijām uzzīmēta noslēgta līnija, kas ne caur vienu punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -167,6 +172,7 @@ Par skaitļa $x$ daļveida daļu (apzīmē $\{x\}$) sauc skaitli $x-[x]$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +215,7 @@ Figūras var būt novietotas arī citādi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -240,6 +247,7 @@ Vai "sarkanajā rindā" ātrāk parādīsies skaitlis $45$ vai piecas reizes pē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -266,6 +274,7 @@ Vai kuba šķautnes var sanumurēt ar skaitļiem no $1$ līdz $12$ (katru šķau
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -298,6 +307,7 @@ Vai var izrakstīt naturālos skaitļus no $1$ līdz $16$ ieskaitot rindā tād�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -326,6 +336,7 @@ No nenulles cipariem, katru izmantojot tieši $1$ reizi, jāizveido triju trīsc
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -354,6 +365,7 @@ Kāds mazākais daudzums pēc kārtas ņemtu naturālu skaitļu, sākot ar $1$, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -382,6 +394,7 @@ Tabula sastāv no $3 \times 5$ rūtiņām. Vai var katrā rūtiņā ierakstīt "
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -414,6 +427,7 @@ Kādu mazāko daudzumu mazo trijstūrīšu jāiekrāso 43.3. zīmējumā attēlo
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -444,6 +458,7 @@ Dotas $1993$ pēc ārējā izskata vienādas monētas. No tām $1990$ ir īstas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -470,6 +485,7 @@ Sakārtot pēc lieluma skaitļus $2^{2^2}$; $\left(2^2\right)^2$; $\left(2^{2^2}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -492,6 +508,7 @@ Vai vienādmalu trijstūri var sagriezt $12$ vienādos trijstūros?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -522,6 +539,7 @@ ir pareizas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -562,6 +580,7 @@ Vai sešstūrim var būt tieši
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -593,6 +612,7 @@ Pierādiet, ka skaitļus var pārkārtot tā, lai, ejot pa riņķi no kādas vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -619,6 +639,7 @@ Cik sakņu var būt vienādojumam $x^2+3px+3q=0$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -649,6 +670,7 @@ $$3, 3, 3, 3, 3, 3, 3, 5, 6, 6, 6, 6, 6, 6?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -673,6 +695,7 @@ $$x^2+x=y^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -697,6 +720,7 @@ $$AB^2+CD^2=AD^2+BC^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -759,6 +783,7 @@ Pierādīt, ka ir vismaz viens tāds deputāts, kurš darbojas ne mazāk kā $9$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -785,6 +810,7 @@ $$BC>\frac{AB}{2}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -811,6 +837,7 @@ ir tieši trīs dažādas saknes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -863,6 +890,7 @@ Izstrādājiet metodi, kas ļauj mums nopelnīt vismaz $28$ dālderus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -889,6 +917,7 @@ Pierādīt, ka $MO$ ir perpendikulārs $CD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -919,6 +948,7 @@ Pietiek uzrādīt vienu šādu $1328$ skaitļu komplektu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -952,6 +982,7 @@ atkarībā no parametru $a$ un $b$ vērtībām?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -981,6 +1012,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1018,6 +1050,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1050,6 +1083,7 @@ ja $a$ un $b$ -- pozitīvi skaitļi, kas lielāki par $1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1080,6 +1114,7 @@ Izliektam sešstūrim visas malas ir vienādi garas. Riņķa līnija krusto katr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1132,6 +1167,7 @@ $$\cos 91x=\cos 39x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1154,6 +1190,7 @@ Divi vienādi regulāri trijstūri novietoti tā, ka to kopējā daļa ir sešst
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1188,6 +1225,7 @@ lielāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1218,6 +1256,7 @@ No vienas taisnstūra paralēlskaldņa virsotnes novilktas triju skaldņu diagon
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1250,6 +1289,7 @@ Pavisam ir $7n-2$ vairāku krāsu zīmuļi, $n$ -- naturāls skaitlis. Pierādī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

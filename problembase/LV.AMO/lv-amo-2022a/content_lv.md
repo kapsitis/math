@@ -11,6 +11,7 @@ Daži skaitļi jau ir ierakstīti.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -45,6 +46,7 @@ atkārtoti izpildot šādas darbības, Karlsons var iegūt tieši $2022$ tortes 
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity
@@ -90,6 +92,7 @@ figūras var būt pagrieztas vai apgāztas otrādi.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_CentralSymmetry
 * _readingDifficulty: medium
@@ -121,6 +124,7 @@ abi cipari arī ir pirmskaitļi. Kāda ir abu uzrakstīto skaitļu starpība?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -174,6 +178,7 @@ Cik vietās šajā rindā pēc kārtas uzrakstīti cipari $2,0,2,2$ tieši šād
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -236,6 +241,7 @@ kilometru ir no Laines mājām līdz skolai?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_LinearEquation
 * _readingDifficulty: low
@@ -271,6 +277,7 @@ iespējams, ka kādā brīdī visos četros plauktos būs vienāds skaits eklēr
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity,TRM_PositiveIntegers
@@ -314,6 +321,7 @@ pagrieztas vai apgāztas otrādi.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_ChessboardColoring,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -346,6 +354,7 @@ Kāda ir abu uzrakstīto skaitļu summa?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -393,6 +402,7 @@ Cik vietās šajā rindā pēc kārtas uzrakstīti cipari $2,0,2,2$ (tieši šā
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -466,6 +476,7 @@ izpildīja Raimonds?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:FormingEquations
@@ -507,6 +518,7 @@ Karlsons var iegūt tieši $2000$ tortes gabalus?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg,Comb
 * subdomain:DOM_MakingMoves
 * method:1:MTH_InvariantFixed
@@ -562,6 +574,7 @@ figūras nedrīkst pārklāties vai iziet ārpus taisnstūra.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_InductionConstruction
@@ -601,6 +614,7 @@ ar $7$.
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ProcedureCaseSearch
 * subdomain:DOM_Divisibility
@@ -655,6 +669,7 @@ monētas vērtība? Atrodi visus iespējamos variantus un pamato, ka citu nav!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_NumberPartitionsCompositions
 * method:1:MTH_ProcedureCaseSearch
@@ -718,6 +733,7 @@ attiecīgi šo taišņu krustpunkti ar $y$ asi. Aprēķināt trijstūra $ABC$ la
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg,Geom
 * subdomain:DOM_Area
 * topic:TriangleAreaFromBaseAltitude
@@ -755,6 +771,7 @@ $2$ kūciņas. Vai iespējams, ka kādā brīdī uz galda bija tieši $2022$ kū
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_AlgebraicOperations
 * method:1:MTH_InvariantFixed
@@ -805,6 +822,7 @@ $F$. Pierādīt, ka $EF=FB$!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * topic:TriangleCongruenceSAS
@@ -856,6 +874,7 @@ un pamato, ka citu nav!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:DivisibilityProperties
@@ -898,6 +917,7 @@ Kāds ir $3321.$ skaitlis šajā virknē?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CountingStrings
 * topic:RuleOfProduct
@@ -948,6 +968,7 @@ sporta preču veikalā?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:LinearSystems
@@ -994,6 +1015,7 @@ Vai, atkārtojot vairākus šādus gājienus, ir iespējams iegūt skaitli $212$
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * method:1:MTH_InvariantFixed
@@ -1043,6 +1065,7 @@ $CD=AF$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Polygons
 * method:1:MTH_AuxiliaryElement
@@ -1094,6 +1117,7 @@ aritmētisko progresiju!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_ArithmeticSeries
 * topic:ArithmeticAndGeometricSeries
@@ -1139,6 +1163,7 @@ rūtiņas ir neaizkrāsotas?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * method:1:MTH_PigeonholeBasic
@@ -1184,6 +1209,7 @@ pāra skaitļi!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1222,6 +1248,7 @@ Vai, atkārtojot vairākus šādus gājienus, ir iespējams iegūt skaitli $121$
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1263,6 +1290,7 @@ ja $S_{AMO}=S_{BKO}=8$ un $S_{KMO}=4$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1303,6 +1331,7 @@ jebkuru trīs izvēlēto skaitļu summa būtu pirmskaitlis?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1355,6 +1384,7 @@ vērtību (tā var būt atkarīga no $n$ vērtības).
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1398,6 +1428,7 @@ ir koordinātu asu krustpunkts!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1436,6 +1467,7 @@ iespējams, ka tā būs melna?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1473,6 +1505,7 @@ Pierādīt, ka taisne $BH$ krusto nogriezni $CD$ tā viduspunktā!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1512,6 +1545,7 @@ ekscentrisks, jo $19+78=97$. Cik pavisam ir ekscentrisku skaitļu?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1564,6 +1598,7 @@ $ABC$ ir taisnleņķa trijstūris!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1619,6 +1654,7 @@ uzrakstītajiem skaitļiem. Cik dažādas plāksnītes var izveidot?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1668,6 +1704,7 @@ iespējams, ka tā būs balta?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1704,6 +1741,7 @@ garuma. Pierādīt, ka $S_{ACE}=S_{BDF}$!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1762,6 +1800,7 @@ ka $R$ un $S$ ir savstarpēji pirmskaitļi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1821,6 +1860,7 @@ $$\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}=1$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:2:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal

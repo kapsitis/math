@@ -6,8 +6,9 @@ $$2{,}018 : 0{,}2 \cdot 10 =$$
 
 <small>
 
-* answer:100,9
-* questionType:ShortAnswer
+* answer:100.9
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -23,7 +24,8 @@ Kallem un Mallei ir konfekšu kārbas, kurās ir vienāds skaits konfekšu. Ja K
 <small>
 
 * answer:24
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -39,7 +41,8 @@ Ja piecciparu skaitlī $\overline{20a18}$ burtu $a$ pēc kārtas aizstāj ar vis
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -55,7 +58,8 @@ Skaitļi $x$ un $y$ ir tādi, ka $x(y+1)-y(x+1)=7$. Atrodi starpības $y(x+2)-x(
 <small>
 
 * answer:-14
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -73,7 +77,9 @@ Roberta uzbūvētais robots vienā sekundē veic 5 centimetrus. Cik metru šis r
 <small>
 
 * answer:180
-* questionType:ShortAnswer
+* answerUnit:m
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -90,8 +96,10 @@ Atrodi leņķa $z$ lielumu, ja zīmējumā attēlotais četrstūris ir kvadrāts
 
 <small>
 
-* answer:$80^\circ$
-* questionType:ShortAnswer
+* answer:80
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -113,7 +121,8 @@ Zīmējumā ir viens riņķis ar rādiusu 7, viens riņķis ar rādiusu 3 un se�
 <small>
 
 * answer:36
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -133,7 +142,8 @@ Regulāru 12-stūri ar vienu taisnu griezienu sagriež divās vienādās figūr�
 <small>
 
 * answer:8
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -150,8 +160,10 @@ Uz nogriežņa $AB$, kura garums ir 100 cm, atrodas punkts $C$. Vabole skrien pa
 
 <small>
 
-* answer:350 cm
-* questionType:ShortAnswer
+* answer:350
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -169,7 +181,8 @@ Taisnstūra paralēlskaldņa vienu sānu skaldni var sadalīt divos taisnstūros
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -189,7 +202,8 @@ $$
 <small>
 
 * answer:94
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -207,7 +221,8 @@ Konfekšu kārbā ir vairāk nekā 5 un mazāk nekā 25 konfektes. Ja visas konf
 <small>
 
 * answer:15
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -227,7 +242,8 @@ $$
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -245,7 +261,8 @@ Atrodi piecciparu skaitļa $\overline{2018a}$ pēdējā cipara $a$ visas iespēj
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -261,7 +278,8 @@ Skaitļi $x$ un $y$ ir tādi, ka $x-y=4$ un $x\cdot y=3$. Atrodi reizinājuma $(
 <small>
 
 * answer:-2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -280,8 +298,10 @@ Trijstūra malu garumi ir $a$ cm, $b$ cm un $c$ cm, turklāt $a$, $b$ un $c$ ir 
 
 <small>
 
-* answer:12 cm
-* questionType:ShortAnswer
+* answer:12
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -304,8 +324,10 @@ Atrodi leņķa $x$ lielumu, ja zīmējumā attēlotais četrstūris ir paralelog
 
 <small>
 
-* answer:44^\circ
-* questionType:ShortAnswer
+* answer:44
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -327,7 +349,8 @@ Regulāru astoņstūri ar vienu taisnu griezienu sagriež divās vienādās fig�
 <small>
 
 * answer:16
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -348,8 +371,10 @@ Taisnstūrī ar malu garumiem 10 cm un 20 cm ir divas riņķa līnijas, kas pies
 
 <small>
 
-* answer:(100 - 25\pi) cm^2
-* questionType:ShortAnswer
+* answer:$100 - 25\pi$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -373,7 +398,8 @@ Taisnstūra paralēlskaldņa vienu sānu skaldni var sadalīt divos taisnstūros
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -388,8 +414,9 @@ Atrodi skaitli $x$, ja $2 \cdot \left(\dfrac{1}{2}+2 \cdot \left(\dfrac{1}{2}+2 
 
 <small>
 
-* answer:6,5
-* questionType:ShortAnswer
+* answer:6.5
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -405,7 +432,8 @@ Cik ir tādu naturālu skaitļu pāru $(m,n)$, kuriem vienlaikus ir spēkā nevi
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -423,7 +451,9 @@ Kad trīs draugi Martins, Gregors un Allans saskaitīja kopā savos bankas konto
 <small>
 
 * answer:1090
-* questionType:ShortAnswer
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -443,7 +473,8 @@ Par trim naturāliem skaitļiem $a$, $b$ un $c$ zināms, ka $\dfrac{a}{b}=\dfrac
 <small>
 
 * answer:36
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -459,7 +490,8 @@ Atrodi mazāko naturālo skaitli $n$, kuram summa $2018+4n$ dalās ar skaitli 9.
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -476,8 +508,10 @@ Atrodi leņķa $x$ lielumu, ja zīmējumā attēlotais četrstūris ir rombs un 
 
 <small>
 
-* answer:$120^\circ$
-* questionType:ShortAnswer
+* answer:120
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -496,8 +530,10 @@ Taisnstūris ar malām paralēlām līnijām sadalīts deviņos vienādos taisns
 
 <small>
 
-* answer:$27\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:27
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -521,7 +557,8 @@ Regulāru 24-stūri ar vienu taisnu griezienu sagriež divās vienādās figūr�
 <small>
 
 * answer:16
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -540,8 +577,10 @@ No punkta $C$ pret riņķa līniju novilktas taisnes $CA$ un $CD$, kas krusto ri
 
 <small>
 
-* answer:$50^\circ$
-* questionType:ShortAnswer
+* answer:50
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -563,7 +602,8 @@ Taisnstūra paralēlskaldņa vienu sānu skaldni var sadalīt divos taisnstūros
 <small>
 
 * answer:1
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

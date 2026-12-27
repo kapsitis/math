@@ -6,6 +6,7 @@ kopā ir nepāra skaits konfekšu. Pierādīt, ka katram bērnam ir vismaz viena
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerConditions
 * _questionType: QTY_ProveUniversal
@@ -39,6 +40,7 @@ punktā $F$. Pierādīt, ka $BF=FE$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -94,6 +96,7 @@ kuram divi pēdējie cipari ir vienādi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ProveUniversal
@@ -152,6 +155,7 @@ atrast abas viltotās monētas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialAlgorithms
 * seeAlso: LV.AMO.2015.5.5
@@ -208,6 +212,7 @@ pretējā gadījumā uzvar Kate. Kura meitene, pareizi spēlējot, noteikti var 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumericGamesAndAlgorithms
 * _questionType: QTY_DecideWinner
@@ -239,6 +244,7 @@ Vai eksistē tādi veseli skaitli $a, b, c, d$, ka $|a-b|+|b-c|+|c-d|+|d-a|=2025
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_DecideExistence
@@ -276,6 +282,7 @@ Aprēḳināt $\sphericalangle AMC$ lielumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_FindValue
@@ -330,6 +337,7 @@ kladē ir uzrakstīti vieni un tie paši skaitļi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Congruences
 * _questionType: QTY_ProveUniversal
@@ -370,6 +378,7 @@ Kāds skaitlis var būt rakstīts uz šīs rūtiņas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * _subdomain: DOM_MagicConfigurations
@@ -447,6 +456,7 @@ skaitlis sākas ar vienu vai vairākām nullēm, tad liekās nulles tiek atmesta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_DigitManipulation
 * _questionType: QTY_FindAll
@@ -513,6 +523,7 @@ uz sviru svariem bez atsvariem atrast abas viltotās monētas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialAlgorithms
 * sameAs: LV.VOL.2025.9.4
@@ -570,6 +581,7 @@ $B,F,G,C$ atrodas uz vienas riṇḳa līnijas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -612,6 +624,7 @@ $$\frac{c_{1}^{2}-4 a_{1} b_{1}}{a_{1}+b_{1}+c_{1}}+\frac{c_{2}^{2}-4 a_{2} b_{2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerConditions
 * _questionType: QTY_ProveUniversal
@@ -650,6 +663,7 @@ Dots $7 \times 7$ rūtiṇu kvadrāts. No šī kvadrāta izgrieza 12 figūras, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_GridCut
 * _questionType: QTY_FindAll
@@ -700,6 +714,7 @@ skaitļi **(A)** $20$ un $24$; **(A)** $20$ un $25$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumericGamesAndAlgorithms
 * _questionType: QTY_DecideExistence
@@ -734,6 +749,7 @@ Pierādīt, ka visām naturālām $n$ vērtībām $2^{2n-1} 3^{n-1}+5^{n}$ dalā
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:2:MTH_InductionStepOne
 * _subdomain: DOM_Divisibility
@@ -792,6 +808,7 @@ uz četrstūra malas $AD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -877,6 +894,7 @@ $$\frac{1}{x y-z+2}+\frac{1}{y z-x+2}+\frac{1}{x z-y+2} \geq \frac{27}{16}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -919,6 +937,7 @@ Pirmskaitļi $p$ un $q$ ir tādi, ka $p^{2}+p q+q^{2}$ ir kāda naturāla skaitl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_PrimeFactors
 * _questionType: QTY_ProveUniversal
@@ -975,6 +994,7 @@ tāfeles uzrakstīt polinomu: **(A)** $x^{3}+2$; **(B)** $x^{4}+2$ ?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AlgebraicOperations
 * _questionType:A: QTY_DecideExistence

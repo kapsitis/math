@@ -5,6 +5,7 @@ Pierādīt, ka katrā augošā aritmētiskā progresijā ir bezgalīgi daudz ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Riņķa līnija $\omega_1$ pieskaras riņķa līnijai $\omega$ punktā $B$ un at
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +55,7 @@ Kādu lielāko daudzumu vienādu kvadrātu var novietot tā, lai tie nepārklāt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -85,6 +88,7 @@ Uzskatīsim, ka novietojamo kvadrātu malu garums ir $1$; tad novietojamo kvadr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -116,6 +120,7 @@ Punktā $M$ atrodas divi miliči, bet kaut kur pilsētā slēpjas noziedznieks. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner
@@ -139,6 +144,7 @@ Dots, ka $ABCD$ – izliekts četrstūris, bet $M_1$, $M_2$, $M_3$, $M_4$ ir atb
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -164,6 +170,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -194,6 +201,7 @@ Dots, ka $A$, $B$, $C$ – pozitīvi skaitļi un $A+B+C=\pi$. Pierādīt, ka $A\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -222,6 +230,7 @@ Tenisa turnīrā katrs spēlētājs spēlē ar katru vienu reizi, neizšķirtu n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -248,6 +257,7 @@ Funkcija $f(x)$ ir stingri augoša, definēta naturālām argumenta vērtībām,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -316,6 +326,7 @@ Ar kādu lielāko skaitu vienādu, no nulles atšķirīgu ciparu, var beigties n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -344,6 +355,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -378,6 +390,7 @@ Dots, ka $P(x)$ ir $n$-tās pakāpes polinoms, $n>1$. Pierādīt, ka ne no viena
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -400,6 +413,7 @@ Apskatīsim slēgtu lauztu līniju ar $2n$ posmiem, kuras virsotnes atrodas regu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -444,6 +458,7 @@ Dots, ka trijstūru $\triangle AC_1D_1$, $\triangle BD_1E_1$, $\triangle CE_1A_1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

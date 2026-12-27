@@ -7,6 +7,7 @@ Kvadrāts sastāv no $5 \times 5$ rūtiņām. Izgriežam tā centrālo rūtiņu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Vai naturālos skaitļus no $1$ līdz $40$ var izrakstīt rindā (katru vienu re
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ Klasē ir $10$ filatēlisti. Sākoties jaunajam mācību gadam, katrs nosūtīja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -77,6 +80,7 @@ Katrā kuba virsotnē sēž pa mušai. Vai tās var pacelties gaisā un atkal no
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +105,7 @@ Ierakstiet 59. zīm. parādītās tabulas $9$ rūtiņās pa veselam pozitīvam s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -125,6 +130,7 @@ Cik nepāra skaitļu no $1$ līdz $100$ dalās ar $3$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -147,6 +153,7 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Parādīt, ka tā rūtiņās var i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +180,7 @@ $$1+\frac{1}{2}+\frac{1}{3}+\frac{1}{4}+\cdots+\frac{1}{63}+\frac{1}{64}>4.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -199,6 +207,7 @@ Katra rūtiņu lapas rūtiņa nokrāsota vienā krāsā. Pie tam jebkurā tādā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -235,6 +244,7 @@ Kādus skaitļus bija iedomājies $C$? (Visi izsacītie apgalvojumi ir pareizi.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -257,6 +267,7 @@ Dots, ka $a^2+b^2+c^2+d^2=2ab+2cd$. Cik dažādu skaitļu var būt starp skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -279,6 +290,7 @@ Uz taisna leņķa malām ņemti punkti $X$ un $Y$ (katrs uz savas malas), kas na
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -301,6 +313,7 @@ Uz $17$ sarkanām kartītēm uzrakstīti naturāli skaitļi no $1$ līdz $17$ (u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -330,6 +343,7 @@ Naturāla skaitļa $A$ ciparus pārlika citā kārtībā un ieguva skaitli $B$. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -354,6 +368,7 @@ Katra rūtiņu lapas rūtiņa nokrāsota vienā krāsā. Pie tam jebkurā tādā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -376,6 +391,7 @@ Vai eksistē tādi skaitļi $A$, $B$ un $C$, ka vienlaicīgi $A^2<B^2<C^2$ un $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -398,6 +414,7 @@ Riņķa līnija ar $16$ punktiem sadalīta $16$ vienādos lokos. Vai var novilkt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -420,6 +437,7 @@ Tabula sastāv no $10 \times 10$ rūtiņām. Katrā rūtiņā ierakstīts natur�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +460,7 @@ Tabula sastāv no $6 \times 6$ rūtiņām. Vai tajā var ierakstīt $36$ dažād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -474,6 +493,7 @@ Pierādīt, ka skaitļa ciparus var pārlikt citā kārtībā tā, lai iegūtu s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -497,6 +517,7 @@ Vienādojumam $ax^2+bx+c=0$ ir divas dažādas saknes. Vai vienādojumam $cx^2+b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -519,6 +540,7 @@ Nē, ne noteikti. Piemēram, ja $a=b=1$, $c=0$, tad pirmajam vienādojumam ir di
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -545,6 +567,7 @@ Kādā valstī ir $10$ pilsētas un $37$ aviolīnijas. Katra aviolīnija savieno
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -569,6 +592,7 @@ Trīs vienādas riņķa līnijas krustojas vienā punktā $O$ un vēl pa divām 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -595,6 +619,7 @@ Vai eksistē $n$ veseli skaitļi (daži no tiem var būt vienādi), kuru summa i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -625,6 +650,7 @@ Vai var pierādīt, ka nevienādības kreisā puse lielāka par $1{,}01$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -650,6 +676,7 @@ Ar $p_1$, $p_2$, $\ldots$, $p_n$ apzīmējam augošā kārtībā pirmos $n$ pirm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -674,6 +701,7 @@ Vai daļa $0{,}1491625\ldots$, kuru iegūst, izrakstot aiz komata pēc kārtas v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -698,6 +726,7 @@ Trīs riņķa līnijas krustojas vienā punktā $O$ un bez tam vēl pa divām pu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -722,6 +751,7 @@ Kādā mazākajā gabalu skaitā jāsagriež 63. zīm. redzamā figūra, lai nev
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -748,6 +778,7 @@ saknes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -772,6 +803,7 @@ $$(x^2 + y)(x + y^2) = (x + y)^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -796,6 +828,7 @@ $$\frac{a + b}{c} + \frac{a + c}{b} + \frac{b + c}{a} < 9.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -822,6 +855,7 @@ Kubs sastāv no $1994 \times 1994 \times 1994$ vienādiem kubiņiem. Pierādīt,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -844,6 +878,7 @@ Regulārā $100$-stūrī atzīmēti visu malu un visu diagonāļu viduspunkti. K
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -868,6 +903,7 @@ $$\sin x+\cos x=\operatorname{tg} x+\operatorname{ctg} x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -890,6 +926,7 @@ Pierādīt, ka starp katriem $10$ pēc kārtas ņemtiem naturāliem skaitļiem v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -912,6 +949,7 @@ No $10$ pēc kārtas ņemtiem skaitļiem ir $5$ nepāra skaitļi. Starp tiem ir 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -942,6 +980,7 @@ Naturāli skaitļi no $1$ līdz $1994$ izrakstīti virknē kaut kādā kārtīb�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -964,6 +1003,7 @@ Kāds mazākais punktu skaits plaknē jāatzīmē, lai pie $i=1,2,3,\ldots,n$ ek
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

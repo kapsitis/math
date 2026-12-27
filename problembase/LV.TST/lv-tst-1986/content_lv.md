@@ -5,6 +5,7 @@ Taisnstūris sastāv no $19\cdot 86$ rūtiņām. Divi spēlētāji pēc kārtas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Riņķa līnijā ievilkts trijstūris $ABC$ un tā iekšpusē ņemts punkts $S$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ Kādiem pirmskaitļiem $p$ skaitlis $2^p+p^2$ arī ir pirmskaitlis?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -89,6 +92,7 @@ Izliekta četrstūra $ABCD$ laukums ir $L$. Tā iekšpusē atrodas punkts $O$. D
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -128,6 +132,7 @@ Galda tenisa turnīrā katrs dalībnieks spēlē ar katru citu tieši reizi. (Ne
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -174,6 +179,7 @@ Pierādīt, ka šajā virknē nav skaitļa $5$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -198,6 +204,7 @@ Grupā mācās $27$ studenti. Jānodibina vairākas komisijas tā, ka jebkuriem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -230,6 +237,7 @@ Skaitļu virkni $x_1,x_2,x_3,\ldots$ definē šādi: $1<x_1<2$; $x_{n+1}=1+x_n-\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -266,6 +274,7 @@ Trijstūru $A_1B_1C_1$ un $A_3B_3C_3$ malas ir attiecīgi paralēlas; apzīmēsi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -314,6 +323,7 @@ Rūtiņu lapā rūtiņas malas garums ir $1$. Tajā uzzīmēts kvadrāts, kura m
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -350,6 +360,7 @@ Trijstūra piramīdas $ABCD$ šķautņu $AB$ un $CD$ viduspunkti ir attiecīgi $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -372,6 +383,7 @@ Dots, ka $p$ – pirmskaitlis. Pierādīt, ka $2^p+3^p$ nav naturāla skaitļa p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -408,6 +420,7 @@ Doti $7$ nenegatīvi skaitļi $a_1,a_2,a_3,a_4,a_5,a_6,a_7$, turklāt $a_1=a_7=0
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
@@ -451,6 +464,7 @@ Kvadrāts sadalīts $2n\times 2n$ rūtiņās. Tā iekšpusē novietotas $2n$ pl�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -476,6 +490,7 @@ Doti $19$ veseli skaitļi. Pierādīt, ka no tiem var izvēlēties tieši $10$ s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

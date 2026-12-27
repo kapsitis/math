@@ -13,6 +13,7 @@ Ielas vienā pusē mājas numurētas ar pāra skaitļiem, otrā - ar nepāra. P�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_FindValue
@@ -40,6 +41,7 @@ Kādu mazāko skaitu mazo trijstūrīšu var nokrāsot melnus tā, lai katram ma
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -66,6 +68,7 @@ Kvadrāts sastāv no $5\times 5$ rūtiņām. Katrā rūtiņā ierakstīts natur�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -88,6 +91,7 @@ Vai var atrast $4$ tādus naturālus skaitļus, ka nekādiem diviem no tiem ne s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -112,6 +116,7 @@ Izdomā tāda turnīra piemēru, kurā būtu iespējami daudz neizšķirtu spē�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -134,6 +139,7 @@ Ar kādu ciparu var beigties triju pēc kārtas ņemtu naturālu skaitļu reizin
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -162,6 +168,7 @@ Parādi vienu veidu, kā to izdarīt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -184,6 +191,7 @@ Kāds ir mazākais iespējamais piecu parasto daļskaitļu reizinājums, ja to s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -216,6 +224,7 @@ Kvadrāts sastāv no $5 \times 5$ vienādām kvadrātiskām rūtiņām ar malas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
@@ -240,6 +249,7 @@ Naturāli skaitļi no $1$ līdz $10$ kaut kādā kārtībā izrakstīti pa apli 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -262,6 +272,7 @@ Vai var atrast tādus $5$ veselus skaitļus, lai no to pāru summām piecas būt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -284,6 +295,7 @@ Kvadrāts sastāv no $n \cdot n$ rūtiņām. Tas izkrāsots šaha galdiņa kārt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -306,6 +318,7 @@ Trīsdesmit skolēni piedalās vairākos pulciņos; katrā pulciņā ir tieši $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -332,6 +345,7 @@ Plaknē uzzīmēti trīs leņķi, kuru kopīgā daļa ir daudzstūris.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_FindAll
@@ -355,6 +369,7 @@ Kvadrāts sastāv no $7 \cdot 7$ rūtiņām. Andris un Jānis pēc kārtas ierak
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -381,6 +396,7 @@ Katrā rūtiņā ieraksta to divu izteiksmju reizinājumu, kas atrodas tabulas �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -407,6 +423,7 @@ Divas riņķa līnijas katra pieskaras stariem $SA$ un $SB$ un bez tam taisnei $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -429,6 +446,7 @@ Divas riņķa līnijas katra pieskaras stariem $SA$ un $SB$ un bez tam taisnei $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -459,6 +477,7 @@ Kādiem četrciparu skaitļiem vienlaicīgi piemīt sekojošas īpašības:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -484,6 +503,7 @@ Skolas deju kolektīvā ir $12$ pāri. Koncerta nobeigumā visi bērni nostājā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -510,6 +530,7 @@ ja $a$ un $b$ -- pozitīvi skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -538,6 +559,7 @@ Kvadrāts sastāv no $3 \cdot 3$ rūtiņām. Tajās ieraksta veselus skaitļus n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -570,6 +592,7 @@ Kādiem kvadrātvienādojumiem $x^2+px+q=0$ vienlaikus piemīt šādas divas īp
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -623,6 +646,7 @@ Izliektā četrstūrī $ABCD$ malu $AB$ un $CD$ viduspunkti ir attiecīgi $M$ un
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindValue
@@ -668,6 +692,7 @@ Pa apli kaut kādā secībā izrakstīti naturālie skaitļi no $1$ līdz $1999$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -690,6 +715,7 @@ Dots, ka $x \cdot y^3+1=x+y^3$. Pierādīt, ka $y \cdot x^3+1=y+x^3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -718,6 +744,7 @@ Kuri naturālie skaitļi, kam nav vairāk par $4$ cipariem, vienādi ar vienpads
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -752,6 +779,7 @@ Vai skaitlis $x$ noteikti ir racionāls, ja zināms, ka racionāli ir sekojoši 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -777,6 +805,7 @@ Izliektā piecstūrī $ABCDE$ katra diagonāle paralēla kādai malai. Turklāt 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -813,6 +842,7 @@ Kādā grupā ir vairāk par vienu cilvēku.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_DecideUniversal
@@ -841,6 +871,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -879,6 +910,7 @@ Parādīt kaut vienu veidu, kā var nodzēst $4$ atzīmētos punktus, lai nekād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -905,6 +937,7 @@ Atrast mazāko pozitīvo vērtību, ko var pieņemt izteiksme $56^x-5^y$, ja $x$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -929,6 +962,7 @@ Taisnleņķa trijstūrī $ABC$, kurā ievilktās riņķa līnijas rādiuss ir $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -963,6 +997,7 @@ Rindā uzrakstīti $15$ naturāli skaitļi (daži no tiem var būt arī vienādi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveExistence
@@ -988,6 +1023,7 @@ Vai eksistē tādi skaitļi $x$ un $y$, ka vienlaicīgi pastāv vienādības $\o
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1014,6 +1050,7 @@ Vai skaitlis $19\cdot 98\cdot 2^{1998}-1$ dalās ar $3$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1052,6 +1089,7 @@ Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1091,6 +1129,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1141,6 +1180,7 @@ Vai var pa apli izrakstīt veselus skaitļus no $0$ līdz $9$ (katru skaitli vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

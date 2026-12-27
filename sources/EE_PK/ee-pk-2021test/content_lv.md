@@ -7,7 +7,8 @@ $1 - 2 - (3 - 4 - (5 - 6 - (7 - 8))) =$
 <small>
 
 * answer:0
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -25,7 +26,8 @@ $\frac{2021}{47} : \frac{43}{2021} - \frac{2020}{101} : \frac{20}{2020} =$
 <small>
 
 * answer:1
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -41,7 +43,9 @@ Braucot no Karjaküla uz Marjaküla, sivēntiņi pa vilciena logu pamanīja ceļ
 <small>
 
 * answer:114
-* questionType:ShortAnswer
+* answerUnit:km
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -57,7 +61,8 @@ Atrodi mazāko piecciparu skaitli formā *3*4*, kura cipari visi ir dažādi un 
 <small>
 
 * answer:13248
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -75,7 +80,8 @@ Ar cik dažādiem naturāliem skaitļiem var sareizināt skaitli 202,1 tā, lai 
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -95,7 +101,8 @@ Pavisam izmantoti 2021 sērkociņi. Cik sešstūru ir rindā?
 <small>
 
 * answer:404
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -112,8 +119,10 @@ No kvadrāta $ABCD$ virsotnes $C$ novilkts nogrieznis, kas gan ar diagonāli $BD
 
 <small>
 
-* answer:67,5°
-* questionType:ShortAnswer
+* answer:67.5
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -134,8 +143,10 @@ Punkts $X$ ir nogriežņa $AB$ viduspunkts, bet punkts $Y$ – nogriežņa $CD$ 
 
 <small>
 
-* answer:16,5 cm
-* questionType:ShortAnswer
+* answer:16.5
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -152,8 +163,10 @@ Figūra sastāv no 8 vienāda lieluma kvadrātiem. Šīs figūras perimetrs ir 9
 
 <small>
 
-* answer:2 cm^2
-* questionType:ShortAnswer
+* answer:2
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -171,7 +184,8 @@ Zīmējumā dots kuba virsmas izklājums, kura viena virsotne ir $A$, bet pārē
 <small>
 
 * answer:2 un 4
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerMultiSelect
 
 </small>
 
@@ -187,8 +201,9 @@ $$\frac{20+20\cdot20-21\cdot21+21}{20^2+21^2}=$$
 
 <small>
 
-* answer:$0$
-* questionType:ShortAnswer
+* answer:0
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -203,8 +218,9 @@ Atrodi skaitli, kas uz skaitļu ass atrodas starp skaitļiem $\frac{1}{3}$ un $\
 
 <small>
 
-* answer:$\frac{7}{18}$
-* questionType:ShortAnswer
+* answer:7/18
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -219,8 +235,9 @@ Atrodi $a-2b$, ja $3(4b-5)-2(3a+4)=1$.
 
 <small>
 
-* answer:$-4$
-* questionType:ShortAnswer
+* answer:-4
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -235,8 +252,9 @@ Atrodi mazāko pirmskaitli, kas ir vienāds ar trīs dažādu pirmskaitļu summu
 
 <small>
 
-* answer:$19$
-* questionType:ShortAnswer
+* answer:19
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -251,8 +269,10 @@ Divu T-kreklu cenas atšķiras par 20 eiro. To vidējā cena ir 21 eiro. Cik mak
 
 <small>
 
-* answer:$11$ eiro
-* questionType:ShortAnswer
+* answer:11
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -267,8 +287,9 @@ Kāda daļa no visiem četrciparu skaitļiem, kuru cipari ir 2, 0, 2 un 1, dalā
 
 <small>
 
-* answer:$\frac{1}{3}$
-* questionType:ShortAnswer
+* answer:1/3
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -285,8 +306,10 @@ Zīmējumā atzīmēti piecstūra trīs taisnie leņķi un leņķis ar lielumu $
 
 <small>
 
-* answer:$10,5$ cm
-* questionType:ShortAnswer
+* answer:10.5
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -309,8 +332,10 @@ Trijstūra viena mala sadalīta nogriežņos ar garumiem 1 cm, 2 cm un 3 cm. Atr
 
 <small>
 
-* answer:$3,5\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:3.5
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -327,8 +352,10 @@ Figūra sastāv no kvadrāta ar malas garumu 1 cm un ceturtdaļriņķa ar rādiu
 
 <small>
 
-* answer:$\frac{5}{24}\pi\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:$\frac{5}{24}\pi$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -343,8 +370,9 @@ Viena no kuba virsotnēm ir $A$. Jebkuras trīs kuba virsotnes ir kāda trijstū
 
 <small>
 
-* answer:$9$
-* questionType:ShortAnswer
+* answer:9
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -360,7 +388,8 @@ Atrodi $x + y$, ja $x=\frac{2021}{2020}+\frac{2020}{2021}+\frac{2021}{2022}$ un 
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -376,7 +405,8 @@ Skaitļu $m$ un $n$ summa ir 90 un starpība ir 4. Atrodi skaitļu $m$ un $n$ re
 <small>
 
 * answer:2021
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -401,7 +431,8 @@ Atrodi skaitli $a$, ja $\frac{a}{b}=2$, $\frac{c}{a}=3$ un $\frac{ab}{c}=4$.
 <small>
 
 * answer:24
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -417,7 +448,8 @@ Skaitļa 260 trīs dažādus pirmreizinātājus uzraksta vienu blakus otram tā,
 <small>
 
 * answer:5213
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -432,8 +464,10 @@ Veikalā bija akcija: pērkot divus T-kreklus par pilnu cenu, lētāko saņem pa
 
 <small>
 
-* answer:28 eiro
-* questionType:ShortAnswer
+* answer:28
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -450,8 +484,10 @@ Regulāra trijstūra $KLM$ virsotnes $K$ un $L$ atrodas uz taisnstūra $ABCD$ pr
 
 <small>
 
-* answer:$51^\circ$
-* questionType:ShortAnswer
+* answer:51
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -475,7 +511,8 @@ Sakārto izteiksmes $a + c$, $b - a$, $ab$ un $\frac{a}{c}$ pēc vērtības, sā
 <small>
 
 * answer:$\frac{a}{c}$, $a+c$, $ab$, $b-a$
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -492,8 +529,10 @@ Punkti $A$, $B$, $C$, $D$ un $E$ atrodas uz vienas riņķa līnijas, turklāt $\
 
 <small>
 
-* answer:$105^\circ$
-* questionType:ShortAnswer
+* answer:105
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -518,8 +557,10 @@ Viena no kvadrāta pretējām virsotnēm sakrīt ar riņķa līnijas centru, un 
 
 <small>
 
-* answer:$11\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:11
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -539,7 +580,8 @@ Viena no kuba virsotnēm ir $A$. Jebkuras trīs kuba virsotnes ir kāda trijstū
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

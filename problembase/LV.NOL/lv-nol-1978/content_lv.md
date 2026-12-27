@@ -5,6 +5,7 @@ Divu trijstūru laukumi ir $50\ \mathrm{cm}^2$ katrs. Pirmā trijstūra pamats i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -60,6 +61,7 @@ Trīs skaitļi veido ģeometrisko progresiju. Ja otro skaitli palielina par divi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -115,6 +117,7 @@ Divas riņķa līnijas, kuru rādiusu garumi ir $13\ \mathrm{cm}$ un $14\ \mathr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +158,7 @@ Dots, ka $a+b+c<0$ un vienādojumam $ax^2+bx+c=0$ nav sakņu. Noteikt $c$ zīmi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -187,6 +191,7 @@ Vai kvadrātisku papīra loksni ar izmēriem $3\times 3$ var salocīt tādā vei
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -215,6 +220,7 @@ Pierādīt šādu apgalvojumu: ja $n$ ir naturāls skaitlis, tad $n^3+(n+1)^3+(n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -243,6 +249,7 @@ Pilsētā ielas iet ziemeļu – dienvidu un austrumu – rietumu virzienos. Cik
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -273,6 +280,7 @@ Skaitļu virkne $(x_n)$ definēta ar vispārīgā locekļa formulu $x_n=\frac{2n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -304,6 +312,7 @@ Trīs vienādas riņķa līnijas krustojas vienā punktā. Jebkuru divu riņķa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -336,6 +345,7 @@ Dotas divas plaknes $P$ un $Q$, kas šķeļas pa taisni $t$. Plaknē $P$ doti pu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -358,6 +368,7 @@ Atrast četrciparu skaitli, kas dalās ar $7$ un ir izsakāms kā kāda naturāl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -380,6 +391,7 @@ Pārveidot par reizinājumu izteiksmi $2+\cos \alpha+\sqrt{3}\sin \alpha$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -402,6 +414,7 @@ Kādam jābūt skaitlim $a$, lai taisne $y=4-x$ būtu parabolas $y=ax-x^2$ piesk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -432,6 +445,7 @@ Doti skaitļi $a$, $b$, $c$, $d$, $e$, $f$, $g$, $h$. Pierādīt, ka vismaz vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -460,6 +474,7 @@ Dotas divas plaknes $P$ un $Q$, kas šķeļas pa taisni $t$. Plaknē $P$ doti pu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -484,6 +499,7 @@ $$8\sin^6 x+3\cos 2x+2\cos 4x+1>0.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -531,6 +547,7 @@ Dotas divas koncentriskas riņķa līnijas. Iekšējā riņķa līnijā ievilkts
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -573,6 +590,7 @@ Redzam, ka šis lielums nav atkarīgs no punkta $M$ izvietojuma uz lielās riņ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
@@ -606,6 +624,7 @@ ja $n$ – naturāls skaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -646,6 +665,7 @@ $A$ un $B$ spēlē šādu spēli. $B$ iedomājas $16$ dažādus skaitļus $x_1, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionType:B: QTY_FindOptimal,QTY_ConstructProcedure

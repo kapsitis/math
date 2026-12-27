@@ -9,6 +9,7 @@ Atrodiet visas iespējas un pierādiet, ka citu bez Jūsu atrastajām nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -43,6 +44,7 @@ Aprēķināt izteiksmes $683957 \cdot 46025 + 316043 \cdot 46026$ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -80,6 +82,7 @@ Skaitlis $1987$ jāizsaka, neizmantojot neko citu kā vien iekavas, aritmētisko
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -108,6 +111,7 @@ Doti kaut kādi $4$ dažādi cipari, starp kuriem nav nulles. Pierādīt, ka no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -144,6 +148,7 @@ Pierādīt, ka ar $2n - 1$ gājieniem noteikti var panākt, lai visas pankūkas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -178,6 +183,7 @@ Kvadrāts sastāv no $5\cdot 5$ rūtiņām. Atzīmēt daļu no tām tā, lai kat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -205,6 +211,7 @@ Zināms, ka no katras kastes var izveidot $10$ pilnas paciņas cukura. Cik paci�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -230,6 +237,7 @@ Vai var būt, ka visu nogriežņu garumu summa ir $24$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -253,6 +261,7 @@ Atrast $1987$ veselus pozitīvus skaitļus, kuru summa vienāda ar to reizināju
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -293,6 +302,7 @@ Uzrādiet, kā jāspēlē, lai uzvarētu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner
@@ -332,6 +342,7 @@ Kvadrāts sastāv no $5 \times 5$ rūtiņām. Atzīmēt tajā $10$ rūtiņas tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -358,6 +369,7 @@ Uzzīmēt $8$ taisnes tā, lai tām būtu tieši $13$ krustpunkti. Pietiek uzrā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -384,6 +396,7 @@ Koordinātu plaknē uzzīmēti funkciju $y=x+2$ un $y=-3x+10$ grafiki; tie sadal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -408,6 +421,7 @@ Sniegbaltīte dažus veselus skaitļus uzskata par laimīgiem. Pie tam zināms, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -434,6 +448,7 @@ Vai uz tāfeles kādreiz parādīsies skaitlis $198519861987$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -460,6 +475,7 @@ $$\frac{(2x-4)(x-3)}{x-2}=0.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -484,6 +500,7 @@ $$1987\frac{3}{11}\cdot 1988\frac{3}{11}-1986\frac{3}{11}\cdot 1989\frac{3}{11}.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -510,6 +527,7 @@ Pierādīt, ka $MA^2+MC^2=MB^2+MD^2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -541,6 +559,7 @@ Vai eksistē izliekts piecstūris, kura malu un diagonāļu garumi centimetros i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -573,6 +592,7 @@ Vai zaķītis var apstaigāt visas $64$ šaha galdiņa rūtiņas tā, lai katrā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -605,6 +625,7 @@ Trijstūrī $ABC$ novilkta mediāna $AM$. Uz tās ņemts tāds punkts $K$, ka $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -641,6 +662,7 @@ Desmit bezgalīgas augošas aritmētiskas progresijas katra sastāv no naturāli
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -666,6 +688,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -705,6 +728,7 @@ Dots, ka $a^2+ab+ac<0$. Pierādīt, ka $b^2>4ac$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -727,6 +751,7 @@ Divi spēlētāji spēlē šādu spēli. Pirmais uzraksta kādu ciparu; otrais p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -751,6 +776,7 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -802,6 +828,7 @@ Ja izvilkto skaitļu summa ir pāra skaitlis, uzvar Andris; ja tā ir nepāra sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_FindValue
@@ -849,6 +876,7 @@ Sākumā neviena poga-spuldzīte nedeg. Vai var panākt, lai tās visas vienlaic
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -875,6 +903,7 @@ Kvadrāta malas garums ir $1$. Tā iekšpusē atrodas izliekts daudzstūris. Pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -931,6 +960,7 @@ $$a\circ b=b\circ a.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -997,6 +1027,7 @@ Aprēķināt $\sin(x+y)\cdot\cos(x-y)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1041,6 +1072,7 @@ Dots, ka $n$ un $n^3+9$ ir pirmskaitļi. Aprēķināt $n$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1071,6 +1103,7 @@ Dots, ka $a_6=144$. Aprēķināt $a_7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1117,6 +1150,7 @@ No cik tādiem kubiem, kas vienādi ar $K_0$, sastāv $K_2$? No cik tādiem kubi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1153,6 +1187,7 @@ Desmit rūtiņās ierakstīti katrā pa vienam skaitlim: vienā vieninieks, devi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1186,6 +1221,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1224,6 +1260,7 @@ Vai var atrast galīgu skaitu ģeometrisku progresiju, kas katra ir bezgalīga u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1250,6 +1287,7 @@ Nē, nevar. Skaidrs, ka šo progresiju kvocienti ir naturāli skaitļi. Ja progr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1294,6 +1332,7 @@ Pierādīt, ka tā dala prizmas tilpumu uz pusēm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1375,6 +1414,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal

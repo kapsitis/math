@@ -5,6 +5,7 @@ Vienkāršot izteiksmi $\frac{|x-1|+|x|+x}{3x^2-4x+1}$ atkarībā no reālā ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Atrast divciparu skaitli, ja zināms, ka tas ir piecas reizes lielāks par savu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -59,6 +61,7 @@ Dots regulārs sešstūris $ABCDEF$. Izteikt ar vektoriem $\overline{AB}=\overli
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -81,6 +84,7 @@ Modinātājs atpaliek par $4$ minūtēm stundā. Trīs ar pusi stundas atpakaļ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -103,6 +107,7 @@ Vai var uz apaļa šķīvja ar rādiusu $10$ cm novietot taisnstūrveida torti a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +132,7 @@ Dodoties ceļojumā, tūrists paredzēja ceļa izdevumiem $72$ rbļ. Pirmo $5$ d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +161,7 @@ Dots $\angle MON=60^{\circ}$. $A \in OM$. Uz tā malas $OM$ ņemts punkts $A$ un
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -179,6 +186,7 @@ $$\begin{cases}x^2+2xy+y^2+7z=0,\\(x-y-6)^2-4z=0.\end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -207,6 +215,7 @@ Atrast skaitļa $3^{1975}+6^{1975}+8^{1975}$ pēdējo ciparu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +238,7 @@ Vai var uz apaļa šķīvja ar rādiusu $10$ cm novietot taisnstūrveida torti a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -251,6 +261,7 @@ Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -283,6 +294,7 @@ Pierādīt, ka $4^n+15n-1$ dalās ar $9$, ja $n$ ir naturāls skaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -309,6 +321,7 @@ Atrast funkcijas $y=\sqrt{x+2(1+\sqrt{x+1})}+\sqrt{x+2(1-\sqrt{x+1})}$ mazāko v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -335,6 +348,7 @@ Atrast regulāra $10$-stūra malas garumu, ja ap to apvilktās riņķa līnijas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -357,6 +371,7 @@ Plkst. $7.00$ no punkta $A$ uz punktu $B$ pa straumi izbrauca kuteris un laiva. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -379,6 +394,7 @@ Atrast $a$ un $b$, ja zināms, ka polinoms $x^4 - 3x^3 + 2(a - b)x^2 - a^2x + b^
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -401,6 +417,7 @@ Pierādīt, ka $11^{n+2} + 12^{2n+1}$ dalās ar $133$, ja $n$ ir naturāls skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -431,6 +448,7 @@ Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * sameAs: LV.AMO.1975.9.1
 * _questionType: QTY_ConstructProcedure
@@ -464,6 +482,7 @@ Katrai trijstūra piramīdai ir $4$ augstumi. Aprakstīt tās piramīdas, kurām
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -486,6 +505,7 @@ Vienādsānu trapeces sānu mala vienāda ar mazāko pamatu. Tās garums ir $a$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -510,6 +530,7 @@ Atrisināt vienādojumu $1+\sin^3 x+\cos^3 x=\frac{3}{2}\sin 2x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -538,6 +559,7 @@ Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * sameAs: LV.AMO.1975.9.1A
 * _questionType: QTY_ConstructProcedure
@@ -571,6 +593,7 @@ Pierādīt, ka $11^{n+2} + 12^{2n+1}$ dalās ar $133$, ja $n$ ir naturāls skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * sameAs: LV.AMO.1975.10.2
 * _questionType: QTY_ProveUniversal
@@ -602,6 +625,7 @@ Ja izliektam daudzskaldnim ir $s$ skaldņu, $n$ virsotņu un $l$ šķautņu, tad
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -630,6 +654,7 @@ Uz riņķa līnijas atrodas galīgs daudzums loku, kas kopumā pārklāj visu ri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

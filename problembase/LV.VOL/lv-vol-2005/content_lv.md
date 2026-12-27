@@ -9,6 +9,7 @@ vienāda ar daļas $4$ laukumu (skat. 1.zīm.).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Area
 * _questionType: QTY_ProveUniversal
@@ -47,6 +48,7 @@ $A$ galā skaitli $B$.
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
 * questionType:D: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumeralSystems
 * _questionType:A: QTY_ConstructExample
@@ -85,6 +87,7 @@ skaits konfekšu. Pierādīt, ka katram bērnam ir vismaz viena konfekte.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerConditions
 * _questionType: QTY_ProveUniversal
@@ -119,6 +122,7 @@ Jūsu atrastajiem nav.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_MultivariableEquations
 * _questionType: QTY_FindAll
@@ -152,6 +156,7 @@ Atrast mazāko iespējamo $n$ vērtību.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericSets
 * _questionType: QTY_FindOptimal
@@ -189,6 +194,7 @@ vienādi un perpendikulāri.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -222,6 +228,7 @@ $x^{3}+y^{3}+z^{3}=1000^{3}$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType:A: QTY_ConstructExample
@@ -258,6 +265,7 @@ $x \cdot f(x)+y \cdot f(y)$ dalās ar $x+y$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerFunctionalEquations
 * _questionType: QTY_FindAll
@@ -294,6 +302,7 @@ Pierādiet, ka $DCB$ ir vienādsānu trijstūris.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -347,6 +356,7 @@ lekcijas. Daži no viņiem klausās citu profesoru lekcijas. Ir zināms, ka
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * _questionType:A: QTY_ProveExistence
@@ -402,6 +412,7 @@ $\left\{x^{2}\right\}+\{x\}=0,99$,
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Equations
 * _questionType:A: QTY_ConstructExample
@@ -441,6 +452,7 @@ Pierādīt, ka
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType:A: QTY_ProveUniversal
@@ -482,6 +494,7 @@ ir viens vienīgs atrisinājums reālos skaitļos?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ParametrizedEquations
 * _questionType: QTY_FindAll
@@ -516,6 +529,7 @@ dalās ar $p$" vai nu abi ir pareizi, vai abi - nepareizi.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Congruences
 * _questionType: QTY_ProveUniversal
@@ -561,6 +575,7 @@ kļūtu vienādi. Kuriem sākotnējiem vieninieku izvietojumiem to var izdarīt?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_FindAll
@@ -597,6 +612,7 @@ $5^{x}+7^{y}=11^{y}$. Pierādīt, ka $x<y$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -633,6 +649,7 @@ Pierādīt, ka $r_{1}+r_{3}+r_{5}=r_{2}+r_{4}+r_{6}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -668,6 +685,7 @@ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Extremes
 * _questionType: QTY_FindOptimal
@@ -728,6 +746,7 @@ Par skaitļu virkni $x_{1}, x_{2}, x_{3}, \ldots$ zināms, ka
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStrong
 * _subdomain: DOM_SequenceProperties
@@ -782,6 +801,7 @@ dažādās krāsās, un pārkrāsot tās abas trešajā krāsā. Pierādiet, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_ProveUniversal

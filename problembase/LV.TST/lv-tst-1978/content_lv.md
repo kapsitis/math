@@ -5,6 +5,7 @@ Trijstūra $ABC$ malu garumi ir $a$, $b$, $c$, turklāt $a\leq b\leq c$. Trijst�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -39,6 +40,7 @@ Skaitļi $a$, $b$, $c$ ir pozitīvi un mazāki par $1$. Pierādīt, ka vismaz vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -67,6 +69,7 @@ Atrisināt naturālos skaitļos vienādojumu $x^2+8z=2y^2+3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -111,6 +114,7 @@ Definēsim jaunu aritmētisku operāciju $*$ (zvaigznīte): $a*b=1-\frac{a}{b}$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -153,6 +157,7 @@ Uz rūtiņu papīra uzzīmēts taisnstūris ar izmēriem $2\cdot 6$ rūtiņas. V
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -179,6 +184,7 @@ Nē, nevar. Aplūkosim $7$ kolonas, kas katra sastāv no $3$ nokrāsotiem punkti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -213,6 +219,7 @@ Vai eksistē tāds polinoms ar diviem mainīgajiem $P(x,y)$, ka vienlaikus ir sp
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -240,6 +247,7 @@ Atrast pēc iespējas lielāku naturālu skaitli $n$ ar šādu īpašību: natur
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -274,6 +282,7 @@ Pierādīt, ka virknei $(a_n)$ eksistē robeža, un šī robeža ir iracionāls 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -304,6 +313,7 @@ Atrast visus naturālos skaitļus, kurus nevar izsacīt kā dažu (vairāk kā v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -358,6 +368,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -401,6 +412,7 @@ Kādam izliektam daudzskaldnim piemīt šāda īpašība: tā iekšpusē atrodas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -423,6 +435,7 @@ Parkā ir $4$ taisni celiņi. Nekādi $2$ no tiem nav paralēli un nekādi $3$ n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -445,6 +458,7 @@ $p$ ir pirmskaitlis, $p>5$. Pierādīt, ka bezgalīgā decimāldaļā $\frac{1}{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -475,6 +489,7 @@ Atrast pēc iespējas lielāku naturālu skaitli $n$ ar šādu īpašību: natur
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

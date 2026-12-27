@@ -13,6 +13,7 @@ lai blakus trijstūros ierakstītie skaitļi neatšķiras vairāk kā par $3$.
 * statementConcept:TRM_DifferenceConcept,TRM_Triangle
 * seeAlso:LV.AMO.2023.6.1
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration
 * _readingDifficulty: medium
@@ -51,6 +52,7 @@ cipari. Vai var gadīties, ka abu skaitļu pierakstā izmantoti tikai cipari
 * method:1:MTH_ProcedureCaseSearch
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_LastDigit,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -85,6 +87,7 @@ laukuma vērtība ir tāda pati kā malu skaits!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * topic:SquareGridShapes
 * subdomain:DOM_IntegerLattices
 * domain:Geom
@@ -128,6 +131,7 @@ rūtiņas var pārvietot uz kreiso augšējo rūtiņu, ja kvadrāta izmēri ir:
 * questionType:A: QTY_Decide
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
@@ -174,6 +178,7 @@ Kāds ir lielākais iespējamais viesu skaits, kas bija ieradušies uz Gunas dzi
 
 * topic:PigeonholePrincipleForExtremes
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * method:1:MTH_ExtremalElement,MTH_ContradictionNonexistence
 * method:2:MTH_ExtremalElement,MTH_ContradictionNonexistence
 * domain:Comb
@@ -241,6 +246,7 @@ lai blakus trijstūros ierakstīties skaitļi neatšķiras vairāk kā par $4$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -275,6 +281,7 @@ iegūst, otro skaitli pareizinot pašu ar sevi. Vai var gadīties, ka abu skait�
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_PerfectSquares
 * _readingDifficulty: medium
@@ -317,6 +324,7 @@ ar ko tai ir kopīga mala.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_AxialSymmetry,TRM_LatticeGrid,TRM_ConnectedGraph
 * _readingDifficulty: medium
@@ -358,6 +366,7 @@ Cik zaļo un cik sarkano bruņinieku sēž pie galda?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth
@@ -417,6 +426,7 @@ komplektu viennozīmīgi nav iespējams noteikt?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:2:MTH_ExtremalElement
 * solutionConcept:1:TRM_NumberPartitions
@@ -489,6 +499,7 @@ skaitļiem nebūtu vienādu ciparu?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * method:1:MTH_PigeonholeBasic
@@ -544,6 +555,7 @@ kuram vienlaicīgi izpildās šādi nosacījumi:
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_SpecialNumbers
 * topic:DivisibilityRulesFor2And4
@@ -602,6 +614,7 @@ rūtiņas uz blakus rūtiņu, ar ko tai ir kopīga mala.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * topic:AxisSymmetryConstructions
@@ -644,6 +657,7 @@ komplektu viennozīmīgi nav iespējams noteikt?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_NumberPartitionsCompositions
 * method:1:MTH_ProcedureCaseSearch
@@ -713,6 +727,7 @@ Cik bizbizmārīšu sēž uz palodzes?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionNonexistence
 * subdomain:DOM_Logic
@@ -776,6 +791,7 @@ daļas būtu nesaīsināmas: $\frac{A}{B} + \frac{C}{D} = \frac{E}{F}$.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumberRepresentation
 * topic:RationalNumbers
@@ -811,6 +827,7 @@ ciparus pretējā secībā. Kāds var būt skaitlis $x$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * topic:NotationPolynomial
@@ -865,6 +882,7 @@ Izsaki leņķi $CGF$ ar $\alpha$ un $\beta$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:VerticalAngles
@@ -921,6 +939,7 @@ Dorotejai un Almai iedotajām naudas summām?
 
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * method:1:MTH_ProcedureCaseSearch
@@ -987,6 +1006,7 @@ Cik bizbizmārītes sēž uz palodzes?
 
 * seeAlso:LV.AMO.2023.7.5
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Logic
 * method:1:MTH_ContradictionNonexistence
@@ -1052,6 +1072,7 @@ un saucēju. Vai, atkārtojot
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_MakingMoves
 * method:1:MTH_InvariantMonovariant
@@ -1094,6 +1115,7 @@ Zināms, ka $12a + 9b$ dalās ar $13$. Kāds var būt skaitlis $\overline{cd}$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * topic:NotationPolynomial
@@ -1136,6 +1158,7 @@ virsotnes, ir divas reizes garāka nekā augstums no tās pašas virsotnes!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TrianglesRight
@@ -1190,6 +1213,7 @@ kartītēm uzrakstīto skaitļu summas ir vienādas?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * method:1:MTH_PigeonholeBasic
@@ -1248,6 +1272,7 @@ Vai var gadīties, ka: **(A)** $S = 100$; **(B)** $S = 123$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * method:1:MTH_InvariantFixed,MTH_ModularParity
@@ -1310,6 +1335,7 @@ Cik zaļo un cik sarkano bruņinieku sēž pie galda?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_FindValue
@@ -1354,6 +1380,7 @@ Pierādīt, ka $9x^2 + 5y^2 − 8xy − 4x + 2 > 0$ visām reālām $x$ un $y$ v
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1392,6 +1419,7 @@ leņķa $ABC$ lielums četrstūra ārpusē ir $7\alpha$ (skat. 19. att.). Aprē�
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * method:2:MTH_AuxiliaryElement
@@ -1491,6 +1519,7 @@ ka visās grupās uz kartītēm uzrakstīto skaitļu summas ir vienādas?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * method:1:MTH_PigeonholeBasic
@@ -1573,6 +1602,7 @@ aritmētiskais. Kāds varēja būt Marutas nodzēstais skaitlis?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1617,6 +1647,7 @@ Māra dzimšanas dienas svinībām?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * topic:LinearOptimization
 * method:1:MTH_ContradictionNonexistence
@@ -1683,6 +1714,7 @@ visām pozitīvām reālām $a$, $b$ un $c$ vērtībām!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1724,6 +1756,7 @@ Aprēķināt riņķa, ko ierobežo dotā riņķa līnija, laukumu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
@@ -1787,6 +1820,7 @@ ka visās grupās uz kartītēm uzrakstīto skaitļu summas ir vienādas?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * subdomain:DOM_CombinatorialStructures
@@ -1859,6 +1893,7 @@ Atrisināt veselos skaitļos vienādojumu $17a^2 - 7b^2 + c^2 = 2023$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_FindAll
@@ -1901,6 +1936,7 @@ būtu patiesa?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Equations
 * _questionType: QTY_DecideExistence
@@ -1927,6 +1963,7 @@ skaitļi?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_FindOptimal
@@ -1962,6 +1999,7 @@ Pierādīt, ka $S_{ABD} \leq S_{CEF}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * _questionType: QTY_ProveUniversal
@@ -2015,6 +2053,7 @@ $2 \times 5$ rūtiņas nav patiess!
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionExistence
 * subdomain:DOM_GridColoring
@@ -2109,6 +2148,7 @@ atlikumu $1$, dalot ar $3$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

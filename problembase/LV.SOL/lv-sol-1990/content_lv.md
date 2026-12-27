@@ -6,6 +6,7 @@ Par cik iedomātajiem skaitļiem bija lielāks Andra skaitlis.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Visi attālumiem jābūt dažādiem.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ Dotas $6$ pēc ārējā izskata vienādas monētas. Trim no tām ir vienādas ma
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -77,6 +80,7 @@ Aizstāt vārdos VIENS, DIVI, TRĪS, ČETRI, PIECI burtus ar cipariem (vienādus
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -107,6 +111,7 @@ Paskaidrojums: saka, ka kuba virsotnes atrodas blakus, ja tās savienotas ar š�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -133,6 +138,7 @@ Izmantojot katru ciparu tieši vienu reizi, uzrakstīt vienu vai vairākus skait
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -157,6 +163,7 @@ Pierādīt, ka $|b-c|>|b+c|$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -183,6 +190,7 @@ Bet tikai $6$ dažādas taisnes?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -213,6 +221,7 @@ Pietiek uzzīmēt vienu piemēru.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -239,6 +248,7 @@ Plaknē uzzīmētas $4$ taisnes; nekādas divas no tām nav paralēlas un nekād
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -265,6 +275,7 @@ Vai $5$ taisnēm var būt $11$ dažādi krustpunkti?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -289,6 +300,7 @@ Vai vienādība $[x]+[x]=[2x]$ ir identitāte?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -311,6 +323,7 @@ Sadalīt skaitli $1989$ divos veselos pozitīvos saskaitāmajos, kas tieši prop
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -334,6 +347,7 @@ Dota kvadrātveida tabula $3\times 3$ rūtiņas. Vai var rūtiņās ierakstīt p
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -362,6 +376,7 @@ Ierakstīt katrā no tām veselu skaitli, kas nav $0$, tā, lai gan vienā, gan 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -395,6 +410,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -417,6 +433,7 @@ Sadalīt skaitļus no $1$ līdz $15$ sešās grupās tā, lai visās grupās ska
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -445,6 +462,7 @@ $3$. zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -473,6 +491,7 @@ Daļas $\frac{a}{b}$ skaitītājs un saucējs ir veseli pozitīvi skaitļi. Pies
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -499,6 +518,7 @@ Vai to var izdarīt?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -525,6 +545,7 @@ Dota kvadrātveida tabula ar izmēriem $5\cdot 5$ rūtiņas. Atzīmēt tajā $5$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -553,6 +574,7 @@ Cik ir dažādu taisnleņķu trijstūru, kam katra mala vienāda ar vienu no ši
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -579,6 +601,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -601,6 +624,7 @@ Dots naturāls skaitlis $n>5$. Pierādīt, ka $n$ var izsacīt kā pirmskaitļa 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -637,6 +661,7 @@ Dots, ka $x+y+z\geq xyz$. Pierādīt, ka $x^2+y^2+z^2\geq xyz$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -669,6 +694,7 @@ Vai kvadrātveida tabulā ar izmēriem $4\cdot 4$ rūtiņas var ierakstīt natur
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -691,6 +717,7 @@ Atrast skaitļa $\sin 1989$ zīmi. Dots, ka $\pi = 3{,}14159265$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -731,6 +758,7 @@ Vai plakne var šķelt piecas trijstūra piramīdas šķautnes to iekšējos pun
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -753,6 +781,7 @@ Trijstūrī $ABC$ novilkta mediāna $BM$. Vai var gadīties, ka trijstūrī $ABM
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -797,6 +826,7 @@ Pierādīt, ka $a^2+3b^2+5c^2 \le 1$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -827,6 +857,7 @@ Trijstūrī $ABC$ mediānu garumu summa vienāda ar augstumu garumu summu. Pier�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -861,6 +892,7 @@ Atrast kaut vienu otrās pakāpes polinomu $P(x)$, lai vienādība $(P'(x))^2=P(
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -885,6 +917,7 @@ Vai no regulāra $13$-stūra virsotnēm var izvēlēties $4$ virsotnes tā, lai 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -911,6 +944,7 @@ Dots, ka $n$ dalās ar $6$, $n$ – naturāls skaitlis. Pierādīt, ka $n$ var s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -937,6 +971,7 @@ Pierādīt, ka $x=y$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -967,6 +1002,7 @@ Vai trijstūri $ABC$, $BCD$, $CDA$, $DAB$ visi var būt vienādi?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -991,6 +1027,7 @@ Kādas veselas vērtības var pieņemt izteiksme $\sin x+\sin 2x$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1029,6 +1066,7 @@ Zināms, ka divu dotu racionālu skaitļu summa un reizinājums ir veseli skait�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1069,6 +1107,7 @@ Plauktā atrodas $6$ sējumu kopotie raksti. Sākumā sējumi atrodas pareizā k
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1103,6 +1142,7 @@ Kuba šķautnes garums ir $1$. To projicē plaknē $Q$ un atrod projekcijas lauk
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -9,6 +9,7 @@ $$1+2\cdot 3+4-5\cdot 6+7=78.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Vai naturāla skaitļa ciparu reizinājums var būt $4620$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ $4620=2\cdot2\cdot3\cdot5\cdot7\cdot11$. Tā kā $11$ tālāk reizinātājos nes
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -94,6 +97,7 @@ Kvadrāta laukums ir $100\ cm^2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -143,6 +147,7 @@ Sauksim divas rūtiņas par blakus rūtiņām, ja tām ir kopīga mala vai kopī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -168,6 +173,7 @@ Atrast naturālu skaitli, kura ciparu summa dalās ar $27$, bet pats ar $27$ ned
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -190,6 +196,7 @@ Jānim ir $44$ rieksti un $10$ kabatas. Vai viņš var izvietot riekstus kabatā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -224,6 +231,7 @@ Pietiek parādīt, kā novilkt vienu šādu taisni.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -255,6 +263,7 @@ Zināms, ka katru triju pēc kārtas ierakstītu skaitļu summa ir $0$. Pierād�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -295,6 +304,7 @@ Katrā daudzstūra virsotnē sanāk kopā tikai divas malas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -328,6 +338,7 @@ Katrā daudzstūra virsotnē sanāk kopā tikai divas malas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -362,6 +373,7 @@ Kurš no diviem skaitļiem lielāks: $5^{100}+6^{100}$ vai $7^{100}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -392,6 +404,7 @@ Ekskursijā piedalījās $15$ skolēni. Visiem kopā līdzi bija ne mazāk kā $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -416,6 +429,7 @@ Pierādīt, ka eksistē $40$-ciparu skaitlis, kas dalās ar $7$ un kura cipari i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -440,6 +454,7 @@ Vai var panākt, lai uz lapas būtu uzrakstīts skaitlis $1983$ (un varbūt vēl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -468,6 +483,7 @@ Dots, ka $a$ un $b$ – veseli pozitīvi skaitļi. Apskatām daļu $\frac{a}{b}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -499,6 +515,7 @@ Pierādīt, ka $a^3+b^3=2(a+b+1)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -529,6 +546,7 @@ Izliektā piecstūrī visu malu garumi ir $1\,\mathrm{cm}$. Pierādīt, ka piecs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -563,6 +581,7 @@ Tāpēc $S_{ABCDE}=S_{ABC}+S_{ACD}+S_{ADE}<\frac{1}{2}+1+\frac{1}{2}=2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -610,6 +629,7 @@ Pierādīt, ka kopējais apdzīšanu skaits bija pāra skaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -633,6 +653,7 @@ $$\sqrt{2},\sqrt[3]{3},\sqrt[4]{4},\sqrt[5]{5}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -671,6 +692,7 @@ Trīs no aritmētiskās progresijas locekļiem ir $41$, $113$, $193$. Atrast lie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -694,6 +716,7 @@ $$PA^2+PC^2=PB^2+PD^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -736,6 +759,7 @@ Pierādīt, ka trijstūra $KMN$ laukums ir $3$ reizes lielāks par trijstūra $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -772,6 +796,7 @@ Vai šādai līnijai var būt tieši
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -804,6 +829,7 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -859,6 +885,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_ProveUniversal
@@ -909,6 +936,7 @@ Dots paralelograms $ABCD$. $P$ -- punkts tā iekšpusē. Pierādīt, ka $AP^2+CP
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -959,6 +987,7 @@ Pierādīt, ka eksistē tāda sešstūra piramīda, kuru var paralēli projicēt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -995,6 +1024,7 @@ Apzīmēsim skudras koordināti pēc $n$ soļiem ar $x_n$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1030,6 +1060,7 @@ Dots, ka $f(x)=(1+x)\cdot(1+x^2)\cdot(1+x^4)\cdot(1+x^8)\cdot(1+x^{16})$. Aprē�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1071,6 +1102,7 @@ Kvadrāta ortogonāla projekcija ir kvadrāts. Pierādīt, ka kvadrāta plakne p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1105,6 +1137,7 @@ $$\cos\alpha+\cos\beta+\cos\gamma>0.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1136,6 +1169,7 @@ Cik ciparu kopā izmantoti skaitļu $2^{1983}$ un $5^{1983}$ decimālajos pierak
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1173,6 +1207,7 @@ Kādu lielāko daudzumu skaitļu var izvēlēties no kopas $\{1,2,3,\ldots,1983\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1207,6 +1242,7 @@ Vai eksistē tāds $x$, ka $0<\sin x<\frac{1}{10}$ un $\sin 3x>\frac{1}{3}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1239,6 +1275,7 @@ Katrai kuba virsotnei apskatām $3$ šķautnes, kas no tās iziet, un plakni, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1261,6 +1298,7 @@ Izliektā četrstūrī $ABCD$ $AC\perp BD$. Dots, ka $AB=10$, $BC=11$, $CD=12$. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1310,6 +1348,7 @@ ir veseli skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1356,6 +1395,7 @@ Telpā dota slēgta lauzta līnija. Tās visi posmi ir vienāda garuma, un ik tr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

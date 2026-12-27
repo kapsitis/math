@@ -5,6 +5,7 @@ Ar kādām parametra $a$ vērtībām vienādojuma $ax^2+(a+2)x+(a+1)=0$ abas sak
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -44,6 +45,7 @@ Vai regulāra trijstūra iekšpusē var atrasties punkts, kura attālumi līdz �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -66,6 +68,7 @@ Trijstūrī $ABC$ leņķis $\angle ABC=60^{\circ}$. Leņķu $\angle BAC$ un $\an
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -90,6 +93,7 @@ Skaitļi $a_1,a_2,a_3,\ldots,a_{10}$ ir veseli pozitīvi skaitļi un $a_1+a_2+a_
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -128,6 +132,7 @@ Visi naturāli skaitļi, sākot ar $1$, pēc kārtas uzrakstīti “pa spirāli�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -161,6 +166,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -189,6 +195,7 @@ Atrisināt vienādojumus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -214,6 +221,7 @@ Aplūkojam skaitļu virkni $(a_n)$, kurā $a_1=1$, $a_2=2$ un visiem naturāliem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -246,6 +254,7 @@ Doti $n$ dažādi punkti $A_1$, $A_2$, $\ldots$, $A_n$. Tiek aplūkoti visi vekt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -275,6 +284,7 @@ Piecstūra $ABCDE$ iekšpusē ņemts patvaļīgs punkts $M$. Pierādīt, ka punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -306,6 +316,7 @@ Pierādīt identitāti $\cos^2\alpha-\sin^2\beta+\cos^2(\alpha-\beta)=2\cos\alph
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -352,6 +363,7 @@ Aprēķināt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -377,6 +389,7 @@ Trijplakņu kaktam konstruētas triju virsotņu leņķu bisektrises. Caur katru 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -399,6 +412,7 @@ Atrast izteiksmes $\frac{a}{b}+\frac{c}{d}$ mazāko iespējamo vērtību, ja $1\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -427,6 +441,7 @@ Dota bezgalīga rūtiņu lapa. Katrā rūtiņā jāieraksta viens naturāls skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -453,6 +468,7 @@ Atrisināt vienādojumu $(1+\sin2x)(\cos x-\sin x)=1-2\sin^2x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -477,6 +493,7 @@ Trijstūra piramīdas augstumu garumi ir $h_1$, $h_2$, $h_3$, $h_4$, bet piramī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -507,6 +524,7 @@ Dots, ka $n$ ir naturāls skaitlis. Pierādīt, ka skaitlis $6n+2$ nav naturāla
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -533,6 +551,7 @@ Dots, ka $a_n=\frac{1}{n+1}+\frac{1}{n+2}+\frac{1}{n+3}+\cdots+\frac{1}{2n}$. Pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -580,6 +599,7 @@ $A, B, C, D, E, F, G, H$ ir pilsētas, dotajā tabulā ierakstītie skaitļi rā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

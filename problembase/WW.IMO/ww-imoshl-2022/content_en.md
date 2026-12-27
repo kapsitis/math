@@ -10,7 +10,8 @@ for all positive integers $n$. Show that $a_{2022}\leq 1$.
 
 * domain:Alg
 * source:Nigeria
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_NumberSequence,TRM_IrrationalAndReals,TRM_PositiveIntegers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,7 +56,8 @@ sum of $k$ other distinct elements of the set.
 
 * domain:Alg
 * source:Slovakia
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_WholeIntegers
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -120,7 +122,8 @@ $y \in \mathbb{R}^+$ satisfying $$xf(y)+yf(x) \leq 2$$
 
 * domain:Alg
 * source:Netherlands
-* questionType:FindAll
+* questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_IrrationalAndReals,TRM_FunctionConcept
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -366,7 +369,8 @@ $$2^{j-i}x_ix_j>2^{s-3}.$$
 
 * domain:Alg
 * source:Trinidad and Tobago
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_IrrationalAndReals,TRM_WholeIntegers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -446,7 +450,8 @@ $r^1,r^2,\ldots,r^{\frac{1}{2}n(n-1)}$.
 
 * domain:Alg
 * source:Czech Republic
-* questionType:FindAll
+* questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers,TRM_IrrationalAndReals
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -590,7 +595,8 @@ for every function $f\in\mathcal F$, there exists some $z\in\mathbb R$ satisfyin
 
 * domain:Alg
 * source:Indonesia
-* questionType:FindAll
+* questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_IrrationalAndReals,TRM_FunctionConcept,TRM_RationalNumbers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -693,7 +699,8 @@ and $s(P(k))$ have the same parity?
 
 * domain:Alg
 * source:Belarus
-* questionType:ProveDisprove
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -786,7 +793,8 @@ for all positive integers $n$.
 
 * domain:Alg
 * source:Canada
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_WholeIntegers,TRM_NumberSequence,TRM_IrrationalAndReals
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -996,7 +1004,8 @@ and $$\left| \sum_{i = 1}^{k} a_{t_i} \right| \ge C.$$
 
 * domain:Comb
 * source:Czech Republic
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1071,7 +1080,8 @@ at some moment during the process, the leftmost $n$ coins will all be of the sam
 
 * domain:Comb
 * source:France
-* questionType:FindAll
+* questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1151,7 +1161,8 @@ no matter how the lumberjack plays.
 
 * domain:Comb
 * source:Colombia
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_GamePosition,TRM_LatticeGrid
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1229,7 +1240,8 @@ each child has exactly one coin.
 
 * domain:Comb
 * source:Israel
-* questionType:FindAll
+* questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1388,7 +1400,8 @@ Prove that the number of nice functions is at least $n^n$.
 
 * domain:Comb
 * source:Germany
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_WholeIntegers,TRM_SubsetConcept,TRM_FunctionConcept
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1453,7 +1466,8 @@ performing a finite sequence of moves of this form.
 
 * domain:Comb
 * source:Croatia
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers,TRM_StateSpaceProcess
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1747,7 +1761,8 @@ What is the smallest possible number $s$ of tuples that she initially wrote?
 
 * domain:Comb
 * source:Czech Republic
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_WholeIntegers
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1897,7 +1912,8 @@ Find, as a function of $n$, the smallest possible total number of uphill paths i
 * domain:Comb
 * Author:Nikola Petrović
 * source:Serbia
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1992,7 +2008,8 @@ such that $f(x,y)$ is odd. Find the smallest and largest possible values of $N$.
 <small>
 
 * domain:Comb
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * source:U.S.A.
 * statementConcept:TRM_WholeIntegers,TRM_OrderedPair
 * _questionType: QTY_FindOptimal
@@ -2211,7 +2228,8 @@ Prove that the points $P,S,Q,R$ lie on a circle.
 
 * domain:Geom
 * source:Slovakia
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PointLineSegmentRay,TRM_Angle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2287,7 +2305,8 @@ Prove that $B, C, X,$ and $Y$ are concyclic.
 
 * domain:Geom
 * source:Netherlands
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_Angle,TRM_Triangle,TRM_PointLineSegmentRay,TRM_TriangleSpecialLines,TRM_CircleAndDisk
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2346,7 +2365,8 @@ and the tangent to circle $BMP$ at point $B$.
 
 * domain:Geom
 * source:Slovakia
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_ChordTangentSecant,TRM_CircleAndDisk,TRM_PointLineSegmentRay
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2423,7 +2443,8 @@ Prove that if $W \ne D$ and $OW = OD,$ then $DZ$ is tangent to the circle $AXY.$
 
 * domain:Geom
 * source:United Kingdom
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PointLineSegmentRay,TRM_Triangle,TRM_CircleAndDisk
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2500,7 +2521,8 @@ Prove that the circumcircles of $\Delta_1$ and $\Delta_2$ are tangent.
 
 * domain:Geom
 * source:Vietnam
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_Triangle,TRM_PointLineSegmentRay
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2654,7 +2676,8 @@ line $PQ$ passes through a fixed point.
 
 * domain:Geom
 * source:Iran
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay,TRM_Angle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2765,7 +2788,8 @@ $AA’, BB’, CC’$, prove that the circumcenter of $PQR$ lies on $OH$.
 
 * domain:Geom
 * source:Denmark
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_Triangle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2919,7 +2943,8 @@ Prove that if $XBYB'$ is a convex quadrilateral, then it has an incircle.
 
 * domain:Geom
 * source:Australia
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_Polygon,TRM_ChordTangentSecant,TRM_Triangle,TRM_PointLineSegmentRay,TRM_IncircleCircumcircle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -3001,7 +3026,8 @@ is allowed to be larger than $3$.)
 
 * domain:NT
 * source:Cyprus
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_DivisorsSet,TRM_SumConcept
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -3077,7 +3103,8 @@ $$n! \mid \prod_{ p<q \leq n, p,q \, \text{primes}} (p+q).$$
 
 * domain:NT
 * source:Nigeria
-* questionType:FindAll
+* questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -3134,7 +3161,8 @@ for which there exists an index $k$ such that $x_k$ is divisible by $a^n$.
 
 * domain:NT
 * source:Croatia
-* questionType:FindOptimal
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PositiveIntegers,TRM_CoprimeIntegers,TRM_DivisibilityRelation
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -3247,7 +3275,8 @@ $p$ prime and $a^p=b!+p$.
 <small>
 
 * domain:NT
-* questionType:FindAll
+* questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * source:Belgium
 * statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
@@ -3372,7 +3401,8 @@ precisely two distinct values among $d_1(T)$, $d_2(T)$, $\dots$, $d_9(T)$.
 <small>
 
 * domain:NT
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * source:United Kingdom
 * statementConcept:TRM_DigitRepresentation
 * _questionType: QTY_ProveUniversal
@@ -3445,7 +3475,8 @@ $q(63)=3$, $p(2022)=3$, $q(2022)=1$.)
 <small>
 
 * domain:NT
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * source:Costa Rica
 * statementConcept:TRM_PositiveIntegers,TRM_PrimeNumbers
 * _questionType: QTY_ProveExistence
@@ -3528,7 +3559,8 @@ of any two neighbors is of the form $x^2+x+k$ for some positive integer $x$.
 <small>
 
 * domain:NT
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * source:U.S.A.
 * statementConcept:TRM_PositiveIntegers,TRM_PrimeNumbers
 * _questionType: QTY_ProveUniversal
@@ -3654,7 +3686,8 @@ Prove that $5^n-3^n$ is not divisible by $2^n+65$ for any positive integer $n$.
 <small>
 
 * domain:NT
-* questionType:Prove
+* questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * source:Belgium
 * statementConcept:TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _questionType: QTY_ProveUniversal

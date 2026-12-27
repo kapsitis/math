@@ -5,6 +5,7 @@ Dots, ka $a$ un $b$ ir racionāli skaitļi, pie tam $a\ne0$. Pierādīt, ka var 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Cik kvadrātos var sagriezt kvadrātu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ Pierādīt, ka katru naturālu skaitli, kas lielāks par $17$, var izsacīt kā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -96,6 +99,7 @@ Izliektā piecstūrī $ABCDE$ apzīmējam ar $A_1$, $B_1$, $C_1$, $D_1$, $E_1$ a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -128,6 +132,7 @@ Funkcijas $f(x)$ argumenta $x$ vērtības var būt naturāli skaitļi $1; 2; 3; 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -164,6 +169,7 @@ Regulārs trijstūris $S$ pilnīgi pārklāts ar pieciem mazākiem vienādiem re
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -192,6 +198,7 @@ Pierādīt, ka, sākot no kādas vietas, virkne $(x_n)$ kļūst periodiska.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -219,6 +226,7 @@ Trīs vienādas riņķa līnijas krustojas viena punktā $O$. Trijstūra $ABC$ m
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -248,6 +256,7 @@ Kā viņiem sadalīt torti, lai katrs uzskatītu, ka neviens cits nav saņēmis 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -272,6 +281,7 @@ Dots, ka $p$, $q$ un $r$ ir pozitīvi skaitļi un $p + q + r = 1$. Pierādīt ne
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -317,6 +327,7 @@ Kā piešķirt skaitļiem $x_1; x_2; x_3; \ldots; x_{1985}$ vērtības $1; 2; 3;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -339,6 +350,7 @@ Pierādīt, ka eksistē $1985$ pēc kārtas ņemti naturāli skaitļi, no kuriem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -361,6 +373,7 @@ Ziedu pilsētā ir $25$ dārziņi; tie ir kvadrāti ar izmēriem $1 \cdot 1$ un 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -405,6 +418,7 @@ Sfērā, kuras rādiuss ir $1$, ievilkta trijstūra piramīda; sfēras centrs at
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -433,6 +447,7 @@ Skaitļu virkni $\left(x_n\right)$ veido pēc likuma $x_1=1$; $x_{n+1}=x_n+\frac
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal

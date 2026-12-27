@@ -14,6 +14,7 @@ ir atrisinājums.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Equations
 * _questionType: QTY_ProveUniversal
@@ -48,6 +49,7 @@ ir, iekrāsotās rūtiņas neatrodas blakus un nesaskaras pat ar stūriem).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_GridColoring
 * _questionType: QTY_ProveUniversal
@@ -90,6 +92,7 @@ $m^{5}+5n^{4}=81m$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll
@@ -131,6 +134,7 @@ $\sphericalangle KB_{1}A_{1}=90^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -182,6 +186,7 @@ spēlētājs - pirmais vai otrais - uzvarēs, pareizi spēlējot?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialGames
 * _questionType: QTY_DecideWinner
@@ -224,6 +229,7 @@ priekšpēdējais cipars ir $7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumeralSystems
 * _questionType: QTY_ProveUniversal
@@ -259,6 +265,7 @@ fiksētu skaitli $q$, tas ir, $x_{2}=qx_{1}, x_{3}=qx_{2}$ utt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities, DOM_RealSequences
 * _questionType: QTY_ProveUniversal
@@ -302,6 +309,7 @@ Pierādīt, ka $BP=BC$ vai $BP=AD$, ja zināms, ka $AB=AD+BC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -347,6 +355,7 @@ vesela sakne. Kurš spēlētājs - pirmais vai otrais - uzvarēs, pareizi spēl�
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_CombinatorialGames, DOM_Equations
 * _questionType: QTY_DecideWinner
@@ -390,6 +399,7 @@ pirmajā rindā!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindValue
@@ -422,6 +432,7 @@ Pierādìt, ka $\sqrt[3]{6 \sqrt{3}+10}-\sqrt[3]{6 \sqrt{3}-10}=2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_ProveUniversal
@@ -450,6 +461,7 @@ $y_{5}+y_{6}$ mazākā iespējamā vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Extremes, DOM_RealSequences
 * _questionType: QTY_FindOptimal
@@ -497,6 +509,7 @@ daudz elegantu skaitļu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_ProveUniversal
@@ -533,6 +546,7 @@ $BC, AD, AC$ var salikt taisnleņķa trijstūri!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -580,6 +594,7 @@ labā malējā kvadrāta labo augšējo virsotni!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Locus
 * _questionType: QTY_ProveUniversal
@@ -626,6 +641,7 @@ malas attiecība pret garāko ir $2-\sqrt{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType: QTY_ProveExistence
@@ -655,6 +671,7 @@ $$\frac{x^{2}+y^{2}}{x+y}+\frac{y^{2}+z^{2}}{y+z}+\frac{z^{2}+x^{2}}{z+x} \geq x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -690,6 +707,7 @@ Agitas iedomāto skaitli?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumericGamesAndAlgorithms
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
@@ -749,6 +767,7 @@ nogriežņi $BE$ un $CD$ ir perpendikulāri!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -794,6 +813,7 @@ ir kāda vesela skaitļa kvadrāts.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll

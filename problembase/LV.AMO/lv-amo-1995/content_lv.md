@@ -11,6 +11,7 @@ Vai to var izdarīt?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -47,6 +48,7 @@ Parādīt, kā no tā var izgriezt vienu rūtiņu un atlikušo daļu sagriezt ta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -72,6 +74,7 @@ Kuba izmēri ir $6 \times 6 \times 6$. Tā virsma nokrāsota. Pēc tam kubu sagr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -94,6 +97,7 @@ Matemātikas pulciņā ir $12$ dalībnieki. Lieldienās katrs no viņiem uzdāvi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -116,6 +120,7 @@ Apskatām naturālos skaitļus no $1$ līdz $1995$ ieskaitot. Vai starp tiem ir 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -138,6 +143,7 @@ Ar cik dažādiem naturāliem skaitļiem dalās skaitlis $1995$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -162,6 +168,7 @@ Cik dažādos veidos pa 64. zīm. attēlotajiem ceļiem var aiziet no $A$ uz $B$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -184,6 +191,7 @@ Pa apli izrakstīti naturāli skaitļi no $1$ līdz $1995$ ieskaitot kaut kādā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -206,6 +214,7 @@ Vai taisnība, ka $\frac{1}{3} + \frac{1}{5} + \frac{1}{7} + \cdots + \frac{1}{6
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -230,6 +239,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām, iesvītrotās rūtiņas no tā izg
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -256,6 +266,7 @@ Kuras no vienādībām ir pareizas ar visām iespējam $x$ un $y$ vērtībām? K
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -281,6 +292,7 @@ Rūtiņu lapā uzzīmēti divi nogriežņi $AB$ un $MN$ (skat. 4. zīm.). Kurš 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +315,7 @@ Uz galda atrodas $n$ konfektes. Divi spēlētāji pēc kārtas ēd vai nu pa $2$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner
@@ -331,6 +344,7 @@ Naturālā skaitlī $A$ pārlika ciparus citā kārtībā un ieguva naturālu sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -357,6 +371,7 @@ Laidnis apdraud visas rūtiņas, kas atrodas ar to vienā diagonālē (skat. 68.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -379,6 +394,7 @@ Vai naturālos skaitļus no $1$ līdz $20$ ieskaitot var sadalīt divās grupās
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -403,6 +419,7 @@ Cik dažādos veidos pa 69. zīm. attēlotajiem ceļiem var aiziet no $A$ uz $B$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -425,6 +442,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Katrā rūtiņā ierakstīts natur
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -447,6 +465,7 @@ Vasaras brīvdienās $6$ draugi nolēma apciemot cits citu. Katru nedēļu daži
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -475,6 +494,7 @@ Atbildi pamatot.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -500,6 +520,7 @@ Vienādojumiem $x^2+2ax+b^2=0$ un $x^2+2bx+c^2=0$ katram ir divas dažādas sakn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -522,6 +543,7 @@ Apskatām naturālus skaitļus no $1$ līdz $1995$ ieskaitot. Izvēlamies no tie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -544,6 +566,7 @@ Trijstūra malu garumi ir $a$, $b$, $c$, pie tam $a \leq b \leq c$; tā laukums 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -574,6 +597,7 @@ Pierādīt, ka eksistē skaitlis, kurš kļūst līdzsvarots, ja tam galā piera
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -602,6 +626,7 @@ Uz trijstūra $ABC$ malām $AB$, $AC$, $BC$ ņemti attiecīgi punkti $M$, $N$, $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -628,6 +653,7 @@ Divi krēgi, trīs terbuki un pieci dilleri kopā maksā $53$ santīmus, bet tr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -658,6 +684,7 @@ $$S(8n)=\frac{1}{8}\cdot S(n).$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -686,6 +713,7 @@ Uz šaurleņķa trijstūra $ABC$ malām kā pamatiem ārpus $ABC$ konstruēti re
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -710,6 +738,7 @@ Pierādīt, ka eksistē tāds naturāls skaitlis, kurš nepieder nevienai no š�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -732,6 +761,7 @@ Caur trijstūra $ABC$ virsotnēm vilktas savstarpēji paralēlas taisnes līdz k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -758,6 +788,7 @@ katras zvaigznītes vietā var ievietot zīmi "$<$" vai "$>$" tā, lai iegūtaja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -782,6 +813,7 @@ $$x(x+1)=y^7.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -804,6 +836,7 @@ Telpā doti $4$ punkti, kas neatrodas vienā plaknē. Cik ir tādu paralēlskald
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -826,6 +859,7 @@ Uz izliekta četrstūra $ABCD$ malām $AB$, $BC$, $CD$, $DA$ atrodas attiecīgi 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -850,6 +884,7 @@ Pierādīt, ka var izsvītrot vienu kolonnu tā, ka palikušajā tabulā katras 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -874,6 +909,7 @@ $$\cos x \cdot \cos 2x \cdot \cos 3x = 1.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -896,6 +932,7 @@ Izliektam daudzskaldnim visas skaldnes ir trijstūri. Cik tam var būt skaldņu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -924,6 +961,7 @@ Vai eksistē divu argumentu polinoms $P(x,y)$, kam vienlaicīgi piemīt sekojoš
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -951,6 +989,7 @@ Ar $S(x)$ apzīmēsim naturāla skaitļa $x$ ciparu summu. Pieņemsim, ka $A$ ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -973,6 +1012,7 @@ Ar $S(x)$ apzīmēsim naturāla skaitļa $x$ ciparu summu. Pieņemsim, ka $A$ ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

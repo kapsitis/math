@@ -20,6 +20,7 @@ joslām noteikti nebrauca autovadītājs?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PalindromeNumbers,TRM_DigitRepresentation,TRM_DirectProportion,TRM_LinearInequality
 * _readingDifficulty: medium
@@ -66,6 +67,7 @@ iegūtais skaitlis dalās ar $3$. Kādu lielāko skaitli varēja iegūt?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -107,6 +109,7 @@ kad tie visi reizē atkal dosies medībās?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_LCM,TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_PeriodicSequence
 * _readingDifficulty: medium
@@ -149,6 +152,7 @@ skat. 1.att.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_CircleAndDisk,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -190,6 +194,7 @@ bijis tieši vienu reizi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * solutionConcept:1:TRM_HamiltonianPath,TRM_GraphConcept,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -231,6 +236,7 @@ summa. Kā var noteikti zināt, ka pirmais čeks bija kļūdains?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisionWithRemainder,TRM_RationalNumbers
 * _readingDifficulty: medium
@@ -263,6 +269,7 @@ skaitlis dalās ar $9$. Kādu lielāko skaitli varēja iegūt?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -308,6 +315,7 @@ tieši vienu reizi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * solutionConcept:1:TRM_HamiltonianPath,TRM_LatticeGrid,TRM_GraphConcept,TRM_Coloring
 * _readingDifficulty: medium
@@ -347,6 +355,7 @@ vienāda garuma nogriežnoos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_Angle,TRM_TriangleSpecialLines,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -383,6 +392,7 @@ salīdzinot ar situāciju pirms tās?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_VariableExpression,TRM_DirectProportion
 * _readingDifficulty: medium
@@ -426,6 +436,7 @@ labi. Cik dažādos veidos varde no rūtiņas $A$ var nokļut rūtiņā $B$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticePath,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -462,6 +473,7 @@ vērtības un pamato, ka citu nav!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_CoprimeIntegers
 * _readingDifficulty: low
@@ -502,6 +514,7 @@ kā lapa var būt sagriezta $4$ daļās, skat. 14.att.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -535,6 +548,7 @@ $\sphericalangle BAF=\sphericalangle BEF!$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -587,6 +601,7 @@ izmestas, vismaz viena iekrāsotā rūtiņa paliktu neizmesta?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
@@ -639,6 +654,7 @@ platība. Aprēķini slidotavas platību!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Alg
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_VariableExpression,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -681,6 +697,7 @@ un pamato, ka citu nav!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -730,6 +747,7 @@ ir bijis tieši vienu reizi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * solutionConcept:1:TRM_HamiltonianPath,TRM_GraphConcept
 * _readingDifficulty: medium
@@ -780,6 +798,7 @@ iekrāsotās daļas (skat. 23.att.) laukuma attiecību pret $ABCD$ laukumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Angle,TRM_DirectProportion
 * _readingDifficulty: low
@@ -829,6 +848,7 @@ nav!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -908,6 +928,7 @@ vairāk nekā viens metrs koka sijas. Cik sver viens metrs katras sijas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_QuadraticEquation,TRM_RationalNumbers
 * _readingDifficulty: medium
@@ -955,6 +976,7 @@ Pierādīt, ka $9x^{6}-x^{3}+1 > 0$ visiem reāliem $x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_PositiveAndNegative
 * solutionConcept:2:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_PositiveAndNegative
@@ -1010,6 +1032,7 @@ $E$ sadala sānu malu $CD$ ?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_PointLineSegmentRay,TRM_DirectProportion
 * _readingDifficulty: low
@@ -1049,6 +1072,7 @@ $9801:1089=9$. Atrast vēl divus citus pārdabiskus skaitļus!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -1089,6 +1113,7 @@ nepārsniedz $2017$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_EvenOddParity,TRM_Counterexample,TRM_FiniteSet
 * _readingDifficulty: low
@@ -1159,6 +1184,7 @@ minūtes. Aprēķināt $v$ un $c$!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1208,6 +1234,7 @@ Pierādīt, ka $x^{2}+2y^{2}+2xy+y+1 > 0$, ja $x, y$ - reāli skaitļi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1243,6 +1270,7 @@ krusto malu $BC$ punktā $G$. Pierādīt, ka trijstūris $BFG$ ir vienādsānu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1305,6 +1333,7 @@ rūtiņas malas garums ir viena vienība!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindOptimal
@@ -1375,6 +1404,7 @@ sākotnējais desmitciparu skaitlis!
 * topic:DivisibilityRulesOther
 * topic:ExhaustionMethod
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1449,6 +1479,7 @@ ka citu nav!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1499,6 +1530,7 @@ reāli pozitīvi skaitļi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1537,6 +1569,7 @@ x+z=2017  \tag{1}\\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1601,6 +1634,7 @@ $x=1521, y=4836, z=496$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1648,6 +1682,7 @@ to!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1696,6 +1731,7 @@ $z$ izpildās $(x * y) * z=x * (y * z)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1729,6 +1765,7 @@ Pierādīt, ka $x^{2}+y^{2}+4 \geq 2x-2y-xy$, ja $x, y-$ reāli skaitļi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1770,6 +1807,7 @@ $1089$, jo $9801:1089=9$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
@@ -1819,6 +1857,7 @@ rādiusu garumus, ja $DE=5$ un $BC=7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1856,6 +1895,7 @@ lapas, kuras izmēri ir **a)** $41 \times 65$; **b)** $47 \times 65$ rūtiņas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindOptimal

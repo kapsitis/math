@@ -11,6 +11,7 @@ Pierādīt, ka vismaz viens no trim skaitļiem $x, y, z$ ir vienāds ar $a$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -33,6 +34,7 @@ $$(a_1+a_2+a_3+\cdots+a_{2^{2021}})+(b_1+b_2+b_3+\cdots+b_{2^{2021}})=3^{2022}.$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -65,6 +67,7 @@ Dots vienādsānu trijstūris $ABC$, kuram $AB=AC$. Uz pamata malas $BC$ atzīm�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -91,6 +94,7 @@ Sākumā uz tāfeles ir uzrakstīti visi naturālie skaitļi no $1$ līdz $400$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -111,6 +115,7 @@ Atrisināt naturālos skaitļos vienādojumu $n^3 - 5n + 10 = 2^k$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>

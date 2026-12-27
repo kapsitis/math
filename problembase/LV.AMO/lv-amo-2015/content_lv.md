@@ -5,6 +5,7 @@ Izsaki skaitli $1$ kā piecu atšķirīgu daļu summu, kuru saucēji ir vienādi
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_NumberPartitions
 * _readingDifficulty: low
@@ -37,6 +38,7 @@ redzamo figūru un $28$ figūrām, kādas redzamas 2.att.? Figūras drīkst pagr
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryColoring
 * solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring
@@ -76,6 +78,7 @@ bet **(A)** laukums ir pirmskaitlis; **(B)** perimetrs ir pirmskaitlis?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom,NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -114,6 +117,7 @@ Atrodi visus tādus skaitļus un pamato, ka citu nav!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -166,6 +170,7 @@ atsvariem atrast abas viltotās monētas?
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -233,6 +238,7 @@ bet pārējās - veseli skaitļi?
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: medium
@@ -271,6 +277,7 @@ taisnstūriem, kuru izmēri ir $1 \times 2$ rūtiņas?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_AuxiliaryColoring
@@ -314,6 +321,7 @@ gadīties, ka visi seši trijstūros ierakstītie skaitļi ir vienādi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_MagicConfiguration,TRM_DivisibilityRelation,TRM_DigitSum,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -358,6 +366,7 @@ nullēm! (Skaitļa kvadrāts ir skaitļa reizinājums pašam ar sevi).
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -406,6 +415,7 @@ katram no pārējiem bērniem - samazinājās?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_ExistenceVsUniversal
@@ -446,6 +456,7 @@ vienādas cepures maksā vairāk nekā $11$ eiro. Cik maksā viena cepure?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Inequalities
 * topic:RationalOperations
@@ -485,6 +496,7 @@ apgrieztas spoguļattēlā.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
@@ -533,6 +545,7 @@ divi cipari ir $11$ un kurš dalās ar $11$?
 * topic:MutualPrimes
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * statementConcept:TRM_DigitSum
@@ -598,6 +611,7 @@ Atrodi visus gadījumus un pamato, ka citu nav!
 
 * statementConcept:TRM_SpecialTriangles
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * method:1:MTH_ProcedureCaseSearch
@@ -671,6 +685,7 @@ atsvariem, kur katrā kausā drīkst ielikt tieši divas bumbiņas, iespējams
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:1:MTH_ProcedureCaseSearch
@@ -728,6 +743,7 @@ racionāls skaitlis!
 * topic:StandardIdentities
 * topic:MethodOfInfiniteDescent
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_NumberRepresentation
 * statementConcept:TRM_RationalNumbers
@@ -770,6 +786,7 @@ apgrieztas spoguļattēlā.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
@@ -813,6 +830,7 @@ naturāla skaitļa kvadrāta un pirmskaitļa summu.
 * topic:StandardIdentities
 * topic:PrimesDistribution
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_SpecialNumbers
 * statementConcept:TRM_PrimeNumbers,TRM_SumConcept,TRM_PerfectSquares
@@ -859,6 +877,7 @@ paralēlskaldņa tilpums?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_IntegerLattices
 * method:1:MTH_ExtremalElement
@@ -907,6 +926,7 @@ $ABC$ ir vienādmalu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TriangleCongruence
@@ -970,6 +990,7 @@ reizinājums ir vismazākais!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Extremes
 * topic:FindingExtremesWithFunctionProperties
@@ -1011,6 +1032,7 @@ ar izmēriem $1 \times 1 \times 3$ ?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridOther
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
@@ -1048,6 +1070,7 @@ Pierādi, ka $x^{5}-5x^{3}+4x$ dalās ar $120$, ja $x$ ir vesels skaitlis!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:EquationFactorization
@@ -1090,6 +1113,7 @@ $G$. Nosaki $\sphericalangle CGD$ lielumu, ja $\sphericalangle CAD=\alpha$!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * topic:CircleInscribedAngles
@@ -1136,6 +1160,7 @@ skaitlis $1$ ir vidējais ($n$-tais), ja **(A)** $n=5$; **(B)** $n=1008$.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialCounterexamples
 * topic:SequenceGaps
@@ -1195,6 +1220,7 @@ kopu!
 
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -1229,6 +1255,7 @@ malām.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindAll
@@ -1289,6 +1316,7 @@ viencipara skaitļa ciparu reizinājumu sauc tā vienīgo ciparu.)
 * strategies:TrialAndError
 * topic:InequalityProvingStronger
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DigitProduct
 * _questionType: QTY_FindAll
@@ -1339,6 +1367,7 @@ Pierādīt, ka $BD+BE > 2BC$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1371,6 +1400,7 @@ taisna prizma un gan biezpiena, gan glazūras daudzums visās daļās ir vienād
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -1416,6 +1446,7 @@ tādu, kas dalās ar $3$, bet nedalās ar $5$.
 
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1457,6 +1488,7 @@ taisnstūrus, vēl joprojām var pārklāt doto taisnstūri?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1499,6 +1531,7 @@ bezgalīgi daudz tādu $n$, ka $M(n)$ dalās ar $n$.
 
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1533,6 +1566,7 @@ un $\omega_{2}$ krustpunktā, kas atšķirīgs no punkta $E$ !
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1604,6 +1638,7 @@ vērtību!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1647,6 +1682,7 @@ Uz funkcijas $y=|x-3|+2$ grafika atrast tādu punktu $P$, kura attālumu kvadrā
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg,Geom
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1689,6 +1725,7 @@ spoguļattēlā.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1744,6 +1781,7 @@ ja $a, b, c, d$ ir pozitīvi skaitļi!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1777,6 +1815,7 @@ kvadrāts. Pierādīt, ka $AB \geq 3PS$. Kādā gadījumā $AB=3PS$ ?
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1836,6 +1875,7 @@ ar $b$.
 
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

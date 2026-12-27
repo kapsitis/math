@@ -5,6 +5,7 @@ No cipariem $1$, $2$, $3$, $4$, $5$, $6$, katru no tiem izmantojot tieši vienu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -37,6 +38,7 @@ Naturāla skaitļa ciparu summa ir $23$, un tā pierakstā nav nulles. Kāds ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -62,6 +64,7 @@ Katru naturālu skaitli no $1$ līdz $1992$ dala ar $7$ ar atlikumu. Kāda ir vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -84,6 +87,7 @@ Cik dažādu krustpunktu var būt $6$ taisnes nogriežņiem? Uzrādiet visas ies
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -120,6 +124,7 @@ Tukšajās rūtiņās (42.1. zīm.) ierakstīti naturāli skaitļi no $5$ līdz 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -148,6 +153,7 @@ Visapkārt Smaragda pilsētas galvenajam laukumam uzceltas mājas. Lauva un Putn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -170,6 +176,7 @@ Jānis sareizināja divus trīsciparu skaitļus. Vai var gadīties, ka visi cipa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -192,6 +199,7 @@ No visiem $10$ cipariem, izmantojot katru tieši vienu reizi, sastādīt divus n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -214,6 +222,7 @@ Vai kuba šķautnes var sanumurēt ar skaitļiem no $1$ līdz $12$ (katru šķau
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -248,6 +257,7 @@ Kas uzvar, pareizi spēlējot -- tas, kas izdara pirmo gājienu, vai viņa preti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -284,6 +294,7 @@ Pierādīt, ka Andris var panākt jebkuru no trim situācijām:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -328,6 +339,7 @@ Pierādīt, ka piecstūra zvaigznes $10$ virsotnes (skat. 42.2. zīm.) var tā s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -352,6 +364,7 @@ Kāds mazākais daudzums pēc kārtas ņemtu naturālu skaitļu, sākot ar $1$, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -382,6 +395,7 @@ Pierādīt, ka $A$ dalās ar $9$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -404,6 +418,7 @@ Kādu mazāko skaitu rūtiņu jānokrāso melnas taisnstūrī ar izmēriem $9 \c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -434,6 +449,7 @@ Vai 42.3. zīm. attēlotie grafiki var būt funkciju $y=\frac{a}{x}$ un $y=\frac
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -464,6 +480,7 @@ Pierādīt, ka arī malas $CD$ viduspunkts atrodas uz šīs pašas taisnes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -496,6 +513,7 @@ ir pareizas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -534,6 +552,7 @@ Uz riņķa līnijas atzīmēti $1992$ punkti, kas to sadala $1992$ vienādos lok
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveExistence
@@ -574,6 +593,7 @@ Par četrām sudraba monētām zināma to masu secība: kura ir visvieglākā, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_ProveUniversal
@@ -646,6 +666,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -672,6 +693,7 @@ Trijstūrī $ABC$ no virsotnes $B$ novilkts perpendikuls pret leņķa $A$ bisekt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -702,6 +724,7 @@ Pārveidojot daļu $\frac{5}{2}$ decimāldaļskaitlī, tās pierakstā izmanto t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -729,6 +752,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -790,6 +814,7 @@ Tabula sastāv no $4 \cdot 4$ rūtiņām. Vai var rūtiņās ierakstīt naturāl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -816,6 +841,7 @@ Bezgalīgas aritmētiskas progresijas locekļi sadalīti grupās pa desmit: pirm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -857,6 +883,7 @@ Atrast skaitļu $a_{1991}$ un $a_{1992}$ lielāko kopīgo dalītāju.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -889,6 +916,7 @@ ir tieši trīs dažādas saknes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -941,6 +969,7 @@ Skat. 42.1. zīm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -977,6 +1006,7 @@ Trijstūrī $\triangle ABC$ punkts $M$ ir malas $BC$ viduspunkts. Zināms, ka $\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1022,6 +1052,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1048,6 +1079,7 @@ Taisnleņķa trijstūrī hipotenūza un mediāna pret vienu no katetēm veido le
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1087,6 +1119,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1129,6 +1162,7 @@ Pārveidojot daļu $\frac{5}{2}$ decimāldaļskaitlī, tās pierakstā izmanto t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1170,6 +1204,7 @@ Atrast visas tādas funkcijas $f(n)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1250,6 +1285,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1274,6 +1310,7 @@ Dots, ka $x>1$ un $y>1$. Pierādīt, ka $\log_x y+\log_y x\geq 2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1304,6 +1341,7 @@ Trijstūra piramīdas iekšpusē atrodas punkts $P$. Caur to novilktas četras d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1330,6 +1368,7 @@ lielāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1366,6 +1405,7 @@ Vai “tīģeris” var apstaigāt visas rūtiņas, katrā nonākot tieši vienu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

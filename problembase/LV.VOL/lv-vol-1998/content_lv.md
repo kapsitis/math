@@ -9,6 +9,7 @@ Zināms, ka zīmējumā attēlots funkcijas $y=ax^2+bx+c$ grafiks. Noskaidrojiet
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -35,6 +36,7 @@ Kā zīmējumā parādītajā tabulā tukšajās rūtiņās ierakstīt pa skaitl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -62,6 +64,7 @@ Atrast mazāko naturālo skaitli, kam vienlaicīgi piemīt trīs īpašības: ta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -84,6 +87,7 @@ Uz kvadrāta $ABCD$ malas $AD$ ņemts punkts $M$, bet uz malas $CD$ – punkts $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -114,6 +118,7 @@ Nākošajā stundā skolotājs nozīmēja par vienu vadītāju vairāk (starp va
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -142,6 +147,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -167,6 +173,7 @@ Dots, ka $p$ un $q$ ir dažādi naturāli skaitļi. Pierādīt, ka vismaz vienam
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -203,6 +210,7 @@ Zināms, ka gan $n$, gan $n + 24$ ir īpatnēji skaitļi. Atrast $n$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -247,6 +255,7 @@ Dots, ka $\triangle ACB$ ir vienādsānu ($AC = CB$). Uz malām $AB$, $BC$, $CA$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -358,6 +367,7 @@ Katrs no deviņiem rūķīšiem šogad četras reizes ciemojies pie Sniegbaltīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -386,6 +396,7 @@ Dots, ka $a + b + c = 0$. Pierādīt, ka $a^3 + b^3 + c^3 = 3abc$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -415,6 +426,7 @@ Dots, ka $n$ – naturāls skaitlis, bet $5^n+3^n+1$ ir pirmskaitlis. Pierādīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -447,6 +459,7 @@ Divas riņķa līnijas $\omega_1$ un $\omega_2$ ārēji pieskaras viena otrai pu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -489,6 +502,7 @@ Atrast mazāko iespējamo $x+y$ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -549,6 +563,7 @@ Katrā iegūtā režģa virsotnē atrodas pa skudrai. Skudras vienlaicīgi sāk 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -585,6 +600,7 @@ $$2^n < n+1998\ ?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -608,6 +624,7 @@ $$2^x - 3^y = 7.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -664,6 +681,7 @@ Sauksim izliektu daudzskaldni par daudzpusīgu, ja nekādām trim tā skaldnēm 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindOptimal
@@ -699,6 +717,7 @@ $$f(x,y)=f(y,x);$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindAll
@@ -744,6 +763,7 @@ Dots, ka $n$ – nepāra skaitlis, $n \ge 5$. Regulāra $n$-stūra katra mala un
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal

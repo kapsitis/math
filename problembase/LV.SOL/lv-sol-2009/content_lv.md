@@ -5,6 +5,7 @@ Vai var no cipariem $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$, lietojot katru 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -35,6 +36,7 @@ b) kubu ar izmēriem $5 \cdot 5 \cdot 5$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -64,6 +66,7 @@ Kāds ir mazākais rūtiņu daudzums, kādu var atzīmēt 2.zīm. attēlotajā f
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -94,6 +97,7 @@ Apzīmējiet katrā no 4.zīm. parādītajām figūrām punktus ar burtiem $A$; 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -122,6 +126,7 @@ Kādu lielāko ūdens daudzumu var savākt vienā spainī, izpildot, ja vajadzī
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -149,6 +154,7 @@ Doti $11$ dažādi naturāli skaitļi. Pierādīt, ka no tiem var izvēlēties d
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -175,6 +181,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Sākotnēji tās visas ir baltas. 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -198,6 +205,7 @@ Uz galda atrodas trauks ar $10$ zilām, $10$ zaļām un $10$ sarkanām konfektē
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -220,6 +228,7 @@ Pie eglītes sapulcējušies $10$ rūķīši – votivapas un šillišallas. Vot
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -242,6 +251,7 @@ Katrā kuba skaldnē (t.i., katrā no $6$ kvadrātiem, kas to norobežo) novilkt
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -273,6 +283,7 @@ b) $5$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -300,6 +311,7 @@ b) desmitstūris?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -330,6 +342,7 @@ $6.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -360,6 +373,7 @@ b) $99$ gājienus?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -388,6 +402,7 @@ Vai kvadrātā, kas sastāv no $4\cdot 4$ rūtiņām, var ierakstīt naturālos 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -414,6 +429,7 @@ Kādu lielāko daudzumu no naturāliem skaitļiem $1; 2; 3; 4; 5; 6; 7; 8; 9; 10
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -444,6 +460,7 @@ Taisnes $m$, $n$ un $t$ ir attiecīgi četrstūra $ABCD$ malu $AB$, $BC$, $CD$ v
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -477,6 +494,7 @@ Uzzīmējiet kaut vienu piecstūri, kuram nekādas divas diagonāles nekrustojas
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -503,6 +521,7 @@ Vai kuba virsotnes un šķautnes var sanumurēt ar naturāliem skaitļiem no $1$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -525,6 +544,7 @@ Sniegbaltītes pulkstenim ir stundu, minūšu un sekunžu rādītāji; pulksteni
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -547,6 +567,7 @@ Dots, ka $a<b<c<d<e$, $a+b=10$, $d+e=18$; visi skaitļi $a$; $b$; $c$; $d$; $e$ 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -569,6 +590,7 @@ Uz trijstūra $ABC$ malas $BC$ atzīmēts punkts $M$, bet uz malas $AC$ – punk
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -597,6 +619,7 @@ Skaitļa $n$ decimālais pieraksts sastāv no $11$ vieniniekiem, $11$ divniekiem
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -619,6 +642,7 @@ Profesoram Cipariņam uzdāvinātas $5$ pēc ārējā izskata vienādas zelta mo
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -641,6 +665,7 @@ Katrs vesels skaitlis nokrāsots vai nu balts, vai sarkans, pie tam skaitļi $5$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -696,6 +721,7 @@ Kādām $a$ vērtībām vienādojumam $x^3+ax-2(a+4)=0$ ir tieši $2$ dažādas 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -724,6 +750,7 @@ Izliektā četrstūrī $ABCD$ diagonāles $AC$ vidusperpendikuls krusto diagonā
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -750,6 +777,7 @@ Pierādīt, ka skaitļi $2n^3+4n$ un $n^3+5n$ dalās ar $3$ pie vienām un tām 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -772,6 +800,7 @@ Visa plakne sadalīta vienādos kvadrātiņos kā rūtiņu lapa. Divi spēlētā
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -798,6 +827,7 @@ Vai kubiskā kastē ar izmēriem $6 \cdot 6 \cdot 6$ var ievietot $53$ klucīšu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -820,6 +850,7 @@ Dots, ka $a$ un $b$ – pozitīvi skaitļi. Pierādīt, ka $3a^8+5b^8 \ge 8a^3b^
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -850,6 +881,7 @@ Trijstūra $ABC$ virsotnes leņķa $A$ bisektrise krusto apvilkto riņķa līnij
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -880,6 +912,7 @@ Dots, ka $a$, $b$ un $c$ ir naturāli skaitļi, bet reizinājumi $ab$, $bc$ un $
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -908,6 +941,7 @@ Kvadrāts sastāv no $3 \cdot 3$ rūtiņām. Sākumā visās rūtiņās ierakst�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -930,6 +964,7 @@ Katrā kuba skaldnē novilkta viena diagonāle. Ja divām novilktajām diagonāl
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -965,6 +1000,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -999,6 +1035,7 @@ Tātad $x=\frac{1}{\sqrt[3]{3}}$ un no $2.$ vienādojuma $y=\sqrt[3]{9}$. Pārba
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1029,6 +1066,7 @@ Dots, ka $n$ ir naturāls skaitlis un skaitļa $A=n^2+2008n$ pēdējais cipars i
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1051,6 +1089,7 @@ Plakne sadalīta vienādos kvadrātiņos kā rūtiņu lapa. Tajā novietoti bezg
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1079,6 +1118,7 @@ Klasē ir $z$ zēni un $m$ meitenes. Katriem diviem zēniem var atrast meiteni, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -5,6 +5,7 @@ Atrisināt vienādojumu $x^2+2x+15=2x\sqrt{2x+15}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ $M$ ir paralelograma $ABCD$ malas $BC$ viduspunkts, bet $N$ -- malas $CD$ punkts
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ Atrast visas aritmētiskās progresijas, kas apmierina šādus nosacījumus:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -87,6 +90,7 @@ Ciemi $A$, $B$ un $C$ savienoti cits ar citu ar taisniem ceļiem. Blakus ceļam 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -119,6 +123,7 @@ Taisnstūrveida tabulā ar sešām rindiņām un piecām kolonām jāieraksta vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -152,6 +157,7 @@ Pierādīt, ka katru naturālu skaitli no intervāla $[11;30]$ var pārveidot pa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -180,6 +186,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -208,6 +215,7 @@ Aprēķināt $\lim\limits_{n\to\infty}a_n$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -240,6 +248,7 @@ $ABCD$ un $CEFG$ ir kvadrāti ar kopīgu virsotni $C$. $M$ ir nogriežņa $BE$ v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -270,6 +279,7 @@ $27$ kubiņi ar izmēriem $1\times1\times1$ salikti tā, ka tie veido kubu ar iz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -295,6 +305,7 @@ Atrisināt vienādojumu $\operatorname{tg}2x\cdot\operatorname{tg}7x=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -323,6 +334,7 @@ Atrast funkcijas $f(x)=2\sin x+\cos 2x+3$ lielāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -345,6 +357,7 @@ Pierādīt, ka eksistē $5$ dažādi pirmskaitļi $a$, $b$, $c$, $d$ un $e$ ar �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -371,6 +384,7 @@ Jāatrod galīga punktu kopa $M$, kurai piemīt šāda īpašība: katriem divie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -396,6 +410,7 @@ Kvadrātveida tabulas izmēri ir $n \times n$ rūtiņas. Katras rūtiņas malas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -418,6 +433,7 @@ Atrisināt vienādojumu $\sin 3x+1=\cos 2x+\sin x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -450,6 +466,7 @@ Atrisināt vienādojumu $\log_4 4x \cdot \log_4 x+\log_x 2x \cdot \log_x 2+\frac
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -484,6 +501,7 @@ Kubs, kura šķautnes garums ir $1$, rotē ap savu diagonāli (ne ap skaldnes di
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -506,6 +524,7 @@ Dots, ka $m<n<100$, $m$ un $n$ – naturāli skaitļi. Pierādīt, ka, pārveido
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -536,6 +555,7 @@ Uz rūtiņu lapas uzzīmēts daudzstūris, kura malas iet pa rūtiņu līnijām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

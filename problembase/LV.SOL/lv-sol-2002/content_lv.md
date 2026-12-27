@@ -5,6 +5,7 @@ Vai eksistē tādi dažādi trīsciparu naturāli skaitļi $A$ un $B$, ka trim s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Kvadrāts sastāv no $8 \cdot 8$ vienādām kvadrātiskām rūtiņām. Vai to va
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +55,7 @@ Gan Jānim, gan Andrim, sākot ar $4$ gadu sasniegšanu, katrā dzimšanas dien�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -81,6 +84,7 @@ b) kāds mazākais daudzums no šīm summām var būt pāra skaitļi?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence,QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -116,6 +120,7 @@ Doti $6$ stieņi, katrs $1\ \mathrm{m}$ garš. Vai tos var sagriezt gabalos tā,
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -142,6 +147,7 @@ Vai $3.$ zīm. redzamajos trijstūrīšos var ierakstīt $9$ dažādus viencipar
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -168,6 +174,7 @@ Vai var plaknē atzīmēt $4$ punktus tā, lai trīs attālumi starp tiem būtu 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -190,6 +197,7 @@ Kvadrāts sastāv no $3 \cdot 3$ rūtiņām. Rūtiņās ierakstīti naturāli sk
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -216,6 +224,7 @@ Vai var izvēlēties četrus dažādus naturālus skaitļus tā, ka katru triju 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -238,6 +247,7 @@ Kādu lielāko daudzumu skaitļu var izrakstīt rindā tā, lai katru trīs pēc
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -260,6 +270,7 @@ Kādu lielāko daudzumu naturālu skaitļu, kas dalās ar $3$, var uzrakstīt, l
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -282,6 +293,7 @@ Punkti $A$, $B$ un $C$ atrodas uz vienas taisnes; $B$ atrodas starp $A$ un $C$. 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -304,6 +316,7 @@ Izveidojiet iespējami garu nenulles ciparu virkni tā, lai katri divi blakus uz
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -326,6 +339,7 @@ Uz tāfeles uzrakstīts skaitlis $6$. Ja uz tāfeles uzrakstīts skaitlis $n$ un
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -348,6 +362,7 @@ Dots, ka $x+y+z+t=0$. Apzīmējam $A=x\cdot y+y\cdot z+z\cdot t$ un $B=x\cdot z+
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -370,6 +385,7 @@ Pierādiet: katram veselam skaitlim $p$ var atrast bezgalīgi daudzus tādus ves
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -392,6 +408,7 @@ Ar kādu lielāko pirmskaitli var dalīties četrciparu naturāls skaitlis, kura
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -418,6 +435,7 @@ Vai šaurleņķu trijstūrī mediāna var būt vienāda ar viduslīniju?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -452,6 +470,7 @@ Dotas $25$ pēc ārējā izskata vienādas monētas. Zināms, ka $24$ monētu ma
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -476,6 +495,7 @@ Kvadrāts sastāv no $10\cdot 10$ rūtiņām. Dažas rūtiņas atzīmētas. Katr
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -500,6 +520,7 @@ Naturāli skaitļi $A$ un $B$ kopā satur visus $9$ nenulles ciparus, katru tie�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -522,6 +543,7 @@ Uz $\angle MON$ malām $OM$ un $ON$ atlikti attiecīgi nogriežņi $OA=AB=BC$ un
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -546,6 +568,7 @@ Dots, ka skaitlis $x$ ir triju veselu nenulles skaitļu kvadrātu summa. Pierād
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -571,6 +594,7 @@ Pa apli izrakstīti $10$ vieninieki un $10$ divnieki. Nekādi $3$ pēc kārtas i
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -593,6 +617,7 @@ Trīs kaudzes ir attiecīgi $51$, $49$ un $5$ akmeņi. Ar vienu gājienu var apv
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

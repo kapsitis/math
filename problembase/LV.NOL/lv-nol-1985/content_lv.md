@@ -9,6 +9,7 @@ Atbildes pamatot.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -35,6 +36,7 @@ Ierakstīt kvadrātiņos dažādus nenulles ciparus tā, lai iegūtu pareizas vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -77,6 +79,7 @@ Piecus taisnes nogriežņus var novilkt tā, ka veidojas $5$ trijstūri (sk. 35.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -110,6 +113,7 @@ Skaitļa $n$ pierakstā izmantoti tikai cipari $1$ un $2$. Vieninieku ir $7$ rei
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -132,6 +136,7 @@ Astoņstāvu mājā ir $3$ lifti. Visi lifti apstājas pirmajā stāvā un astot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -158,6 +163,7 @@ Atrodiet visus trijstūrus, kuriem katras malas garums izsakās ar veselu skaitu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -196,6 +202,7 @@ Rūtiņu lapā uzzīmēts taisnstūris, kura malas iet pa rūtiņu līnijām, be
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -222,6 +229,7 @@ Katra šāda taisnstūra diagonāle tā iekšpusē neiet caur rūtiņu virsotnē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -255,6 +263,7 @@ Uz kuba skaldnēm uzrakstīti skaitļi no $1$ līdz $6$ (uz katras skaldnes -- c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveUniversal
@@ -292,6 +301,7 @@ Kas uzvarēja un kas zaudēja septītajā spēlē?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -314,6 +324,7 @@ Trijstūrī $ABC$ leņķa $B$ lielums ir $60^{\circ}$. Kādā leņķī krustojas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -353,6 +364,7 @@ Pildspalva maksāja $50$ kapeikas. Tās cenu pazemināja ne vairāk kā divas re
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -385,6 +397,7 @@ Pierādiet, ka vienādmalu trijstūri var sagriezt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -426,6 +439,7 @@ Apskatām visus veselos un pozitīvos skaitļus, kas nesatur citus ciparus kā $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -451,6 +465,7 @@ Atrast $1000$ veselus skaitļus, kuri reizinājums ir $1000$, bet summa ir $0$. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -481,6 +496,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -515,6 +531,7 @@ Dots, ka $a$, $b$ un $c$ -- pozitīvi skaitļi, kas mazāki par $1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -562,6 +579,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -620,6 +638,7 @@ Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -657,6 +676,7 @@ Katru no dotajiem kubiņiem var nokrāsot baltu vai melnu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_DecideExistence
@@ -693,6 +713,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -715,6 +736,7 @@ Aritmētiska progresija sastāv no naturāliem skaitļiem. Tās divu pirmo locek
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -751,6 +773,7 @@ Caur punktu $A$ riņķa līnijas iekšpusē, kas nav tās centrs, novilktas diva
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -790,6 +813,7 @@ Regulāra trijstūra $ABC$ iekšpusē ņemts punkts $M$. Ar $R$, $S$, $T$ apzīm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -822,6 +846,7 @@ Kvadrātveida tabula sastāv no $3 \cdot 3$ rūtiņām. Katrā rūtiņā ierakst
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -850,6 +875,7 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -892,6 +918,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -936,6 +963,7 @@ Pēc tam nodzēsa visu zīmējumu, atstājot tikai punktus $P$, $R$, $Q_1$, $S_1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -968,6 +996,7 @@ Atrisināt naturālos skaitļos vienādojumus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -1006,6 +1035,7 @@ Pamatojiet savu atbildi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1041,6 +1071,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1073,6 +1104,7 @@ Pierādīt, ka punkti $A$ un $B$ ir simetriski novietoti attiecībā pret taiš�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1097,6 +1129,7 @@ Punkts $M$ ir punkts uz parabolas -- funkcijas $y=x^2$ grafika. $N$ ir punkts uz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1153,6 +1186,7 @@ Katra no regulāra $11$-stūra virsotnēm nokrāsota vai nu baltā, vai melnā k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1175,6 +1209,7 @@ Sešciparu naturāla skaitļa $N$ pirmais cipars ir $7$, piektais cipars ir $2$;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1197,6 +1232,7 @@ Trijstūrī $ABC$ dots, ka $\angle ABC=30^{\circ}$. Caur punktu $A$ novilkta tai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1231,6 +1267,7 @@ Izliektam daudzskaldnim ir $n$ skaldnes, un tās visas ir trijstūri. Kāda var 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1259,6 +1296,7 @@ Pierādīt, ka izteiksmes $\sin 3x\cdot \sin^3 x+\cos 3x\cdot \cos^3 x-\cos^3 2x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1285,6 +1323,7 @@ $$\int_{x_1}^{x_2} f(x)\cdot dx=\frac{1}{6}\cdot (x_1-x_2)^3.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1340,6 +1379,7 @@ Pierādīt, ka naturālu skaitli, kas lielāks par $11$, var izteikt kā divu sa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

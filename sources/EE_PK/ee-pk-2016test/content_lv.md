@@ -4,8 +4,9 @@ Atrodi skaitļa $123456777777654321$ ciparu summu.
 
 <small>
 
-* answer:$91$
-* questionType:ShortAnswer
+* answer:91
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -20,8 +21,9 @@ Atrodi skaitļa $2016$ lielāko nepāra dalītāju.
 
 <small>
 
-* answer:$63$
-* questionType:ShortAnswer
+* answer:63
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -38,8 +40,9 @@ Tabulas katrā rindā un katrā kolonnā trīs skaitļu summai jābūt $1$. Daž
 
 <small>
 
-* answer:$11$
-* questionType:ShortAnswer
+* answer:11
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -54,8 +57,9 @@ Kerts sāka izgudrot jaunu skaitļu virkni. Par pirmo skaitli viņš izvēlējā
 
 <small>
 
-* answer:$0{,}5$
-* questionType:ShortAnswer
+* answer:0.5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -72,8 +76,9 @@ Vakar multfilmas rādīja no pulksten $16.20$ līdz pulksten $20.16$. Katra mult
 
 <small>
 
-* answer:$12$
-* questionType:ShortAnswer
+* answer:12
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -90,8 +95,10 @@ Kvadrāta $ABCD$ un taisnstūra $EFGB$ laukumi ir $36\ \text{cm}^2$. Nogriežņa
 
 <small>
 
-* answer:$1{,}5\ \text{cm}$
-* questionType:ShortAnswer
+* answer:1.5
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -108,8 +115,10 @@ Rūtiņu tīkla kopējais laukums ir $25\ \text{cm}^2$. Atrodi tumši iekrāsot�
 
 <small>
 
-* answer:$12\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:12
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -130,8 +139,10 @@ Atrodi ar burtu $y$ apzīmētā leņķa lielumu, ja ar burtu $x$ apzīmētie le�
 
 <small>
 
-* answer:$48^\circ$
-* questionType:ShortAnswer
+* answer:48
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -156,8 +167,9 @@ Picu sadalīja septiņos gabalos tā, ka $6$ gabali bija vienādi un septītais 
 
 <small>
 
-* answer:$\frac{1}{9}$
-* questionType:ShortAnswer
+* answer:1/9
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -172,8 +184,9 @@ Juku atzīmēja uz riņķa līnijas $7$ punktus un novilka visas hordas, kas sav
 
 <small>
 
-* answer:$18$
-* questionType:ShortAnswer
+* answer:18
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -189,7 +202,8 @@ Atrodi skaitļa 808182838485868788898 ciparu summu.
 <small>
 
 * answer:133
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -205,7 +219,8 @@ Pulksten 18.00 āra temperatūra bija $-5^\circ\mathrm{C}$. Laika prognoze brīd
 <small>
 
 * answer:01.00
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -225,7 +240,8 @@ $$
 <small>
 
 * answer:2520252
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -241,7 +257,8 @@ No deviņiem naturālajiem skaitļiem $1, 2, 3, \ldots, 9$ jānodzēš viens tā
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -263,7 +280,8 @@ ar skaitli 9.
 <small>
 
 * answer:1
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -278,8 +296,10 @@ Visiem skriešanas apaviem bija atlaide 20% no parastās cenas. Kati nopirka vie
 
 <small>
 
-* answer:64 eiro
-* questionType:ShortAnswer
+* answer:64
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -296,8 +316,10 @@ Kvadrāta $ABCD$ un taisnstūra $HAGF$ laukumi ir $36\ \mathrm{cm}^2$. Punkts $H
 
 <small>
 
-* answer:36 cm
-* questionType:ShortAnswer
+* answer:36
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -314,8 +336,10 @@ Taisnstūrī $ABCD$ uzzīmēts pusriņķis ar diametru $AB$ un centru $E$. Pusri
 
 <small>
 
-* answer:$4\pi\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:$4\pi$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -346,8 +370,10 @@ Punkts $C$ ir nogriežņu $AD$ un $EB$ krustpunkts. Trijstūris $ACE$ ir vienād
 
 <small>
 
-* answer:$57^\circ$
-* questionType:ShortAnswer
+* answer:57
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -375,7 +401,8 @@ Juku bija ar melnu zīmuli uzzīmējis riņķa līniju un ar tādas pašas krās
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -391,7 +418,8 @@ Atrodi skaitļa $19299399949999599999699999979999999$ ciparu summu.
 <small>
 
 * answer:280
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -407,7 +435,8 @@ Ja $n^*$ ir skaitļa $n$ visu nepāra dalītāju summa, tad ar ko ir vienāds $2
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -427,7 +456,8 @@ $$
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -447,7 +477,8 @@ Sareizināt drīkst tikai tādus divus tabulā ierakstītus skaitļus, kas atrod
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -462,8 +493,10 @@ Kalle pasūtīja interneta veikalā planšetdatoru, par kuru kopā ar piegādes 
 
 <small>
 
-* answer:160 eiro
-* questionType:ShortAnswer
+* answer:160
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -479,7 +512,8 @@ Cik ir tādu naturālu skaitļu $x$, kuriem izteiksmes $18 + \frac{19 - x}{2}$ v
 <small>
 
 * answer:99
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -508,8 +542,10 @@ Kvadrāta $ABCD$ un taisnstūra $KLMN$ laukumi ir $36$ cm$^2$. Atrodi tumši iek
 
 <small>
 
-* answer:18 cm$^2$
-* questionType:ShortAnswer
+* answer:18
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -526,8 +562,10 @@ Riņķa sektora $AOB$ laukums ir $1{,}8\pi$ cm$^2$, un centra leņķa $AOB$ liel
 
 <small>
 
-* answer:$1{,}2\pi$ cm
-* questionType:ShortAnswer
+* answer:$1.2\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -544,8 +582,10 @@ Taisnes $DE$ un $AB$ ir paralēlas. Taisnes $AD$ un $BE$ krustojas punktā $C$, 
 
 <small>
 
-* answer:$20^\circ$
-* questionType:ShortAnswer
+* answer:20
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -563,7 +603,8 @@ Tarmo novietoja uz riņķa līnijas $9$ dažādus punktus tā, lai caur šiem pu
 <small>
 
 * answer:32
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

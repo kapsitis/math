@@ -8,6 +8,7 @@ $\left|x_{1}^{3}-x_{2}^{3}\right|=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_ProveUniversal
@@ -34,6 +35,7 @@ naturālu skaitļu var visi būt vienkārši?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
 * _questionType: QTY_FindOptimal
@@ -68,6 +70,7 @@ nokrāsotas dažādās krāsās. Kāda ir mazākā iespējamā $k$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MagicConfigurations
 * subdomain: DOM_GridColoring
@@ -103,6 +106,7 @@ $BH$ viduspunkti. Pierādīt, ka $\Delta MKA_{1}=\Delta B_{1}NM$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -143,6 +147,7 @@ ir čempions,
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType:A: QTY_ProveUniversal
@@ -182,6 +187,7 @@ $MNCB$ ir paralelograms.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -214,6 +220,7 @@ naturāls skaitlis). Kādas ir iespējamās $n$ vērtības?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_FindAll
@@ -256,6 +263,7 @@ reizinājumu? Vai $17$ kartǐšu gadījumā Andrim pietiek ar $7$ jautājumiem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialAlgorithms
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure,QTY_DecideExistence
@@ -286,6 +294,7 @@ $x, y, z$ - no nulles atšķirīgi reāli skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Extremes
 * _questionType: QTY_FindAll
@@ -317,6 +326,7 @@ Pierādīt, ka $BO \perp MN$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -350,6 +360,7 @@ aritmētisku progresiju?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_FindOptimal
@@ -382,6 +393,7 @@ lielāko kopīgo dalītāju.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindValue
@@ -418,6 +430,7 @@ reālos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -452,6 +465,7 @@ abu pārējo Maijas izvēlēto skaitļu summu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumericSets
 * _questionType: QTY_ProveUniversal
@@ -498,6 +512,7 @@ $ABC,\ BCD,\ CDA,\ DAB$ ievilkto riņķa līniju centri ir taisnstūra virsotnes
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -538,6 +553,7 @@ $$x_{1}^{2}+x_{2}^{2}+\ldots+x_{12}^{2}=y_{1}^{2}+y_{2}^{2}+\ldots+y_{12}^{2}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_ProveUniversal
@@ -569,6 +585,7 @@ summa ir $3434$. Kāds var būt skaitlis $n$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumeralSystems
 * _questionType: QTY_FindAll
@@ -602,6 +619,7 @@ malu $BC$ punktā $F$. Pierādīt, ka $EF=AE+FC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -646,6 +664,7 @@ un $B$ un tālāk no $B$ uz $C$.)
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * _questionType:A: QTY_DecideExistence
@@ -694,6 +713,7 @@ reālos skaitļos, kur $a$ - reāla konstante.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ParametrizedEquations
 * _questionType: QTY_FindAll

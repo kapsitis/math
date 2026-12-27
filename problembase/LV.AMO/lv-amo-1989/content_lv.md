@@ -5,6 +5,7 @@ Vai vienādība $a(b+c)+b(c+d)+c(d+a)+d(a+b)=8(a+b+c+d)$ pastāv visām iespēja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Dots, ka $a$ dalās ar $b$, $b$ - ar $c$, $c$ - ar $d$, $d$ - ar $a$. Pierādīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ Rindā uzrakstīti visi veselie pozitīvie skaitļi no $1$ līdz $1989$ ieskaito
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +74,7 @@ Uz $27$ kartiņām uzrakstīti visi iespējamie trīsciparu skaitļi, kas sastā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -93,6 +97,7 @@ Valstī ir $9$ pilsētas. Katras divas no tām savienotas ar ceļu, kas citās p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -120,6 +125,7 @@ Atrast visu veselo skaitļu summu no $-1000$ līdz $1005$ ieskaitot.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -143,6 +149,7 @@ Dotas dažas zilas taisnas nūjiņas un dažas sarkanas taisnas nūjiņas. Gan z
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -165,6 +172,7 @@ Uz riņķa līnijas pa vienai reizei izrakstīti naturāli skaitļi $1;\ 2;\ 3;\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -189,6 +197,7 @@ Iespējamie starpības moduļi pieņem vērtības no $1$ līdz $1988$; tātad pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -214,6 +223,7 @@ Uz $27$ kartiņām uzrakstīti visi iespējamie trīsciparu skaitļi, kas sastā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -236,6 +246,7 @@ Aplūkosim kartiņu $211$. Tā nevar atrasties kastē $A$, jo kastē $A$ atrodas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -258,6 +269,7 @@ Dots, ka $x$, $y$, $a$, $b$, $c$, $d$ - pozitīvi skaitļi un $\frac{x}{y}=\frac
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -282,6 +294,7 @@ Atrast skaitļa $\left(\underbrace{999\ldots 9}_{1989\ \text{cipari}}\right)^2$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -308,6 +321,7 @@ Plaknē novilktas $100$ taisnes. Nekādas trīs no tām neiet caur vienu punktu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -332,6 +346,7 @@ Bokas jaunkundzei ir $8 \times 8$ rūtiņu paliktnis, kas pārklāts ar dažiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -358,6 +373,7 @@ Vai var atrast tādus veselus skaitļus $m$ un $n$, ka $\sqrt{3}=\frac{m}{n}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -380,6 +396,7 @@ Uz taisnleņķa trijstūra $ABC$ hipotenūzas $AB$ ņemts punkts $M$. No $M$ nov
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -402,6 +419,7 @@ Katrs no skaitļiem $x_1;\ x_2;\ x_3;\ \ldots;\ x_{1989}$ ir vai nu $+1$, vai $-
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -424,6 +442,7 @@ Kādam četrciparu skaitlim visi cipari ir dažādi. Pierādīt, ka tā ciparus 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -446,6 +465,7 @@ Ir zināms, ka $59^2-43 \cdot 9^2=-2$. Atrodiet tādus naturālus skaitļus $x$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -468,6 +488,7 @@ Regulāra trijstūra un kvadrāta perimetri ir vienādi. Kuram no tiem ir lielā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -490,6 +511,7 @@ Atrast visu to naturālo skaitļu summu, kas nepārsniedz $1000$ un nedalās ne 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -520,6 +542,7 @@ Kāda ir mazākā iespējamā $n$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -542,6 +565,7 @@ Dots leņķis un uz tā malas punkts $A$, kas nesakrīt ar leņķa virsotni. Tie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -564,6 +588,7 @@ Kastes izmēri ir $25 \cdot 89 \cdot 1989$. Vai to var piepildīt ar klucīšiem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -586,6 +611,7 @@ Dots, ka $\sin 3x=\sin 5x=0$. Pierādīt, ka $\sin x=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -613,6 +639,7 @@ Izmantojot aritmētisko operāciju zīmes, kvadrātsaknes un absolūtās vērtī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -635,6 +662,7 @@ Vai regulāra $64$-stūra virsotnes var savienot pa pāriem ar taisnes nogriež�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -661,6 +689,7 @@ Uz taisnleņķa trijstūra $ABC$ katetēm $AC$ un $BC$ ņemti attiecīgi iekšē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -685,6 +714,7 @@ $$a^2b+ab^2+a^2c+ac^2+bc^2+b^2c \leq a^3+b^3+c^3+3abc.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -711,6 +741,7 @@ Dots, ka $\sin x=\sin y$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -736,6 +767,7 @@ Dots, ka $a$, $b$, $c$ un $d$ ir pozitīvi skaitļi un $a^2<b$, $b^2<c$, $c^2<d$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -758,6 +790,7 @@ Trijstūra $ABC$ malas $AC$ viduspunkts ir $M$; $E$ un $F$ ir malu $AB$ un $BC$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -782,6 +815,7 @@ Taisnleņķa trijstūra $ABC$ malu garumi ir veseli skaitļi; $M$ - tā mediānu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -804,6 +838,7 @@ Uz tāfeles cits aiz cita uzrakstīti $4$ skaitļi: $9725$, $7461$, $6966$, $9$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -826,6 +861,7 @@ Atrisināt vienādojumu $\sin x+\cos x=\cos 2x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -848,6 +884,7 @@ Kādiem naturāliem $n$ skaitlis $n^2+1$ dalās ar $n+1$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -870,6 +907,7 @@ Kādu maksimālo daudzumu torņu var novietot uz šaha galdiņa tā, lai katru t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -894,6 +932,7 @@ Dots, ka $n$ - naturāls skaitlis. Pierādīt, ka eksistē tādi veseli skaitļi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -916,6 +955,7 @@ Trijstūrveida lapas laukums ir $1$. Pierādīt, ka šo lapu var vienreiz pārlo
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

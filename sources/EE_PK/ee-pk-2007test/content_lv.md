@@ -5,7 +5,8 @@ Cik ciparu ir skaitlī $10^{2007} - 2007$ ?
 <small>
 
 * answer:2007
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -21,7 +22,8 @@ Kāds cipars jāpieraksta skaitļa $3107$ beigās, lai iegūtais piecciparu skai
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -39,7 +41,8 @@ $$\frac{2}{312} < \frac{2}{315} \qquad \frac{11}{175} < \frac{19}{175} \qquad 5 
 <small>
 
 * answer:otro un piekto
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerMultiSelect
 
 </small>
 
@@ -55,7 +58,8 @@ Oskars, Kalle un Viktors ir mūziķi. Viens no viņiem ir dziedātājs, otrs pia
 <small>
 
 * answer:pianists
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerChoice
 
 </small>
 
@@ -72,8 +76,9 @@ $$1+\frac{4}{2+\frac{2}{3}} =$$
 
 <small>
 
-* answer:$\frac{5}{2}$
-* questionType:ShortAnswer
+* answer:5/2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -91,7 +96,8 @@ Cik dažādos veidos var izveidot skaitli $2007$, sākot zīmējumā attēlotaj�
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -116,8 +122,9 @@ ceļš $FKBC$ ir ceļš $BKFA$
 
 <small>
 
-* answer:tikpat garš kā; garāks nekā; īsāks nekā
-* questionType:ShortAnswer
+* answer:tikpat garš kā, garāks nekā, īsāks nekā
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerChoice,RSP_AnswerChoice,RSP_AnswerChoice
 
 </small>
 
@@ -132,8 +139,10 @@ No taisnstūra virsotnes novilkti stari sadala taisnstūra leņķi sešos leņķ
 
 <small>
 
-* answer:$30^\circ$
-* questionType:ShortAnswer
+* answer:30
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -150,8 +159,10 @@ Punkts $C$ ir nogriežņa $AB$ viduspunkts, un punkts $D$ ir nogriežņa $AC$ vi
 
 <small>
 
-* answer:$6\pi\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:$6\pi$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -168,8 +179,10 @@ Zīmējumā dots trijstūra taisnas prizmas virsmas izklājums, kurā norādīti
 
 <small>
 
-* answer:37 cm
-* questionType:ShortAnswer
+* answer:37
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -185,7 +198,8 @@ Atrodi summas $2007^2 + 2007^0 + 2007^0 + 2007^7$ pēdējo ciparu.
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -211,7 +225,8 @@ Atrodi lielāko piecciparu skaitli, kas dalās ar 15 un kuram, izsvītrojot pirm
 <small>
 
 * answer:81075
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -239,7 +254,8 @@ apvelc visus tos, kas ir sastopami iepriekš dotajā virknē.
 <small>
 
 * answer:otro, ceturto un piekto
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerMultiSelect
 
 </small>
 
@@ -259,7 +275,8 @@ Diviem ekskavatoriem trīs vienādu bedru izrakšanai vajag pusotru stundu. Cik 
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -274,8 +291,9 @@ Vienādojuma $ax - 4 = 0$ saknes $x$ apgrieztā skaitļa pretējais skaitlis ir 
 
 <small>
 
-* answer:$-\frac{2}{3}$
-* questionType:ShortAnswer
+* answer:-2/3
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -295,7 +313,8 @@ Cik dažādos veidos var izveidot skaitli $2007$, sākot zīmējumā attēlotaj�
 <small>
 
 * answer:36
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -310,8 +329,10 @@ Riņķis ar rādiusiem sadalīts sešos sektoros tā, ka trīs sektoru leņķi i
 
 <small>
 
-* answer:$120^\circ$
-* questionType:ShortAnswer
+* answer:120
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -328,8 +349,10 @@ Divi vienādi pusriņķi ar centriem $A$ un $B$ un rādiusu $1$ cm daļēji pār
 
 <small>
 
-* answer:$\frac{\pi}{6}\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:$\frac{\pi}{6}$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -346,8 +369,10 @@ Atrodi $\alpha$, ja punkti $A$, $B$ un $E$ atrodas uz vienas taisnes, nogrieznis
 
 <small>
 
-* answer:$40^\circ$
-* questionType:ShortAnswer
+* answer:40
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -364,8 +389,10 @@ Taisnas prizmas pamati ir taisnleņķa trapeces. Šīs prizmas virsmas izklājum
 
 <small>
 
-* answer:$60\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:60
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -381,7 +408,8 @@ Aprēķini: $(2007^2 - 2007) - (2006^2 - 2006) =$
 <small>
 
 * answer:4012
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -397,7 +425,8 @@ Pierakstā $7*32*$ zvaigznītes aizstāj ar piemērotiem cipariem un iegūst ska
 <small>
 
 * answer:79322
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -414,8 +443,9 @@ Kurā vietā atrodas skaitlis $\frac{59}{60}$ skaitļu virknē $1, 2, \frac{3}{4
 
 <small>
 
-* answer:45. vietā
-* questionType:ShortAnswer
+* answer:45
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -430,8 +460,10 @@ Virkne sastāv no trīs locekļu blokiem, kuros pēdējā vietā atrodas parast�
 
 <small>
 
-* answer:8 stundas
-* questionType:ShortAnswer
+* answer:8
+* answerUnit:h
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -447,7 +479,8 @@ Atrodi funkcijas $y = x^2 + 6x + 9$ grafika virsotnes attālumu līdz $y$ asij.
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -465,7 +498,8 @@ Cik dažādos veidos var izveidot skaitli 2007, sākot no rūtiņas ar ciparu 2 
 <small>
 
 * answer:18
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -483,7 +517,8 @@ Zīmējumā 6 taisnes apzīmētas ar mazajiem burtiem un atzīmēti dažu leņķ
 <small>
 
 * answer:$(a,b), (d,f)$
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -500,8 +535,10 @@ Dots nogrieznis $AB$ un trīs punkti $O_1$, $O_2$ un $O$ tā, ka punkti $A$, $B$
 
 <small>
 
-* answer:$22,5^\circ$
-* questionType:ShortAnswer
+* answer:22.5
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -518,8 +555,10 @@ Trijstūra $ABC$ mediānu $AK$ un $BL$ krustpunkts ir $M$. Atrodi trijstūra $AB
 
 <small>
 
-* answer:$6,4\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:6.4
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -536,8 +575,10 @@ Taisnas prizmas pamati ir taisnleņķa trapeces. Šīs prizmas virsmas izklājum
 
 <small>
 
-* answer:$27\ \mathrm{cm}^3$
-* questionType:ShortAnswer
+* answer:27
+* answerUnit:cm^3
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

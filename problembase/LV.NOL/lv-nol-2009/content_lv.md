@@ -10,6 +10,7 @@ reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -47,6 +48,7 @@ pārklāties un saliktā kvadrāta iekšpusē nedrīkst palikt tukšumi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Polygon,TRM_ExistenceVsUniversal
@@ -88,6 +90,7 @@ vienai reizei ciparus $0;\ 1;\ 2;\ 3;\ 4;\ 5$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
@@ -124,6 +127,7 @@ būtu lielāks par visās savās kaimiņu rūtiņās ierakstītajiem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -157,6 +161,7 @@ sistēmā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -191,6 +196,7 @@ $3 \times 3$ rūtiņām sastāvošā kvadrātā būtu tieši viena melna rūtiņ
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -228,6 +234,7 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -264,6 +271,7 @@ Vai tas varētu notikt, ja kastu nešanā piedalītos tieši četri rūķīši?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -302,6 +310,7 @@ nepāra?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -343,6 +352,7 @@ mazākais iespējamais.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_WholeIntegers
 * _readingDifficulty: medium
@@ -398,6 +408,7 @@ $x=a^{3}, y=b^{5}$, $a$ un $b$ naturāli skaitļi?
 * topic:CanonicalFactorization
 * topic:StandardIdentities
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_RationalNumbers,TRM_CoprimeIntegers,TRM_GCD
 * _readingDifficulty: low
@@ -445,6 +456,7 @@ skaitļu summu. Šādus gājienus atkārto, līdz rindā paliek tikai viens skai
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_FiniteSequenceArrangement
@@ -487,6 +499,7 @@ skaitļa dalītājiem pieskaita gan viņu pašu, gan vieninieku.)
 * topic:ExhaustionMethod
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation
 * solutionConcept:2:TRM_DivisorsSet,TRM_PrimeFactorization,TRM_PrimeNumbers
@@ -549,6 +562,7 @@ virzieniem, nebūtu perpendikulāri viens otram?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
@@ -609,6 +623,7 @@ Jūsu atrastajiem plāniem.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_DecisionTree
 * _readingDifficulty: high
@@ -660,6 +675,7 @@ ierakstīto skaitļu summa būs $64$.
 * topic:LinearSystemsApplications
 * topic:CongruenceClasses
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * method:1:MTH_InvariantFixed
@@ -729,6 +745,7 @@ $a^{2}+b^{2}+c^{2} \neq ab+ac+bc$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_LinearInequality
 * _readingDifficulty: low
@@ -760,6 +777,7 @@ Atrodiet skaitļa $113^{113}-19^{19}$ pēdējo ciparu.
 * topic:PeriodicRemainders
 * topic:CongruenceClasses
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PeriodicSequence
 * _readingDifficulty: low
@@ -801,6 +819,7 @@ iepriekšējās reizēs. Pierādiet, ka svari atkal nostāsies līdzsvarā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_EquationSystem,TRM_VariableExpression,TRM_SetIntersection,TRM_SetDifference
 * _readingDifficulty: medium
@@ -841,6 +860,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādiet, ka $3 \cdot AC>AB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -891,6 +911,7 @@ Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -929,6 +950,7 @@ naturālā skaitļa kvadrātu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_DivisibilityRelation,TRM_GCD
 * _readingDifficulty: low
@@ -965,6 +987,7 @@ un tikai tad, ja $R^{2}+r^{2}=d^{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_ParallelPerpendicular,TRM_NecessarySufficient
 * _readingDifficulty: low
@@ -1014,6 +1037,7 @@ nevienādība $x^{2}+px+q \geq-1$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_QuadraticFunction,TRM_PositiveAndNegative
 * _readingDifficulty: low
@@ -1061,6 +1085,7 @@ pazīst $Y$, tad arī $Y$ pazīst $X$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_Counterexample
 * _readingDifficulty: high
@@ -1108,6 +1133,7 @@ gan kā $13$ pēc kārtas ņemtu naturālu skaitļu summu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1140,6 +1166,7 @@ pusēm arī trijstūra perimetru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1169,6 +1196,7 @@ dalās ar $a \cdot b$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1195,6 +1223,7 @@ reālos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1227,6 +1256,7 @@ panākt, lai tās vienlaicīgi visas būtu ieslēgtas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1282,6 +1312,7 @@ Vai var būt, ka **(A)** $n=8$, **(B)** $n=7$, **(C)** $n=10$, **(D)** $n=16$?
 * questionType:B:
 * questionType:C:
 * questionType:D:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1329,6 +1360,7 @@ Atrisināt veselos skaitļos vienādojumu $\frac{x^{2}}{2}+\frac{5}{y}=7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1357,6 +1389,7 @@ Atrisināt nevienādību $|||2-x|-x|-9| \leq 2009$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1391,6 +1424,7 @@ kā parādīts 2.zīm. Pierādīt, ka $AM+CL=AN+CK$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1425,6 +1459,7 @@ sarkanas).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1473,6 +1508,7 @@ $$\cos \left(x^{2}\right)+\cos \left(\mathrm{y}^{2}\right)-\cos (xy)<3$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1503,6 +1539,7 @@ Kāda ir mazākā iespējamā $n$ ciparu summa? Kuriem $p$ tā tiek sasniegta?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1535,6 +1572,7 @@ reālos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1564,6 +1602,7 @@ $AM+CL=AN+CK$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1595,6 +1634,7 @@ kam visi šie punkti ir virsotnes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

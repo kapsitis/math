@@ -11,7 +11,8 @@ Eksistē piramīda, kurai ir tieši $15^{14}$
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -35,7 +36,8 @@ Sajaucot atbilstošās proporcijās vārāmās sāls ūdens šķīdumus ar konce
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -80,7 +82,8 @@ Nevienādība $(x-4)(x-9)>0$ ir patiesa, ja
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -108,7 +111,8 @@ Ciparus $1$, $2$, $3$, $4$, $5$, $6$ var sakārtot tādā secībā, lai iegūtu 
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -134,7 +138,8 @@ Izliekts četrstūris $ABCD$ ir apvilkts ap riņķa līniju, un $AB=BC$. No tā 
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -164,7 +169,8 @@ Veselo skaitļu $a$, $b$ reizinājums $a\cdot b$ dalās ar $400$. No tā izriet,
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -190,7 +196,8 @@ Trijstūrī $ABC$ punkts $M$ ir malas $AB$ viduspunkts, bet punkts $D$ ir no vir
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -222,7 +229,8 @@ Punkts $P$ atrodas taisnstūra $ABCD$ ar laukumu $1$ iekšpusē, turklāt $AB>BC
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -258,7 +266,8 @@ Uz tāfeles uzrakstīti septiņi dažādi veseli skaitļi. No tā izriet, ka
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -284,7 +293,8 @@ Skaitlis $\sqrt{(1-\sqrt{2})^2}+\sqrt{2}$ ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -316,7 +326,8 @@ Vienādsānu trijstūrī $ABC$ ar pamatu $AB$ punkts $M$ ir sānu malas $BC$ vid
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -358,7 +369,8 @@ Eksistē izliekts $n$-stūris $(n\geq 4)$, kurā diagonāļu skaits
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -392,7 +404,8 @@ Pozitīvam veselam skaitlim $n$ piemīt īpašība, ka skaitlis $\sqrt{2+\sqrt{4
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -442,7 +455,8 @@ Skaitlis $\frac{2+\sqrt{6}}{3+\sqrt{6}}\cdot\frac{3+\sqrt{15}}{5+\sqrt{15}}\cdot
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -470,7 +484,8 @@ Piramīdu, kuras pamats ir izliekts $10$-stūris, šķēla ar plakni, šķēlum�
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

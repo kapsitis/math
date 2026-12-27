@@ -5,6 +5,7 @@ Divciparu skaitli pareizināja vispirms ar tā pirmo ciparu, bet iegūto rezult�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Uzzīmēt tādus sešus nogriežņus, kuriem visiem kopā ir pavisam seši daž�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -51,6 +53,7 @@ Uz $10$ sarkanām kartiņām uzrakstīti skaitļi $1,\ 2,\ldots,\ 10$ (uz katras
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -75,6 +78,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Divas rūtiņas no tā izgrieztas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -117,6 +121,7 @@ Pacenties atrast iespējami vienkāršāku likumu, kas izskaidro rindiņu veido�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -139,6 +144,7 @@ Vai var atrast $1991$ īstus daļskaitļus, kuru summa lielāka par $1990$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -161,6 +167,7 @@ Koordinātu plaknē atzīmēti $5$ punkti; neviens no tiem neatrodas ne uz viena
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -183,6 +190,7 @@ Doti $5$ naturāli skaitļi. Katru $3$ skaitļu summa dalās ar $5$. Pierādīt,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -205,6 +213,7 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Vai tā rūtiņās var ierakstīt 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -227,6 +236,7 @@ Uzzīmējiet divus piecstūrus tā, lai viena piecstūra malas ar otra piecstūr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -253,6 +263,7 @@ Vai var būt, ka 41. zīm. attēlotās taisnes ir funkciju $y=ax+b$, $y=bx+c$, $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -277,6 +288,7 @@ Pierādīt, ka $\angle ABC<\angle ADC$ (skat. 42. zīm.).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +315,7 @@ Vai var uz $5$ kartiņām uzrakstīt skaitļus tā, lai, ņemot kartiņas pa $3$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -325,6 +338,7 @@ Pa apli stāv $100$ bērni: $50$ zēni un $50$ meitenes. Divi zēni stāv blakus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -347,6 +361,7 @@ Kāds ir mazākais laidņu skaits, kurus var novietot uz šaha galdiņa tā, lai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -369,6 +384,7 @@ Dots, ka $\frac{a}{b}>\frac{c}{d}$ un $\frac{e}{f}>\frac{g}{h}$ (visi burti apz�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -395,6 +411,7 @@ Vai kvadrātu var sagriezt trapecēs:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -424,6 +441,7 @@ Jānis aprēķināja $\sqrt{a-b}+\sqrt{b-c}+\sqrt{c-d}+\sqrt{d-a}$ vērtību. K�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -446,6 +464,7 @@ Atrisināt vienādojumu $x^4+2x^3+4x^2+3x-4=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -472,6 +491,7 @@ Dotas $6$ pēc ārējā izskata vienādi atsvari, kuru masas ir $1$ g, $2$ g, $3
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -496,6 +516,7 @@ Apskatām kvadrātvienādojumus $x^2+nx+n=0$, $n$ - vesels skaitlis. Cik no tiem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -518,6 +539,7 @@ Dots, ka $a$, $b$ un $c$ ir trīs dažādi nenulles cipari. Vai var gadīties, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -540,6 +562,7 @@ Taisnleņķa trijstūrī $ABC$ $\angle C=90^{\circ}$. Uz $AB$ ņemts punkts $M$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -562,6 +585,7 @@ Plaknē doti $8$ punkti ar veselām koordinātēm; nekādi trīs no tiem neatrod
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -584,6 +608,7 @@ Kāds ir mazākais laidņu skaits, kurus var novietot uz šaha galdiņa tā, lai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -607,6 +632,7 @@ $$\begin{cases}x^2+y^2+xy=19,\\x+y+xy=11.\end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -631,6 +657,7 @@ Vai eksistē tāda $x$ vērtība, ka katram naturālam $n$ pastāv nevienādība
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -655,6 +682,7 @@ Dots, ka $ABC$ - regulārs trijstūris; taisne $t$ iet caur virsotni $B$, nekrus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -677,6 +705,7 @@ Naturālie skaitļi no $1$ līdz $96$ ieskaitot sadalīti divās daļās. Pierā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -703,6 +732,7 @@ Kvadrāts sastāv no $9\times 9$ rūtiņām. Vai tā rūtiņās var ierakstīt s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -727,6 +757,7 @@ $$\operatorname{tg} x=x?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -749,6 +780,7 @@ Vai pastāv tādas funkcijas $F(x)$ un $G(x)$, ka visiem reāliem $x$ izpildās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -773,6 +805,7 @@ $$x^2+y^2+xy=2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -797,6 +830,7 @@ Triju mazo riņķa līniju rādiusi ir $r$; to centri atrodas uz vienas hordas, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -829,6 +863,7 @@ Kvadrāts sastāv no $7 \times 7$ rūtiņām. Tas jāsagriež gabalos, katrs no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveUniversal
@@ -856,6 +891,7 @@ Dots, ka $x$, $y$, $z$ - naturāli skaitļi, pie tam $x^3$ dalās ar $y^2z$, $y^
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -879,6 +915,7 @@ $$(2\sin x+1)(\operatorname{tg} x-1)=2,\quad \text{ja } x \in [0,\pi].$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -903,6 +940,7 @@ Kvadrātiska papīra lapa $ABCD$ pārlocīta pa nogriezni $MN$ tā, ka virsotne 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -927,6 +965,7 @@ eksistē atrisinājums naturālos skaitļos, kur visu mainīgo vērtības pārsn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -953,6 +992,7 @@ Ar šī pārveidojuma palīdzību, pielietojot to sākotnējam atrisinājumam at
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

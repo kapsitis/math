@@ -5,6 +5,7 @@ Pusplakne sadalīta kvadrātiņos kā rūtiņu lapa. Katrā rūtiņā ierakstīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -37,6 +38,7 @@ Vai 39.2. zīmējumā attēlotajos aplīšos var ierakstīt skaitļus no $1$ lī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ Vai eksistē trijstūris, kuru var sagriezt tieši $1989$ vienādos trijstūros?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -100,6 +103,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -142,6 +146,7 @@ Uz trijstūra $\triangle ABC$ malām $AB$, $BC$ un $CA$ ņemti atbilstoši iekš
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -170,6 +175,7 @@ Plauktā atrodas kopotie raksti $20$ sējumos. Bibliotekārs vēlas tos sakārto
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -198,6 +204,7 @@ Pierādīt, ka $a+b$ ir naturāla skaitļa kvadrāts.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -232,6 +239,7 @@ Atrast visas iespējas, kā var izvēlēties $x_1$ un $x_2$, lai bezgalīgi daud
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -261,6 +269,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -283,6 +292,7 @@ Parkā ir $m\cdot n$ taciņas un daži klajumi. Katra taciņa savieno divus klaj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -309,6 +319,7 @@ Doti divi vienādi regulāri $100$-stūri. Katram no tiem virsotnes kaut kādā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -341,6 +352,7 @@ Vai kubā, kura šķautnes garums ir $1$, var ievietot trīs trijstūra piramīd
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -363,6 +375,7 @@ Dots, ka $a$, $b$ un $c$ ir veseli skaitļi, kas atšķiras no nulles. Zināms, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -402,6 +415,7 @@ Dots, ka $P(x)$ ir $n$-tās pakāpes polinoms. Zināms, ka $P(x)=2^x$, ja $x=1,2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +456,7 @@ Plaknē dota līnija ar garumu $l$. Pierādīt, ka to var pārklāt ar rombu, ku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

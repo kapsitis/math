@@ -9,6 +9,7 @@ Iedomāsimies, ka no naturālo skaitļu virknes $1, 2, 3, 4, \ldots$ izsvītroti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -36,6 +37,7 @@ Balta kuba virsmas nokrāsošanai vajag $1$ kg krāsas. Iedomāsimies, ka tas pa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
@@ -103,6 +106,7 @@ Andris saskaitīja sešus viens otram sekojošus naturālus skaitļus un ieguva 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -125,6 +129,7 @@ Uz taisnes sēž trīs sienāži. Ik pa brīdim kāds no tiem pārlec pāri vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -153,6 +158,7 @@ Dots, ka $|a|\leq 10$, $|b|\leq 10$, $|c|\leq 10$. Kādu vislielāko vērtību v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -175,6 +181,7 @@ Dotā izteiksme pieņem vislielāko vērtību, ja $a$ un $c$ pieņem vislielāko
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -199,6 +206,7 @@ Rūtiņu lapā uzzīmēts kvadrāts, kas sastāv no $5\cdot 5$ rūtiņām. Uzzī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -231,6 +239,7 @@ Atrodiet, kāds cipars aizstāts ar zvaigznīti.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -257,6 +266,7 @@ Atrodiet visas iespējas un pierādiet, ka citu, bez jūsu atrastajām, nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -279,6 +289,7 @@ Koordinātu plaknē atzīmēti punkti $(1,3)$, $(4,2)$, $(7,4)$, $(4,6)$, $(10,6
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +314,7 @@ Vai to var izdarīt?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -335,6 +347,7 @@ Vai to var izdarīt tā, lai nevienam no pārveidojumu gaitā iegūtajiem vienā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -359,6 +372,7 @@ Vai sienāzis var lēkāt tā, lai katrā no atzīmētajiem punktiem nonāktu ti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -381,6 +395,7 @@ Pierakstiet katram no skaitļiem $11, \sqrt{45}, \sqrt{121}, \sqrt{5}, \sqrt{80}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -405,6 +420,7 @@ Izliektā četrstūrī $ABCD$ punkti $M, N, P$ un $K$ ir malu $AB$ un $CD$ un di
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -433,6 +449,7 @@ Pierādīt, ka $2^6+2^4\cdot 7^5+7^{10}$ ir salikts skaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -459,6 +476,7 @@ Kvadrātiska tabula sastāv no $3\times 3$ rūtiņām. Vai iespējams tās rūti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -497,6 +515,7 @@ Ar vienu gājienu atļauts mainīt uz pretējām jebkuras divas zīmes. Vai, dau
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -523,6 +542,7 @@ Trijstūrī $ABC$ novilkta mediāna $AM$. Uz tās ņemts tāds punkts $K$, ka $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -571,6 +591,7 @@ Pierādīt, ka Juris var panākt, lai Andris pateiktu "Tev ir taisnība", uzdodo
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -609,6 +630,7 @@ Tagad varam uzdot jautājumu par skaitli $3$. Katra no atbildēm viennozīmīgi 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -643,6 +665,7 @@ Pierādīt, ka $-1 \le z \le \frac{13}{3}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -687,6 +710,7 @@ ja zināms, ka $x \ge 0$ un $y \ge 0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -731,6 +755,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -761,6 +786,7 @@ Vai var atrast $1988$ dažādus naturālus skaitļus tā, lai neviens no šiem s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -797,6 +823,7 @@ Ja izvilkto skaitļu summa ir pāra skaitlis, uzvar Andris; ja tā ir nepāra sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_FindValue
@@ -835,6 +862,7 @@ Atrast četrstūra $MNKL$ laukumu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -884,6 +912,7 @@ Pierādīt, ka šis trijstūris ir vienādmalu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -930,6 +959,7 @@ Aprēķināt $\sin(x+y)\cdot\cos(x-y)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -974,6 +1004,7 @@ Doti $6$ dažādi naturāli skaitļi; neviens no tiem nepārsniedz $107$. Pierā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1004,6 +1035,7 @@ Pierādīt, ka $\omega_1$ un $\omega_2$ rādiusu attiecība (mazākais pret liel
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1054,6 +1086,7 @@ Uz katras no piramīdas $ABCD$ šķautnēm atzīmēts vektors ar garumu $1$. Kā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1090,6 +1123,7 @@ ir identitāte.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -1131,6 +1165,7 @@ Regulāra trijstūra $ABC$ iekšpusē ņemts punkts $P$ (skat. 38.2. zīm.). Pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1161,6 +1196,7 @@ Dots, ka $a$ un $b$ -- naturāli skaitļi un $a^2+b^2$ dalās ar $3$. Pierādīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1189,6 +1225,7 @@ Pierādīt, ka tā dala prizmas tilpumu uz pusēm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1259,6 +1296,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1299,6 +1337,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

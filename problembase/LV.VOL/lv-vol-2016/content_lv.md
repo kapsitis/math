@@ -6,6 +6,7 @@ kubs. Pierādīt, ka arī $x^{2}y$ ir naturāla skaitļa kubs!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_PrimeFactors
 * subdomain: DOM_PerfectPower
@@ -41,6 +42,7 @@ $CD$ krusto malu $AB$ punktā $E$. Pierādīt: ja $BD=BF$, tad $AE=DE$ !
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -80,6 +82,7 @@ kurām ir kopīga mala, ierakstīto skaitļu starpība būtu vismaz **(A)** $6$;
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MagicConfigurations
 * _questionType:A: QTY_DecideExistence
@@ -137,6 +140,7 @@ Atrast skaitļa $\frac{2016^{2016}-3}{3}$ mazāko pirmreizinātāju!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_PrimeFactors
 * _questionType: QTY_FindOptimal
@@ -198,6 +202,7 @@ Kādi ir četri nākamie skaitļi, kas virknē seko aiz skaitļa $2016$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_FindValue
@@ -251,6 +256,7 @@ pakāpe!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_PrimeFactors
 * _questionType: QTY_ProveUniversal
@@ -286,6 +292,7 @@ pašas krustojas punktā $I$. Pierādīt, ka $PQ \perp BI$!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity, DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -329,6 +336,7 @@ $xy+xz+yz \leq 3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -374,6 +382,7 @@ ir naturāli skaitļi.
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType:A: QTY_DecideExistence
@@ -468,6 +477,7 @@ baltajās virsotnēs?
 
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_CuttingCoversColoring
@@ -523,6 +533,7 @@ pakāpe!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:FactorizationAndProperties
 * topic:LinearSystemsTransforms
@@ -587,6 +598,7 @@ līdzīgi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -635,6 +647,7 @@ $$\frac{1}{n}=\frac{1}{x(x+1)}+\frac{1}{(x+1)(x+2)}+\cdots+\frac{1}{y(y+1)}$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:StandardIdentities
 * topic:TelescopicSums
@@ -717,6 +730,7 @@ Vai šajā virknē ir skaitlis **(A)** $2001$, **(B)** $2006$?
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerSequences
 * _questionType:A: QTY_DecideExistence
@@ -767,6 +781,7 @@ var sadalīt trīs daļās tā, ka katrai no daļām ir simetrijas ass!
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType:A: QTY_ProveUniversal
@@ -818,6 +833,7 @@ skaitļa septītā pakāpe!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_PrimeFactors
 * _questionType: QTY_ProveUniversal
@@ -855,6 +871,7 @@ ka $PU=UV+VQ$ !
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -903,6 +920,7 @@ dalās ar savu ciparu summu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumeralSystems
 * _questionType: QTY_ProveUniversal
@@ -934,6 +952,7 @@ iespējams atrast tādas naturālas $b$ un $c$ vērtības, ka $f(a)=g(b; c)$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_ProveUniversal
@@ -978,6 +997,7 @@ novelk riņķa līniju. Pierādīt, ka visām šīm riņķa līnijām ir kopīgs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Locus, DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveExistence

@@ -8,6 +8,7 @@ virzienā, piemēram, no latviešu valodas uz lietuviešu valodu, bet ne otrādi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph
 * _readingDifficulty: high
@@ -47,6 +48,7 @@ izdarīt?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT,Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_DivisibilityRelation
 * _readingDifficulty: medium
@@ -80,6 +82,7 @@ tieši $6$ balti kaimiņi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -118,6 +121,7 @@ malas garums ir $1$.)
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
@@ -163,6 +167,7 @@ Kāda daļa no $B$ atbalstītājiem ir meļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ArithmeticMean
 * _readingDifficulty: medium
@@ -197,6 +202,7 @@ vai trīsciparu), kurā nav vienādu ciparu un kas dalās ar $3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: low
@@ -233,6 +239,7 @@ skaitlisko vērtību. Kādu rezultātu viņa ieguva?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -267,6 +274,7 @@ reizinājumu var būt **(A)** $12$, **(B)** $18$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation
 * _readingDifficulty: medium
@@ -308,6 +316,7 @@ $6$ nedrīkst izmantot, lai attēlotu ciparu $9$, un otrādi.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -354,6 +363,7 @@ Figūras var būt arī pagrieztas vai apgrieztas "uz mutes".
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_AuxiliaryColoring,MTH_ModularParity
@@ -396,6 +406,7 @@ būt, ka ne $x$, ne $y$ nesatur savā pierakstā nevienu ciparu $0$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: medium
@@ -433,6 +444,7 @@ tikai tas, ka tie atrodas trijstūra $T$ iekšpusē.
 * statementConcept:TRM_Triangle
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -487,6 +499,7 @@ Kāds lielākais daudzums šo summu var būt pirmskaitļi?
 * statementConcept:TRM_PrimeNumbers,TRM_SumConcept,TRM_TableConcept,TRM_PositiveIntegers
 * subdomain:DOM_Divisibility
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * isHard:true
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PositiveIntegers,TRM_Permutation
@@ -540,6 +553,7 @@ atrodas ārpus $\triangle ABC$. Pierādīt, ka $AN=CM$.
 
 * statementConcept:TRM_Triangle
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -576,6 +590,7 @@ pavisam ir rūķīšu? (Dālderis ir vienīgā rūķīšiem pieejamā naudas vie
 * topic:InvariantRemainder
 * subdomain:DOM_MakingMoves
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation
@@ -619,6 +634,7 @@ gadīties, ka
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_ExistenceVsUniversal,TRM_Counterexample
 * _readingDifficulty: low
@@ -655,6 +671,7 @@ turnīra noslēgumā ir visvairāk punktu.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_RationalNumbers
 * _readingDifficulty: high
@@ -691,6 +708,7 @@ bisektrise.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
@@ -735,6 +753,7 @@ Cipariņam un cik - viņa kolēģim? (Visus vecumus izsaka veselos gados.)
 * isHard:true
 * isUnverified:true
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeFactorization,TRM_EquationSystem
 * _readingDifficulty: high
@@ -786,6 +805,7 @@ vietā uz riņķa līnijas atrastos blakus (vienalga kādā secībā).
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_OrderedPair
 * _readingDifficulty: high
@@ -828,6 +848,7 @@ grafiki?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_FunctionComposition,TRM_CoordinatePlane
 * _readingDifficulty: medium
@@ -858,6 +879,7 @@ $a+b+c=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_PositiveAndNegative,TRM_AbsoluteValue
 * _readingDifficulty: low
@@ -899,6 +921,7 @@ paralēls $t$ arī tad, ja tas atrodas uz $t$)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_Translation,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
@@ -936,6 +959,7 @@ ar $d(n)$.
 * statementConcept:TRM_DivisorsSet
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_PrimeFactorization
 * _readingDifficulty: medium
@@ -980,6 +1004,7 @@ citādi), un mainīt krāsu uz pretējo visās šīs figūras rūtiņās. Vai, a
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_Procedure
 * solutionConcept:1:TRM_Coloring,TRM_ChessboardColoring,TRM_LatticeGrid
@@ -1022,6 +1047,7 @@ $y=cx^{2}+2ax+b$ grafiki?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1053,6 +1079,7 @@ vienādi).
 
 * statementConcept:TRM_PrimeNumbers
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1083,6 +1110,7 @@ riņķa līnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1115,6 +1143,7 @@ $\frac{a+c}{a+b}+\frac{b+d}{b+c}+\frac{c+a}{c+d}+\frac{d+b}{d+a} \geq 4$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1154,6 +1183,7 @@ vienas malas, visas būtu savā starpā vienādas. Vai to var izdarīt, ja
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideUniversal
@@ -1187,6 +1217,7 @@ $\frac{1}{1^{4}+1^{2}+1}+\frac{2}{2^{4}+2^{2}+1}+\frac{3}{3^{4}+3^{2}+1}+\ldots+
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1223,6 +1254,7 @@ kāda mazākā dienu skaita var gadīties, ka visiem atkal ir pa $0$ punktiem?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1263,6 +1295,7 @@ cipars ir $0$. Kāds ir skaitļa $S$ priekšpēdējais cipars?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1294,6 +1327,7 @@ $A_{1}D_{1},\ B_{1}E_{1}$ un $C_{1}F_{1}$ krustojas vienā punktā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1336,6 +1370,7 @@ pozitīvos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1377,6 +1412,7 @@ lielāks: visu aritmētiskās vai visu ģeometriskās progresijas locekļu summa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1407,6 +1443,7 @@ $x+y+z>3$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1440,6 +1477,7 @@ $$R=n(n+1)(n+2)(n+3).$$
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1477,6 +1515,7 @@ $\sphericalangle ABM=\sphericalangle DBC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1512,6 +1551,7 @@ tādu $n$, ka, pareizi spēlējot, otrais spēlētājs var uzvarēt.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

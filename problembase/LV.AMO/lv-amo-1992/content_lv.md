@@ -7,6 +7,7 @@ Vai 46. zīm. attēlotās tabulas tukšajās rūtiņās var ierakstīt ciparus $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Ar cipariem $1$, $2,\ldots,9$, katru no tiem lietojot tieši vienu reizi, uzraks
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +55,7 @@ Kuba virsotnēs ierakstīts pa naturālam skaitlim. Katras šķautnes vidū uzra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -77,6 +80,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Divas rūtiņas no tā izgrieztas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -99,6 +103,7 @@ Vienpadsmit skolēniem kopā ir $110$ mācību grāmatas; nekādiem diviem nav v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -121,6 +126,7 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Ieraksti rūtiņās pa naturālam 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -149,6 +155,7 @@ Ja nevarat tikt galā ar $9$ sērkociņu noņemšanu, noņemiet $10$, $11$, ... 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +180,7 @@ Pietiek noņemt $9$ sērkociņus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
@@ -198,6 +206,7 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Vai tā rūtiņās var ierakstīt 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -222,6 +231,7 @@ Kādu lielāko daudzumu "dubulttrijstūru", kāds parādīts 49. zīm., var izgr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -244,6 +254,7 @@ Dotas divas funkcijas $y=ax+b$ un $y=cx+d$. Vai var gadīties, ka pie $x=3$ un $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -268,6 +279,7 @@ Vai 51. zīm. attēlotajā figūrā trijstūrīšos var ierakstīt naturālus sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -292,6 +304,7 @@ Sakārtojiet pasta indeksos izmantojamos ciparus pēc to uzzīmēšanai nepiecie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -314,6 +327,7 @@ Pa apli stāv $100$ bērni: $50$ zēni un $50$ meitenes. Divi zēni stāv blakus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -344,6 +358,7 @@ Vai taisnstūri, kas sastāv no
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -376,6 +391,7 @@ Jānis aprēķināja $\sqrt{a-b}+\sqrt{b-c}+\sqrt{c-d}+\sqrt{d-a}$ vērtību. K�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -398,6 +414,7 @@ Tā kā skaitļu $(a-b)$, $(b-c)$, $(c-d)$, $(d-a)$ summa ir $0$, un katrs no š
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -420,6 +437,7 @@ Jānis uzzīmēja visus dažādos trijstūrus, kuru malu garumi izsakās ar vese
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +460,7 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Tā rūtiņās ierakstīts pa nenu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -464,6 +483,7 @@ Kvadrāts sastāv no $12 \times 12$ rūtiņām. Kādu mazāko domino kauliņu da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -488,6 +508,7 @@ $x = y^2 + 1$ un $y = x^2 + 1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -518,6 +539,7 @@ Paralelograma $ABCD$ leņķi nav ne $60^{\circ}$, ne $120^{\circ}$ lieli. Uz mal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -541,6 +563,7 @@ Zināms, ka $0 \leq a \leq b \leq c \leq d \leq e$ un $a + b + c + d + e = 100$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -563,6 +586,7 @@ Taisnleņķa trijstūrī $ACB$ ievilktā riņķa līnija pieskaras hipotenūzai 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -587,6 +611,7 @@ Deviņstūrī novilktas $9$ diagonāles (sk. 54.zīm.). Vai var virsotnēs ierak
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -622,6 +647,7 @@ Kādiem naturāliem $n$ skaitlis $n^2+2$ dalās ar $n+2$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -646,6 +672,7 @@ Horda $AB$ nav diametrs. Punkti $M$ un $N$ sadala mazāko no lokiem $AB$ trīs v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -670,6 +697,7 @@ $$c^3+(a+b)(ab+c^2)>6abc.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -698,6 +726,7 @@ Atrast visas šādas funkcijas $f(t)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -720,6 +749,7 @@ Ap apaļu galdu brokastīs sēdēja $1992$ cilvēki. Vakarā visi nosēdās ap �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -742,6 +772,7 @@ Dots, ka $k$ - naturāls skaitlis. Pierādīt, ka $7^k+7$ nav naturāla skaitļa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -766,6 +797,7 @@ Trijstūra $ABC$ leņķu $A$, $B$ un $C$ bisektrises krusto apvilkto riņķa lī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -790,6 +822,7 @@ $$\begin{cases}2x(1+y+y^2)=3(1+y^4)\\2y(1+z+z^2)=3(1+z^4)\\2z(1+x+x^2)=3(1+x^4)\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -812,6 +845,7 @@ Doti $1992$ iracionāli skaitļi. Pierādīt, ka tos var sakārtot virknē tā, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -842,6 +876,7 @@ Kustības sākumā pie pirmā stopsignāla nostājās $k$ vilcieni; katra vilcie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -864,6 +899,7 @@ Kādiem naturāliem $n$ skaitlis $(n-1)!$ dalās ar $n+1$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -886,6 +922,7 @@ Uz trijstūra $ABC$ malām $AB$ un $AC$ ņemti attiecīgi punkti $P$ un $Q$, kas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -912,6 +949,7 @@ Atrast visas šādas funkcijas $f(t)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -942,6 +980,7 @@ Telpā dots punkts $A$ un galīgs skaits nogriežņu, kuru garumu summa ir $1992
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -966,6 +1005,7 @@ Kāds mazākais skaits kombināciju jāpārbauda, lai garantēti atvērtu seifu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

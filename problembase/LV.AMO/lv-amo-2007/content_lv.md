@@ -7,6 +7,7 @@ kļūst skaidrs, kurās kastēs ir āboli?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: medium
@@ -46,6 +47,7 @@ apli".)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_GraphConcept,TRM_FunctionConcept
 * _readingDifficulty: high
@@ -90,6 +92,7 @@ virzienā, piemēram, no latviešu valodas uz lietuviešu valodu, bet ne otrādi
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph
 * _readingDifficulty: high
@@ -128,6 +131,7 @@ sviras svariem bez atsvariem atrast šo lodīti?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_Procedure
 * solutionConcept:1:TRM_DecisionTree
@@ -178,6 +182,7 @@ dažādiem, ja tos nevar novietot tā, lai tie pilnīgi sakristu viens ar otru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_FiniteSet,TRM_DissectionIntoCongruent
@@ -219,6 +224,7 @@ izteiksme $2a+3b+c$ dalās ar $7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -254,6 +260,7 @@ divos gadījumos:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_EquationSystem,TRM_RationalNumbers,TRM_PositiveAndNegative,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -296,6 +303,7 @@ būtu vienādi, ja sākotnējais izvietojums ir tāds, kāds parādīts 1.zīm. 
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
 * solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring,TRM_LatticeGrid
@@ -349,6 +357,7 @@ stūris ar kādu atzīmēto?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_Counting
 * solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet
@@ -390,6 +399,7 @@ rūķītis varētu apciemot katru citu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
@@ -444,6 +454,7 @@ pierakstu?
 * topic:PrimesDistribution
 * statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * seeAlso:LV.AMO.2008.7.2
 * domain:Comb
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation
@@ -491,6 +502,7 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -534,6 +546,7 @@ spēlēts pietiekoši ilgi).
 * statementConcept:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DigitSum
 * subdomain:DOM_NumericGamesAndAlgorithms
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ProcedureGameStrategy,MTH_ContinuityDiscrete
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_GamePosition
@@ -572,6 +585,7 @@ citu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: high
@@ -605,6 +619,7 @@ starpība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_LinearInequality
 * _readingDifficulty: high
@@ -651,6 +666,7 @@ Pierādīt, ka $x_{1}+x_{2}=x_{3}+x_{4}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression
 * _readingDifficulty: low
@@ -683,6 +699,7 @@ Aprēķināt **(A)** $\sphericalangle MCB$, **(B)** $\sphericalangle MBC$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
@@ -736,6 +753,7 @@ $1716$. Kādu skaitli viņa iedomājās sākumā?
 * statementConcept:TRM_DigitRepresentation
 * subdomain:DOM_DigitManipulation
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitProduct,TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -778,6 +796,7 @@ Dzintars savā starpā nesazinās un nespiego, ko dara skatītājs.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSet
 * _readingDifficulty: high
@@ -822,6 +841,7 @@ figūriņas sākuma pozīciju.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ProcedureLowerBound
 * solutionConcept:1:TRM_ChessboardColoring,TRM_LatticeGrid
@@ -871,6 +891,7 @@ gadīties, ka tieši $19$ no šiem skaitļiem (ne vairāk un ne mazāk) dalās a
 
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitSum
 * _readingDifficulty: medium
@@ -909,6 +930,7 @@ punktos $M,\ K$ un $N$. Pierādīt, ka $\sphericalangle BMN=\sphericalangle BMK$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_ParallelPerpendicular,TRM_QuadrilateralFamilies,TRM_InscribedCentralAngle
 * _readingDifficulty: medium
@@ -958,6 +980,7 @@ $$(f(x))^{2}+(g(x))^{2}=\left(x^{2}+1\right)\left(x^{2}+4\right)\left(x^{2}+2x+2
 * statementConcept:TRM_SumConcept,TRM_PerfectSquares,TRM_EquationConcept
 * questionType:A: QTY_Prove
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT,Alg
 * solutionConcept:1:TRM_PerfectSquares,TRM_PolynomialAndRoots,TRM_VariableExpression
 * _readingDifficulty: medium
@@ -995,6 +1018,7 @@ ja **(A)** $n=8$, **(B)** $n=9$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_WalkPathCycle
@@ -1041,6 +1065,7 @@ monētu daudzums var vienlaicīgi atrasties ar ģerboni uz augšu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity
@@ -1081,6 +1106,7 @@ $1\ 000\ 001$?
 * seeAlso:LV.AMO.2008.10.1
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1113,6 +1139,7 @@ $\frac{1}{x}+\frac{1}{y}+\frac{1}{z}+\frac{1}{t} \leq 4$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1149,6 +1176,7 @@ katrā) ar vienādām kopējām masām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1186,6 +1214,7 @@ līniju garumu summu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1231,6 +1260,7 @@ divas nav paralēlas savā starpā.
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1272,6 +1302,7 @@ Punkts $P$ atrodas regulāra trijstūra $ABC$ iekšpusē. Pierādīt, ka:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1328,6 +1359,7 @@ $$\frac{1}{1^{4}+1^{2}+1}+\frac{2}{2^{4}+2^{2}+1}+\frac{3}{3^{4}+3^{2}+1}+\ldots
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1363,6 +1395,7 @@ vienādas savā starpā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1405,6 +1438,7 @@ Cik darbinieku strādā firmā?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -1452,6 +1486,7 @@ Vai var nokrāsot melnu visu kvadrātu, ja
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1493,6 +1528,7 @@ $A,\ B,\ M,\ N,\ K$ - punkti, kas atrodas kvadrātiska režģa virsotnēs (skat.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1528,6 +1564,7 @@ laukumu.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindValue
@@ -1562,6 +1599,7 @@ pa labi - balta?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1601,6 +1639,7 @@ vērtībai.)
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1647,6 +1686,7 @@ vietās.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionCombinedStep
 * _questionType: QTY_ProveUniversal

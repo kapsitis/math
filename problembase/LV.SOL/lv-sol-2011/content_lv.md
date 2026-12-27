@@ -5,6 +5,7 @@ Dots, ka $a$ un $b$ – reāli pozitīvi skaitļi. Pierādiet, ka $\frac{a}{a+1}
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Trisstūrī $ABC$ malu $AB$, $BC$ un $AC$ viduspunkti ir attiecīgi punkti $D$, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +55,7 @@ Kādiem $n$ regulāru sešstūri ar malas garumu $n$ var sagriezt tādās figūr
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -81,6 +84,7 @@ b) pirmais cipars, ja pēdējais cipars ir $1$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -111,6 +115,7 @@ Pie sienas ir lampiņas, kas pēc kārtas sanumurētas ar naturāliem skaitļiem
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -137,6 +142,7 @@ Dots, ka $a^2 + ab + ac < 0$. Pierādiet, ka $b^2 > 4ac$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -163,6 +169,7 @@ Vai var rindā uzrakstīt $2010$ dažādus skaitļus $a_1$, $a_2$, ..., $a_{2010
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -187,6 +194,7 @@ $$n = pqrs = 2p^{10} - 38 \quad (p, q, r, s \text{ – dažādi pirmskaitļi}).$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -213,6 +221,7 @@ Piramīdas pamats ir daudzstūris ar nepāra skaitu malu. Vai uz visām tās š�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -236,6 +245,7 @@ Ir deviņas lampiņas, kas pēc kārtas sanumurētas ar naturāliem skaitļiem n
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -262,6 +272,7 @@ $$7^x+8^y=13^z$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -284,6 +295,7 @@ Riņķa līnijā $\omega_1$ ar centru punktā $O_1$ novilkta horda $AB$ un tai p
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -312,6 +324,7 @@ Dota virkne $x_0>1$, $x_{n+1}=x_n+\dfrac{1}{x_n^2}$ ($n=0, 1, 2 \ldots$). Pierā
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -334,6 +347,7 @@ Dota kvadrātveida tabula ar izmēriem $15 \times 15$ rūtiņas. Katra tās rūt
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -356,6 +370,7 @@ Plaknē doti $100$ zili un $100$ sarkani punkti, nekādi trīs no tiem neatrodas
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -380,6 +395,7 @@ Vai eksistē tāda $a$ vērtība, ka vienādojumam $\sin x=ax$ ir tieši $2010$ 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -404,6 +420,7 @@ Vai eksistē tāda trijstūra piramīda, kurā no katras sānu šķautnes vidusp
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -452,6 +469,7 @@ Aprēķiniet izteiksmes $\operatorname{arctg}1+\operatorname{arctg}2+\operatorna
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -480,6 +498,7 @@ Dots, ka naturāls skaitlis $n=2\cdot(10^k+5)$ dalās ar $67$ ($k$ – vesels sk
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -513,6 +532,7 @@ Vai ar šo kalkulatoru, lietojot to vairākkārt, no četrinieka $(3,4,2,1)$ var
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

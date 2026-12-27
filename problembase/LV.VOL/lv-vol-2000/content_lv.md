@@ -5,6 +5,7 @@ Dots, ka $n$ - vesels skaitlis. Cik daudzi no skaitļiem $n^2+1$, $n(n+1)$ un $3
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Skaitļi $a$, $b$, $c$ visi ir dažādi. Bez tam eksistē tāds skaitlis $d$, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ No trijstūra $\triangle ABC$ virsotnes $B$ novilkti perpendikuli pret trijstūr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -83,6 +86,7 @@ Kurus no skaitļiem $1$; $55$; $56$; $7$; $36$ var izsacīt formā $\frac{1}{a_1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -125,6 +129,7 @@ Kvadrāts sastāv no $8\times 8$ vienādām kvadrātiskām rūtiņām. To sagrie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -161,6 +166,7 @@ Vienādojumam $x^2-2\cdot a\cdot x-a=0$ ir divas dažādas reālas saknes $x_1$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -185,6 +191,7 @@ Kādu mazāko naturālo skaitli var iegūt kā vērtību, ievietojot iekavas izt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +216,7 @@ Trijstūrī $\triangle ABC$ zināms, ka $\angle CAB=45^{\circ}$ un $\angle CBA=3
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -241,6 +249,7 @@ Dots, ka $x$, $y$, $z$ - pozitīvi skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -272,6 +281,7 @@ Kvadrāts sastāv no $16\times 16$ vienādām kvadrātiskām rūtiņām. Katrā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -320,6 +330,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -344,6 +355,7 @@ Vai jebkuram naturālam $n$ var atrast tādus naturālus $a$ un $b$, ka $a+\frac
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +380,7 @@ Riņķa līnijā ievilkts kvadrāts $ABCD$. Tā iekšpusē ņemts punkts $M$. St
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -418,6 +431,7 @@ Doti seši dažādi iracionāli skaitļi. Pierādīt, ka no tiem var izvēlētie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -444,6 +458,7 @@ Uz riņķa līnijas atzīmēti $100$ punkti. Tiem pierakstīti naturāli skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -482,6 +497,7 @@ Dots, ka $\alpha$ un $\beta$ ir šauri leņķi un $\sin^2\alpha+\sin^2\beta=\cos
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -532,6 +548,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -564,6 +581,7 @@ Trijstūra $\triangle ABC$ iekšpusē ņemts punkts $T$. Caur to novilktas taisn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -599,6 +617,7 @@ Komisijā ir $7$ cilvēki. Ierodoties uz sēdi, daži no viņiem sarokojās. Kā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -647,6 +666,7 @@ Doti $12$ dažādi naturāli skaitļi. Katriem $5$ no tiem mazākais kopīgais d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveExistence

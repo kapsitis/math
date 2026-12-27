@@ -5,6 +5,7 @@ Dots, ka $x \neq y$ un $x^{2}-2007x=y^{2}-2007y$. Aprēķiniet $x+y$ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Equations
 * _questionType: QTY_FindValue
@@ -34,6 +35,7 @@ $x^{2}+(p-1)x+(q-1)=0$ un $x^{2}+(p-2)x+(q-2)=0$ abas saknes ir veseli skaitļi?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerPolynomials
 * _questionType:A: QTY_DecideExistence
@@ -61,6 +63,7 @@ ka $BC=2 \cdot AN$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -92,6 +95,7 @@ rūtiņu (varbūt neviena). Kāds var būt kopējais melno rūtiņu skaits?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MagicConfigurations
 * subdomain: DOM_GridColoring
@@ -148,6 +152,7 @@ no $1$ līdz $81$ (katrā rūtiņā - citu skaitli) tā, lai izpildītos tāda p
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_MagicConfigurations
 * _questionType:A: QTY_DecideExistence
@@ -187,6 +192,7 @@ vērtība ir
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType:A: QTY_DecideExistence
@@ -222,6 +228,7 @@ trauciņā būtu tieši viena monēta, ja **(A)** $n=7$, **(B)** $n=10$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * _questionType:A: QTY_DecideExistence
@@ -258,6 +265,7 @@ $$\frac{1}{x(2) \cdot y(2)}+\frac{1}{x(3) \cdot y(3)}+\frac{1}{x(4) \cdot y(4)}+
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_PrimeFactors
 * _questionType: QTY_ProveUniversal
@@ -297,6 +305,7 @@ laukums nav atkarīgs no $O$ izvēles.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -351,6 +360,7 @@ Pierādīt, ka
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_NumericSets
 * _questionType:A: QTY_ProveUniversal
@@ -393,6 +403,7 @@ Dots, ka $n$ - naturāls skaitlis.
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumeralSystems
 * _questionType:A: QTY_DecideExistence
@@ -423,6 +434,7 @@ bet nekādu divu kvadrāttrinomu summai sakņu nav?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Equations
 * _questionType: QTY_DecideExistence
@@ -451,6 +463,7 @@ vienādi no abām pusēm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType: QTY_ProveUniversal
@@ -486,6 +499,7 @@ $AB \cdot KC=AC \cdot KB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -537,6 +551,7 @@ ja $k$ - patvaļīgs naturāls skaitlis.
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_RealSequences, DOM_SequenceProperties
 * _questionType:A: QTY_ProveUniversal
@@ -609,6 +624,7 @@ $x^{2}+a^{2}x+b^{3}=0$ un $x^{2}+b^{2}x+a^{3}=0$ ir kopīga reāla sakne?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ParametrizedEquations
 * _questionType: QTY_FindAll
@@ -649,6 +665,7 @@ Vai var būt, ka
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType:A: QTY_DecideExistence
@@ -683,6 +700,7 @@ $$\left\{\begin{array}{l}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -737,6 +755,7 @@ Pierādīt, ka trijstūri $ACD,\ AEF$ un $AMN$ ir līdzīgi viens otram.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -801,6 +820,7 @@ Atbildēt uz šo jautājumu, ja
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericSets
 * _questionType:A: QTY_DecideUniversal

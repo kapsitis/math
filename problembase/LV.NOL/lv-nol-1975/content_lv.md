@@ -5,6 +5,7 @@ Pierādīt, ka $x^3+y^3+z^3=3xyz$, ja $x+y+z=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -34,6 +35,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -62,6 +64,7 @@ Ilzei tagad ir divas reizes vairāk gadu nekā Dacei bija tad, kad Ilzei bija ti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -100,6 +103,7 @@ Paralelograma leņķu bisektrises krustojoties veido četrstūri. Noskaidrot, k�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -158,6 +162,7 @@ Riņķī novilkta horda $AB$, kas neiet caur centru. Hordas gala punkts $A$ savi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -193,6 +198,7 @@ $$x^2+\frac{4}{x^2}+6\left(x+\frac{2}{x}\right)=23.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -220,6 +226,7 @@ $$\left|x^2-2x-3\right|<3x-3.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -244,6 +251,7 @@ Divas motorlaivas, kuru ātrumi stāvošā ūdenī ir vienādi, divās upēs ar 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -274,6 +282,7 @@ Trijstūra divu malu garumi ir $10$ cm un $15$ cm. Pierādīt, ka tā leņķa bi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -312,6 +321,7 @@ Regulāra trijstūra centrs sakrīt ar centru riņķim, kura rādiuss ir $3$ rei
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -356,6 +366,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -391,6 +402,7 @@ $$\sin 10^{\circ}\cdot \sin 50^{\circ}\cdot \sin 70^{\circ}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -427,6 +439,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -476,6 +489,7 @@ Pierādīt, ka jebkuru izliektu četrplakņu kaktu var šķelt ar plakni tā, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -510,6 +524,7 @@ Konstruēt riņķa līniju, kas pieskaras dotai taisnei dotajā punktā un dotai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -544,6 +559,7 @@ Atrast visus četrciparu skaitļus, kas vienādi ar savas ciparu summas 4. pakā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -566,6 +582,7 @@ Pierādīt, ka trijstūra mediānu krustpunkts atrodas vistuvāk trijstūra gar�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -588,6 +605,7 @@ Trijstūra mediānu krustpunkta attālums līdz trijstūra malai ir vienāds ar 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -630,6 +648,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -666,6 +685,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

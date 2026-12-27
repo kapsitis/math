@@ -5,6 +5,7 @@ Cik ciparu tiek uzrakstīts, ja pēc kārtas uzraksta visus veselos pozitīvos s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Klasē ir mazāk nekā $50$ skolēnu. Kādā kontroldarbā puse skolēnu saņēm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -51,6 +53,7 @@ Pierādīt, ka trijstūra un četrstūra apvienojums var būt trijstūris, četr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -115,6 +118,7 @@ Vai var uzrādīt $17$ šādus nogriežņus?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -143,6 +147,7 @@ No stieples gabaliem jāizveido kuba karkass. Stieples gabalu gali drīkst atras
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +178,7 @@ Atrast skaitli, kuram ir tieši $12$ pozitīvi dalītāji.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -204,6 +210,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -234,6 +241,7 @@ Deviņas vienādas grāmatas maksā $11$ rubļus ar kapeikām, bet $13$ tādas p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -268,6 +276,7 @@ Kvadrāts sastāv no $4\cdot 4$ rūtiņām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -299,6 +308,7 @@ Cik zēnu un cik meiteņu ir šajā klasē?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -338,6 +348,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -362,6 +373,7 @@ Cik simetrijas asu tām var būt?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -393,6 +405,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -417,6 +430,7 @@ Pierādīt, ka tas pats notiek, pagriežot $F$ ap $O$ par $1^{\circ}$ lielu leņ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -445,6 +459,7 @@ Kāds ir mazākais tabulas rūtiņu skaits, kuras jāaizpilda, lai pārējās r�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -472,6 +487,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -497,6 +513,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -545,6 +562,7 @@ lielāko un mazāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -579,6 +597,7 @@ Trijstūrim $ABC$ var konstruēt riņķa līniju, kas pieskaras tā visām malā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -617,6 +636,7 @@ Trapeces $ABCD$ diagonāles $AC$ un $BD$ krustojas punktā $O$. Trapeces pamati 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -646,6 +666,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -679,6 +700,7 @@ Aprēķināt šo riņķa līniju kopējās hordas garumu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -710,6 +732,7 @@ Aprēķināt šīs virknes $1979$-to locekli.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -751,6 +774,7 @@ Aprēķināt vislielāko iespējamo attiecības $\dfrac{y}{x}$ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -803,6 +827,7 @@ Plaknē dots šaurs leņķis $\alpha$ ar virsotni $O$, kā arī nogrieznis $a$. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -840,6 +865,7 @@ Aprēķināt trijstūru $ABC$ un $A_1B_1C_1$ kopējās daļas laukumu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -877,6 +903,7 @@ Pierādīt, ka tās robeža ir $2$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -925,6 +952,7 @@ Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveExistence
@@ -966,6 +994,7 @@ Ja var, tad aprakstiet, kā var novietot punktus, un katram veselam skaitlim no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1000,6 +1029,7 @@ Atrast divas funkcijas $f(x)$ un $g(x)$ ar īpašībām:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -1036,6 +1066,7 @@ Aprēķināt $\operatorname{tg}15^{\circ}$ ar precizitāti līdz $0{,}001$, neli
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1068,6 +1099,7 @@ Pamatojiet savu atbildi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1114,6 +1146,7 @@ Telpā dotas divas šķērsas taisnes $t_1$ un $t_2$. Punkts $A$ pieder pie tais
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1140,6 +1173,7 @@ Kādam jābūt skaitlim $a$, lai taisne $y=4-x$ būtu parabolas $y=ax-x^2$ piesk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1168,6 +1202,7 @@ Dots, ka $f(x)$ -- funkcija, kas definēta visos skaitļu taisnes punktos. Pie t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1211,6 +1246,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1241,6 +1277,7 @@ Dotas divas koncentriskas riņķa līnijas. Iekšējā riņķa līnijā ievilkts
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1275,6 +1312,7 @@ Regulāras četrstūra piramīdas pamata centra attālums līdz sānu šķautnei
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1336,6 +1374,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1374,6 +1413,7 @@ Kaudzītē ir $n>1$ sērkociņu. Divi spēlētāji pēc kārtas ņem no kaudzīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner

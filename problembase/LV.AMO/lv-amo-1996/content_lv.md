@@ -9,6 +9,7 @@ Augošā kārtībā rindā izrakstīti visi naturālie skaitļi, kas nedalās ne
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -38,6 +39,7 @@ Kvadrāts sastāv no $5 \times 5$ rūtiņām; centrālā rūtiņa izgriezta. Vai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -62,6 +64,7 @@ Kuba izmēri ir $8 \times 8 \times 8$. Tā virsma nokrāsota. Pēc tam kubu sagr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -86,6 +89,7 @@ Pierādīt, ka no katra stāva var nokļūt uz katru citu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -108,6 +112,7 @@ Kādā valstī runā $1996$ dažādās valodās. Kāds ir mazākais vārdnīcu s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -130,6 +135,7 @@ Taisnstūris sastāv no $4 \times 5$ rūtiņām. Tas jāsagriež četrās dažā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -154,6 +160,7 @@ Pa apli izrakstīti naturāli skaitļi no $1$ līdz $6991$ ieskaitot kaut kādā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -176,6 +183,7 @@ Cik ciparu ir skaitlim, kuru iegūst, aprēķinot summas $1+2+3+\cdots+1000$ vē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -198,6 +206,7 @@ Dotas $10$ kartiņas; uz tām uzrakstīts pa vienam ciparam (visi cipari dažād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -224,6 +233,7 @@ Rindā uzrakstīti $1996$ vieninieki. Ar vienu gājienu nosvītro divus pirmos v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -253,6 +263,7 @@ Iedomāsimies, ka tiek atvērtas iekavas izteiksmē $(a+b+c)(a+b+c)(a+b+c)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -278,6 +289,7 @@ Daudzstūri ar vienu taisnu griezienu sagrieza divās daļās - piecstūrī un s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -310,6 +322,7 @@ Uz galda ir konfektes. Divi spēlētāji pēc kārtas ēd vai nu pa $2$, vai pa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner
@@ -335,6 +348,7 @@ Uz tāfeles uzrakstīti $5$ dažādi naturāli skaitļi. Pierādīt, ka no tiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -359,6 +373,7 @@ Vai, daudzkārt atkārtojot šādus gājienus, var panākt, lai uz tāfeles vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -381,6 +396,7 @@ Vienādojumu $x^2+ax+b=0$ un $x^2+px+q=0$ saknes ir naturāli skaitļi; abas pir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -403,6 +419,7 @@ Andris izvēlējās $6$ dažādus naturālus skaitļus un aprēķināja to summa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -425,6 +442,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Katrā rūtiņā ierakstīts natur
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -447,6 +465,7 @@ Nezinītim ir $15$ pēc ārējā izskata vienādas lodītes; uz tām uzrakstīts
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -471,6 +490,7 @@ Novilktas $5$ taisnes (skat. 71. zīm.). Vai nogriežņu garumi var būt tādi, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -493,6 +513,7 @@ Kādām $n$ vērtībām vienādojumam $x^2+nx+6n=0$ eksistē vismaz viena sakne?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -517,6 +538,7 @@ Trijstūra malu garumi ir $a$, $b$, $c$; pie tam $a \leq b \leq c$. Tā laukums 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -539,6 +561,7 @@ Uz tāfeles uzrakstīti $50$ dažādi naturāli skaitļi, kas nepārsniedz $100$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -561,6 +584,7 @@ Riņķī ievilkts sešstūris $ABCDEF$. Tā diagonāles $AD$, $BE$, $CF$ krustoj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -583,6 +607,7 @@ Darbnīcā strādā $7$ strādnieki; tajā ir $5$ dažādi darbgaldi. Katru dien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -605,6 +630,7 @@ Apskatām visus vienādojumus $x^2+px+q=0$, kur $p$ un $q$ - naturāli skaitļi,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -627,6 +653,7 @@ Uz šaurleņķa trijstūra $ABC$ malām kā pamatiem ārpus $ABC$ konstruēti re
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -649,6 +676,7 @@ Vai var atrast tādus $5$ dažādus naturālus skaitļus, lai katru četru summa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -675,6 +703,7 @@ Pierādīt, ka visu virkņu minimālo elementu summa ir $1^4+2^4+\ldots+n^4$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -699,6 +728,7 @@ Aprēķināt summu $\frac{1}{a(1)}+\frac{1}{a(2)}+\cdots+\frac{1}{a(1996)}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -721,6 +751,7 @@ Kvadrātvienādojuma $x^2+px+q=0$ saknes $x_1$ un $x_2$. Izsacīt izteiksmes $x_
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -744,6 +775,7 @@ Dots, ka $a+b+c>0$, $ab+ac+bc>0$ un $abc>0$. Pierādīt, ka $a$, $b$, $c$ visi i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -768,6 +800,7 @@ Atrisināt naturālos skaitļos vienādojumu $x^2+x=y^7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -790,6 +823,7 @@ Dots, ka $ABC$ ir šaurleņķa trijstūris un $\angle BAC=60^{\circ}$. Novelkam 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -812,6 +846,7 @@ Trīs valstīs katrā dzīvo pa $n$ zinātniekiem. Katram no viņiem abās pār�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -834,6 +869,7 @@ Atrisināt vienādojumu $\sin x \sin 2x = \sin 3x \sin 4x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -856,6 +892,7 @@ Izliektam daudzskaldnim ir $n$ skaldnes; tās visas ir trijstūri. Kāds var bū
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -882,6 +919,7 @@ Visiem pāra skaitļiem, kas lielāki par $2$, šādu daudzskaldni var uzrādīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -909,6 +947,7 @@ Pierādīt, ka $\angle BAC \geq 45^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -931,6 +970,7 @@ Viesībās piedalās $2n$ cilvēki; katrs no viņiem pazīst vismaz $n$ citus (j
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

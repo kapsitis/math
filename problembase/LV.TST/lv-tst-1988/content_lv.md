@@ -5,6 +5,7 @@ Vai piecu pēc kārtas ņemtu naturālu skaitļu reizinājums var būt naturāla
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Izliekta $n$-stūra $D_1$ perimetrs ir $P_1$. Savienojot pēc kārtas $D_1$ malu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -67,6 +69,7 @@ Kāds ir mazākais gājienu skaits, ar kuru no jebkura komplekta noteikti var ie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -91,6 +94,7 @@ Riņķa līnijas iekšpusē atrodas piecstūris $ABCDE$, kura visu malu garumi i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -137,6 +141,7 @@ $$a_1\cdot b_1+a_2\cdot b_2+\cdots+a_{50}\cdot b_{50}=2(c_1\cdot d_1+c_2\cdot d_
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -181,6 +186,7 @@ Kuram no naturāliem skaitļiem no $1$ līdz $1988$ ir vislielākais dalītāju 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -207,6 +213,7 @@ Dots, ka $n\ge2$, $n$ – naturāls skaitlis. Pierādīt, ka var konstruēt slē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -238,6 +245,7 @@ Tiek aplūkotas burtu $a$ un $b$ virknes $a$, $b$, $ab$, $bab$, $abbab$, $bababb
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -263,6 +271,7 @@ Caur punktu $O$ riņķa līnijas iekšpusē novilkts nepāra skaits hordu. Tās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -285,6 +294,7 @@ Skaitļu virkne definēta šādi: $a_1=k$, $k$ – naturāls skaitlis, $a_{n+1}=
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -339,6 +349,7 @@ $$5^x\cdot 7^y+4=3^z.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -367,6 +378,7 @@ Doti $49$ naturāli skaitļi. Tie kaut kā sadalīti $3$ grupās. Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -403,6 +415,7 @@ $$\sin x\cdot \sin 2x\cdot \ldots \cdot \sin nx+\cos x\cdot \cos 2x\cdot \ldots 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -465,6 +478,7 @@ Uz riņķa līnijas atzīmēti $6$ punkti. Izvēlamies $3$ no tiem un atrodam to
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -495,6 +509,7 @@ Ap galdu sēž desmit spēlētāji. Katram priekšā ir krūze, kurā ieliets $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

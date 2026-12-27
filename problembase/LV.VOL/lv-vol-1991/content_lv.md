@@ -5,6 +5,7 @@ Naturālu skaitli pareizināja ar tā ciparu summu. Vai rezultāts var būt $100
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Kvadrātiska tabula sastāv no $10 \times 10$ rūtiņām. Tās rūtiņās ieraks
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +55,7 @@ Kvadrātvienādojuma $x^2+px+q=0$ saknes ir $x_1$ un $x_2$. Zināms, ka $\frac{1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -83,6 +86,7 @@ Trijstūra $ABC$ laukums ir $S_0$. Punkti $M$ un $N$ ir atbilstoši malu $BC$ un
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -120,6 +124,7 @@ Vai uzdevuma apgalvojums paliek spēkā, ja sākumā izvietotas tikai $14$ figū
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -148,6 +153,7 @@ Kuram no vienādojumiem $\cos x=\cos 3x$ un $\cos x=\cos 5x$ intervālā $[0,2\p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -172,6 +178,7 @@ Skaitlis $n$ satur vismaz $3$ ciparus, beidzas ar ciparu $5$ un ir kāda naturā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -194,6 +201,7 @@ Dots pusriņķis ar centru $O$ un diametru $AB$. Uz rādiusa $OA$ izvēlēts pun
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -228,6 +236,7 @@ Pierādīt, ka no jebkura vienādsānu trijstūra ar laukumu $S$ var izgriezt tr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -255,6 +264,7 @@ Doti $n^2+n$ “stūrīši”; katrs no tiem izveidots no diviem metāliskiem st
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -290,6 +300,7 @@ Dots polinoms $P(x)$; polinoms $F(x)$ ir $P(x)$ atvasinājums. Vai var gadīties
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -312,6 +323,7 @@ Dots, ka $\cos x+\cos 2x+\cos 3x=3$. Aprēķināt $\sin x+\sin 2x+\sin 3x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -338,6 +350,7 @@ Katrā no kuba virsotnēm sēdēja pa mušai. Tās visas reizē pacēlās gaisā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +381,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -398,6 +412,7 @@ Simts karavīri nostādīti $10$ rindās un $10$ kolonnās. Katrā rindā karav�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -426,6 +441,7 @@ Zināms, ka starp skaitļiem $\sin x$, $\cos x$, $\sin y$, $\cos y$ ir tikai div
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -470,6 +486,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -506,6 +523,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -544,6 +562,7 @@ Pierādīt, ka pilsētā ir tāds kvartāls, kuram var apbraukt pa ielām, kas t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -579,6 +598,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

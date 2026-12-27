@@ -5,6 +5,7 @@ Caur divu riņķa līniju krustpunktu $M$ novilktas divas taisnes, kas veido vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -56,6 +57,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -98,6 +100,7 @@ Kvadrāts sastāv no $8 \cdot 8$ rūtiņām. Sākumā visas rūtiņas ir baltas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -120,6 +123,7 @@ Trijstūra laukums ir $100\ \mathrm{cm}^2$, bet perimetrs $100\ \mathrm{cm}$. No
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -148,6 +152,7 @@ Kurš uzvar, pareizi spēlējot, -- tas, kurš izdara pirmo gājienu, vai tas, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -170,6 +175,7 @@ Uz skaitļu ass atrodas kopa $M$; to var pārklāt ar pieciem vienības nogriež
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -192,6 +198,7 @@ Izliekta piecstūra $A_1A_2A_3A_4A_5$ visi leņķi ir vienādi. Piecstaru zvaigz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -214,6 +221,7 @@ Pierādīt, ka, lai kāda arī būtu konstante $A$, vienādojumam $x! - y^2 = A$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -240,6 +248,7 @@ Dots, ka skaitļu virknē $(x_n)$ pastāv sakarības $0 < x_1 < 1$; $x_{n+1}=x_n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -268,6 +277,7 @@ $A$ un $B$ ir regulāra $n$-stūra blakusvirsotnes ($n\ge 5$), $n$-stūra centrs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -300,6 +310,7 @@ Regulāra trijstūra malu iekšpuses ir spoguļi. Trijstūrī palaida gaismas st
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -326,6 +337,7 @@ Telpiskas lauztas līnijas garumu apzīmēsim ar $l$, bet tās projekciju garumu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_DecideExistence
@@ -379,6 +391,7 @@ kur $m$ un $n$ – naturāli skaitļi. Pierādīt, ka $m$ dalās ar $1987$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -411,6 +424,7 @@ $M$ ir koordinātu plaknes punktu galīga kopa; visiem $M$ punktiem abas koordin
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -433,6 +447,7 @@ Katra regulāra piecstūra virsotnē ierakstīts vesels skaitlis tā, ka visu ie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

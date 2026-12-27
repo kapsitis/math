@@ -5,6 +5,7 @@ Doti $1990$ vienādi stienīši. Kādas figūras no tiem var salikt vairāk: tri
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Kvadrātiska režģa veidā novietoti $8 \cdot 8$ punkti; katrā vertikālē un 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ Izveidoti $2$ četrciparu skaitļi; katrs no tiem pa reizei satur ciparus $1$, $
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -83,6 +86,7 @@ Kastītē atrodas vairāki zīmuļi. Starp tiem var atrast zīmuļus, kuri atš�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -109,6 +113,7 @@ Dotas $8$ pēc ārējā izskata vienādas monētas. No tām $7$ ir ar vienādu m
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -143,6 +148,7 @@ no šiem reizinājumiem ir negatīvi?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -169,6 +175,7 @@ Apskatām $10$ dažādus skaitļus un visas to starpības (no lielākā skaitļa
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -193,6 +200,7 @@ Vai tos visus var izrakstīt rindā tā, lai katrs nākošais pirmskaitlis sākt
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -215,6 +223,7 @@ Attēlot koordinātu plaknē visus tos punktus $(x,y)$, kas apmierina vienādīb
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -237,6 +246,7 @@ Dotas $6$ pēc ārējā izskata vienādas monētas. Četrām no tām masas savā
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -277,6 +287,7 @@ Par kurām taisnēm var droši pateikt, kas tas ir?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -307,6 +318,7 @@ Vienādojumam $ax=b$ nav neviena atrisinājuma ($a$ un $b$ – kaut kādi doti s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -331,6 +343,7 @@ Rindā izrakstīti cipari $1234567890123\ldots890$ (ciparu grupa $1234567890$ at
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -353,6 +366,7 @@ Doti $6$ stieņi, katrs $50$ cm garš. Vai tos var sagriezt gabalos tā, lai ras
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -375,6 +389,7 @@ Kastītē atrodas vairāki zīmuļi. Ir zināms, ka starp tiem var atrast zīmu�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -405,6 +420,7 @@ Sadalīt reizinātājos izteiksmi $a^4-b^4$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -431,6 +447,7 @@ Cik ir tādu naturālu skaitļu $n$, ka $\left[\sqrt{n}\right]=25$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -457,6 +474,7 @@ Vai trapeces diagonāļu krustpunkts var atrasties uz tās viduslīnijas?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -489,6 +507,7 @@ Sagriezt 2. zīm. parādīto figūru divās vienādās daļās. Griezumiem jāie
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -525,6 +544,7 @@ Katrā gadījumā pietiek uzrādīt vienu skaitļu komplektu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -555,6 +575,7 @@ Atrast to mediānu garumu kvadrātu summu, kuras novilktas no šauro leņķu vir
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -599,6 +620,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -633,6 +655,7 @@ var atrast bezgalīgi daudzus locekļus, kuru ciparu summas savā starpā ir vie
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -663,6 +686,7 @@ Divas komisijas nesastāv no vieniem un tiem pašiem cilvēkiem
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -693,6 +717,7 @@ Vai atlikušo daļu var sagriezt $63$ vienādsānu trijstūros, kuru katetes ir 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -717,6 +742,7 @@ Atrast $a$ un $b$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -755,6 +781,7 @@ Kādu vislielāko kuba šķautņu skaitu to iekšējos punktos var šķelt viena
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -785,6 +812,7 @@ Atrast trijstūru $ANS$, $BST$, $CTM$ un $DMN$ laukumu summu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -833,6 +861,7 @@ Zināms, ka divu pozitīvu skaitļu reizinājums lielāks par to summu. Pierād�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -863,6 +892,7 @@ Pierādīt, ka $a^2+b^2$ dalās ar $49$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -921,6 +951,7 @@ $$(h\cdot g)''=h''\cdot g+2h'\cdot g'+h\cdot g''.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -950,6 +981,7 @@ Kāds lielākais pirmskaitļu daudzums var būt sastopams starp $12$ pēc kārta
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -976,6 +1008,7 @@ $$|\sin x|+|\sin \sqrt{2}x|=0.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1002,6 +1035,7 @@ Trīs savstarpēji perpendikulāras plaknes krustojas punktā $O$ un sadala telp
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1028,6 +1062,7 @@ Stacijā pie vienas sienas karājas divi pilnīgi vienādi absolūti precīzi pu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1054,6 +1089,7 @@ Dots, ka $x+y=1$. Pierādīt, ka $x^2+y^2\ge\dfrac{1}{2}$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1078,6 +1114,7 @@ Kvadrāts sastāv no $5\times 5$ rūtiņām. Vai var visas rūtiņas pārsvītro
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1110,6 +1147,7 @@ Aprēķināt $F(5)-G(5)$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1138,6 +1176,7 @@ Pierādīt, ka trīskārt atstarotā stara virziens ir pretējs sākotnējā sta
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1162,6 +1201,7 @@ Vai var salikt taisnstūra paralēlskaldni ar izmēriem $11 \cdot 12 \cdot 13$ n
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -9,6 +9,7 @@ esošās degvielas. Cik litru degvielas tagad ir katrā tvertnē?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_ArithmeticMean
 * _readingDifficulty: low
@@ -46,6 +47,7 @@ vieglāko, gan pašu smagāko monētu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TotalOrder,TRM_SetPartition
 * solutionConcept:2:TRM_TotalOrder,TRM_SetPartition
@@ -128,6 +130,7 @@ nekā Jānītis? Figūra $stūrītis$ var būt arī pagriezta.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Rotation,TRM_Counterexample
 * _readingDifficulty: medium
@@ -165,6 +168,7 @@ Valentīns uzlīmes nesaņem un netērē.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * method:1:MTH_CountingRecurrence
 * solutionConcept:1:TRM_StateSpaceProcess,TRM_LinearEquation
@@ -199,6 +203,7 @@ cipariem), bet vienādus - vienādi, turklāt izveidotais skaitlis ir pirmskaitl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitSum,TRM_DigitRepresentation,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -237,6 +242,7 @@ cik jautājumiem Olafs nesniedza atbildi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_WholeIntegers
 * _readingDifficulty: low
@@ -270,6 +276,7 @@ Kā ar $3$ svēršanām uz sviras svariem bez atsvariem atrast viltoto monētu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree
 * solutionConcept:2:TRM_DecisionTree
@@ -344,6 +351,7 @@ pagrieztas vai apgrieztas spoguļattēlā.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * method:1:MTH_AuxiliaryColoring,MTH_ModularParity
 * solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_EvenOddParity,TRM_Rotation,TRM_AxialSymmetry
@@ -390,6 +398,7 @@ parādīt vienu veidu, kā to izdarīt.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -436,6 +445,7 @@ atšķirīgi).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_EquationSystem,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -479,6 +489,7 @@ vienādas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_RationalNumbers,TRM_PositiveAndNegative,TRM_Counterexample
 * _readingDifficulty: low
@@ -516,6 +527,7 @@ vai smagāka nekā pārējās? (Pašu monētu atrast nav nepieciešams.)
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * seeAlso:LV.SOL.2020.9.3
 * seeAlso:LV.NOL.2016.7.4
@@ -605,6 +617,7 @@ nekā Jānītis? Figūra stūrītis var būt arī pagriezta.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Rotation,TRM_Counterexample
 * _readingDifficulty: medium
@@ -635,6 +648,7 @@ Vai var atrast tādus veselus skaitļus $a$ un $b$, ka $ab(a+5b)=150015$ ?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * subdomain:DOM_IntegerEquations
 * domain:NT
 * solutionConcept:1:TRM_EvenOddParity,TRM_WholeIntegers
@@ -675,6 +689,7 @@ uzvarēt?
 * subdomain:DOM_NumericGamesAndAlgorithms
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_MultiplesSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -725,6 +740,7 @@ malas garumu kvadrātam, kura laukums ir tikpat liels kā dotajam taisnstūrim
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_RationalNumbers,TRM_IrrationalAndReals
 * _readingDifficulty: low
@@ -766,6 +782,7 @@ atsvariem atrast viltoto monētu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -821,6 +838,7 @@ $EM=BC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay,TRM_Polygon
 * _readingDifficulty: medium
@@ -867,6 +885,7 @@ $\frac{4}{3},\ \frac{4}{5},\ \frac{5}{2}$?
 * seeAlso:LV.NOL.2000.7.5
 * subdomain:DOM_MakingMoves
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_RationalNumbers,TRM_StateSpaceProcess
@@ -907,6 +926,7 @@ izveidotais trīsciparu skaitlis $\overline{yxy}$ ?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DivisibilityRelation
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRelation
@@ -961,6 +981,7 @@ augoša vai dilstoša!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_QuadraticEquation,TRM_VariableExpression,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -1000,6 +1021,7 @@ lodīti?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree
 * solutionConcept:2:TRM_DecisionTree
@@ -1089,6 +1111,7 @@ punkts $O$. Pierādīt, ka $S_{AEOH}+S_{FCGO}=S_{BFOE}+S_{DHOG}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_ParallelPerpendicular
 * solutionConcept:2:TRM_QuadrilateralFamilies,TRM_Triangle
@@ -1167,6 +1190,7 @@ no visu šajā kolonnā ierakstīto skaitļu reizinājuma. Vai tas ir iespējams
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_CountingDouble
 * solutionConcept:1:TRM_PerfectSquares,TRM_EvenOddParity,TRM_LatticeGrid
@@ -1214,6 +1238,7 @@ iegūtu skaitli, kas dalās ar $2019$?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_DivisibilityRelation
 * subdomain:DOM_DigitManipulation
 * domain:NT
@@ -1290,6 +1315,7 @@ krustpunktu ar $x$ asi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1323,6 +1349,7 @@ $51~\mathrm{g}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * seeAlso: LV.NOL.2012.11.5
 * seeAlso: LV.NOL.2013.11.3
@@ -1415,6 +1442,7 @@ $\omega_{2}$ punktā $B$ un krusto $t_{3}$ punktā $D$. Pierādīt, ka $AC=BD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1449,6 +1477,7 @@ pozitīvi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1485,6 +1514,7 @@ Atrast visus pirmskaitļu pārus $(m, n)$, kuriem $20m+18n=2018$.
 * topic:CanonicalFactorization
 * statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * subdomain:DOM_IntegerEquations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1544,6 +1574,7 @@ $y=bx+c$ grafiki? (Funkciju grafiki nav zīmēti mērogā.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1580,6 +1611,7 @@ pašu labāko, gan otru labāko šahistu šajā klubā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1637,6 +1669,7 @@ krusto $\omega_{1}$ punktā $B_{1}$, bet $\omega_{2}$ - punktā $C_{2}$ (skat.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1679,6 +1712,7 @@ reāliem pozitīviem skaitļiem $a$ un $b$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1747,6 +1781,7 @@ Atrast visus pirmskaitļu pārus $(m, n)$, kuriem $20m+19n=2019$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_LinearDiophantine,TRM_PrimeNumbers
 * subdomain:DOM_IntegerEquations
@@ -1807,6 +1842,7 @@ ar varbūtību, ka lodītes būs dažādās krāsās. Cik melno lodīšu atrodas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1868,6 +1904,7 @@ sešus jautājumus, Indra noteikti var uzzināt Brigitas iedomāto skaitli?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1935,6 +1972,7 @@ regulārs!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1986,6 +2024,7 @@ $\left|\sqrt{a^{2}+b^{2}}-\sqrt{a^{2}+c^{2}}\right| \leq|b-c|$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2042,6 +2081,7 @@ naturālos skaitļos!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * _questionType: QTY_ProveUniversal

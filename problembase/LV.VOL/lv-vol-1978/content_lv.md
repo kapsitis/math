@@ -11,6 +11,7 @@ būtu reālas un dažādas saknes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -45,6 +46,7 @@ Autobuss pienāk galapunktā $17.00$. Ja tā vidējo ātrumu izmainītu par $10$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -91,6 +93,7 @@ Caur punktu $O$ novilktas divas savstarpēji perpendikulāras taisnes $a$ un $b$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -113,6 +116,7 @@ Vienādsānu trapeces diagonāle ar garāko pamatu veido leņķi $\alpha$, bet a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -137,6 +141,7 @@ Uz rūtiņu papīra, kura rūtiņas malas garums ir $1$, uzzīmēta riņķa līn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -159,6 +164,7 @@ Apzīmēsim ar $x+y=a$, $xy=b$. Pierādīt šādu apgalvojumu: ja $n$ ir naturā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -187,6 +193,7 @@ Vai vairāk ir tādu sešciparu skaitļu, kurus var izsacīt kā divu trīscipar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -215,6 +222,7 @@ Dots, ka $\lim\limits_{x\to\infty}\left(\sqrt{x^2+x+1}-kx-b\right)=0$, $k$ un $b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -251,6 +259,7 @@ Plaknē no viena punkta iziet trīs stari, kas dala plakni trijos leņķos; katr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -273,6 +282,7 @@ No visiem četrstūriem ar dotajiem diagonāļu garumiem un doto leņķi starp d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -307,6 +317,7 @@ Atrisināt vienādojumu $\sin 2x+\operatorname{tg} x=2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -341,6 +352,7 @@ Funkcija jādefinē ar formulu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -368,6 +380,7 @@ Taisnstūra piramīdas katras šķautnes garums ir $1$ m. Vai iespējams uz pira
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -390,6 +403,7 @@ Izsacīt katru naturālu skaitli no $1$ līdz $20$ (ieskaitot) ar tieši sešu s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -440,6 +454,7 @@ No punktiem $A$ un $B$ dažādos laika momentos izbrauc viens otram pretī velos
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -462,6 +477,7 @@ Trijstūra piramīdas $ABCD$ augstuma $AH$ pamats ir skaldnes $BCD$ augstumu kru
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -487,6 +503,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -517,6 +534,7 @@ Atrisināt naturālos skaitļos vienādojumu $3\cdot 2^x+1=y^2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -549,6 +567,7 @@ Uz regulāra trijstūra $ABC$ malas $AB$ kā uz diametra konstruēta pusriņķa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -591,6 +610,7 @@ Dotas $6$ pēc ārējā izskata vienādas monētas. Zināms, ka starp tām nav d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

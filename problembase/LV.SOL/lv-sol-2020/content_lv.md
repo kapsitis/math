@@ -10,6 +10,7 @@ $4500$ rūtiņas un kura malas iet pa rūtiṇu līnijām?
    
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -39,6 +40,7 @@ ka trim skaitļiem $A, B$ un $A+B$ ciparu summas visas savā starpā vienādas?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -76,6 +78,7 @@ trijstūrīšos ar kopīgu malu.
    
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_FindOptimal
@@ -112,6 +115,7 @@ tikai $5$ nepāra skaitļi $(1,3,5,7,9)$.
    
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -146,6 +150,7 @@ visu komandu nav nevienas uzvaras. Cik spēlu izspēlēja turnīrā?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +178,7 @@ skaitļu reizinājums dalās ar to summu?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -206,6 +212,7 @@ $120$, $240$ un $360$, jo
    
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -242,6 +249,7 @@ bet katrs atlikušais attālums nepārsniegtu $4 \mathrm{~cm}$ ?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -274,6 +282,7 @@ pēc kārtas uzrakstītu skaitļu summa būtu negatīva?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -308,6 +317,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -341,6 +351,7 @@ Pierādīt, ka $AN=CM$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -386,6 +397,7 @@ divi blakus uzrakstīti cipari veidotu pirmskaitli un visi šie pirmskaitļi bū
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -415,6 +427,7 @@ $\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{10}}=1$?
    
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -454,6 +467,7 @@ Vai šaurleṇku trijstūrī mediānas garums var būt vienāds ar viduslīnijas
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -499,6 +513,7 @@ ir vieglāka vai smagāka nekā pārējās?
 <small>
    
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * seeAlso:LV.NOL.2016.7.4
 * seeAlso:LV.NOL.2019.7.2
@@ -545,6 +560,7 @@ $$1^{2}+3^{2}+5^{2}+\cdots+(2 n-1)^{2}=\frac{n(2 n-1)(2 n+1)}{3}$$
 <small>
    
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -591,6 +607,7 @@ laukumi ir vienādi!
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -625,6 +642,7 @@ Pierādīt, ka uz melnajiem lauciṇiem kopā ir pāra skaits figūru!
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -652,6 +670,7 @@ Pierādīt, ka $10^{n}-9n-1$ dalās ar $81$ visām naturālām $n$ vērtībām!
 <small>
    
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -699,6 +718,7 @@ starp taisnēm $AN$ un $CM$ ir $60^{\circ}$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -737,6 +757,7 @@ ar $b$ un $a+1$ dalās ar $b+1$. Pierādīt, ka $a>b^{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -763,6 +784,7 @@ kur $x_{1}=3$ un $x_{2}=6$. Pierādīt, ka virkni var definēt ar formulu $x_{n}
 <small>
    
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -810,6 +832,7 @@ Pierādīt, ka $\frac{\operatorname{tg} \sphericalangle AXC}{\operatorname{tg} \
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -850,6 +873,7 @@ nevienādība $Z>U$ ?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

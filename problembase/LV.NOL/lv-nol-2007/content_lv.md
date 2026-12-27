@@ -8,6 +8,7 @@ Strēmelītes nedrīkst pārklāties.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_QuadrilateralFamilies,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -46,6 +47,7 @@ Pierādiet, ka mazākā iespējamā $n$ vērtība ir $13$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -85,6 +87,7 @@ melnas rūtiņas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -122,6 +125,7 @@ pārī meitene garāka par zēnu?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TotalOrder,TRM_OrderedPair,TRM_Counterexample,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -173,6 +177,7 @@ dalās ar $61$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -209,6 +214,7 @@ meļu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth
 * _readingDifficulty: medium
@@ -252,6 +258,7 @@ $n=11$, **(B)** $n=13$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_PerfectSquares,TRM_Permutation
 * _readingDifficulty: medium
@@ -293,6 +300,7 @@ starpā nedrīkst pārklāties.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -327,6 +335,7 @@ septītniekus?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitSum,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -358,6 +367,7 @@ vismaz divi no bērniem nopirka vienu un to pašu nosaukumu sieriņus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection
 * _readingDifficulty: medium
@@ -402,6 +412,7 @@ $x=a^{5},\ y=b^{3}$, $a$ un $b$ - naturāli skaitļi?
 * topic:CanonicalFactorization
 * topic:StandardIdentities
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_RationalNumbers,TRM_PrimeFactorization,TRM_PrimeNumbers
 * _readingDifficulty: low
@@ -439,6 +450,7 @@ summa ir pozitīva. Katru $3$ pēc kārtas uzrakstīto skaitļu summa ir negatī
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_WholeIntegers,TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_DivisionWithRemainder,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -481,6 +493,7 @@ katru soli šķērsojot kādu divu melnu rūtiņu kopējo malu?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_GraphConcept,TRM_ConnectedGraph
 * _readingDifficulty: low
@@ -513,6 +526,7 @@ Kuri naturālie skaitļi ir vienādi ar trīs savu dažādu pozitīvu dalītāju
 * topic:IntegerFactorization
 * topic:NumTheoryInequalityLargeIntervals
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_PositiveIntegers,TRM_NecessarySufficient
 * _readingDifficulty: low
@@ -559,6 +573,7 @@ noskaidrot vismaz vienu viltoto monētu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -606,6 +621,7 @@ skolēni pareizi izpildīja sev doto uzdevumu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_SetPartition
 * _readingDifficulty: medium
@@ -638,6 +654,7 @@ $$x^{3}\left(x^{2}-7\right)^{2}-36x=0$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_PolynomialAndRoots
 * _readingDifficulty: low
@@ -670,6 +687,7 @@ un $\sphericalangle OCA=\sphericalangle OAC$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -707,6 +725,7 @@ kārtas ņemtiem naturāliem skaitļiem.
 * topic:MultiplesInInterval
 * topic:GcdAndLcm
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_PositiveIntegers
 * solutionConcept:2:TRM_LCM,TRM_DivisibilityRelation,TRM_PositiveIntegers
@@ -755,6 +774,7 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * subdomain:DOM_GridColoring
 * method:1:MTH_AuxiliaryColoring
@@ -789,6 +809,7 @@ $1;\ 2;\ 3;\ 4;\ 5;\ 6;\ 7;\ 9$, izmantojot katru no tiem tieši vienu reizi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
@@ -820,6 +841,7 @@ $2x^{2}+2y^{2} \leq 5xy$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_LinearInequality,TRM_IrrationalAndReals
 * _readingDifficulty: low
@@ -852,6 +874,7 @@ $\triangle ABC$ leņķu lielumus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_CircleAndDisk,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -890,6 +913,7 @@ $n$ reizes.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_UnorderedSelection,TRM_FiniteSet,TRM_Polygon,TRM_Triangle
 * _readingDifficulty: medium
@@ -930,6 +954,7 @@ stūris, tad tajās ierakstīto skaitļu lielākais kopīgais dalītājs ir $1$.
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain: Comb,NT
 * solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_EvenOddParity,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -969,6 +994,7 @@ noskaidrot, cik ir viltoto monētu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * sameAs: LV.NOL.2006.10.5
 * topic: WeighingComparisonsToCases
@@ -1013,6 +1039,7 @@ tām ir kopēja mala.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1051,6 +1078,7 @@ sadalīt divās daļās, kuru summas ir vienādas.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -1080,6 +1108,7 @@ Pierādīt, ka $\sphericalangle CMS=\sphericalangle DMS$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1110,6 +1139,7 @@ Dots, ka $f(x)=x^{2}+8x+12$. Atrisināt vienādojumu $f(f(f(x)))=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1144,6 +1174,7 @@ $$x^{2}+3x=2^{y}$$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1178,6 +1209,7 @@ neizdodas.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1218,6 +1250,7 @@ $a$, ka $f_{1}(a)<f_{2}(a)<f_{3}(a)$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1247,6 +1280,7 @@ Pierādīt, ka punkti $A;\ Y;\ Z;\ M$ atrodas uz vienas riņķa līnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1282,6 +1316,7 @@ Kādi skaitļi izrakstīti rindā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1313,6 +1348,7 @@ Vai var vienlaicīgi pastāvēt tikai divas no šīm vienādībām?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1348,6 +1384,7 @@ Kurām $n$ vērtībām, beidzot šīs darbības, visas spuldzes būs ieslēgtas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1386,6 +1423,7 @@ b. skaitļa $n$ visu naturālo dalītāju summa (ieskaitot $1$ un $n$)
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1418,6 +1456,7 @@ secībā. Pierādiet, ka $AX=YZ$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1460,6 +1499,7 @@ melnas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

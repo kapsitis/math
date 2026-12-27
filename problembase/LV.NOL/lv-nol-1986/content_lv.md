@@ -5,6 +5,7 @@ Cik dažādus četrciparu skaitļus var izveidot no cipariem $1$, $9$, $8$, $6$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Ciema forma ir taisnstūris. Taisnstūra kontūra ir šoseja. Ciems ar ielām sa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +73,7 @@ Vai var uzzīmēt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -107,6 +110,7 @@ Kvadrāts sastāv no $1000 \times 1000$ rūtiņām. Tā kreisajā apakšējā st
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -143,6 +147,7 @@ Vai var starp katriem diviem blakus esošiem cipariem ievietot "$+$" vai "$-$" z
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -174,6 +179,7 @@ Uz skaitļu ass atzīmēti vairāki punkti. To attēloto skaitļu summa ir $243$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -201,6 +207,7 @@ Pionieru nometnē atpūšas $100$ bērni. No tiem $95$ ir bijuši Rīgā, $85$ L
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -227,6 +234,7 @@ Ja dots naturāls skaitlis, tad ar vienu operāciju atļauts tajā atrast vislie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -257,6 +265,7 @@ Vai eksistē tāds divdesmitstūris, ka uz katras taisnes, uz kuras atrodas vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -285,6 +294,7 @@ Vai žirafe, daudzkārt izdarot gājienus, var nonākt rūtiņā, kurai ir kopī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -312,6 +322,7 @@ Atjaunojiet zīmējumā visu nodzēsto!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -338,6 +349,7 @@ Uzzīmēt divus astoņstūrus tā, ka katra no pirmā astoņstūra malām krusto
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +380,7 @@ No skaitļa $1985$ atņēma tā ciparu summu, no rezultāta -- tā ciparu summu,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_FindValue
@@ -397,6 +410,7 @@ Kvadrāts sastāv no $5 \cdot 5$ rūtiņām. Pierādiet, ka tajā var nokrāsot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -428,6 +442,7 @@ Uz tāfeles sākumā uzrakstīti skaitļi $1, 2, 3, \ldots, n$. Ar vienu gājien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_FindOptimal,QTY_ConstructProcedure
@@ -460,6 +475,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -499,6 +515,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -533,6 +550,7 @@ Volejbola turnīrā piedalās $10$ komandas. Katra ar katru spēlē vienu reizi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -555,6 +573,7 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa; viena kvadrātiņa malas garum
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -584,6 +603,7 @@ ir pirmskaitlis?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -609,6 +629,7 @@ Atrast tādu funkciju, kuras grafiks iegūstams no funkcijas $y=x^2$ grafika par
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -656,6 +677,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -684,6 +706,7 @@ Trijstūrī $\triangle ABC$ novilkta mediāna $AM$. Uz tās ņemts tāds punkts 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -729,6 +752,7 @@ Pierādīt, ka $xy=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -784,6 +808,7 @@ Aprēķināt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -856,6 +881,7 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -905,6 +931,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -947,6 +974,7 @@ Atrast visas šādas funkcijas $f$ un pierādīt, ka citu bez atrastajām nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -983,6 +1011,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1025,6 +1054,7 @@ Kāds ir lielākais iespējamais tādu summu skaits, kuru vērtība ir $0$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1073,6 +1103,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1103,6 +1134,7 @@ Dots, ka $n$ un $n^3+9$ ir pirmskaitļi. Aprēķināt $n$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1129,6 +1161,7 @@ Pierādīt, ka punkti $A$ un $B$ ir simetriski novietoti attiecībā pret taisņ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1153,6 +1186,7 @@ Vai var atrast tādu punktu $O$ un slēgtu lauztu līniju, kas pati sevi nekrust
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1187,6 +1221,7 @@ Izsakiet Minhauzena izgudroto operāciju ar jau pazīstamām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -1247,6 +1282,7 @@ Kāds ir lielākais kuba šķautņu skaits, ko var krustot plakne, kas neiet ne 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1274,6 +1310,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1312,6 +1349,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1380,6 +1418,7 @@ Riņķa centrs $O$ atrodas četrstūra iekšpusē. Pierādīt, ka $O$ attālums 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1416,6 +1455,7 @@ Dots arī, ka $a_1=1$. Aprēķināt $a_{1986}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -6,6 +6,7 @@ un pamatojiet, ka citu nav!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_NumericSets
 * _questionType: QTY_FindAll
@@ -38,6 +39,7 @@ laukumu riņķim, kura diametrs ir $MN$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Area
 * _questionType: QTY_ProveUniversal
@@ -75,6 +77,7 @@ būt sākotnējais skaitlis?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Cryptarithm
 * _questionType: QTY_FindAll
@@ -136,6 +139,7 @@ Pierādīt, ka $x^{4}-x^{2}-3x+4>0$ visiem reāliem $x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -173,6 +177,7 @@ dažādi skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_FindAll
@@ -219,6 +224,7 @@ $x_{1}^{2}+x_{2}^{2}+2017$; **(B)** $x_{1}^{3}+x_{2}^{3}$ ir naturāls skaitlis!
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerPolynomials
 * _questionType:A: QTY_ProveUniversal
@@ -273,6 +279,7 @@ pirmskaitlis!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:DivisibilityRulesFor2And4
 * topic:NotationShift
@@ -405,6 +412,7 @@ $\sphericalangle ABD+\sphericalangle BDC=90^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -449,6 +457,7 @@ katrā komplektā būtu trīs kartītes, uz kurām uzrakstīto skaitļu summa ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumberPartitionsCompositions
 * _questionType: QTY_FindOptimal
@@ -485,6 +494,7 @@ no šīm valstīm. Kāds ir mazākais iespējamais kopējais ceļojumu skaits?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_FindOptimal
@@ -527,6 +537,7 @@ iepriekšējo?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CountingObjects
 * _questionType: QTY_FindValue
@@ -554,6 +565,7 @@ lielāks?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_FindValue
@@ -589,6 +601,7 @@ un $C$ atrodas uz vienas taisnes!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Locus
 * _questionType: QTY_ProveUniversal
@@ -622,6 +635,7 @@ tā, lai to summa dalītos ar $9$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Congruences
 * _questionType: QTY_ProveUniversal
@@ -687,6 +701,7 @@ $N=15$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialGames
 * _questionType:A: QTY_DecideWinner
@@ -815,6 +830,7 @@ krusto $x$ asi kādā intervāla $[-1 ; 1]$ punktā!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_RealFunctions
 * _questionType: QTY_ProveUniversal
@@ -846,6 +862,7 @@ ir reāli pozitīvi skaitļi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -892,6 +909,7 @@ laukums!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Area
 * _questionType: QTY_ProveUniversal
@@ -969,6 +987,7 @@ naturāla skaitļa kvadrāts!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
 * _questionType: QTY_FindOptimal
@@ -1030,6 +1049,7 @@ darbu komisijās?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_FindValue

@@ -11,7 +11,8 @@ Eksistē tāds naturāls skaitlis, kura katrs cipars ir 2 vai 6 un kas dalās ar
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -38,7 +39,8 @@ Eksistē tādi divi trijstūri, kuru kopīgā daļa ir
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -73,7 +75,8 @@ Piecu pa pāriem dažādu pozitīvu veselu skaitļu summa ir 17. No tā izriet, 
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -102,7 +105,8 @@ Eksistē tādi veseli skaitļi $x$, $y$, $z$, ka negatīvs ir katrs no skaitļie
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -137,7 +141,8 @@ Naturāls skaitlis $n$ dalās ar 2, bet skaitlis $n+1$ dalās ar 3. No tā izrie
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -162,7 +167,8 @@ Veseli skaitļi $a$ un $b$ apmierina nevienādību $a^3\geqslant b^2$. No tā iz
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -187,7 +193,8 @@ Eksistē tāds trijstūris, ko var sagriezt divos
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -224,7 +231,8 @@ No kāda skaita taisnstūra paralēlskaldņa formas klucīšu ar izmēriem $1\ti
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -259,7 +267,8 @@ Pozitīva vesela skaitļa $a$ pozitīvo dalītāju skaits ir lielāks nekā pozi
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -288,7 +297,8 @@ Trijstūrī $ABC$ leņķa pie virsotnes $A$ lielums ir $60^\circ$. Augstums $CD$
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -323,7 +333,8 @@ Pozitīvie skaitļi $x$ un $y$ apmierina vienādību $x+y=x\cdot y$. No tā izri
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -360,7 +371,8 @@ Eksistē tāds kubs, kura šķautnes garums ir naturāls skaitlis un
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -393,7 +405,8 @@ Punkts $P$ atrodas trijstūra $ABC$ iekšpusē. No tā izriet, ka
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -432,7 +445,8 @@ Sešu cilvēku grupā katrs pazīst tieši trīs no pārējiem pieciem cilvēkie
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -469,7 +483,8 @@ Kādā regulārā četrstūra piramīdā pamata šķautnes garums ir 2, bet sān
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

@@ -8,6 +8,7 @@ $\overline{xzy}<\overline{yaz}<\overline{yax}<\overline{zxa}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder
 * _readingDifficulty: low
@@ -52,6 +53,7 @@ labajā pusē piezīmējot klāt vienu 2.att. doto figūru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Polygon,TRM_ArithmeticProgression,TRM_DivisibilityRelation,TRM_DivisionWithRemainder
 * _readingDifficulty: low
@@ -113,6 +115,7 @@ Sagriez 5.att. doto figūru divpadsmit 6.att. figūrās!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_PlaneTransformation
 * _readingDifficulty: low
@@ -145,6 +148,7 @@ $11$, **(B)** $12$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_Counterexample
 * _readingDifficulty: low
@@ -191,6 +195,7 @@ Atrodi tādu trīsciparu skaitli, kam vienlaicīgi izpildās tālāk dotie nosac
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_DivisibilityRelation,TRM_LCM
 * _readingDifficulty: low
@@ -225,6 +230,7 @@ Aprēķini iegūtās figūras perimetru!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Polygon,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -259,6 +265,7 @@ Atrodi skaitļa $1^{3}+3^{3}+5^{3}+\cdots+101^{3}$ pēdējo ciparu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PerfectCubes,TRM_DivisionWithRemainder
 * _readingDifficulty: low
@@ -308,6 +315,7 @@ pagriezt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_Rotation,TRM_Rectangle
 * _readingDifficulty: low
@@ -340,6 +348,7 @@ $14$, **(B)** $15$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_Counterexample
 * _readingDifficulty: low
@@ -381,6 +390,7 @@ dalās ar $8$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -439,6 +449,7 @@ $(14; -2006)$ un krusto doto taisni punktā, kura abscisa ir $0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg,Geom
 * solutionConcept:1:TRM_LinearFunction,TRM_CoordinatePlane,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -475,6 +486,7 @@ ka iegūtās izteiksmes vērtība ir **(A)** $4$; **(B)** $1$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_EvenOddParity,TRM_FiniteSequenceArrangement
@@ -521,6 +533,7 @@ trīs 16.att. figūrām un divpadsmit 17.att. figūrām? Figūras drīkst pagrie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * method:1:MTH_AuxiliaryColoring,MTH_ModularParity
 * solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity
@@ -572,6 +585,7 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -612,6 +626,7 @@ reizes mazāka nekā skaitļa $n$ ciparu summa!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -651,6 +666,7 @@ stundām vairāk nekā atpakaļceļā!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: medium
@@ -700,6 +716,7 @@ lielākais naturālais skaitlis, kuru nevar iegūt uz kalkulatora ekrāna?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,NT
 * solutionConcept:1:TRM_FrobeniusType,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -747,6 +764,7 @@ Aprēķini trijstūra $ABC$ leņķus!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
@@ -795,6 +813,7 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -837,6 +856,7 @@ no iespējām pastāv īstenībā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
@@ -885,6 +905,7 @@ mazāks nekā $30~\mathrm{cm}$. Kāds var būt trijstūra sānu malas garums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_LinearInequality
 * _readingDifficulty: low
@@ -925,6 +946,7 @@ $\frac{1}{1 \cdot 3}+\frac{1}{3 \cdot 5}+\frac{1}{5 \cdot 7}+\ldots+\frac{1}{201
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_NumberSequence,TRM_VariableExpression
 * _readingDifficulty: low
@@ -972,6 +994,7 @@ $\omega_{2}$ diametru garumu attiecību $\frac{AB}{AC}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_AxialSymmetry
 * solutionConcept:2:TRM_CircleAndDisk,TRM_AxialSymmetry
@@ -1043,6 +1066,7 @@ atrastos tieši $k$ citas kartītes. Vai kartītes var salikt prasītajā veidā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_EvenOddParity,TRM_FiniteSequenceArrangement
@@ -1099,6 +1123,7 @@ tabulā ierakstīto skaitļu summa ir kāda naturāla skaitļa kubs!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_PerfectCubes,TRM_LatticeGrid,TRM_AxialSymmetry
 * solutionConcept:2:TRM_PerfectCubes,TRM_LatticeGrid,TRM_ArithmeticProgression
@@ -1151,6 +1176,7 @@ $$\frac{1^{2}}{1 \cdot 3}+\frac{2^{2}}{3 \cdot 5}+\cdots+\frac{n^{2}}{(2n-1)(2n+
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -1200,6 +1226,7 @@ kas veido ģeometrisko progresiju?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1230,6 +1257,7 @@ $\frac{AB}{AC}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1288,6 +1316,7 @@ ja **a)** $N=6$, **b)** $N=7$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1336,6 +1365,7 @@ tabulā ierakstīto skaitļu summa ir kāda naturāla skaitļa kvadrāts!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1396,6 +1426,7 @@ $17$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -1446,6 +1477,7 @@ piecinieki.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1481,6 +1513,7 @@ $\omega_{1}$ diametrs $AC$ un no punkta $C$ - pieskare $CD$ pret $\omega_{2}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1544,6 +1577,7 @@ vērtību var pieņemt lielākais no šiem desmit skaitļiem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1570,6 +1604,7 @@ Atrisināt veselos skaitļos vienādojumu $n^{3}=(n-1)^{3}+(n-2)^{3}+(n-3)^{3}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1612,6 +1647,7 @@ $x_{n}=2^{n}+3^{n}-4^{n}$ visiem naturāliem $n$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionCombinedStep
 * _questionType: QTY_ProveUniversal
@@ -1663,6 +1699,7 @@ iespējas vairāk dažādi skaitļi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1703,6 +1740,7 @@ nogriežņi $AD$ punktā $G$. Pierādīt, ka $AG=BF$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1768,6 +1806,7 @@ stāvam un tur apstājas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1825,6 +1864,7 @@ skaitļiem $x^{4}, y^{4}, x^{4}+y^{4}+1$ dalās ar $13$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -5,6 +5,7 @@ Vai vienādība $a(b+c)+b(c+d)+c(d+a)+d(a+b)=18(a+b+c+d)$ ir spēkā visām iesp
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Kvadrāts sastāv no $6 \times 6$ rūtiņām. Pierādīt, ka tajā var novietot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -51,6 +53,7 @@ Divciparu skaitli pareizināja vispirms ar tā pirmo ciparu, bet iegūto rezult�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -73,6 +76,7 @@ Pa vienai reizei uzrakstīta katrs veselais pozitīvais skaitlis no $1$ līdz $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -95,6 +99,7 @@ Doti trīs desmitciparu skaitļi $A$, $B$ un $C$. Andris vispirms saskaitīja $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -117,6 +122,7 @@ Koordinātu plaknē atzīmēti $5$ punkti; neviens no tiem neatrodas ne uz viena
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -139,6 +145,7 @@ Atrast divus naturālus skaitļus, kuru lielākais kopīgais dalītājs ir $2$, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -161,6 +168,7 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Parādīt, kā visas $16$ rūtiņa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -185,6 +193,7 @@ Uz skaitļu ass atzīmēti ar sarkanu krāsu $10$ veseli punkti, bez tam atzīm�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +218,7 @@ Parādīt, ka taisnstūri, kura izmēri ir $5 \times 9$ rūtiņas, var sagriezt 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -233,6 +243,7 @@ Dotas divas funkcijas $f(x)=ax+b$ un $g(x)=cx+d$. Zināms, ka katrai veselai $x$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -255,6 +266,7 @@ Pierādīt, ka ne skaitlis $3599$, ne skaitlis $359999$ nav pirmskaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -277,6 +289,7 @@ Vai eksistē $12$-stūris, kuru var pārklāt ar diviem trijstūriem? (Trijstūr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -305,6 +318,7 @@ Cik trijstūros sadalījies sākotnējais trijstūris? Pierādīt, ka atbilde vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue,QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -331,6 +345,7 @@ Ievai ir $100$ konfekšu kastes: vienā ir viena konfekte, vienā - divas, vien�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -359,6 +374,7 @@ Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -384,6 +400,7 @@ Vienādsānu trapeces $ABCD$ pamati $BC$ un $AD$ katrs sadalīti $4$ vienādās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -406,6 +423,7 @@ Atrisināt vienādojumu $x^4+2x^3+4x^2+3x-4=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -428,6 +446,7 @@ Desmit komandas katra ar katru spēlē vienu reizi (neizšķirtu nav). Pēc turn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -450,6 +469,7 @@ Skaitļi $x_1$; $x_2$; $x_3$;... ; $x_{10}$ visi ir dažādi, un to vērtības i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -474,6 +494,7 @@ $$\begin{cases} x^2+y^2=3,\\ x^4+y^4=5. \end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -498,6 +519,7 @@ Andris sareizināja $10$ pēc kārtas ņemtus naturālus skaitļus. Vai var būt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -520,6 +542,7 @@ Kādām naturālām $a$ vērtībām vienādojuma $x^2-ax+9a=0$ saknes ir naturā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -546,6 +569,7 @@ Dots $8$ pēc ārējā izskata vienādas monētas. No tām $4$ ir īstas (visas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -568,6 +592,7 @@ Doti četri punkti. Konstruēti divi dažādi kvadrāti, katram no tiem uz katra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -590,6 +615,7 @@ Atrisināt vienādojumu sistēmu $\cos x=\cos 2x=\cos 3x=\ldots=\cos nx=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -612,6 +638,7 @@ Doti $27$ kubiņi, kuru izmēri ir $1 \times 1 \times 1$, deviņi no tiem ir bal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -636,6 +663,7 @@ Pieci taisni stienīši savienoti ar galiem tā, kā parādīts 38. zīm. Vai ta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -662,6 +690,7 @@ iegūtajam vienādojumam būtu vismaz viena vesela sakne?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -684,6 +713,7 @@ Koordinātu plaknē $Oxy$ uzzīmēti $100$ kvadrāttrinomu grafiki $y=a_nx^2+b_n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -708,6 +738,7 @@ Vai eksistē tāds polinoms $P(x)$, kas nav konstante un kas katram $x$ apmierin
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -730,6 +761,7 @@ Apskatīsim $12$ kuba šķautnes un tā skaldņu $12$ diagonāles. Cik no šiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -754,6 +786,7 @@ Doti $4$ atsvari; katrs no tiem sver vai nu $9$ g, vai $10$ g. Mūsu rīcībā i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -780,6 +813,7 @@ Atrast lielāko iespējamo laukumu četrstūrim, kura triju malu garumi ir $1$ m
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -802,6 +836,7 @@ Rindā stāv $15$ ziloņi; katrs no tiem sver veselu skaitu kilogramu. Ja katra 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -828,6 +863,7 @@ Ar kādu ciparu beidzas skaitļi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -855,6 +891,7 @@ Doti $4$ skaitļi, neviens no tiem nav $0$. Ir zināms, ka tie ir $\sin x$, $\co
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -879,6 +916,7 @@ Jā, var gadīties. Pieņemsim, ka doti skaitļi $\frac{1}{2},\frac{\sqrt{3}}{2}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -901,6 +939,7 @@ Vai eksistē izliekts daudzskaldnis, kuram eksistē trijstūrveida šķēlums, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -923,6 +962,7 @@ Saimniece izcepa torti. Tā jāsagriež gabalos jau pirms viesu atnākšanas. Zi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

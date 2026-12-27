@@ -5,6 +5,7 @@ Uzrakstīt kaut vienu trīsciparu skaitli, kas ar katru no skaitļiem $654$, $25
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Piemēram, $274$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -66,6 +68,7 @@ var sagriezt tādās figūrās, kāda parādīta 1. zīm.? Rūtiņas malas garum
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -98,6 +101,7 @@ Vai var pa apli izrakstīt naturālos skaitļus no $1$ līdz $9$ (ieskaitot) kat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -124,6 +128,7 @@ Pasaku meža čempionātā piedalās vairākas komandas, katra ar katru spēlē 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -146,6 +151,7 @@ Dots, ka $a$, $b$, $c$ - naturāli skaitļi. Cik daudzi no skaitļiem $a+b$, $a+
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -174,6 +180,7 @@ Kvadrāta malas garums ir $10\mathrm{m}$. Vai to var sadalīt divās daļās, ku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -203,6 +210,7 @@ Naturāli skaitļi no $1$ līdz $10$ kaut kādā kārtībā izrakstīti pa apli 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +237,7 @@ Kvadrāts sastāv no $7\times 7$ rūtiņām. Vai var katru rūtiņu nokrāsot vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -255,6 +264,7 @@ Kuba katra skaldne sadalīta $4$ kvadrātos. Katrā no iegūtajiem kvadrātiem i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -277,6 +287,7 @@ Neviens no skaitļiem $a$, $b$, $c$, $d$ nav nulle. Ir zināms, ka starp skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +314,7 @@ Melns kvadrāts ar izmēriem $4 \cdot 4$ sagriezts kaut kādos gabalos. Četras 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -329,6 +341,7 @@ Plaknē uzzīmēti trīs leņķi, kuru kopīgā daļa ir daudzstūris.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_FindAll
@@ -364,6 +377,7 @@ Naturālu skaitli sauc par interesantu, ja tā ciparu summa dalās ar $5$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindValue
@@ -392,6 +406,7 @@ Uz tāfeles uzrakstīti skaitļi $\frac{3}{2}; \frac{4}{5}; \frac{5}{3}$. Ar vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -419,6 +434,7 @@ Katrā rūtiņā ieraksta to divu izteiksmju reizinājumu, kas atrodas tabulas �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +458,7 @@ Uz riņķa līnijas atzīmēti $5$ punkti. Kādu lielāko daudzumu hordu ar abie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -477,6 +494,7 @@ Dots, ka $a^3=a+1$. Pierādīt, ka $a^5=a^4+1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -505,6 +523,7 @@ Zināms, ka $\triangle ABC$ visas malas vienādas. Uz malām $AB$ un $BC$ attiec
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -535,6 +554,7 @@ Tabula sastāv no $n\times n$ rūtiņām. Katrā rūtiņā jāieraksta $0$, $1$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -564,6 +584,7 @@ Triju veselu skaitļu summa ir $0$. Vai to kubu summa var būt lielāka par $200
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -586,6 +607,7 @@ Kvadrāts sastāv no $3\cdot 3$ rūtiņām. Tajās ieraksta veselus skaitļus no
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -612,6 +634,7 @@ Dots, ka $AB$ ir riņķa līnijas diametrs, bet $MN$ - tās horda, kas nav diame
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -654,6 +677,7 @@ Uz $5$ kartītēm uzrakstīts pa naturālam skaitlim (starp tiem var būt arī v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -695,6 +719,7 @@ Vai tas ir iespējams, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -726,6 +751,7 @@ Dots, ka $A$ un $B$ ir trīsciparu naturāli skaitļi, pie tam $A$ simtu cipars 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -768,6 +794,7 @@ Vai to var izdarīt, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -809,6 +836,7 @@ Izliektā piecstūrī $ABCDE$ katra diagonāle paralēla kādai malai. Bez tam $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -837,6 +865,7 @@ Trapeces $ABDE$ diagonāles ir vienādas, tātad tā ir vienādsānu. Tāpēc $D
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -873,6 +902,7 @@ No pirmajiem $20$ naturālajiem skaitļiem izvēlēti $10$ skaitļi tā, ka to s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -913,6 +943,7 @@ $$x\cdot [x\cdot [x]]=41$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -939,6 +970,7 @@ Kvadrāts sastāv no $3\times 3$ vienādām kvadrātiskām rūtiņām (skat. 1. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -961,6 +993,7 @@ Kvadrāts sastāv no $3\times 3$ vienādām kvadrātiskām rūtiņām (skat. 1. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -989,6 +1022,7 @@ Naturāls skaitlis $n$, kas nedalās ar $4$, vienāds ar savu četru mazāko nat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ConstructExample
@@ -1013,6 +1047,7 @@ Kvadrāts sastāv no $n\times n$ vienādām kvadrātiskām rūtiņām, kur $n\ge
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1039,6 +1074,7 @@ Skaitļu virknē pirmais un otrais loceklis abi ir $1$, bet katrs nākošais vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -1065,6 +1101,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1087,6 +1124,7 @@ Kubs ar šķautnes garumu $3$ sastāv no $27$ kubiņiem ar šķautnes garumu $1$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1113,6 +1151,7 @@ Atrisināt vienādojumu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -1140,6 +1179,7 @@ Kas uzvar, pareizi spēlējot?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -5,6 +5,7 @@ Kvadrāta laukums ir $49\ \mathrm{cm}^2$. Aprēķināt tā perimetru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Veikalā pārdod konfektes par $3$ kap. gabalā. Jānim ir vairāk naudas nekā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -60,6 +62,7 @@ $79, 31, 45, 21, 62, 14, 42, 26, 38, 58.$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -90,6 +93,7 @@ Piezīme: septiņstūri, kas atšķiras tikai ar novietojumu, skaitās vienādi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -118,6 +122,7 @@ Uzrādiet visas iespējas un pierādiet, ka citu bez uzrādītajām nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -140,6 +145,7 @@ Vai piecu pēc kārtas ņemtu skaitļu summa var būt $24$? Vai tā var būt $19
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -167,6 +173,7 @@ Atrodiet tādus astoņus skaitļus $a$, $b$, $c$, $d$, $e$, $f$, $g$, $h$, ka sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -198,6 +205,7 @@ Centieties atrast iespējami daudzus veidus, kā to izdarīt. (Veidi, kas iegūs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -224,6 +232,7 @@ $64$ traukos atrodas pa $1$ litram šķidruma. Vienā no tiem ir inde, citos -- 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -260,6 +269,7 @@ Piemērs: $62 \to 26 \to 32 \to 16 \to 8 \to 4 \to 2 \to 1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -297,6 +307,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -326,6 +337,7 @@ Ar kādu ciparu var beigties naturāla skaitļa sešpadsmitā pakāpe?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -354,6 +366,7 @@ Trijstūrī $ABC$ bisektrise no virsotnes $B$ ir arī augstums. Pierādīt, ka t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -386,6 +399,7 @@ Rindā uzrakstīti skaitļi no $1$ līdz $1984$ (ieskaitot). Divi spēlētāji p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -418,6 +432,7 @@ Uz galda atrodas sviras svari un $8$ atsvari, kuru masas ir $1\mathrm{g}$, $2$ g
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_DecideExistence
@@ -451,6 +466,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -494,6 +510,7 @@ Atrast trapeces pamatu garumus. Skat. 34.3. zīm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -520,6 +537,7 @@ Konstruēt taisnleņķa trijstūri, ja zināma tā hipotenūza, kā arī abu kat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -552,6 +570,7 @@ Izvēlēties no tās $5$ skaitļus tā, lai nekādi divi no izvēlētajiem skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -576,6 +595,7 @@ Pierādiet: ja $\frac{p}{q}>0$, tad šādā ceļā no $\frac{p}{q}$ var iegūt t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -620,6 +640,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -646,6 +667,7 @@ Izliektā četrstūrī $ABCD$ punkts $M$ ir malas $BC$ viduspunkts, bet punkts $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -681,6 +703,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -719,6 +742,7 @@ Izsacīt $\sqrt{3}$ ar naturālu skaitļu $a$ un $b$ palīdzību, izmantojot jeb
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -759,6 +783,7 @@ Augoša ģeometriska progresija sastāv no $10$ locekļiem. Zināms, ka visi tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ConstructExample
@@ -805,6 +830,7 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -857,6 +883,7 @@ Kādam trīsciparu veselam skaitlim vienlaicīgi piemīt trīs sekojošas īpaš
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -898,6 +925,7 @@ Vai eksistē tāds ķermenis, kuru ar paralēliem stariem var projicēt plaknē 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -936,6 +964,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -980,6 +1009,7 @@ Koordinātu sistēmā $Oxy$ aplūkojam kvadrātu, kura virsotņu koordinātes ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1017,6 +1047,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1050,6 +1081,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1088,6 +1120,7 @@ Pierādīt, ka virsotnes $A$, $B$, $C$ un $D$ atrodas vienādos attālumos no pl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1120,6 +1153,7 @@ $M$ ir punkts uz parabolas -- funkcijas $y=x^2$ grafika. $N$ ir punkts uz taisne
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1185,6 +1219,7 @@ Pierādīt, ka eksistē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -1218,6 +1253,7 @@ Vai eksistē tāds $x$, ka $0<\sin x<\frac{1}{10}$ un $\sin 3x>\frac{1}{3}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1251,6 +1287,7 @@ Izliektam daudzskaldnim ir $n$ skaldnes, un tās visas ir trijstūri. Kāda var 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1283,6 +1320,7 @@ Izliektā četrstūrī $ABCD$ diagonāles ir savstarpēji perpendikulāras.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1314,6 +1352,7 @@ Dots, ka $p$, $q$, $\sqrt{p}+\sqrt{q}$ ir racionāli skaitļi. Pierādīt, ka ar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1352,6 +1391,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

@@ -5,6 +5,7 @@ Istabā sēž $8$ cilvēki. Pierādīt, ka starp tiem ir vismaz $2$, kuri dzimu�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ $1.$ att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -57,6 +59,7 @@ Jānis, Juris, Andris, Pēteris un Kārlis katrs iedomājās pa skaitlim; tie vi
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -79,6 +82,7 @@ Istabā sēž $13$ cilvēki. Pierādīt, ka starp tiem ir vismaz $2$, kuri dzimu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +105,7 @@ Vai visus divciparu pirmskaitļus var uzrakstīt rindā tā, lai katrs nākamais
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -123,6 +128,7 @@ Vai uz lineāla var atzīmēt četrus punktus tā, lai seši attālumi starp tie
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -149,6 +155,7 @@ Tabulā $3 \times 3$ rūtiņas katrā rūtiņā ierakstīts viens no trim skait�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -183,6 +190,7 @@ Vienādojumam $ax=b$ nav neviena atrisinājuma ($a$ un $b$ – kaut kādi doti s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -205,6 +213,7 @@ Koordinātu plaknē atzīmēti $10$ punkti. Caur katru no tiem novilktas $2$ tai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -239,6 +248,7 @@ Kontroldarbu rakstīja $17$ skolēni. Vienam no viņiem bija $5$ kļūdas, pār�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -269,6 +279,7 @@ Rindā uzrakstīti cipari $12345678901234567890...1234567890$ (ciparu grupa $123
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -299,6 +310,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Vienu rūtiņu izgriež. Vai atlik
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -321,6 +333,7 @@ Kādā namā dzīvo $135$ cilvēki. Neviens no viņiem nav jaunāks par $10$ gad
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -351,6 +364,7 @@ Cik ir tādu naturālu skaitļu $n$, ka $\left[\sqrt{n}\right] = 25$? Ar $[x]$ a
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -373,6 +387,7 @@ Vai trapeces diagonāļu krustpunkts var atrasties uz tās viduslīnijas?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -399,6 +414,7 @@ Pierādīt, ka no jebkuriem $11$ naturāliem skaitļiem var izvēlēties divus t
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -423,6 +439,7 @@ Pierādīt, ka aritmētiskajā progresijā, kuras vispārīgais loceklis ir $a_n
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -445,6 +462,7 @@ Taisnleņķa trijstūrī hipotenūzas garums ir $10$. Aprēķināt to mediānu g
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -479,6 +497,7 @@ Pierādīt, ka no patvaļīgiem pieciem naturāliem skaitļiem var izvēlēties 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -508,6 +527,7 @@ $$|8 - x| + |4 - y| = 3.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -543,6 +563,7 @@ Trijstūrī $ABC$ novilkta mediāna $BM$. Vai var gadīties, ka trijstūrī $ABM
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -575,6 +596,7 @@ Pierādīt, ka no jebkuriem $15$ naturāliem skaitļiem var izvēlēties divus t
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -597,6 +619,7 @@ Dots, ka $a$ un $b$ – naturāli skaitļi un $a^2 + b^2$ dalās ar $7$. Pierād
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -631,6 +654,7 @@ Izliekta četrstūra $ABCD$ laukums ir $S$, bet malu viduspunkti ir $M, N, K, T$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

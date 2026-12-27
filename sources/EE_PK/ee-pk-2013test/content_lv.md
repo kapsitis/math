@@ -7,7 +7,8 @@ $$a \cdot b \cdot c + d \cdot e = 2013.$$
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -24,8 +25,9 @@ $$0{,}54 \qquad 1{,}45 \qquad \frac{4}{5} \qquad \frac{5}{4} \qquad 1\frac{4}{5}
 
 <small>
 
-* answer:$\frac{4}{5}$
-* questionType:ShortAnswer
+* answer:4/5
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -41,7 +43,8 @@ Olimpiādē piedalījušos $32$ skolēnu gala rezultātu vidū bija $24$ dažād
 <small>
 
 * answer:9
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -59,7 +62,8 @@ Zināms, ka Karls ir vecāks par Tiitu, bet jaunāks par Piretu. Elisa ir vecāk
 <small>
 
 * answer:Anniki
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerChoice
 
 </small>
 
@@ -77,7 +81,8 @@ Naturāls skaitlis $m$ dalās ar skaitli $4$, un skaitlis $m + 1$ dalās ar skai
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -92,8 +97,10 @@ No riņķa līnijas centra $O$ iziet $3$ stari, kas sadala riņķi trīs sektoro
 
 <small>
 
-* answer:$340^\circ$
-* questionType:ShortAnswer
+* answer:340
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -114,8 +121,10 @@ Cik liels ir viena mazā taisnstūra laukums?
 
 <small>
 
-* answer:$24\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:24
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -134,8 +143,10 @@ Kuba virsmas izklājuma perimetrs ir $70$ cm. Cik liels ir šī kuba tilpums?
 
 <small>
 
-* answer:$125\ \text{cm}^3$
-* questionType:ShortAnswer
+* answer:125
+* answerUnit:cm^3
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -151,7 +162,8 @@ Auklas garums ir vesels metru skaits. Auklu sagrieza gabalos, kuru garums ir $35
 <small>
 
 * answer:7 m
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -167,7 +179,8 @@ Kubs salikts no $27$ vienības kubiem. No kuba izņem visus kuba virsotnēs eso�
 <small>
 
 * answer:30
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -183,7 +196,8 @@ Atrodi naturālu skaitli $x$, kuram $x^2 = 3102 - 2013$.
 <small>
 
 * answer:33
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -203,7 +217,8 @@ $$
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -223,7 +238,8 @@ $$
 <small>
 
 * answer:20
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -245,7 +261,8 @@ Atrodi lielāko divciparu naturālo skaitli, kas, dalot ar skaitli 2, dod atliku
 <small>
 
 * answer:95
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -262,8 +279,10 @@ Trīs dēli un viena meita no vecākiem saņemto kabatas naudu sadalīja savā s
 
 <small>
 
-* answer:36 €
-* questionType:ShortAnswer
+* answer:36
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -282,8 +301,10 @@ Taisnstūrī $ABCD$ ir $\angle CBD = 25^\circ$. Uz malas $BC$ ņem punktu $E$ t�
 
 <small>
 
-* answer:20°
-* questionType:ShortAnswer
+* answer:20
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -310,8 +331,10 @@ Zināms, ka rāmja iekšpusē esošā tukšā kvadrāta laukums ir $36\ \mathrm{
 
 <small>
 
-* answer:64 cm^2
-* questionType:ShortAnswer
+* answer:64
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -338,8 +361,10 @@ Plaknē atrodas divas vienādas, viena otru krustojošas riņķa līnijas ar cen
 
 <small>
 
-* answer:16\pi cm
-* questionType:ShortAnswer
+* answer:$16\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -365,7 +390,8 @@ Katru mazo trijstūri nokrāso vai nu sarkanu, vai melnu. Cik dažādi nokrāsot
 <small>
 
 * answer:8
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -413,7 +439,8 @@ Kubs salikts no 125 vienības kubiem. No katras kuba šķautnes vidus izņem vie
 <small>
 
 * answer:54
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -429,7 +456,8 @@ Atrodi lielāko pirmskaitli, ar kuru dalās starpība $3012 - 2013$.
 <small>
 
 * answer:37
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -449,7 +477,8 @@ $$
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -465,7 +494,8 @@ Pozitīviem skaitļiem $a$, $b$ un $c$ ir $a \cdot b = 3$, $b \cdot c = 27$ un $
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -481,7 +511,8 @@ Atrodi mazāko trīsciparu naturālo skaitli, kas, dalot ar skaitli $2$, dod atl
 <small>
 
 * answer:119
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -499,7 +530,8 @@ Bļodā ir $100$ Mari mīļākās konfektes „Oravake“ un $50$ Jüri mīļāk
 <small>
 
 * answer:109
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -518,8 +550,10 @@ Trijstūra $ABC$ bisektrises krustojas punktā $S$. Atrodi leņķa $ASB$ lielumu
 
 <small>
 
-* answer:$100^\circ$
-* questionType:ShortAnswer
+* answer:100
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -546,8 +580,10 @@ izveido kvadrātveida rāmi tā, ka blakus esošie taisnstūri ar galiem pārkl�
 
 <small>
 
-* answer:$40\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:40
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -568,8 +604,10 @@ Pusriņķī ievelk lielāko iespējamo riņķi. Šī riņķa līnijas garums ir 
 
 <small>
 
-* answer:$\frac{2}{\pi}\ \text{m}^2$
-* questionType:ShortAnswer
+* answer:$\frac{2}{\pi}$
+* answerUnit:m^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -593,7 +631,8 @@ Katru daļu nokrāso vai nu sarkanu, vai zaļu, vai melnu (dažādas daļas var 
 <small>
 
 * answer:11
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -611,7 +650,8 @@ Kubs salikts no $125$ vienības kubiem. No katras kuba skaldnes vidus izņem vie
 <small>
 
 * answer:36
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

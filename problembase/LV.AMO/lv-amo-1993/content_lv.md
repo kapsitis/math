@@ -7,6 +7,7 @@ Kvadrāts sastāv no $5 \times 5$ rūtiņām. Izgriežam tā centrālo rūtiņu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Parādi, ka tā rūtiņās var ier
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -57,6 +59,7 @@ Kuba virsotnēs ierakstīja pa naturālam skaitlim. Katras šķautnes vidū iera
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -79,6 +82,7 @@ Kāds atlikums rodas, dalot $\underbrace{111\ldots 11}_{1993\ \text{reizes}}$ ar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -103,6 +107,7 @@ Atrodiet visas tās sākuma pozīcijas, kurās otrais spēlētājs var uzvarēt,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -129,6 +134,7 @@ No visiem $9$ nenulles cipariem jāizveido trīs trīsciparu skaitļu decimālie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindValue
@@ -154,6 +160,7 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Parādīt, ka tā rūtiņās var i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -182,6 +189,7 @@ Nevar panākt, lai visas summas nepārsniegtu $18$, jo skaitļiem $16$ un $15$ b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
@@ -211,6 +219,7 @@ Dotas $5$ pēc ārējā izskata vienādas monētas; to masas visas ir atšķirī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_ConstructProcedure
@@ -240,6 +249,7 @@ Uzzīmēt četrstūri un piecstūri tā, lai to kopīgā daļa būtu daudzstūri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -266,6 +276,7 @@ $$(a-b)(a+b)(a^2+b^2)(a^4+b^4)(a^8+b^8)(a^{16}+b^{16})=a^{32}-b^{32}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -288,6 +299,7 @@ Pa apli stāv $100$ bērni: $50$ zēni un $50$ meitenes. Divi zēni stāv blakus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -310,6 +322,7 @@ Uz $17$ sarkanām kartītēm uzrakstīti naturāli skaitļi no $1$ līdz $17$ (u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -339,6 +352,7 @@ Uzzīmējiet izliektu desmitstūri, kas nav nekādu $4$ trijstūru kopējā daļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -361,6 +375,7 @@ Plaknē ir atzīmēti $8$ punkti un novilkti visi nogriežņi, kuriem galapunkti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -385,6 +400,7 @@ $$\frac{a^2-b^2}{a+b}+\frac{b^2-c^2}{b+c}+\frac{c^2-a^2}{c+a}=0.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -409,6 +425,7 @@ Jānis uzzīmēja visus dažādos trijstūrus, kuru malu garumi izsakās ar vese
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -431,6 +448,7 @@ Tabula sastāv no $10 \times 10$ rūtiņām. Katrā rūtiņā ierakstīts natur�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -453,6 +471,7 @@ Naturālos skaitļus no $1$ līdz $10$ sadalīja pa pāriem; katra skaitļa pār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -477,6 +496,7 @@ Izliektā sešstūrī $ABCDEF$ pretējās malas pa pāriem vienādas un paralēl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -499,6 +519,7 @@ Dots, ka kvadrātvienādojuma $x^2+px+q=0$ saknes ir $a$ un $b$. Atrodiet kvadr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -521,6 +542,7 @@ No Vjeta teorēmas seko, ka $a+b=-p$ un $ab=q$. Tātad $2a+2b=-2p$ un $(2a)\cdot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -549,6 +571,7 @@ Uz tāfeles uzrakstīti skaitļi $1;\ 2;\ 3;\ 4;\ 5;\ 6;\ 7$. Ar vienu gājienu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -574,6 +597,7 @@ Izliektā četrstūrī diagonāļu $AC$ un $BD$ viduspunkti $M$ un $N$ ir dažā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -597,6 +621,7 @@ $$\frac{1\cdot 2}{2}+\frac{2\cdot 3}{2}+\cdots+\frac{n(n+1)}{2}=1\cdot n+2\cdot(
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -625,6 +650,7 @@ $$x+\frac{1}{y+\frac{1}{z}}=\frac{47}{21}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -649,6 +675,7 @@ Paralelogramiem $ABCD$ un $BMNK$ ir kopīga virsotne $B$; $C$ atrodas uz malas $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -671,6 +698,7 @@ Izliekta daudzstūra visas virsotnes atrodas rūtiņu virsotnēs; nevienas malas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -693,6 +721,7 @@ Ar $p_1$, $p_2$, ..., $p_n$ apzīmējam augošā kārtībā pirmos $n$ pirmskait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -721,6 +750,7 @@ Pierādīt, ka tas nepārsniedz $45$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -743,6 +773,7 @@ Kāds ir mazākais naturālais $n$ ar īpašību: skaitļa $n^n$ decimālais pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -765,6 +796,7 @@ Kubs sastāv no $4 \times 4 \times 4$ maziem vienādiem kubiņiem. Saka, ka tais
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -789,6 +821,7 @@ $$(x^2+y)(x+y^2)=(x+y)^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -811,6 +844,7 @@ Vai regulāru trijstūri var sagriezt $5$ vienādsānu trijstūros, no kuriem ti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -835,6 +869,7 @@ Boksa sacensībās bokseri sadalīti $12$ svara kategorijās un pavisam pārstā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -859,6 +894,7 @@ $$\sin x+\cos x=\operatorname{tg} x+\operatorname{ctg} x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -881,6 +917,7 @@ Plaknē doti $2n$ punkti; nekādi $3$ no tiem neatrodas uz vienas taisnes. Pier�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -905,6 +942,7 @@ $$CP=CQ=AR=AS=BT=BU.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -931,6 +969,7 @@ $$|a_1-1|=|a_2-2|=\ldots=|a_n-n|\neq 0?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -965,6 +1004,7 @@ $$(k+x_1)(k+x_2)\ldots(k+x_n)\geq (k+1)^n.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -5,6 +5,7 @@ Vai var novietot plaknē $5$ taisnes tā, lai katras divas no tām krustotos un 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Uzzīmējiet tāda dzīvokļa plānu, kurā ir $5$ taisnstūrveida telpas un kas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ Pietiek parādīt vienu veidu, kā to izdarīt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +104,7 @@ $17.$ zīm. attēlotajā tabulā atļauts patvaļīgi apmainīt rindiņas savā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -125,6 +129,7 @@ Pierādiet, ka šādā veidā var izsacīt arī visus veselos pozitīvos skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -149,6 +154,7 @@ Plaknē doti divi kvadrāti. Pierādīt, ka noteikti var novilkt taisni, kas dal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -171,6 +177,7 @@ Doti $8$ litri $75\%$ spirta šķīduma, $6$ litri $50\%$ spirta šķīduma un $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -195,6 +202,7 @@ Pierādīt, ka pēc visu spēļu nospēlēšanas var atrast vai nu tādu draugu,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -219,6 +227,7 @@ $$\begin{matrix} \ast-\ast=1 \\ \ast-\ast=2 \\ \ast-\ast=3 \\ \ast-\ast=4 \\ \as
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -253,6 +262,7 @@ Parādiet, ka kvadrātveida tabulā ar izmēriem $5 \times 5$ rūtiņas katrā r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -281,6 +291,7 @@ Cik gara var būt trešā mala, ja skaitļi, kas izsaka centimetros tās garumu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +314,7 @@ Plaknē doti $6$ punkti, no kuriem nekādi trīs neatrodas uz vienas taisnes. No
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -327,6 +339,7 @@ Samainot vesela pozitīva skaitļa ciparus vietām, iegūst $3$ reizes lielāku 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -349,6 +362,7 @@ Vienā pārgājienā zēnu bija $60\%$ no dalībnieku skaita, otrā - $75\%$. (D
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -383,6 +397,7 @@ Dots, ka neviens no skaitļiem $a$, $b$, $c$, $d$, $e$, $f$, $g$, $h$, $i$ nav n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -408,6 +423,7 @@ Dots kubs. Novilktas visas taisnes, kas iet caur divām no kuba virsotnēm. Kād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -432,6 +448,7 @@ Pierādīt, ka vai nu $a+b+c=0$, vai arī $a=b=c$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -456,6 +473,7 @@ Astoņi dažādi naturāli skaitļi visi mazāki par $2000$. Pierādīt, ka no t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -481,6 +499,7 @@ $$|f(0)-1|<1,\ |f(1)-2|<1,\ |f(2)-7|<1?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -507,6 +526,7 @@ Dots, ka $m$ un $n$ - naturāli skaitļi un $m^2-n^2$ dalās ar $2$. Pierādīt,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -529,6 +549,7 @@ Divi vienādi kvadrāti šķeļas. Pierādīt, ka taisne, kas iet caur abu kvadr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -551,6 +572,7 @@ Klases vakarā piedalījās $30$ skolēni, starp tiem $n$ meitenes $M_1$, $M_2$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -573,6 +595,7 @@ Trijstūra $ABC$ iekšpusē atrodas punkts $O$. Dots, ka visi trijstūri $AOB$, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -595,6 +618,7 @@ Kvadrātveida tabula sastāv no $n \times n$ rūtiņām. Dažas rūtiņas atzīm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -621,6 +645,7 @@ $$\begin{cases} y(x+y)^2=9,\\ y(x^3-y^3)=7. \end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -643,6 +668,7 @@ Kvadrātveida tabula sastāv no $5 \times 5$ kvadrātiskām rūtiņām. Parādie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -667,6 +693,7 @@ Rūtiņu lapā tieši $25$ rūtiņas nokrāsotas melnā krāsā. Pierādīt, ka 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -693,6 +720,7 @@ Apskatām tos $25$ vektorus, kas savieno regulāra $25$-stūra centrus ar tā vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -715,6 +743,7 @@ Dots, ka $(x_n)$ ir augoša virkne. Zināms, ka $\lim_{n \to \infty}(x_{n+1}-x_n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -739,6 +768,7 @@ Ar $P(x)$ apzīmēsim polinomu $P(x)=1 \cdot x^{1982}+2 \cdot x^{1981}+3 \cdot x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -763,6 +793,7 @@ Dots, ka $ABCD$ ir rombs, kas nav kvadrāts. Taisnstūra $MNKL$ mala $MN$ atroda
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -793,6 +824,7 @@ $\alpha$, $\beta$ un $\gamma$ ir pirmā kvadranta leņķi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -828,6 +860,7 @@ Plaknes $\alpha$ un $\beta$ nav paralēlas. Telpā atrodas līnija $t$, kuras or
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -856,6 +889,7 @@ Plaknē dots regulārs $6$-stūris, kura malas garums ir $1$. Izmantojot tikai l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_ConstructProcedure
@@ -882,6 +916,7 @@ No skaitļiem $1;\ 2;\ \ldots;\ n$ izveidotas visas iespējamās virknes garumā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -904,6 +939,7 @@ Dots, ka $a$ un $b$ ir šauri leņķi un $\sin^2 a+\sin^2 b=\cos^2 a+\cos^2 b$. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -930,6 +966,7 @@ Dots, ka $n$ ir naturāls skaitlis, kas, dalot ar $6$, dod atlikumu $1$. Pierād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -952,6 +989,7 @@ Apskatām tādu bezgalīgu kvadrātu virkni, kuru malu garumi ir $1;\frac{1}{2};
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -976,6 +1014,7 @@ Vai eksistē tādi naturāli skaitļi $n$ un $m$, ka $\sqrt{n}+\sqrt{n+1}<m<\sqr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1006,6 +1045,7 @@ Trijstūra piramīdā $SABC$ pamats $ABC$ ir regulārs trijstūris. Bez tam dots
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

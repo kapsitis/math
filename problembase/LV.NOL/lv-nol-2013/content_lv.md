@@ -6,6 +6,7 @@ ar to reizinājumu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -36,6 +37,7 @@ Parādi, kā kvadrātu var sadalīt četros vienādos piecstūros.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_DissectionIntoCongruent
 * _readingDifficulty: low
@@ -67,6 +69,7 @@ $1, 2, 3, 4, 5, 8$ izmantots tieši vienu reizi.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -102,6 +105,7 @@ lielāks nekā $1$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_GCD,TRM_PrimeNumbers,TRM_CoprimeIntegers,TRM_PrimeFactorization,TRM_GraphConcept
 * _readingDifficulty: medium
@@ -144,6 +148,7 @@ tā, ka no katra punkta iziet tieši $3$ vai $5$ nogriežņi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -177,6 +182,7 @@ $\frac{1}{a}+\frac{1}{b}+\frac{1}{c}+\frac{1}{d}=1$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -214,6 +220,7 @@ jebkurus divus no tiem, nodzēš tos un rindas galā uzraksta šo skaitļu starp
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess,TRM_PositiveIntegers
@@ -262,6 +269,7 @@ un riņķa līniju, kas krusto uzzīmētā daudzstūra katru malu tieši vienā 
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_EvenOddParity
@@ -321,6 +329,7 @@ $y$ *simti,* $z$ *desmiti un* $t$ *vieni.*)
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
 * questionType:C: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -366,6 +375,7 @@ Figūra var tikt novietota tikai tā, lai tās malas ietu pa rūtiņu līnijām.
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: medium
@@ -407,6 +417,7 @@ skaitļu summa ir naturāla skaitļa kvadrāts. Ar ko pārī apvienots skaitlis 
 * topic:NumTheoryInequalityMethod
 * topic:BipartiteGraphs
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PerfectSquares,TRM_SetPartition
 * solutionConcept:2:TRM_PerfectSquares,TRM_SetPartition
@@ -482,6 +493,7 @@ skaitlis $x(x+1)(x+2)$ dalās ar $111$?
 * topic:MultiplesInInterval
 * seeAlso:LV.NOL.2014.7.3
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet,TRM_PositiveIntegers
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_MultiplesSet
@@ -529,6 +541,7 @@ atrodas uz vienas taisnes?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Polygon,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -568,6 +581,7 @@ skaitļu starpība būtu $6, 10, 14$ vai $18$?
 
 * topic:InvariantRemainder
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_EvenOddParity
 * solutionConcept:2:TRM_ModularArithmetic
@@ -617,6 +631,7 @@ malas garumu $2$ un kuros ierakstīto skaitļu summa ir vismaz $18$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_ArithmeticMean
 * _readingDifficulty: low
@@ -652,6 +667,7 @@ reizinātājiem ir lielāks nekā $1$.
 
 * topic:StandardIdentities
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions
@@ -691,6 +707,7 @@ leņķu lielumus!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
@@ -736,6 +753,7 @@ Cik ir tādu četrciparu skaitļu, kuru pierakstā ir vismaz viens pāra cipars?
 * topic:RuleOfProduct
 * topic:CountingSetDifference
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
 * solutionConcept:2:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
@@ -781,6 +799,7 @@ skaitļu reizinājums būtu viens un tas pats.
 * topic:StandardIdentities
 * subdomain:DOM_MagicConfigurations
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_VariableExpression
 * solutionConcept:2:TRM_MagicConfiguration,TRM_VariableExpression
@@ -854,6 +873,7 @@ ka vispirms stāv $10$ zēni un pēc tam $10$ meitenes.
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ProcedureLocalImprovement,MTH_ProcedureLowerBound
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Counterexample
@@ -904,6 +924,7 @@ $987654321$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_LastDigit,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -934,6 +955,7 @@ izvēles.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -969,6 +991,7 @@ ar vienu un to pašu skaitli. Atrast visus šādus taisnstūrus.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: low
@@ -1007,6 +1030,7 @@ $a_{1}+a_{2}+\ldots+a_{2013}$ vērtību.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality
 * _readingDifficulty: low
@@ -1046,6 +1070,7 @@ risinājumi netika iesniegti.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_SubsetConcept,TRM_FiniteSet
@@ -1084,6 +1109,7 @@ $a_{1}+a_{2}+\ldots+a_{10}$ vērtību.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1118,6 +1144,7 @@ $ABC$ leņķus.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1170,6 +1197,7 @@ un kurai nav vienāda garuma šķautņu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1206,6 +1234,7 @@ uzrakstīja vienu aiz otra. Cik cipari uzrakstīti?
 * topic:CountingObjects
 * topic:DigitsInOperationResult
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * sameAs:LV.NOL.2012.10.4
 * _questionType: QTY_FindValue
@@ -1237,6 +1266,7 @@ mazāko.)
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1265,6 +1295,7 @@ Atrisināt veselos skaitļos vienādojumu $(x-y)(x+y)=x$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1309,6 +1340,7 @@ iekšējos punktos $P, Q, R$ un $S$. Pierādīt, ka $PQ \| RS$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1345,6 +1377,7 @@ svēršanām atrast vismaz vienu monētu, kas sver $9$ gramus?
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * seeAlso: LV.NOL.2012.11.5
 * seeAlso: LV.NOL.2019.10.2
@@ -1385,6 +1418,7 @@ polinoms pieņem vērtību $2013$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1415,6 +1449,7 @@ nedrīkst krustoties.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1457,6 +1492,7 @@ $$\frac{a+b}{2}-\sqrt{ab} > \frac{1}{4(a+b)}.$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1489,6 +1525,7 @@ $MN$ krustojas punktā $X$. Pierādīt, ka $\triangle NBX \sim \triangle PBC$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1526,6 +1563,7 @@ $n^{2}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1566,6 +1604,7 @@ trijstūra laukums nepārsniedz $\frac{\sqrt{3}}{16}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_PigeonholeContinuous
 * _questionType: QTY_ProveUniversal
@@ -1618,6 +1657,7 @@ komisijas locekļiem nebūtu domstarpību savā starpā.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal

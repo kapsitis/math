@@ -7,6 +7,7 @@ $B$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_DigitRepresentation,TRM_LinearEquation,TRM_LinearInequality
 * _readingDifficulty: low
@@ -42,6 +43,7 @@ iegūt virkni $\mathbf{aaaaabbbbb}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InvariantMonovariant,MTH_ProcedureLowerBound
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_StateSpaceProcess
@@ -88,6 +90,7 @@ griežot iegūtā trijstūra malu.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -127,6 +130,7 @@ Pierādiet, ka mazākā iespējamā $n$ vērtība ir $13$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -166,6 +170,7 @@ krāsas amēba. Vai var gadīties, ka traukā paliek tikai viena amēba?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InvariantPeriodic
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
@@ -199,6 +204,7 @@ kārtībā) tā, ka $AB=1,\ BC=3,\ CD=5,\ DE=7,\ EA=9$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_EvenOddParity,TRM_PointLineSegmentRay
@@ -234,6 +240,7 @@ ir tāds cilvēks, kurš pazīst visus pārējos ap galdu sēdošos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_BinaryRelation,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
@@ -274,6 +281,7 @@ $n=11$, **(B)** $n=13$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,NT
 * solutionConcept:1:TRM_PerfectSquares,TRM_Permutation
 * _readingDifficulty: medium
@@ -312,6 +320,7 @@ viena santīma monētās?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_StateSpaceProcess
@@ -343,6 +352,7 @@ dalītājs. Kāds var būt šis mazākais skaitlis?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -386,6 +396,7 @@ Plaknē atzīmēti $5$ punkti. Cik var būt trijstūru, kam visas virsotnes atro
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_FiniteSet
 * _readingDifficulty: low
@@ -428,6 +439,7 @@ no iespējām pastāv īstenībā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -470,6 +482,7 @@ skaitlis nebūtu divu citu izvēlēto skaitļu starpība?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_PositiveIntegers,TRM_TotalOrder,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -508,6 +521,7 @@ Kuri naturālie skaitļi ir vienādi ar trīs savu dažādu pozitīvu dalītāju
 * topic:IntegerFactorization
 * topic:NumTheoryInequalityLargeIntervals
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_NecessarySufficient
 * _readingDifficulty: low
@@ -552,6 +566,7 @@ piezvanīja $B,\ B$ piezvanīja $C$ un $C$ piezvanīja $A$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DirectedGraph,TRM_GraphConcept,TRM_VertexDegree,TRM_WalkPathCycle
 * _readingDifficulty: high
@@ -591,6 +606,7 @@ operāciju palīdzību. Atrast $A$.
 
 * topic:CompletingSquare
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression
 * _readingDifficulty: low
@@ -627,6 +643,7 @@ mērķi? (Atbilde **varbūt** ir atkarīga no $a$ un $b$ vērtībām.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Triangle,TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
@@ -669,6 +686,7 @@ ar $4$?
 * topic:PeriodicRemainders
 * topic:CongruenceClasses
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_ModularArithmetic,TRM_DivisibilityRelation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -712,6 +730,7 @@ Vai taisnstūri ar izmēriem **(A)** $8 \times 8$, **(B)** $12 \times 12$,
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Tiling,TRM_DivisibilityRelation,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -755,6 +774,7 @@ kartiņas ar skaitli $13$. Cik kartiņu ir Maijai?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_FiniteSet
 * _readingDifficulty: high
@@ -805,6 +825,7 @@ draudzētos. Kāds ir mazākais iespējamais cilvēku skaits šajā kolektīvā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_BinaryRelation
 * _readingDifficulty: medium
@@ -844,6 +865,7 @@ $ABCD$ - kvadrāts (protams, iegūto punktu skaits tad būs mazāks).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -896,6 +918,7 @@ $$\left\{\begin{array}{l}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_IrrationalAndReals,TRM_EquationSystem,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: low
@@ -940,6 +963,7 @@ Kuri naturālie skaitļi $x$ apmierina vienlaicīgi visas sekojošās prasības:
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_LCM,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -980,6 +1004,7 @@ spēlējot?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_FiniteSet,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -1024,6 +1049,7 @@ cipari veido pirmskaitli, un visi šie $11$ pirmskaitļi ir dažādi.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1087,6 +1113,7 @@ Atbildiet uz šo jautājumu, ja **(A)** $n=5$; **(B)** $n=2006$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1124,6 +1151,7 @@ $\frac{1}{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1153,6 +1181,7 @@ $\triangle ABC$ augstumu krustpunkts.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1198,6 +1227,7 @@ noskaidrot, cik ir viltoto monētu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * seeAlso: LV.VOL.2004.10.5
 * topic: WeighingComparisonsToCases
@@ -1242,6 +1272,7 @@ ar kuru dalās tieši viens no šiem skaitļiem.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1278,6 +1309,7 @@ būtu apdraudētas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1322,6 +1354,7 @@ ir $S$. Pierādīt, ka $\sphericalangle MSK=\sphericalangle NSK$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1362,6 +1395,7 @@ funkcija $f(x)-x^{2}-x$ ir augoša
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1404,6 +1438,7 @@ Vai zēni nesarunājoties var noskaidrot, kādi skaitļi ir uz viņu pierēm?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1439,6 +1474,7 @@ ir $0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1477,6 +1513,7 @@ nevienā komisijā nevienam deputātam nav aizspriedumu ne pret vienu citu?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal
@@ -1525,6 +1562,7 @@ naturālu dalītāju?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1557,6 +1595,7 @@ punktos $Q$ un $S$. Pierādiet, ka $PS \perp QR$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1596,6 +1635,7 @@ Kurām $n$ vērtībām, beidzot šīs darbības, visas spuldzes būs ieslēgtas?
 
 * seeAlso:LV.NOL.2007.12.2
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

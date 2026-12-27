@@ -11,6 +11,7 @@ nav pirmskaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -36,6 +37,7 @@ Izliektā četrstūrī $ABCD$ punkti $M$, $N$, $K$ un $L$ ir attiecīgi malu $AB
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -58,6 +60,7 @@ Ar cipariem $1; 9; 8; 2$, izmantojot tos katru tieši vienu reizi, kā arī vaja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -92,6 +95,7 @@ Trijstūrī $\triangle ABC$ novilkta leņķa $\angle A$ bisektrise $AK$. Dots, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -114,6 +118,7 @@ Virkni $(a_n)$ definē ar nosacījumiem $a_1=a_2=a_3=1$ un $a_{k+3}=2\cdot a_k+a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -158,6 +163,7 @@ Dots, ka $A$ un $B$ – naturāli skaitļi. Zināms, ka $A\cdot B$ ir trīscipar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -180,6 +186,7 @@ Pierādīt, ka kvadrātu var sagriezt $n$ kvadrātos (to izmēri var būt gan da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -220,6 +227,7 @@ Vai eksistē tāda virkne $(a_n)$, ka vienlaikus ir spēkā šādi divi nosacīj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -243,6 +251,7 @@ Plaknē doti $n$ punkti, kas nokrāsoti sarkanā krāsā. No katra šī punkta a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -265,6 +274,7 @@ Riņķis sadalīts $10$ sektoros, katra sektora centra leņķa lielums ir $36^{\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -291,6 +301,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -331,6 +342,7 @@ Atrast visus tos $x$, kas vienlaikus apmierina nevienādības $0^{\circ}<x<90^{\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -379,6 +391,7 @@ Pierādīt, ka arī šķēlums ar plakni, kas paralēla $AD$ un $BC$, ir taisnst
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -420,6 +433,7 @@ Cik un kādi no šiem vektoriem jāizvēlas, lai izraudzīto vektoru summas garu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -450,6 +464,7 @@ Dots, ka $a$, $b$, $c$, $d$ – naturāli skaitļi. Pierādīt, ka $(a-b)(a-c)(a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -478,6 +493,7 @@ Atrisināt vienādojumu $\cos^2 x+\cos^2 2x=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -506,6 +522,7 @@ Izliektā četrstūrī $ABCD$ malu $AB$ un $CD$ pagarinājumi krustojas punktā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -532,6 +549,7 @@ Divi trijstūri $\triangle ABC$ un $\triangle A_1B_1C_1$ novietoti telpā tā, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -562,6 +580,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
@@ -593,6 +612,7 @@ Plaknē doti $n$ punkti. Katri divi no tiem savienoti ar vienu līniju, kas nokr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

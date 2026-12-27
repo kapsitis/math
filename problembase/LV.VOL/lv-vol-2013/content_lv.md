@@ -9,6 +9,7 @@ $y$ simti, $z$ desmiti un $t$ vieni.)
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumeralSystems
 * _questionType: QTY_FindAll
@@ -42,6 +43,7 @@ Pierādīt, ka $\triangle ACE=\triangle BDF$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Polygons
 * _questionType: QTY_ProveUniversal
@@ -83,6 +85,7 @@ piemēram, $[3]=3,[4,6]=4,[0,2]=0$ u.tml.)
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionCombinedStep
 * _subdomain: DOM_IntegerSequences
@@ -134,6 +137,7 @@ kopsummā ieguva $92$ punktus. Cik punktus ieguva otra komanda?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_WordProblems
 * _questionType: QTY_FindValue
@@ -218,6 +222,7 @@ malām, 1.zīm. figūra var būt pagriezta vai apgriezta spoguļattēlā.
 
 * questionType:A: QTY_FindOptimal
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * _questionType:A: QTY_FindOptimal
@@ -254,6 +259,7 @@ naturālos skaitļos.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:CountingUsingSymmetry
 * topic:NumTheoryInequalityLargeIntervals
@@ -315,6 +321,7 @@ Pierādīt, ka $EF \perp CD$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CirclesAndRelatedAngles, DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -350,6 +357,7 @@ mazāko iespējamo $f(x)$ vērtību.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_Extremes
 * _questionType: QTY_FindOptimal
@@ -383,6 +391,7 @@ kvadrāti.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:FibonacciNumbers
 * topic:PeriodicRemainders
@@ -474,6 +483,7 @@ kad - otrais (spēli vienmēr sāk pirmais spēlētājs)?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridOther
 * _subdomain: DOM_CombinatorialGames
@@ -511,6 +521,7 @@ Pierādīt, ka nav tādas naturālas $n$ vērtības, ka $n^{2}+4n+16$ dalās ar 
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveUniversal
@@ -543,6 +554,7 @@ punktā $D$. Pierādīt, ka $AD+BD=BC$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -593,6 +605,7 @@ Aprēķināt šī paralēlskaldņa pilnas virsmas laukumu un tilpumu.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom,Alg
 * _subdomain: DOM_WordProblems
 * _questionType: QTY_FindValue
@@ -629,6 +642,7 @@ $1250~\mathrm{cm}^{2}$, **(B)** $1300~\mathrm{cm}^{2}$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_MaxMinGeometry
 * _questionType:A: QTY_DecideUniversal
@@ -695,6 +709,7 @@ skaitlis.
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStrong
 * _subdomain: DOM_Graphs
@@ -776,6 +791,7 @@ $AD \perp MN$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CirclesAndRelatedAngles, DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -821,6 +837,7 @@ $\left\{\begin{array}{l}\sin x+\cos y=\frac{3}{2} \mbox{tg}\ z \\ \sin y+\cos x=
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -860,6 +877,7 @@ Atrast visas šādas funkcijas $f$ un pierādīt, ka citu nav.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InductionStepOne
 * _subdomain: DOM_IntegerFunctionalEquations
@@ -958,6 +976,7 @@ visas iespējamās $n$ vērtības.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindAll
@@ -1005,6 +1024,7 @@ ir uzrakstīta virkne **(A)** $abba$; **(B)** $aabbcabaab$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_MakingMoves
 * _questionType:A: QTY_DecideExistence

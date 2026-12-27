@@ -8,6 +8,7 @@ lielāks nekā visu šo skaitļu lielākais kopīgais dalītājs?
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_ExtremalElement
 * _subdomain: DOM_Divisibility
@@ -46,6 +47,7 @@ $BOF$ laukums ir $4$, bet trijstūra $AOD$ laukums ir $63$. Aprēķināt četrst
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Area
 * _questionType: QTY_FindValue
@@ -86,6 +88,7 @@ var atrast divus datorus, kuri ir saņēmuši vienādu ziņojumu skaitu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionExistence
 * _subdomain: DOM_Graphs
@@ -133,6 +136,7 @@ ka pēc $12$ gājieniem iegūtās izteiksmes vērtība dalās ar $9$.
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumeralSystems
 * _questionType: QTY_ProveExistence
@@ -173,6 +177,7 @@ var izdarīt?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_DecideExistence
@@ -215,6 +220,7 @@ dalītāju?
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericSets
 * _questionType:A: QTY_DecideExistence
@@ -247,6 +253,7 @@ $\sphericalangle EAF = \sphericalangle EDF$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -324,6 +331,7 @@ z + \frac{1}{z} = 2x^2 \\
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _subdomain: DOM_EquationSystems
@@ -425,6 +433,7 @@ kopā piedalījās šajā olimpiādē?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_WordProblems
 * _questionType: QTY_FindValue
@@ -495,6 +504,7 @@ iekrāsot visas tabulas rūtiņas?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_CombinatorialStructures, DOM_MakingMoves
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
@@ -551,6 +561,7 @@ $$4a + 4b^2 + \sqrt{4a - 4b^2 - 1} \leq 1.$$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_Inequalities
 * _questionType: QTY_FindAll
@@ -612,6 +623,7 @@ Aprēķināt četrstūra $OECG$ laukumu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_InterpretationAlgebraic
 * _subdomain: DOM_Area
@@ -670,6 +682,7 @@ var atrast divus datorus, kuri ir saņēmuši vienādu ziņojumu skaitu!
 
 * seeAlso:LV.VOL.2024.9.3
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_Graphs
 * _questionType: QTY_ProveUniversal
@@ -713,6 +726,7 @@ skaitļu summu?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ExtremalElement
 * _subdomain: DOM_NumericSets
@@ -777,6 +791,7 @@ saskaitītas. Pierādīt, ka spēlētājs $B$ var panākt, lai iegūtā summa b�
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_FixedInvariant
 * _subdomain: DOM_CombinatorialGames
@@ -820,6 +835,7 @@ z + \frac{1}{z} = x+y\\
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -859,6 +875,7 @@ Pierādīt, ka $AT$ ir leņķa $BAC$ bisektrise!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -902,6 +919,7 @@ uzvarēs pareizi spēlējot, ja papildus zināms, ka katrs no viņiem var apēst
 
 * questionType:A: QTY_ConstructProcedure
 * questionType:B: QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * _subdomain: DOM_CombinatorialGames
@@ -977,6 +995,7 @@ ka skaitlis $C-1$ ir pirmskaitlis?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
 * _questionType: QTY_DecideExistence
@@ -1023,6 +1042,7 @@ $3x^2 + y^2 + 1 \geq A(x^2 + xy + x)$ visiem reāliem skaitļiem $x$ un $y$.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_Extremes, DOM_Inequalities
 * _questionType: QTY_FindOptimal

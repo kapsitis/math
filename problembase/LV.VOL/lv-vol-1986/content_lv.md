@@ -5,6 +5,7 @@ Dots ka $A$ un $B$ ir divi naturāli trīsciparu skaitļi. To summa $A+B$ dalās
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -32,6 +33,7 @@ Tā kā $999$ dalās ar $37$ un $A+B$ arī dalās ar $37$, tad $\overline{AB}$ d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -72,6 +74,7 @@ Dots, ka $(x+y)^2=(x+1)(y-1)$. Atrast $x$ un $y$. (Jāatrod visas iespējas un j
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -100,6 +103,7 @@ Pierādīt, ka katru izliektu daudzstūri var sagriezt tādos četrstūros, ap k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -128,6 +132,7 @@ Figūra $A$ uzzīmēta uz rūtiņu lapas, un tās kontūra iet pa rūtiņu līni
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -158,6 +163,7 @@ Uz kvadrāta malām un diagonālēm jāizvēlas virzieni, pārvēršot tās par 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -187,6 +193,7 @@ $$x_1=1,\quad x_2=2,\quad x_{n+2}=\frac{1}{2}(x_{n+1}+x_n),\ \text{ja } n\geq 1.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_FindValue
@@ -226,6 +233,7 @@ Dota trijstūra piramīda $ABCD$ un punkti $P$, $Q$, $R$ un $S$, kas ir attiecī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -252,6 +260,7 @@ Pierādīt, ka $f(x)$ nevar būt nepārtraukta visos skaitļu ass punktos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -278,6 +287,7 @@ Cik rokasspiedienu izdarīja Smaragda pilsētas premjerministrs?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -314,6 +324,7 @@ $$\frac{\sin x}{\sin 2x}=\frac{\cos x}{\cos 2x}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -340,6 +351,7 @@ Trijstūra piramīdas visu šķautņu garumi ir $1$. Piramīda tiek šķelta ar 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +380,7 @@ Dots trijstūris $ABC$. Ap katras malas viduspunktu kā centru konstruēta riņ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -407,6 +420,7 @@ Kādas ir tās parametra $a$ vērtības, ar kurām sistēmai eksistē atrisināj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -448,6 +462,7 @@ Uz lapas rindā uzrakstīti naturāli skaitļi no $1$ līdz $1986$: $1\ 2\ 3\ \l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -470,6 +485,7 @@ Trijstūra malu garumi ir $6$ cm, $8$ cm un $10$ cm. Pierādīt, ka eksistē tie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -496,6 +512,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -528,6 +545,7 @@ Kuba šķautnes garums ir $1$. Vai tajā var ievietot divas tādas trijstūra pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -550,6 +568,7 @@ Funkcija $f(x)$ definēta veseliem $x$. Zināms, ka katriem diviem veseliem skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -594,6 +613,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

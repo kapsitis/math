@@ -9,6 +9,7 @@ $1.$ att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -41,6 +42,7 @@ Vai $x$ un $y$ vietā var ierakstīt pa vienam ciparam tā, lai skaitlis **a)** 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -67,6 +69,7 @@ Kādos daudzstūros ar vienu taisnu griezienu var sagriezt trijstūri? *Atrodi v
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -103,6 +106,7 @@ $2.$ att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -136,6 +140,7 @@ Skat., piemēram, 5. att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -159,6 +164,7 @@ Uz taisnstūra $ABCD$ malas $AB$ atzīmēts punkts $M$ tā, ka nogrieznis $AM$ i
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -195,6 +201,7 @@ Ziemassvētku vecīša noliktavā ir skapis, kas sastāv no $6 \cdot 6$ kvadrāt
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -227,6 +234,7 @@ Kādus ciparus var ierakstīt $x$ un $y$ vietā, lai piecciparu skaitlis $\overl
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -253,6 +261,7 @@ Plaknē novilktas četras taisnes. Cik leņķus, kas mazāki nekā $180^{\circ}$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -289,6 +298,7 @@ Skolēni jau laicīgi gribēja radīt sev Ziemassvētku noskaņu. Katrs no $26$ 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -312,6 +322,7 @@ Jā, noteikti. Ja katrai dāvanai būtu bijusi cita cena, tad kopā būtu ne vai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -336,6 +347,7 @@ Pierādīt, ka izliekta četrstūra diagonāļu garumu summa ir lielāka nekā j
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -370,6 +382,7 @@ Vai var atrast tādus veselus skaitļus $x$ un $y$, ka $xy(x+69y)=20182019201820
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -394,6 +407,7 @@ Doti astoņi dažādi naturāli skaitļi, kuri nepārsniedz $28$. Pierādīt, ka
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -418,6 +432,7 @@ Romba $ABCD$ iekšpusē izvēlēts patvaļīgs punkts $M$, bet $K$, $L$, $P$ un 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -454,6 +469,7 @@ Pierādīt, ka $9x^2 - 12xy + 20y^2 + 8y + 4 > 0$ visām reālām $x$ un $y$ vē
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -483,6 +499,7 @@ Ap apaļu galdu sēž zēni un meitenes, turklāt zēnu ir trīs reizes vairāk 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -513,6 +530,7 @@ $4$. att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -551,6 +569,7 @@ Vai vienādojumam $6^x + 15^y = 7^z$ eksistē atrisinājums naturālos skaitļos
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -573,6 +592,7 @@ Klasē ir $30$ skolēni. Katrā decembra dienā daži (varbūt arī neviens, vie
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -604,6 +624,7 @@ $5$. att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -642,6 +663,7 @@ Kāds atlikums rodas, $2018^{10} + 2019^5$ dalot ar $9$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -673,6 +695,7 @@ Cik daudz ir piecciparu skaitļu, kas sastāv tieši no trīs dažādiem ciparie
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -701,6 +724,7 @@ Trijstūra $ABC$ leņķa $ACB$ bisektrise un leņķa $ABC$ blakusleņķa bisektr
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

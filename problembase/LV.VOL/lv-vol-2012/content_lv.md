@@ -10,6 +10,7 @@ skaitlis $20112012$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType:A: QTY_DecideExistence
@@ -40,6 +41,7 @@ $4~\mathrm{cm}$, $7~\mathrm{cm}$ un $10~\mathrm{cm}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -71,6 +73,7 @@ $q_{1} \leq q_{2} \leq q_{3} \leq 0$. Kādas ir iespējamās $q_{2}$ vērtības?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_ParametrizedEquations
 * _questionType: QTY_FindAll
@@ -103,6 +106,7 @@ $AB^{2}-BE^{2}+EC^{2}=AC^{2}$. Pierādīt, ka $AE \perp BC$!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -148,6 +152,7 @@ figūras? Griezuma līnijām jāiet pa rūtiņu malām.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindOptimal
@@ -186,6 +191,7 @@ ir atrisinājums reālos skaitļos?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_ParametrizedEquations, DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -220,6 +226,7 @@ Pierādīt, ka $S_{A_{1}B_{1}C_{1}}+S_{A_{2}B_{2}C_{2}}>S_{ABC}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_InequalitiesGeometry
 * _questionType: QTY_ProveUniversal
@@ -262,6 +269,7 @@ ka skaitļa $N^{2}$ decimālajā pierakstā nav cipara $0$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:SeriesMembersSumsClosedFormulas
 * topic:PeriodicDigitGroups
@@ -318,6 +326,7 @@ kauliņi $B$ un $C$ būtu samainīušies vietām?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_DecideExistence
@@ -353,6 +362,7 @@ rūtiņas, skat. 4.zīm.)
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_CombinatorialGames
 * _questionType:A: QTY_DecideWinner
@@ -391,6 +401,7 @@ $n^{4}+a$ ir salikts skaitlis visiem naturāliem skaitļiem $n>1$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_ProveUniversal
@@ -420,6 +431,7 @@ rūtiņas tabulā var būt iekrāsotas?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_MagicConfigurations
 * _questionType: QTY_FindAll
@@ -490,6 +502,7 @@ Kāda ir maksimālā šo daļu laukumu attiecība?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_MaxMinGeometry
 * _questionType: QTY_FindOptimal
@@ -541,6 +554,7 @@ spēkā sakarība $a_{n}-\sqrt{a_{n+1}}=2$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ProveUniversal
@@ -589,6 +603,7 @@ Kurš no zēniem uzvarēs, pareizi spēlējot?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CombinatorialGames
 * _questionType: QTY_DecideWinner
@@ -626,6 +641,7 @@ Atrast vienu šādu virkņu piemēru.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ConstructExample
@@ -653,6 +669,7 @@ centrs atrodas uz trijstūrim $ABC$ apvilktās riņķa līnijas.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -702,6 +719,7 @@ $\lfloor 0.2 \rfloor =0$ utml.)
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll
@@ -741,6 +759,7 @@ Rūtiņas sauc par kaimiņu rūtiņām, ja tām ir kopīga mala.
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_MagicConfigurations
 * _questionType:A: QTY_DecideExistence
@@ -788,6 +807,7 @@ uzzīmētos riņķus.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType: QTY_ProveExistence

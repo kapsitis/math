@@ -5,6 +5,7 @@ Par naturāliem skaitļiem $x$ un $y$ zināms, ka $30<x<40<y<50$ un $xy$ ir kād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Reizinājumā $xy$ katram pirmskaitlim, kas tur vispār parādās, jāparādās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +55,7 @@ No regulāra $100$-stūra virsotnēm $10$ nokrāsotas baltas, bet citas $10$ —
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -86,6 +89,7 @@ Vai ar šādām operācijām (atkārtojot tās, ja vajadzīgs, vairākas reizes)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -122,6 +126,7 @@ Kvadrāts $ABCD$ sastāv no $7 \cdot 7$ vienādām kvadrātiskām rūtiņām. Š
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -163,6 +168,7 @@ Regulāra $1000$-stūra virsotnes sākotnēji ir baltas. Kādu mazāko daudzumu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -188,6 +194,7 @@ Dots, ka $0 \le a_1 \le a_2 \le \ldots \le a_{2002}$ un $a_1+a_2+\ldots+a_{2002}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +236,7 @@ Vai kvadrātu, kura malas garums ir $5$ cm, var pilnībā pārklāt ar trim kvad
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -261,6 +269,7 @@ Kādiem naturāliem skaitļiem $n$ skaitlis $n \cdot 2^{n-1}$ ir naturāla skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -305,6 +314,7 @@ Uz tāfeles sākotnēji pa reizei uzrakstīti veselie skaitļi no $0$ līdz $102
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -331,6 +341,7 @@ Kuģa komandā ir $12$ matroži un kapteinis. Komandas vidējais vecums ir par $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -365,6 +376,7 @@ Vienā kaudzītē ir $m$ konfektes, otrā - $n$ konfektes. Ar vienu gājienu var
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -401,6 +413,7 @@ Ap četrstūri $ABCD$ var apvilkt riņķa līniju.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -432,6 +445,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Katrā rūtiņā jāieraksta $0$ v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -464,6 +478,7 @@ Kuriem naturāliem skaitļiem $n$, kas lielāki par $3$ un nedalās ar $3$, izpi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -490,6 +505,7 @@ Ja $a$ un $b$ - naturāli skaitļi, tad ar $(a,b)$ apzīmējam $a$ un $b$ lielā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -516,6 +532,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -567,6 +584,7 @@ Uz galda atrodas $1001$ viena lata monētas. Katrai no tām uz augšu var būt v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveUniversal
@@ -604,6 +622,7 @@ Punkts $C$ ir nogriežņa $AB$ iekšējs punkts. Vienādmalu trijstūri $ACB_1$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -643,6 +662,7 @@ Atrodiet visas iespējamās funkcijas $f$ un pierādiet, ka citu bez jūsu atras
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

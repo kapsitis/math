@@ -17,6 +17,7 @@ ka iegūtā summa ir vismazākā iespējamā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_DivisibilityRelation,TRM_GraphConcept
 * _readingDifficulty: medium
@@ -47,6 +48,7 @@ Vai naturāla skaitḷa ciparu reizinājums var būt **(A)** $2520$; **(B)** $54
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitProduct,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -85,6 +87,7 @@ kam visas rūtiṇas ir neiekrāsotas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Coloring,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -121,6 +124,7 @@ vienmēr var uzvarēt, neatkarīgi no Kates nosauktajiem skaitļiem!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GamePosition,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -165,6 +169,7 @@ priekšmets ir smagāks, tad atbilstošais kauss nosveras uz leju.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
@@ -223,6 +228,7 @@ ka iegūtā summa ir mazākā iespējamā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,NT
 * solutionConcept:1:TRM_CoprimeIntegers,TRM_GCD,TRM_DivisibilityRelation,TRM_GraphConcept
 * _readingDifficulty: medium
@@ -253,6 +259,7 @@ summu tā, lai arī šo skaitḷu reizinājums būtu 299?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeFactorization,TRM_NumberPartitions,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -293,6 +300,7 @@ kam visas rūtiņas ir neiekrāsotas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid
@@ -331,6 +339,7 @@ drīkst iet arī vairāk nekā vienu reizi.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * method:1:MTH_AuxiliaryColoring,MTH_InvariantPeriodic
 * solutionConcept:1:TRM_EvenOddParity,TRM_Coloring,TRM_LatticeGrid,TRM_WalkPathCycle
@@ -382,6 +391,7 @@ kauss nosveras uz leju.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_LinearInequality
 * _readingDifficulty: medium
@@ -431,6 +441,7 @@ redzamo figūru, kurai visas rūtiṇas ir neiekrāsotas?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid
@@ -464,6 +475,7 @@ Atrodi visus iespējamos variantus un pamato, ka citu nav!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -514,6 +526,7 @@ Pierādīt, ka trijstūra $ABC$ divi leņk̦i ir vienādi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -549,6 +562,7 @@ otrklasnieku. Cik varēja būt otrklasnieku?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_WalkPathCycle
 * _readingDifficulty: medium
@@ -592,6 +606,7 @@ ka skaitlis $A$ ir **(A)** divciparu skaitlis; **(B)** viencipara skaitlis?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_ArithmeticProgression,TRM_FiniteSet
 * _readingDifficulty: low
@@ -626,6 +641,7 @@ ir divu skaitl!u, kas atrodas divos taisnstūros tieši zem tā, summa!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_WholeIntegers,TRM_VariableExpression,TRM_LinearEquation,TRM_MagicConfiguration
 * _readingDifficulty: low
@@ -662,6 +678,7 @@ ka skaitlis $x(x+1)$ dalās ar $74$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_EvenOddParity,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -704,6 +721,7 @@ Aprēḳināt $\sphericalangle ACB$, ja $AB=CM$!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
@@ -755,6 +773,7 @@ spēlētājas gājieniem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -793,6 +812,7 @@ ka skaitlis $A$ ir **(A)** divciparu skaitlis; **(B)** viencipara skaitlis?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_ArithmeticProgression,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -826,6 +846,7 @@ Aprēḳināt izteiksmes $\frac{20252024^{2}}{20252023^{2}+20252025^{2}-2}$ vēr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -859,6 +880,7 @@ Atrast vismazāko naturālo skaitli $N$, kam reizinājums $1 \cdot 2 \cdot 3 \cd
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_PrimeNumbers
 * _readingDifficulty: low
@@ -907,6 +929,7 @@ Zināms, ka $BK=KL$. Pierādīt, ka trijstūris $ABC$ ir vienādsānu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
@@ -952,6 +975,7 @@ ierakstīto skaitlu summa ir viena un tā pati!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_Triangle,TRM_Rotation
 * _readingDifficulty: medium
@@ -986,6 +1010,7 @@ bumbiṇa krāsā $A$, kas atrodas pa kreisi no kādas bumbiṇas krāsā $B$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Coloring,TRM_ExistenceVsUniversal,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -1024,6 +1049,7 @@ lielāki par savu ciparu reizinājumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1070,6 +1096,7 @@ dalītāji un kas dalās ar $7$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1114,6 +1141,7 @@ $L$ tā, ka $2KE = EA$ un $2LF=FB$. Pierādīt, ka $ABKL$ ir paralelograms!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1158,6 +1186,7 @@ Dots taisnstūris ar izmēriem $1 \times n$ rūtiṇas, kur $n \geq 3$, uz kura 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1211,6 +1240,7 @@ Atrisināt naturālos skaitlos vienādojumu $(a+1)(b+1)(c+1)=3 a b c$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1268,6 +1298,7 @@ Atrast divas tādas reālas pozitīvas $x$ vērtības, ka $2 x^{x}=\sqrt{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1295,6 +1326,7 @@ Zināms, ka naturālam skaitlim $A$ ir tieši 111 dažādi naturāli dalītāji.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1328,6 +1360,7 @@ Pierādīt, ka punkti $A,H,F,C$ atrodas uz vienas riṇķa līnijas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1392,6 +1425,7 @@ arī dotā piecstūra virsotnes, ierakstīto skaitlu summa ir viena un tā pati!
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindAll
@@ -1462,6 +1496,7 @@ $a^{2}+c-bc = b^{2}+a-ac = c^{2}+b-ab$. Vai noteikti $a=b=c$ ?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1524,6 +1559,7 @@ Pierādīt, ka $ab + bc + ac$ dalās ar $a+b+c$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1553,6 +1589,7 @@ $(a ; b ; c)$, ka $972^{a} \cdot 32^{b} \cdot 9^{c}=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1601,6 +1638,7 @@ malām. Pierādīt, ka arī piektā diagonāle ir paralēla kādai piecstūra ma
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1648,6 +1686,7 @@ ka pēc galīga šādu gājienu skaita visiem rūḳīšiem būs vienāds skaits
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1715,6 +1754,7 @@ skaitlu reizinājums dalās ar $5$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_MagicConfigurations
 * _questionType:A: QTY_ProveUniversal

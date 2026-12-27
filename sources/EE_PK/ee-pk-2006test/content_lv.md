@@ -4,8 +4,9 @@ Aprēķini: $\frac{2006 \cdot 2007 - 2005 \cdot 2006}{1003} =$
 
 <small>
 
-* answer:$4$
-* questionType:ShortAnswer
+* answer:4
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -20,8 +21,9 @@ Sakārto dilstošā secībā skaitļiem $0,2$; $-0,02$ un $\frac{1}{4}$ pretējo
 
 <small>
 
-* answer:$0,02 > -0,2 > -\frac{1}{4}$
-* questionType:ShortAnswer
+* answer:$0.02 > -0.2 > -\frac{1}{4}$
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -36,8 +38,9 @@ Trīsciparu skaitļa visi cipari ir dažādi, un vienu cipars ir vienāds ar des
 
 <small>
 
-* answer:$819$
-* questionType:ShortAnswer
+* answer:819
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -52,8 +55,9 @@ Kādu daļu no pirmajiem desmit naturālajiem skaitļiem veido skaitļi, kas nav
 
 <small>
 
-* answer:$\frac{3}{5}$
-* questionType:ShortAnswer
+* answer:3/5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -68,8 +72,9 @@ Kādā dienā tīmekļa lapa tika skatīta $110$ reizes. Turklāt $7$ apmeklēt�
 
 <small>
 
-* answer:$86$
-* questionType:ShortAnswer
+* answer:86
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -86,8 +91,9 @@ Cik dažāda garuma nogriežņus var novilkt starp zīmējumā atzīmētajiem pu
 
 <small>
 
-* answer:$7$
-* questionType:ShortAnswer
+* answer:7
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -104,8 +110,10 @@ Trijstūra taisnas prizmas augstums ir $6$ cm un sānu virsmas laukums $72$ cm$^
 
 <small>
 
-* answer:$4$ cm
-* questionType:ShortAnswer
+* answer:4
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -122,8 +130,10 @@ No trijstūra $ABC$ virsotnes $A$ novilkts augstums $AD$. Zināms, ka $|AD| = |D
 
 <small>
 
-* answer:$21^\circ$
-* questionType:ShortAnswer
+* answer:21
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -138,8 +148,10 @@ Kvadrāta perimetrs ir $4$ cm. Riņķa rādiuss ir $1,2$ reizes lielāks par kva
 
 <small>
 
-* answer:$2,4\pi$ cm
-* questionType:ShortAnswer
+* answer:$2.4\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -159,7 +171,8 @@ Raiko vēlējās sadalīt kubu divās daļās un uzzīmēja uz kuba skaldnēm gr
 <small>
 
 * answer:Sk. 1. zīmējumu.
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -183,7 +196,8 @@ Atrodi izteiksmes vērtību.
 <small>
 
 * answer:26
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -199,7 +213,8 @@ Kādu daļu no pirmajiem divdesmit naturālajiem skaitļiem veido skaitļi, kas 
 <small>
 
 * answer:3/5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -215,7 +230,8 @@ Cik dažādus ciparus var likt skaitlī $5x8$ burta $x$ vietā, lai iegūtais tr
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -231,7 +247,8 @@ Kādā dienā tīmekļa lapa tika skatīta 149 reizes. Turklāt 3 apmeklētāji 
 <small>
 
 * answer:116
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -246,8 +263,10 @@ Saldējuma cena veido $\frac{17}{20}$ no tā iepriekšējās cenas. Par cik proc
 
 <small>
 
-* answer:15%
-* questionType:ShortAnswer
+* answer:15
+* answerUnit:%
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -263,7 +282,8 @@ Taisnes $y=3x-2$ un $y=5x+3$ krusto $y$ asi attiecīgi punktos $A$ un $B$. Atrod
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -280,8 +300,9 @@ Riņķa diametrs veido 120% no kvadrāta malas garuma. Atrodi riņķa un kvadrā
 
 <small>
 
-* answer:0,36\pi
-* questionType:ShortAnswer
+* answer:$0.36\pi$
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -297,7 +318,8 @@ Trijstūra $KLM$ malu garumi ir saistīti ar vienādībām $|KL|+|LM|=12$ cm, $|
 <small>
 
 * answer:L
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerChoice
 
 </small>
 
@@ -314,8 +336,10 @@ Uz trijstūra $ABC$ malas $AB$ atzīmēts punkts $D$ tā, ka nogrieznis $AD$ ir 
 
 <small>
 
-* answer:16 cm^2
-* questionType:ShortAnswer
+* answer:16
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -335,7 +359,8 @@ Mihkels vēlējās sadalīt kubu divās daļās un uzzīmēja uz kuba skaldnēm 
 <small>
 
 * answer:Sk. 3. zīmējumu.
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -352,8 +377,9 @@ Atrodi visus veselos skaitļus $a$, kuriem ir spēkā nevienādība $a^2 - 4a + 
 
 <small>
 
-* answer:$2$
-* questionType:ShortAnswer
+* answer:2
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -370,8 +396,9 @@ vērtību, ja izteiksmē ir $1003$ plus zīmes un $1003$ mīnus zīmes.
 
 <small>
 
-* answer:$\frac{1}{2}$
-* questionType:ShortAnswer
+* answer:1/2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -387,8 +414,9 @@ Atrodi skaitli, kas ir mazāks par skaitli $\frac{7}{16}$ par tikpat, par cik sk
 
 <small>
 
-* answer:$\frac{5}{16}$
-* questionType:ShortAnswer
+* answer:5/16
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -403,8 +431,9 @@ Starp daļām, kas mazākas par $1$, atrodi lielāko tādu, kuras skaitītājs u
 
 <small>
 
-* answer:$\frac{49}{50}$
-* questionType:ShortAnswer
+* answer:49/50
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -419,8 +448,9 @@ Kvadrātfunkcijas $y = 2x^2 + x - 15$ grafiks krusto $x$ asi punktos $A$ un $B$.
 
 <small>
 
-* answer:$5,5$
-* questionType:ShortAnswer
+* answer:5.5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -444,8 +474,10 @@ Leņķa $AOB$ lielums ir $140^\circ$. Punkts $C$ atrodas vienādā attālumā no
 
 <small>
 
-* answer:$35^\circ$
-* questionType:ShortAnswer
+* answer:35
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -462,8 +494,10 @@ Uz taisnleņķa trijstūra $ABC$ hipotenūzas $BC$ atzīmēti punkti $K$ un $L$ 
 
 <small>
 
-* answer:$45^\circ$
-* questionType:ShortAnswer
+* answer:45
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -480,8 +514,10 @@ Kvadrāta $ABCD$ malas garums ir $4$ cm. Punkti $K$, $L$ un $M$ ir malu viduspun
 
 <small>
 
-* answer:$6\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:6
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -500,8 +536,10 @@ Uz riņķa līnijas ar centru $O$ un diametru $AB$ izvēlas punktu $C$ tā, ka l
 
 <small>
 
-* answer:$\frac{\pi}{6}\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:$\frac{\pi}{6}$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -521,7 +559,8 @@ Kelli vēlējās sadalīt kubu divās daļās un uzzīmēja uz kuba skaldnēm gr
 <small>
 
 * answer:Sk. 7. zīmējumu.
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 

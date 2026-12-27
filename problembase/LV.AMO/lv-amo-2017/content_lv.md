@@ -11,6 +11,7 @@ $30~\mathrm{km}$?
 
 * questionType:A: QTY_FindAll
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion
 * _readingDifficulty: medium
@@ -73,6 +74,7 @@ summa uz katras trijstūra malas būtu viena un tā pati!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_MagicConfiguration,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -115,6 +117,7 @@ citiem punktiem?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb,Geom
 * method:1:MTH_CountingDouble,MTH_ModularParity
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
@@ -153,6 +156,7 @@ variantus un pamato, ka citu nav!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
@@ -193,6 +197,7 @@ Ja mēneša $13.$ datums ir piektdiena, tad saka, ka tā ir melnā piektdiena.
 
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PeriodicSequence,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -263,6 +268,7 @@ soļu ir starp draugu mājām?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_LinearEquation,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -297,6 +303,7 @@ summa visās rindās, visās kolonnās un abās diagonālēs būtu viena un tā 
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_MagicConfiguration,TRM_FiniteSet
 * _readingDifficulty: low
@@ -335,6 +342,7 @@ līnijām jāiet pa rūtiņu līnijām un stūrīši var būt pagriezti.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_ContradictionNonexistence
@@ -386,6 +394,7 @@ meiteņu." Cik zēnu sēž pie apaļā galda?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_EvenOddParity
@@ -435,6 +444,7 @@ dalās ar visiem skaitļiem no $1$ līdz $10$ bez atlikuma!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_LCM,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -471,6 +481,7 @@ ar nemainīgu ātrumu?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:LinearFunctions
@@ -521,6 +532,7 @@ summa visās joslās būtu viena un tā pati!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * topic:DoubleCounting
@@ -564,6 +576,7 @@ vienādmalu!
 
 * statementConcept:TRM_SpecialTriangles
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TrianglesIsosceles
@@ -615,6 +628,7 @@ un $2017$ melnas bumbiņas; **(B)** $2016$ baltas un $2018$ melnas bumbiņas?
 
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_MakingMoves
 * method:1:MTH_InvariantFixed
@@ -661,6 +675,7 @@ divas reizes mazāks nekā pats skaitlis?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DigitProduct
 * subdomain:DOM_DigitManipulation
@@ -716,6 +731,7 @@ vienādas; **(B)** ordināta ir divas reizes lielāka nekā abscisa?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:LinearSystems
@@ -758,6 +774,7 @@ skaitļu summa uz katras trijstūra malas būtu **(A)** $22$; **(B)** $23$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * topic:ExpressionRegrouping
@@ -812,6 +829,7 @@ malu garumi?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TriangleCongruence
@@ -862,6 +880,7 @@ kauss ir smagāks nekā otrs.
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:1:MTH_ProcedureCaseSearch
@@ -946,6 +965,7 @@ reizinājumu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DigitProduct
 * subdomain:DOM_DigitManipulation
@@ -986,6 +1006,7 @@ vienādas; **(B)** ordināta ir trīs reizes lielāka nekā abscisa?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:SystemsSubstituteVariables
@@ -1025,6 +1046,7 @@ Pierādīt, ka $x^{6}+y^{6}+\frac{2}{x^{3}y^{3}}-4 \geq 0$, ja $x>0$, $y>0$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_ProvingInequalities
 * topic:AmGmInequality
@@ -1067,6 +1089,7 @@ Aprēķināt trijstūra $ABC$ leņķus!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:VerticalAngles
@@ -1151,6 +1174,7 @@ varētu izvietot saskaņā ar uzdevuma nosacījumiem?
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * method:1:MTH_ContradictionNonexistence
@@ -1204,6 +1228,7 @@ Atrisināt naturālos skaitļos vienādojumu $x^{3}+(x+1)^{3}=(x+3)^{3}+1$.
 
 * statementConcept:TRM_EquationConcept
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:EquationFactorization
@@ -1276,6 +1301,7 @@ aritmētiskās progresijas trīs pēc kārtas ņemti locekļi!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1320,6 +1346,7 @@ $$\left(\frac{3a}{b}+1\right)\left(\frac{3b}{a}+1\right) \geq 16$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1375,6 +1402,7 @@ $AB \cdot AP+AD \cdot AR=AC \cdot AQ$ !
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1502,6 +1530,7 @@ augšu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1542,6 +1571,7 @@ pirmskaitļi, tad trešais skaitlis dalās ar $6$.
 * topic:ArithmeticSeriesAll
 * domain:NT
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * statementConcept:TRM_PrimeNumbers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1591,6 +1621,7 @@ Atrisināt nevienādību $2 \sin^{2} x - \sin x - 1 < 0$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1621,6 +1652,7 @@ $\left(a_{1}+a_{2}\right)\left(a_{3}+a_{4}\right)$ vērtība?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1655,6 +1687,7 @@ atrodas uz vienas taisnes!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1698,6 +1731,7 @@ vissmagākais?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * seeAlso: LV.AMO.2015.7.5
 * seeAlso: LV.AMO.2017.8.4
@@ -1756,6 +1790,7 @@ elementiem.
 * statementConcept:TRM_CoprimeIntegers
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1789,6 +1824,7 @@ ir tieši $2017$ dažādas reālas saknes?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1816,6 +1852,7 @@ $a,\ b,\ c$ ir pozitīvi skaitļi!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1852,6 +1889,7 @@ trijstūra augstuma (vai tā pagarinājuma), kas no $A$ vilkts pret malu $BC$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1916,6 +1954,7 @@ turnīrā paredzēto spēli!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2040,6 +2079,7 @@ abās galvenajās diagonālēs ierakstīto skaitļu summa dalās ar $7$.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence

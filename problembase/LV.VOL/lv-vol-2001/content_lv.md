@@ -9,6 +9,7 @@ Sienāža lēciena garums ir $5$. Viņš sākotnēji atrodas punktā ar koordin�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_DecideUniversal
@@ -34,6 +35,7 @@ Naturāla skaitļa $A$ ciparus uzrakstīja pretējā secībā un ieguva skaitli 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -56,6 +58,7 @@ Punkta $O$ attālumi līdz izliekta četrstūra virsotnēm ir $a; b; c; d$, pie 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -103,6 +106,7 @@ Aprēķināt $\frac{x^2+y^2}{x^2-y^2}+\frac{x^2-y^2}{x^2+y^2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -129,6 +133,7 @@ Kvadrāts sastāv no $8\times 8$ vienādām kvadrātiskām rūtiņām; $n$ rūti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -164,6 +169,7 @@ Dots, ka $a$, $b$, $c$ - reāli skaitļi. Cik daudzas no nevienādībām $a^2+ab
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -190,6 +196,7 @@ Pierādiet, ka jebkuru trijstūri var sagriezt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -227,6 +234,7 @@ Dots, ka $P(x)$ un $Q(x)$ ir kvadrāttrinomi. Zināms, ka vienādojumam $P(Q(x))
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -249,6 +257,7 @@ No dotā seko, ka vienādojumam $P(t)=0$ ir divas saknes $t_1$ un $t_2$, un pa d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -275,6 +284,7 @@ Kādiem naturāliem skaitļiem $n$ piemīt sekojoša īpašība: nosvītrojot sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +313,7 @@ Pierādīt, ka $\sqrt[3]{5\sqrt{2}+7}-\sqrt[3]{5\sqrt{2}-7}=2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -333,6 +344,7 @@ Vai eksistē funkcija $f(x)$, kas vienlaicīgi apmierina šādus nosacījumus:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -358,6 +370,7 @@ Atrisināt naturālos skaitļos vienādojumu $x^2+3^x=y^2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -392,6 +405,7 @@ Tāpēc vienīgie atrisinājumi ir $x=1$; $y=2$ un $x=3$; $y=6$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -428,6 +442,7 @@ $A$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -459,6 +474,7 @@ $$14+4\cos(\alpha-\beta)+6\cos(\alpha-\gamma)+12\cos(\beta-\gamma)\ge 0.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -488,6 +504,7 @@ Telpā caur vienu punktu novilktas $n$ taisnes. Tās visas pa pāriem savā star
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -516,6 +533,7 @@ Atrisināt naturālos skaitļos vienādojumu $x^2-y!=2001$. (Piezīme: ar $y!$ s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -542,6 +560,7 @@ Riņķa līnijas $\omega_1$ un $\omega_2$, kuru centri ir atbilstoši $O_1$ un $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -579,6 +598,7 @@ Profesora Cipariņa kopoto rakstu $10$ sējumi atrodas plauktā vienā rindā. A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionType:B: QTY_FindOptimal

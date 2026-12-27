@@ -5,6 +5,7 @@ Kādus ciparus jāieraksta skaitlī $42*7*$ zvaigznīšu vietā, lai iegūtais s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Noskaidrojiet, vai taisnstūri ar izmēriem $7\ \text{cm} \times 9\ \text{cm}$ v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ Dots kvadrāts ar izmēriem $4 \times 4$ rūtiņas. Ierakstiet tā rūtiņās sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -73,6 +76,7 @@ Plkst. $12.00$ gliemezis sāk rāpties stabā, kura augstums ir $3$ m. Gliemezis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -95,6 +99,7 @@ Cik simetrijas asu ir kubam? Norādiet tās visas! (Pierādījumi nav vajadzīgi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -117,6 +122,7 @@ Atrisiniet vienādojumu $\frac{2x+1}{3}=\frac{0,5x+2}{5}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -139,6 +145,7 @@ Televīzijas torņa augstums ir $200$ m, tas sver $20\,000$ tonnas. Cik sver š�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -161,6 +168,7 @@ Plaknē doti punkti $A$, $B$, $C$, $D$, $E$. Dots, ka $|AB|=1$ cm, $|BC|=3$ cm, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -183,6 +191,7 @@ Konstruēt vienādsānu trijstūri, ja dots tā pamata garums un augstuma pret s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +218,7 @@ Noteikt, kāds ir mazākais jautājumu skaits, ar kuru Andris var uzzināt visu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -236,6 +246,7 @@ $$(-\infty,0)\cup(3,\infty).$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -258,6 +269,7 @@ Atrast divus pēc kārtas sekojošus veselus skaitļus, starp kuriem atrodas izt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -285,6 +297,7 @@ Pierādiet, ka no $10$ pēc kārtas ņemtiem veseliem pozitīviem skaitļiem ne 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -311,6 +324,7 @@ Izliektu $10$-stūri pilnīgi jāpārklāj ar trijstūriem, kas neiziet ārpus $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindOptimal
@@ -336,6 +350,7 @@ Dota taisne $l$ un uz tās punkts $M$. Dots tikai lineāls, kam abas malas paral
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -364,6 +379,7 @@ Virkni $\left(a_k\right)$ definē ar formulu $a_k=k^2+2k+3$, bet virkni $\left(b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -386,6 +402,7 @@ Trapecei, kurā ievilkta riņķa līnija ar rādiusu $r$, sānu malas ar vienu n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -414,6 +431,7 @@ $3.$ zīmējumā parādīts viens no iespējamiem kuba virsmas izklājumiem. Uzz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -444,6 +462,7 @@ Skaitli sauc par līdzsvarotu, ja kāds tā sākuma fragments decimālajā piera
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -476,6 +495,7 @@ Dots, ka $a>0$, $b>0$, $a^3+b^3=a-b$. Pierādīt, ka $a^2+b^2<1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -499,6 +519,7 @@ $$\left| \begin{matrix} f(x) & h(x) \\ g(x) & v(x) \end{matrix} \right|'=\left| 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -523,6 +544,7 @@ Pierādīt, ka jebkuru trijstūra piramīdu var paralēli projicēt plaknē tā,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -545,6 +567,7 @@ Attēlot koordinātu plaknē $Oxy$ to punktu $(x,\ y)$ kopu, kas apmierina sakar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -573,6 +596,7 @@ Virkni $(a_n)$ veido šādi: $a_1$ izvēlas patvaļīgi, bet katram veselam pozi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_FindAll
@@ -604,6 +628,7 @@ Telpā doti $4$ punkti, kas neatrodas vienā plaknē. Cik ir tādu paralēlskald
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -626,6 +651,7 @@ Atrisināt vienādojumu $1+\sin x+\cos x=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -662,6 +688,7 @@ Atrast funkcijas $y=x\cdot\cos x$ atvasinājumu,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -701,6 +728,7 @@ Ar kādām $x$ un $y$ vērtībām pastāv vienādība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -727,6 +755,7 @@ Ar $a_n$ apzīmējam skaitlim $\sqrt{2n}$ tuvāko veselo skaitli ($n$ - vesels p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -762,6 +791,7 @@ Trijstūra piramīdas $ABCD$ katrai virsotnei atrodam $3$ punktus, kas tai simet
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -796,6 +826,7 @@ Atrisināt nevienādību $\sin 2x>\cos^4\frac{x}{2}-\sin^4\frac{x}{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -828,6 +859,7 @@ Dotas $k$ aritmētiskas progresijas, $k\geq 2$. Katram $m$ ($m=1,2,\ldots,k$) un
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_DecideExistence
@@ -859,6 +891,7 @@ $$\left(\log_7 16807-1\right)^{x^5+y^5+z^5+u^5+1}=\left(\frac{\lg 225}{\lg 3+\lg
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -895,6 +928,7 @@ Sadalīt plaknes punktus divās kopās tā, lai katrs šīs plaknes nogrieznis s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -925,6 +959,7 @@ Gan saules, gan planētas var novietot visizdevīgākajā stāvoklī, lai sauļu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal

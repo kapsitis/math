@@ -5,6 +5,7 @@ Atrisināt vienādojumu $x(x+1)=4y(y+1)$ naturālos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -37,6 +38,7 @@ Divas riņķa līnijas krustojas. Izveidojas trīs ierobežoti plaknes apgabali.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -59,6 +61,7 @@ Pa apli uzrakstīti $30$ nenegatīvi skaitļi, kuru summa ir $1$. Katrs skaitlis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -87,6 +90,7 @@ Gliemezis pārvietojas ar mainīgu ātrumu. Sešu minūšu laikā to novēroja v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -131,6 +135,7 @@ Dots šaha galdiņš ar $1000 \cdot 1000$ rūtiņām. Uz tā atrodas melnais kar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -153,6 +158,7 @@ Trijplakņu kaktā novilktas visu trīs plakano leņķu bisektrises. Pierādīt,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -189,6 +195,7 @@ $P(x)$ ir polinoms ar veseliem koeficientiem; $a$, $b$ un $c$ -- dažādi veseli
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -221,6 +228,7 @@ Pierādīt, ka starp jebkuriem $24$ cilvēkiem var atrast vai nu $4$ tādus, kas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -259,6 +267,7 @@ kur $n$, kā arī plus un mīnus zīmes kvadrātu priekšā izvēlas atkarībā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +312,7 @@ Pierādīt:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -345,6 +355,7 @@ Uz viesībām atnāca $m$ skolēni un katrs atnesa $10$ konfektes. Tās kaut kā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -371,6 +382,7 @@ Polinoms $P(x)=ax^4+bx^3+cx^2+dx+e$ ir ar šādu īpašību: ja $|x|\leq 1$, tad
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -451,6 +463,7 @@ Pierādīt:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -493,6 +506,7 @@ Atrisināt naturālos skaitļos vienādojumu $x(x+1)=p^{2n}\cdot y(y+1)$, ja $p$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -527,6 +541,7 @@ Dots kvadrāts. Kāds ir mazākais taisnu griezienu skaits, kāds jāizdara, lai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

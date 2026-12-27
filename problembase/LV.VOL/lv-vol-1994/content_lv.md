@@ -7,6 +7,7 @@ Pierādīt, ka nevienādība $y\geq 0$ pastāv visiem $x$ (ne tikai veseliem).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -41,6 +42,7 @@ Pierādīt, ka punkti $D$, $L$, $K$, $O$ atrodas uz vienas riņķa līnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -83,6 +85,7 @@ Pierādīt, ka visiem naturāliem $n$ skaitlis $n^5-n$ dalās ar $30$. Kādiem n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -133,6 +136,7 @@ Pierādīt, ka katru daudzstūri var sagriezt platleņķa trijstūros.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +159,7 @@ Sešos grozos atrodas attiecīgi $31$, $32$, $33$, $34$, $35$, $36$ konfektes. A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -179,6 +184,7 @@ Vienādojuma $x^2+px+q=0$ saknes ir $2p$ un $2q$. Atrast $p$ un $q$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -222,6 +228,7 @@ Zināms, ka ap četrstūri $ABCD$ var apvilkt riņķa līniju. Pierādīt, ka ar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -282,6 +289,7 @@ Pierādīt, ka skaitli $2n$ var izsacīt kā divu veselu skaitļu kvadrātu summ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -318,6 +326,7 @@ Pierādīt, ka nevienu izliektu daudzstūri nevar sagriezt gabalos tā, lai visi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -346,6 +355,7 @@ Tabula sastāv no $2n \cdot 2n$ rūtiņām. Tieši $3n$ rūtiņās ierakstīts p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
@@ -377,6 +387,7 @@ Koordinātu plaknē uzzīmēti funkciju $y=x^2+px+q$ un $y=x^2+ax+b$ grafiki. Ci
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -415,6 +426,7 @@ Divas kuba virsotnes sauc par blakus virsotnēm, ja tās savieno šķautne.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_DecideExistence
@@ -456,6 +468,7 @@ $$3^x+3^y=z^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -519,6 +532,7 @@ Pierādīt, ka $MKNL$ ir rombs.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -563,6 +577,7 @@ Turnīrā piedalās $22$ komandas. Līdz pārtraukumam turnīrā izspēlētas $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -599,6 +614,7 @@ Pierādīt, ka $\sin 1994x+\sin 1994y=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -630,6 +646,7 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa; kvadrāta malas garums ir $1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -661,6 +678,7 @@ Pierādīt, ka vismaz viens no skaitļiem $a$, $b$, $c$ ir lielāks par $1{,}7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -701,6 +719,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -745,6 +764,7 @@ Iestādē strādā $1994$ cilvēki. Katram no viņiem šajā iestādē ir $1600$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

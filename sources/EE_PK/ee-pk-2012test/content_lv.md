@@ -5,7 +5,8 @@ Maksājot par preci, pircējs iedod kasierim 19 simt eiro un 16 desmit eiro bank
 <small>
 
 * answer:2012
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -21,7 +22,8 @@ Ja no skaitļa 2012 atņem četrciparu skaitli, ko iegūst, uzrakstot skaitļa 2
 <small>
 
 * answer:2021
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -37,7 +39,8 @@ Pieņemsim, ka $a$, $b$ un $c$ ir pēc kārtas sekojoši nepāra naturāli skait
 <small>
 
 * answer:-16
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -53,7 +56,8 @@ Summā $2012 + 2012 + \ldots + 2012$ visi saskaitāmie ir vienādi. Atrodi mazā
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -71,7 +75,8 @@ Rūtiņu tīkla augšējā rindā atkārtoti pēc kārtas raksta vārdu KLASS, b
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -86,8 +91,10 @@ Mari saskaita kādu trīs taisnstūra malu garumus un iegūst rezultātu 20 cm. 
 
 <small>
 
-* answer:28 cm
-* questionType:ShortAnswer
+* answer:28
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -105,7 +112,8 @@ Atrodi taisnstūra paralēlskaldņa tumši iekrāsotās skaldnes laukumu, ja par
 <small>
 
 * answer:2 dm^2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -122,8 +130,10 @@ Uz taisnstūra vienas malas uzzīmē vienādmalu trijstūri. Šī trijstūra vie
 
 <small>
 
-* answer:120°
-* questionType:ShortAnswer
+* answer:120
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -143,7 +153,8 @@ Platleņķa trijstūra visi leņķi ir dažāda lieluma, un katra leņķa lielum
 <small>
 
 * answer:87
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -161,7 +172,8 @@ Uz grozāma galda vienu uz otra novieto divus metamos kauliņus, kā parādīts 
 <small>
 
 * answer:34
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -177,7 +189,8 @@ Skaitlim $2012$ ir šāda īpašība: jebkuri tā trīs blakus esošie cipari ir
 <small>
 
 * answer:10210
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -192,8 +205,9 @@ Divu veselu skaitļu summa ir $1$ un to reizinājums ir $-6$. Atrodi šo skaitļ
 
 <small>
 
-* answer:$-\frac{2}{3}$
-* questionType:ShortAnswer
+* answer:-2/3
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -208,8 +222,10 @@ Preces cenu decembrī paaugstināja par $25\%$ un janvārī samazināja atpakaļ
 
 <small>
 
-* answer:$20\%$
-* questionType:ShortAnswer
+* answer:20
+* answerUnit:%
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -229,7 +245,8 @@ Uz tāfeles uzrakstīti visi naturālie skaitļi no $1$ līdz $n$. No šiem skai
 <small>
 
 * answer:16
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -246,8 +263,9 @@ Rūtiņu tīkla augšējā rindā atkārtoti pēc kārtas raksta vārdu RUUT, be
 
 <small>
 
-* answer:37. kolonnā
-* questionType:ShortAnswer
+* answer:37
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -264,8 +282,10 @@ Atrodi trijstūra $ABC$ leņķa $BAC$ lielumu $\alpha$, ja nogriežņi $BD$ un $
 
 <small>
 
-* answer:$20^\circ$
-* questionType:ShortAnswer
+* answer:20
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -290,8 +310,10 @@ Taisnstūris sadalīts divos taisnstūros, un tie savukārt – trijstūros. Zī
 
 <small>
 
-* answer:3 cm
-* questionType:ShortAnswer
+* answer:3
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -310,8 +332,10 @@ Taisnstūris sadalīts kvadrātos, kā parādīts zīmējumā. Mazākā kvadrāt
 
 <small>
 
-* answer:40 kvadrātvienības
-* questionType:ShortAnswer
+* answer:40
+* answerUnit:laukuma vienības
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -329,7 +353,8 @@ No $4$. zīmējuma redzams, ka kvadrātu malu garumi ir $1$, $1$, $2$, $3$ un $5
 <small>
 
 * answer:29
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -347,7 +372,8 @@ Uz grozāma galda blakus novieto divus metamos kauliņus, kā parādīts zīmēj
 <small>
 
 * answer:36
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -363,7 +389,8 @@ Skaitlim $2012$ ir šāda īpašība: ja izraksta katru divu tā blakus esošo c
 <small>
 
 * answer:10021
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -379,7 +406,8 @@ Par *palindromu* sauc skaitli, kas, lasot no beigām uz sākumu, dod to pašu sk
 <small>
 
 * answer:89
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -395,7 +423,8 @@ Trīs dažādu veselu skaitļu reizinājums ir $12$ un summa ir $3$. Atrodi šo 
 <small>
 
 * answer:-2
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -411,7 +440,8 @@ Pieņemsim, ka $a$ un $b$ ir pozitīvi skaitļi. Zināms, ka skaitlis $a$ veido 
 <small>
 
 * answer:200
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -428,8 +458,9 @@ Rūtiņu tīkla augšējā rindā atkārtoti pēc kārtas raksta vārdu MATEMAAT
 
 <small>
 
-* answer:76. kolonnā
-* questionType:ShortAnswer
+* answer:76
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -447,7 +478,8 @@ Skaitlī $324$ visi cipari ir dažādi, un tas dalās ar katru savu ciparu. Atro
 <small>
 
 * answer:124
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -464,8 +496,10 @@ Taisnstūra īsākā mala ir pusriņķa līnijas diametrs un vienādsānu trijst
 
 <small>
 
-* answer:$135^\circ$
-* questionType:ShortAnswer
+* answer:135
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -485,7 +519,8 @@ Zīmējumā parādītā figūra sastāv no sešiem vienādiem vienādsānu trijs
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -503,7 +538,8 @@ Trijstūra visi leņķi ir dažāda lieluma, un katra leņķa lielums ir vesels 
 <small>
 
 * answer:59
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -521,7 +557,8 @@ Uz grozāma galda novieto četrus metamos kauliņus, kā parādīts zīmējumā.
 <small>
 
 * answer:62
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

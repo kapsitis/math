@@ -11,7 +11,8 @@ Eksistē divi pirmskaitļi, kuru summa ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -37,7 +38,8 @@ Kādi divi veseli skaitļi, kas lielāki par $10$, atšķiras par $10$. No tā i
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -63,7 +65,8 @@ Sešstūris $ABCDEF$ ir regulārs. No tā izriet, ka
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -99,7 +102,8 @@ Dota riņķa līnija ar rādiusu $5$. Eksistē šīs riņķa līnijas horda, kur
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -135,7 +139,8 @@ Palielinot skaitli $50$ par $100\%$, iegūstam to pašu skaitli, ko iegūst,
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -163,7 +168,8 @@ Eksistē šaurleņķa trijstūris, kura visu trīs malu garumi ir veseli skaitļ
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -189,7 +195,8 @@ Spēļu kauliņam ir kuba forma, un uz katras tā skaldnes ir cits punktu skaits
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -213,7 +220,8 @@ Veseli skaitļi $a$, $b$ apmierina nevienādības $a>1$ un $b>9$. No tā izriet,
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -237,7 +245,8 @@ Uz kvadrāta ar malu $1$ malām izvēlējās trīs dažādus punktus $A$, $B$, $
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -279,7 +288,8 @@ Eksistē tādi divi naturāli $19$-ciparu skaitļi, kuru reizinājums ir
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -313,7 +323,8 @@ $3\times 3$ tabulas rūtiņās ierakstīja veselos skaitļus no $1$ līdz $9$, k
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -345,7 +356,8 @@ Skaitlis $7^{19}+7^{20}+7^{21}$ dalās ar
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -371,7 +383,8 @@ Ar $\operatorname{LKD}(x,y)$ apzīmējam skaitļu $x$ un $y$ lielāko kopīgo da
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -397,7 +410,8 @@ Izliektā četrstūrī $ABCD$ izpildās vienādības $AB=AC=2$, $CB=CD=1$. No t�
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -429,7 +443,8 @@ Septiņu cilvēku grupā katram ir vismaz $3$ paziņas starp pārējiem cilvēki
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

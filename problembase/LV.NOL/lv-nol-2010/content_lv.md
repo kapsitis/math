@@ -6,6 +6,7 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vai nu $1$, vai 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_CircleAndDisk
 * _readingDifficulty: low
@@ -40,6 +41,7 @@ Cik ir tādu naturālu skaitļu, kas ir vairāk nekā viena datuma pieraksti And
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -75,6 +77,7 @@ diviem iekrāsotiem trijstūrīšiem nebūtu ne kopīga mala, ne kopīgs stūris
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Triangle,TRM_Coloring,TRM_SetPartition
 * _readingDifficulty: low
@@ -109,6 +112,7 @@ būtu tāds, kāds redzams 2.zīm, bet pārējie četri būtu savā starpā vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -143,6 +147,7 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -180,6 +185,7 @@ Vai tas varētu notikt, ja kastu nešanā piedalītos tieši četri rūķīši?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -215,6 +221,7 @@ Vai var atrast tādus veselus skaitļus $a$ un $b$, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_WholeIntegers,TRM_LinearDiophantine,TRM_GCD
 * _readingDifficulty: low
@@ -251,6 +258,7 @@ naturālam skaitlim tā, lai vienlaicīgi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_EvenOddParity,TRM_LatticeGrid,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -284,6 +292,7 @@ Kāds lielākais skolēnu skaits šajā turnīrā var iegūt lielmeistara nosauk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_ArithmeticMean,TRM_GraphConcept
 * _readingDifficulty: medium
@@ -327,6 +336,7 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ProcedureLowerBound
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
@@ -373,6 +383,7 @@ gājienus atkārto, līdz rindā paliek tikai viens skaitlis.
 
 * questionType:A: QTY_FindValue
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_RealSequences
 * method:1:MTH_InvariantFixed
@@ -410,6 +421,7 @@ Dots, ka $x^{3}=y^{4}$ un $x^{11}=y^{15}$. Atrast $x$ un $y$, ja tie ir pozitīv
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:PolynomialTransformations
@@ -444,6 +456,7 @@ $(x+1)(x+2)(x+3)$ dalās ar $343$?
 * topic:MultiplesInInterval
 * topic:FactorizationAndDivisibility
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_PrimeFactors,Divisibility
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet
@@ -485,6 +498,7 @@ rūtiņām nebūtu nokrāsotas visas malas?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_ObjectSystemsGeometry,IntegerLattices
 * method:1:MTH_Pigeonhole
@@ -525,6 +539,7 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:1:MTH_InductionConstruction
@@ -571,6 +586,7 @@ $2$ un $3$.)
 * topic:PrimesDistribution
 * topic:TelescopicSums
 * questionType:QTY_Decide,QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_PrimeFactors
 * topic:PolynomialTransformations
@@ -611,6 +627,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādiet, ka $3 \cdot AC > AB$.
 
 * topic:TriangleInequality
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * solutionConcept:1:TRM_Triangle,TRM_Angle
@@ -664,6 +681,7 @@ starpība dalās ar $9$.
 * topic:DivisibilityRulesFor3And9
 * topic:NotationManipulate
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * method:1:MTH_InvariantFixed
@@ -706,6 +724,7 @@ ir identitāte?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Equations
 * solutionConcept:1:TRM_VariableExpression,TRM_PolynomialAndRoots,TRM_LinearFunction,TRM_PositiveAndNegative,TRM_ExistenceVsUniversal
@@ -738,6 +757,7 @@ tādas $3$ lampas, kuras visas savā starpā savienotas ar vienas krāsas vītn�
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_ExtremalConstruction
@@ -775,6 +795,7 @@ Atrodiet kaut vienu kvadrātvienādojumu ar veseliem koeficientiem, kam viena no
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_WholeIntegers,TRM_IrrationalAndReals,TRM_PolynomialAndRoots
 * _readingDifficulty: low
@@ -810,6 +831,7 @@ $R^{2}+r^{2}=d^{2}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_ParallelPerpendicular,TRM_NecessarySufficient
 * _readingDifficulty: low
@@ -856,6 +878,7 @@ $ABC$ malām nav garāka par $ABC$ lielāko augstumu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_LinearInequality
 * _readingDifficulty: low
@@ -896,6 +919,7 @@ iespējamais bērnu skaits?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_CircleAndDisk,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -939,6 +963,7 @@ y^2 + x & = t^2
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PerfectSquares,TRM_PositiveIntegers,TRM_EquationSystem,TRM_TotalOrder
 * _readingDifficulty: low
@@ -971,6 +996,7 @@ naturāla skaitļa kvadrāts. Tāpēc sistēmai atrisinājuma naturālos skaitļ
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1006,6 +1032,7 @@ $a \cdot b$?
 * topic:DivisibilityProperties
 * topic:DivisibilityProperties
 * questionType:QTY_Prove,QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1057,6 +1084,7 @@ $\triangle ABC$ un $\triangle O_{1}DO_{2}$ ir līdzīgi savā starpā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1094,6 +1122,7 @@ Atrisināt naturālos skaitļos vienādojumu $x^{3}=y!+2$.
 * topic:ValuationProperties
 * topic:ModularArithmeticContradiction
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1150,6 +1179,7 @@ jebkurai citai?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1191,6 +1221,7 @@ ir vesels skaitlis.
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1229,6 +1260,7 @@ Atrisināt veselos skaitļos vienādojumu $\frac{x^{2}}{2}+\frac{5}{y}=7$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1260,6 +1292,7 @@ Kad pastāv vienādība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1288,6 +1321,7 @@ un $N$. Pierādīt, ka trijstūru $ABN$ un $CDM$ laukumi ir vienādi savā starp
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1324,6 +1358,7 @@ kurai (vienīgajai) komandai pēc turnīra noslēguma būs mazāk uzvaru nekā j
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1359,6 +1394,7 @@ tiek sasniegta?
 <small>
 
 * questionType:QTY_FindOptimal,QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1391,6 +1427,7 @@ izvietojumu var izveidot?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1424,6 +1461,7 @@ Atrisināt vienādojumu $\sqrt{1-x^{2}}+\sqrt{1-y^{2}}=2-x^{2}-y^{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1452,6 +1490,7 @@ iekļauto malu garumu reizinājumi ir vienādi savā starpā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1490,6 +1529,7 @@ virzienam. Vai, atkārtojot šādus gājienus, var savākt visas monētas
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

@@ -5,6 +5,7 @@ Doti $33$ dažādi naturāli skaitļi; neviens no tiem nepārsniedz $100$. Pier�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -37,6 +38,7 @@ $$(1+a)(1+b)(1+c)\ge 8(1-a)(1-b)(1-c).$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ Augoša aritmētiskā progresija sastāv no $12$ naturāliem skaitļiem. Tās di
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -97,6 +100,7 @@ Uz riņķa līnijas fiksēti punkti $A$, $B$, $C$, $D$ (šādā secībā). Uz ri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -135,6 +139,7 @@ Kongresa delegātiem jāievēl komisija. Katram delegātam ir $10$ viņam tuvas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +178,7 @@ $$\frac{a_1}{a_2}+\frac{a_2}{a_3}+\ldots+\frac{a_{n-1}}{a_n}+\frac{a_n}{a_1}<2n-
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -205,6 +211,7 @@ Telpā doti $7$ punkti; nekādi $4$ no tiem neatrodas vienā plaknē. Katrs tais
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -235,6 +242,7 @@ Dots polinoms $2x^3-60x^2+ax$, $a$ — vesels skaitlis. Zināms, ka, ievietojot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -277,6 +285,7 @@ Uz trijstūra $ABC$ malām $AB$, $BC$, $CA$ ņemti atbilstoši punkti $N$, $M$ u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -307,6 +316,7 @@ $$f(f(x))=x+1991?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -344,6 +354,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -394,6 +405,7 @@ No $n^3$ vienādiem kubiņiem salikts kubs. Atzīmēti vairāk nekā $\frac{3}{2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -416,6 +428,7 @@ Trijstūrī $ABC$ mazākais leņķis ir $\angle BAC=30^{\circ}$. Uz malām $AB$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -462,6 +475,7 @@ No koordinātu plaknes punkta $(x,y)$ ar vienu gājienu drīkst pāriet uz jebku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -486,6 +500,7 @@ Pierādīt, ka $n_1=n_2=\cdots=n_k=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

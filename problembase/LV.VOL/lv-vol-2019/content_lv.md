@@ -6,6 +6,7 @@ var būt $\frac{4a^{2}+7b^{2}}{ab}$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AlgebraicOperations
 * solutionConcept:1:TRM_IrrationalAndReals,TRM_VariableExpression,TRM_QuadraticEquation
@@ -57,6 +58,7 @@ ja $S(AMP)=S(BNP)=8$ un $S(NMP)=4$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Area, DOM_Triangles
 * solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
@@ -111,6 +113,7 @@ Vai naturāla skaitļa kvadrāta ciparu summa var būt **(A)** $19$, **(B)** $20
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumeralSystems
 * solutionConcept:1:TRM_PerfectSquares,TRM_DigitSum,TRM_DivisibilityRelation
@@ -149,6 +152,7 @@ tukšo rūtiņu skaits?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * method:1:MTH_AuxiliaryColoring,MTH_PigeonholeBasic
@@ -195,6 +199,7 @@ $x_{1}^{2}+x_{2}^{2}+\ldots+x_{16}^{2}=y_{1}^{2}+y_{2}^{2}+\ldots+y_{16}^{2}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * method:1:MTH_InterpretationAlgebraic
@@ -238,6 +243,7 @@ pirmskaitļa un salikta skaitļa summu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:ModularParity
 * statementConcept:TRM_PrimeNumbers
@@ -290,6 +296,7 @@ Pierādīt, ka taisne $BH$ sadala nogriezni $CD$ uz pusēm!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines
@@ -346,6 +353,7 @@ vērtība nav naturāla skaitļa kvadrāts!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:PeriodicRemainders
 * topic:DivisibilityRulesOther
@@ -391,6 +399,7 @@ locekļiem varētu atrast divus, kas savā starpā sarokojušies?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
@@ -447,6 +456,7 @@ $\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \leq \frac{1}{1000}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * solutionConcept:1:TRM_NumberSequence,TRM_RationalNumbers,TRM_ArithmeticMean,TRM_TotalOrder
@@ -496,6 +506,7 @@ ka ir tāda pilsēta, kurā ir vismaz $9$ biroji!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_Graphs
@@ -532,6 +543,7 @@ kas apvilktas ap trijstūriem $AMD$ un $DNC$, pieskaras viena otrai!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_InscribedCentralAngle,TRM_ParallelPerpendicular,TRM_Triangle
@@ -576,6 +588,7 @@ $13^{n}+10^{n}+7^{n}+3^{n}$ vērtība nav naturāla skaitļa kvadrāts!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
 * solutionConcept:1:TRM_PerfectSquares,TRM_DivisionWithRemainder
@@ -630,6 +643,7 @@ var būt vienāds ar $100a_{1}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerSequences
 * solutionConcept:1:TRM_PositiveIntegers,TRM_NumberSequence,TRM_FibonacciLikeSequence,TRM_LinearDiophantine
@@ -681,6 +695,7 @@ virsotnēm šajos punktos mediānu krustpunkta koordinātas arī ir veseli skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerLattices
 * solutionConcept:1:TRM_WholeIntegers,TRM_Triangle,TRM_TriangleSpecialLines,TRM_DivisibilityRelation,TRM_ModularArithmetic
@@ -782,6 +797,7 @@ $x_{1}^{3}+x_{2}^{3}+x_{3}^{3}$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ParametrizedEquations
 * solutionConcept:1:TRM_PolynomialAndRoots
@@ -863,6 +879,7 @@ $OE^{2}=OB^{2}+2 \cdot OB \cdot BE$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_Triangle
@@ -949,6 +966,7 @@ vērtība nav naturāla skaitļa kvadrāts!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
 * solutionConcept:1:TRM_PositiveIntegers,TRM_PerfectSquares,TRM_ModularArithmetic,TRM_PeriodicSequence
@@ -1015,6 +1033,7 @@ ir iracionāli!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_NumberRepresentation
@@ -1067,6 +1086,7 @@ nenegatīvi veseli skaitļi, ir $2019$.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_FrobeniusType

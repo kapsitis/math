@@ -6,6 +6,7 @@ un 24:00 ieskaitīt vienu reizi.) Atbildi pamatot!
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_Counting
 * solutionConcept:1:TRM_PeriodicSequence
@@ -46,6 +47,7 @@ zemāk par $1.$ stāvu.)
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_Procedure
 * solutionConcept:1:TRM_LinearDiophantine,TRM_GCD
@@ -88,6 +90,7 @@ būtu viena un tā pati.
 
 * statementConcept:TRM_SumConcept
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_DigitRepresentation,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -129,6 +132,7 @@ Figūras nedrīkst pārklāties un katra veida figūra jāizmanto vismaz vienu r
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_PlaneTransformation
 * _readingDifficulty: medium
@@ -162,6 +166,7 @@ krāsā. Atbildi pamatot!
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_Coloring,TRM_GraphConcept,TRM_BipartiteGraph,TRM_Counterexample
 * _readingDifficulty: high
@@ -207,6 +212,7 @@ iegūts viens un tas pats skaitlis. Kāds tas ir?
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_Invariant
 * solutionConcept:1:TRM_PositiveIntegers,TRM_StateSpaceProcess
@@ -251,6 +257,7 @@ kuriem dalās ar $3$ un kuru
 * statementConcept:TRM_DivisibilityRelation,TRM_DigitSum
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitProduct,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -289,6 +296,7 @@ būt pagrieztas vai apgrieztas otrādi).
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_PlaneTransformation
 * _readingDifficulty: low
@@ -319,6 +327,7 @@ reizinājumi abās grupās ir vienādi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_SetPartition
 * _readingDifficulty: low
@@ -356,6 +365,7 @@ panākt savu uzvaru?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
@@ -394,6 +404,7 @@ skaitli ar tā ciparu reizinājumu, dalījums ir vismaz $\frac{11}{9}$.
 * topic:NotationPolynomial
 * topic:NumTheoryExtremeElement
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitProduct,TRM_RationalNumbers
@@ -441,6 +452,7 @@ izveidot trijstūri (katra trijstūra mala ir viens vesels nogrieznis)?
 * sameAs:LV.AMO.2012.7.2
 * statementConcept:TRM_Triangle
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * solutionConcept:1:TRM_Triangle,TRM_UnorderedSelection,TRM_FiniteSet
@@ -482,6 +494,7 @@ kvadrāts ir skaitļa reizinājums pašam ar sevi.)
 * topic:PrimeFactorizationAndPowers
 * topic:SeriesMembersSumsClosedFormulas
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * solutionConcept:1:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation
@@ -543,6 +556,7 @@ figūru (tā var būt pagriezta vai apgāzta otrādi)?
 
 * questionType:A: QTY_ConstructExample
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_LatticeGrid
@@ -580,6 +594,7 @@ panākt savu uzvaru?
 
 * seeAlso:LV.AMO.2013.6.5
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
@@ -617,6 +632,7 @@ to pirmo ciparu, samazinās $36$ reizes.
 * topic:NumTheoryExpr
 * topic:NotationFragments
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_DivisibilityRelation
@@ -669,6 +685,7 @@ perimetra.
 
 * statementConcept:TRM_Triangle,TRM_PerimeterConcept
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * solutionConcept:1:TRM_Triangle
@@ -703,6 +720,7 @@ ka $t \geq 4 a$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_ParametrizedEquations
 * solutionConcept:1:TRM_IrrationalAndReals,TRM_QuadraticEquation,TRM_VariableExpression
@@ -736,6 +754,7 @@ daudzstūros?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_CuttingCoversColoring
 * solutionConcept:1:TRM_Polygon,TRM_DissectionIntoCongruent
@@ -777,6 +796,7 @@ $x_{1} \geq x_{2} \geq x_{3} \geq x_{4}$ ).
 
 * statementConcept:TRM_MonotonicSequence
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Logic
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DecisionTree
@@ -821,6 +841,7 @@ sadalīt piecos vienlielos trijstūros.
 
 * statementConcept:TRM_Trapezoid,TRM_Triangle
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * sameAs:LV.AMO.2012.9.5
 * subdomain:DOM_Quadrilaterals,DOM_CuttingCoversColoring
@@ -859,6 +880,7 @@ vienā krāsā un atrodas vienādsānu taisnleņķa trijstūra virsotnēs.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Triangle
@@ -902,6 +924,7 @@ ciparus.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_NumeralSystems
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
@@ -941,6 +964,7 @@ $x_{n+1}=x_{n}+\frac{2}{x_{n}}$ visiem $n \geq 0$. Pierādīt, ka $x_{100}>20$.
 
 * statementConcept:TRM_NumberSequence
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_RealSequences
 * method:1:MTH_AuxiliarySubstitution
@@ -982,6 +1006,7 @@ malas. Pierādīt, ka šie riņķi pilnībā pārklāj doto četrstūri.
 
 * statementConcept:TRM_QuadrilateralFamilies,TRM_CircleAndDisk
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_CircleAndDisk,TRM_Triangle,TRM_TriangleSpecialLines
@@ -1024,6 +1049,7 @@ $x_{2} \leq x_{3} \leq x_{1}$).
 
 * statementConcept:TRM_EquationConcept,TRM_PolynomialAndRoots
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1060,6 +1086,7 @@ attiecīgi punktos $P$ un $Q$. Pierādīt, ka $AB \parallel PQ$.
 
 * statementConcept:TRM_CircleAndDisk
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1096,6 +1123,7 @@ centrā)?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1131,6 +1159,7 @@ no tiem var izvēlēties divus, no kuriem viens dalās ar otru.
 * method:1:MTH_PigeonholeBasic
 * method:2:MTH_PigeonholeBasic
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DivisibilityRelation
 * _questionType: QTY_ProveUniversal
@@ -1190,6 +1219,7 @@ blakus esošu skaitļu attiecība būtu $2,\ 3,\ 12$ vai $18$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1223,6 +1253,7 @@ $169$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1249,6 +1280,7 @@ divu citu diagonāļu garumu summu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1286,6 +1318,7 @@ $$\frac{1}{a_{1}}+\frac{1}{a_{2}}+\frac{1}{a_{3}}+\cdots+\frac{1}{a_{n}}<2.$$
 
 * statementConcept:TRM_PrimeNumbers,TRM_DivisibilityRelation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1341,6 +1374,7 @@ izvēlējies un kura ir sākotnējā pilsēta $Z$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1381,6 +1415,7 @@ papīra gabaliņš būs piesprausts pie galda tieši ar vienu adatu.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1412,6 +1447,7 @@ Atrisināt reālos skaitļos vienādojumu $\lg x \cdot \lg (4-x)=\frac{1}{4}$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1442,6 +1478,7 @@ riņķa līnijas krustojas vienā punktā.
 
 * statementConcept:TRM_CircleAndDisk
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1490,6 +1527,7 @@ $6^{x}+13^{y}=29^{z}$.
 
 * statementConcept:TRM_EquationConcept
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1528,6 +1566,7 @@ $$S(n+3)=i \cdot j \cdot S(n+1)+i \cdot j^{2} \cdot S(n)$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1570,6 +1609,7 @@ $\frac{1}{2013 \cdot \sqrt{P}}$, kur $P$ ir šī trijstūra perimetrs.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

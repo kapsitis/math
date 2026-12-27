@@ -9,6 +9,7 @@ ieraksti zvaigznīšu vietā skaitļus **(A)** $0, 1, 2, 3, 4, 2026$; **(B)** $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -33,6 +34,7 @@ Vai taisnstūrveida torti, kuras pamatnes platums ir $n$ cm un garums ir $55$ cm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -62,6 +64,7 @@ Piezīme. Par kaimiņiem sauc rūtiņas, kurām ir kopīga mala. Izkārtojumi, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -82,6 +85,7 @@ Dotas $79$ pēc ārējā izskata vienādas monētas, no tām $7$ ir viltotas, be
 
 <small>
 
+* responseFormat:RSP_SolutionFull
 * topic: WeighingConclusionsByContradiction
 * topic: WeighingToFindAuthenticObject
 * topic: WeighingReducedGoal
@@ -115,6 +119,7 @@ Spēles vienā gājienā drīkst vai nu pieskaitīt skaitlim vienu no tā cipari
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -169,6 +174,7 @@ Piezīme. Daļa $\frac{a}{b}$ ir nesaīsināma, ja skaitļu $a$ un $b$ lielākai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -199,6 +205,7 @@ Vai iespējams 2. att. redzamo figūru noklāt ar desmit **(A)** 3. att.; **(B)*
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -228,6 +235,7 @@ Kvadrāts sastāv no $4 \times 4$ vienādām kvadrātiskām rūtiņām. Rūtiņ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -254,6 +262,7 @@ Piezīme. Palindroms ir naturāls skaitlis, kuru, lasot no otra gala (no labās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -275,6 +284,7 @@ Olimpiādes komisija piedalījās cepumu cepšanas konkursā. Katrs komisijas lo
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -297,6 +307,7 @@ Saskaitot divus naturālus skaitļus, Kristīne nejauši pierakstīja $0$ viena 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -318,6 +329,7 @@ Trijstūra malu garumi ir $a, b, c$ ($a>b>c$); viens no trijstūra leņķiem ir 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -342,6 +354,7 @@ Kādā ciemā dzīvo $n>3$ pļāpas; katrai mājās ir telefons. Šodien katra p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -363,6 +376,7 @@ Artim, Brencim un Centim katram mamma iedeva $n$ eiro. Par savu naudu Artis nopi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -393,6 +407,7 @@ Andris ir iedomājies patvaļīgu naturālu skaitli $n$. Juris savā gājienā p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -418,6 +433,7 @@ Saskaitot divus naturālus skaitļus, Kristīne nejauši pierakstīja $0$ viena 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -439,6 +455,7 @@ Apzīmējam skaitļus, kurus gribēja saskaitīt, kā $x$ un $y$. Iegūstam, ka 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -463,6 +480,7 @@ Dārzā aug $4$ bumbieres un dažas ābeles. Zināms, ka no katras ābeles tieš
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -491,6 +509,7 @@ Dots $45$-ciparu skaitlis, tā pieraksts sastāv no viena vieninieka, diviem div
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -520,6 +539,7 @@ Piezīme. Pirmskaitlis ir naturāls skaitlis, kas ir lielāks par $1$ un kam ir 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -556,6 +576,7 @@ Doti četri naturāli skaitļi $a<b<c<d$. Zināms, ka skaitļu $a, b, c$ vidēja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -608,6 +629,7 @@ Ilmārs un Kims spēlē spēli, pamīšus izdarot gājienus, Ilmārs sāk pirmai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner
@@ -646,6 +668,7 @@ Vai eksistē tāds naturāls skaitlis $n$, ka tam var atrast trīs dažādus tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -680,6 +703,7 @@ Skolotājs uz tāfeles uzrakstīja kvadrātvienādojumu $x^2+10x+20=0$. Pēc tam
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -710,6 +734,7 @@ Uz vienādsānu trijstūra $ABC$ sānu malām $AB$ un $AC$ atlikti attiecīgi pu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -735,6 +760,7 @@ Vai eksistē kvadrāttrinoms $ax^2+bx+c$, kur $a, b, c$ ir veseli nepāra skait�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -771,6 +797,7 @@ Pierādi, ka skaitlis ir stilīgs tad un tikai tad, ja tas izsakāms formā $p^{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -800,6 +827,7 @@ Pierādīt, ka $BC^2=BM\cdot CN$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -837,6 +865,7 @@ Uz $6 \times 6$ šaha galdiņa katra lauciņa sākumā atrodas pa tornim. Katrā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -883,6 +912,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -933,6 +963,7 @@ Doti pozitīvi reāli skaitļi $a, b$. Zināms, ka $2026$ skaitļu $\frac{a+1}{b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -984,6 +1015,7 @@ Reālu skaitļu trijnieku $x, y, z$ sauksim par *triādi*, ja $x+y+z=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_ProveUniversal
@@ -1074,6 +1106,7 @@ Dots riņķa līnijā ievilkts četrstūris $ABCD$, kuram $BC<AD$. Punkts $E$ ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1133,6 +1166,7 @@ Piezīme. Ar $n!$ apzīmē skaitļa $n$ faktoriālu – pirmo $n$ naturālo skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1178,6 +1212,7 @@ Alberts ir pierakstījis virkni $a_1, a_2, \ldots, a_{2026}$, kurā katrs no ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1214,6 +1249,7 @@ Pierādīt, ka $\gamma = 90^\circ$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1275,6 +1311,7 @@ Pierādīt, ka starp skaitļiem $a_1, a_2, \ldots, a_{104}$ ir vismaz $52$ vien�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1302,6 +1339,7 @@ Pierādīt, ka ap trijstūriem $DYO$ un $BXO$ apvilktās riņķa līnijas vēlre
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1353,6 +1391,7 @@ Dota $10 \times 10$ rūtiņu tabula, katrā tās rūtiņā ir ierakstīts kāds 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1385,6 +1424,7 @@ Atrast visus naturālos skaitļus $n \geq 2$, kuriem eksistē latviska naturālu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -5,6 +5,7 @@ Trijstūra $ABC$ leņķis $\angle ABC=70^{\circ}$. Aprēķināt šauro leņķi, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Dots, ka $p$ ir pirmskaitlis un $p>2$. Pierādīt, ka $p^2-1$ dalās ar $8$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ Ezerā ietek upe. Pie ietekas atrodas ciems $A$. Pa upi uz augšu atrodas ciems 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -79,6 +82,7 @@ Rajonā ir $16$ ciemi. Visi attālumi starp tiem ir dažādi. Katru ciemu ar tam
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -105,6 +109,7 @@ Ar cirkuļa un lineāla palīdzību konstruēt taisnstūri, kura perimetrs ir $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +132,7 @@ Kārbiņā novietoti vairāki no kartona izgriezti trijstūri, četrstūri un pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -153,6 +159,7 @@ eksistētu atrisinājums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -175,6 +182,7 @@ Vienādojumu $a x^2 + b x + c = 0$ un $a'x^2 + b'x + c' = 0$ saknes ir atbilsto�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -197,6 +205,7 @@ Atrast paņēmienu, kā ar cirkuļa un lineāla palīdzību konstruēt $1^{\circ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -219,6 +228,7 @@ Pierādīt, ka katrā trijstūrī mediāna ir lielāka vai vienāda ar bisektris
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -241,6 +251,7 @@ Divas skudras sāk vienlaicīgi kustēties viena otrai pretī pa taisni. Skudras
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -267,6 +278,7 @@ Logs sastāv no taisnstūra un regulāra trijstūra, kas konstruēts uz vienas n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -289,6 +301,7 @@ Izliektā četrstūrī pastāv sakarība $\angle BAD+\angle CDA=90^{\circ}$. Mal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -315,6 +328,7 @@ $$\begin{cases} \sqrt{a-x}-\sqrt{y-x}=\sqrt{y} \\ \sqrt{b-x}+\sqrt{y-x}=\sqrt{y}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -349,6 +363,7 @@ Koordinātu sākumpunktā atrodas prožektors. No punkta $(a,\ b)$ izrāpo gliem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -371,6 +386,7 @@ Aprēķināt $\sin 54^{\circ}-\sin 18^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -397,6 +413,7 @@ Rindā atrodas $1974$ monētas. Viena no tām atrodas ar ciparu, citas - ar ģē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -419,6 +436,7 @@ Vai eksistē $4$ atsvari, ar kuriem var nosvērt (ne līdzsvarot !) jebkuru vese
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -441,6 +459,7 @@ Pierādīt, ka $6$ kuba šķautņu viduspunkti atrodas vienā plaknē.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -463,6 +482,7 @@ Konstruēt trijstūri, ja dots tā pamats, augstums un divu pamata pieleņķu st
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -485,6 +505,7 @@ Trijstūra piramīdā visu šķautņu garumi ir $a$. Sfēra pieskaras visām š�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -519,6 +540,7 @@ Trijstūra iekšpusē atrodas $k$ punkti. Tie un trijstūra virsotnes neatrodas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindValue
@@ -547,6 +569,7 @@ Vai funkciju, kuras grafiks attēlots zīmējumā, var izsacīt kā funkcijas $y
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -569,6 +592,7 @@ Plaknē novilktas trīs dažādas riņķa līnijas bez kopīgiem punktiem viena 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -591,6 +615,7 @@ Kāds ir mazākais operāciju skaits $3$ Hanojas torņu gadījumā ar $n$ diskie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -5,6 +5,7 @@ Kurš skaitlis lielāks: $93875632+4365$ vai $93875637+4361$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Atrast mazāko veselo pozitīvo skaitli, kas satur ciparus $1$, $9$, $8$ un $5$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ No kubiņiem, kur izmēri ir $1 \times 1 \times 1$, salikts taisnstūra paralēl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +74,7 @@ Cik veidos skaitli $7$ var izsacīt kā vieninieku un divnieku summu? (Veidi, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -95,6 +99,7 @@ Divpadsmit draugi katrs uzzinājuši pa vienam jaunumam (katrs citu). Katru vaka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -119,6 +124,7 @@ Vai var uzzīmēt $7$ nogriežņus tā, lai būtu $12$ pāri savstarpēji perpen
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -141,6 +147,7 @@ Dots, ka $a+b>0$ un $ab>0$. Pierādīt, ka $a>0$ un $b>0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -165,6 +172,7 @@ Cik skolēnu ir klasē? (Zināms, ka katrs skolēns nodarbojas ar vismaz vienu n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -187,6 +195,7 @@ Plaknē atrodas divu izliektu četrstūru kontūras. Cik daļās tās var sadal�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +218,7 @@ Doti četri veseli skaitļi $a$, $b$, $c$ un $d$. Ar vienu gājienu no tiem ieg�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -231,6 +241,7 @@ Kādu leņķi veido pulksteņa minūšu un stundu rādītājs plkst. $13.40$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -255,6 +266,7 @@ Tie veido $80^{\circ}$ leņķi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -280,6 +292,7 @@ Izteikt reizinājumu $(a^2+b^2)(x^2+y^2)$ kā divu tādu izteiksmju kvadrātu su
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -306,6 +319,7 @@ Kvadrāts sastāv no $6 \times 6$ rūtiņām. Vai var katrā rūtiņā ierakstī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -330,6 +344,7 @@ Kādu lielāko dambretes dāmu skaitu var novietot uz $8 \times 8$ dambretes gal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -354,6 +369,7 @@ Atrisināt nevienādību $(3x - 1985)(7x - 4624) < 0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -376,6 +392,7 @@ Vai skaitlis, kura pierakstā ir $101$ vieninieks un nav nekādu citu ciparu, da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -400,6 +417,7 @@ Nē, nedalās. Tā kā skaitlis $1111$ dalās ar $101$, tad arī skaitlis $\unde
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_ConstructProcedure
@@ -425,6 +443,7 @@ Plaknē atzīmēti $5$ dažādi punkti, kuru abas koordinātas ir veseli skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -447,6 +466,7 @@ Izliektā astoņstūrī katra mala un katra diagonāle jānokrāso vienā krās�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -471,6 +491,7 @@ $$\begin{cases} x^2+y^2=82, \\ 3x+4y=31. \end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -497,6 +518,7 @@ vērtība nemainās, ja abās iekavās nosvītro daļas (apskatām tikai gadīju
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -525,6 +547,7 @@ Doti $6$ kvadrātvienādojumi $x^2+p_i x+q_i=0$ ($i=1;\ 2;\ldots;\ 6$). Visi ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -547,6 +570,7 @@ Plakne sadalīta regulāru trijstūru režģī. Par attālumu starp diviem trijs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -571,6 +595,7 @@ Aplūkojot $12.3.$ zīmējumā atzīmētos trijstūrus, redzam, ka tie nevar bū
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -595,6 +620,7 @@ Vienā un tajā pašā riņķa līnijā ievilkts regulārs trijstūris un regul�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -619,6 +645,7 @@ Pierādīt, ka skaitļiem $a$, $b$ un $c$ ir vienādas zīmes tad un tikai tad, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -643,6 +670,7 @@ Ar kādu vislielāko divnieka pakāpi dalās reizinājums $(n+1)(n+2)\ldots(2n-1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -675,6 +703,7 @@ Pa apli izrakstīti vairāki skaitļi, viens no tiem ir $1$, citi $0$. Ar vienu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -702,6 +731,7 @@ Dzelzceļa mezgla shēma redzama $23.$ zīmējumā. No kreisās puses mezglam tu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -724,6 +754,7 @@ Vai eksistē tāds $a$, ka vienlaikus izpildās nevienādības $\sin a>0$, $\sin
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -746,6 +777,7 @@ Pierādīt, ka, dalot pirmskaitli ar $30$, atlikumā atkal iegūst pirmskaitli v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -770,6 +802,7 @@ Caur punktu $O$ trijstūra $ABC$ iekšpusē novilktas trīs taisnes paralēli tr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -792,6 +825,7 @@ Izsacīt skaitli $1985$ formā $1985=a_0+a_1 \cdot 2^1+a_2 \cdot 2^2+\ldots+a_n 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -814,6 +848,7 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa. Divi spēlētāji spēlē šā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -842,6 +877,7 @@ Kvadrātā $ABCD$ punkts $M$ ir malas $AB$ viduspunkts. Aprēķināt trijstūra 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -870,6 +906,7 @@ Plaknē jānovieto $n$ punkti tā, lai visi attālumi starp tiem būtu pa pārie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -897,6 +934,7 @@ Vai $2^{70}+3^{70}$ dalās ar $13$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -919,6 +957,7 @@ Pierādīt, ka nevienādībai $|a+b\cdot\cos x+c\cdot\cos 2x+d\cdot\cos 3x|\geq 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -953,6 +992,7 @@ Kā šo rezultātu var vispārināt telpā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence

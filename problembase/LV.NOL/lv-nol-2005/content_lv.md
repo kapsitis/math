@@ -13,6 +13,7 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $10$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -51,6 +52,7 @@ $22$-jam, bet $60$-ais vagoniņš - pretī $86$-jam (skat. 1.zīm.). Atrast $n$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -84,6 +86,7 @@ atkārtojot šādus gājienus?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
@@ -123,6 +126,7 @@ Kāds lielākais daudzums krāsu var būt izmantots?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Coloring,TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -169,6 +173,7 @@ pilsētā $A$ un kura kopgarums ir tieši $863~\mathrm{km}$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_GraphConcept,TRM_WalkPathCycle,TRM_EvenOddParity
@@ -207,6 +212,7 @@ tabulā ierakstīto skaitļu summa?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_EvenOddParity,TRM_PositiveIntegers,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -249,6 +255,7 @@ Vai tas iespējams, ja **(A)** $n=2004$, **(B)** $n=2005$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -287,6 +294,7 @@ Gabali var būt novietoti arī citādi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_LinearDiophantine,TRM_PositiveIntegers
@@ -326,6 +334,7 @@ uzrakstītajiem var izvēlēties tādus divus, kuru reizinājums dalās ar $21$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -377,6 +386,7 @@ Pierādīt, ka
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DirectedGraph,TRM_BinaryRelation,TRM_WalkPathCycle,TRM_VertexDegree,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
@@ -417,6 +427,7 @@ lai katru divu atlikušo summa būtu salikts skaitlis?
 
 * sameAs:LV.NOL.2003.7.4
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -451,6 +462,7 @@ vienā punktā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_CoordinatePlane,TRM_EquationSystem,TRM_OrderedPair
 * _readingDifficulty: low
@@ -488,6 +500,7 @@ veselu malu.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * method:1:MTH_CountingDouble,MTH_ModularParity
 * solutionConcept:1:TRM_Tiling,TRM_Triangle,TRM_EvenOddParity
@@ -535,6 +548,7 @@ dalītāju summu.
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_MultiplesSet,TRM_EvenOddParity
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_MultiplesSet,TRM_EvenOddParity
@@ -594,6 +608,7 @@ no iespējām pastāv īstenībā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -634,6 +649,7 @@ decimālais pieraksts sākas ar ciparu $1$?
 * topic:DecimalNotationDigits
 * topic:DefiningRecurrentSequences
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * seeAlso:LV.NOL.2004.8.2
 * solutionConcept:1:TRM_DigitRepresentation,TRM_NumberSequence
@@ -677,6 +693,7 @@ daudzums rūtiņu var būt izcilas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -720,6 +737,7 @@ Ar kādu mazāko jautājumu skaitu Juris var noteikti noskaidrot $n$?
 * topic:PrimesInfinityProof
 * topic:CanonicalFactorization
 * questionType:QTY_FindOptimal,QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_MakingMoves
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation
@@ -772,6 +790,7 @@ tādu punktu $C$, ka $A,\ B$ un $C$ ir vienādsānu trijstūra virsotnes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_CircleAndDisk
 * _readingDifficulty: low
@@ -804,6 +823,7 @@ $$x^{3}\left(x^{2}-7\right)^{2}-36x=0$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_PolynomialAndRoots
 * _readingDifficulty: low
@@ -843,6 +863,7 @@ $$a^{2}-ab+b^{2} \geq 5a+5b-25$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals
 * _readingDifficulty: low
@@ -872,6 +893,7 @@ $1;\ 2;\ 3;\ 4;\ 5;\ 6;\ 7;\ 9$, izmantojot katru no tiem tieši vienu reizi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
@@ -911,6 +933,7 @@ $A$. Taisne $t$ pieskaras abām riņķa līnijām punktā $A$ un krusto to kopē
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
@@ -952,6 +975,7 @@ diviem, iegūst visus naturālos skaitļus no $1$ līdz $15$ ieskaitot?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_TotalOrder
 * _readingDifficulty: low
@@ -999,6 +1023,7 @@ $1;\ 2;\ 3;\ 4$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_RecurrentSequence,TRM_PeriodicSequence,TRM_LastDigit,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -1059,6 +1084,7 @@ divi skaitļi; viens no tiem bija $8$. Kāds varēja būt otrs skaitlis?
 
 * subdomain:DOM_MakingMoves
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1096,6 +1122,7 @@ $$f(a+b)=f(c+d+e),\ f(a+b+c)=f(d+e),\ f(e)=f(a+b+c+d)?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1127,6 +1154,7 @@ $B,\ B$ - pret $C$, bet $C$ - pret $A$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1159,6 +1187,7 @@ $BC \parallel MN$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1195,6 +1224,7 @@ Kāds mazākais daudzums skaitļu var būt uzrakstīti uz lapas?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1228,6 +1258,7 @@ Aprēķināt $\sqrt{2005 \cdot 2003 \cdot 1999 \cdot 1997+36}$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1254,6 +1285,7 @@ apgabalu uz skaitļu ass aizpilda visu šo kvadrātvienādojumu visas saknes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1300,6 +1332,7 @@ Naturālu skaitli $n$ sauksim par līdzsvarotu, ja tā visus naturālos dalītā
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
@@ -1337,6 +1370,7 @@ $\sphericalangle ABC=60^{\circ}$ un $BC=CD$. Pierādīt, ka $AB=BC+DA$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1377,6 +1411,7 @@ neizdodas.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1417,6 +1452,7 @@ $$\frac{1}{x+\frac{1}{x^{2}+\frac{1}{x^{3}+\frac{1}{x^{4}}}}}=\frac{1}{1+\frac{1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1453,6 +1489,7 @@ $a_{n} \neq 0$. Pierādīt:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -1496,6 +1533,7 @@ atradīsies vieninieks.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -1542,6 +1580,7 @@ Pierādīt, ka $LK \parallel AB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1571,6 +1610,7 @@ skaitlis? (Malas mēra metros, laukumu - kvadrātmetros.)
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT,Geom
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

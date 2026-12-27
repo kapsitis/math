@@ -7,6 +7,7 @@ $$64 \square 32 \square 16 \square 8 \square 4 \square 2 \square 1 = 81$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Nosaki izmērus visiem tādiem taisnstūriem, kuru malas iet pa rūtiņu līnij�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -70,6 +72,7 @@ Atrodi lielāko piecciparu skaitli, kas dalās ar $3$ un kam visi cipari ir daž
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -92,6 +95,7 @@ Vai astoņstūra virsotnēs var ierakstīt naturālus skaitļus no $1$ līdz $8$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -114,6 +118,7 @@ Kādā mēnesī trīs trešdienas bija pāra datumos. Kāda nedēļas diena bija
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -136,6 +141,7 @@ Atrodi tādu skaitli, kas dalot ar $11$, dod atlikumu $5$, bet, dalot ar $13$, d
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -158,6 +164,7 @@ Kādā valstī ir tikai $15$-solāru un $20$-solāru monētas. Makvīnam bija da
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -192,6 +199,7 @@ Uz rūtiņu lapas, rūtiņu virsotnēs atzīmēti $49$ punkti (skat. $2.$ att.).
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -224,6 +232,7 @@ Kāds ir lielākais iespējamais svētdienu skaits gadā?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -246,6 +255,7 @@ Vai kubu var sagriezt $20$ mazākos kubos?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -276,6 +286,7 @@ b) Cik starp šiem vienādojumiem ir tādu, kuriem nav sakņu?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -300,6 +311,7 @@ Pierādi, ka blakusleņķu bisektrises ir perpendikulāras!
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -331,6 +343,7 @@ Atrodi visus tādus trīsciparu skaitļus, kuriem vienlaicīgi izpildās šādas
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -363,6 +376,7 @@ Vai kubu var sagriezt $148$ mazākos kubos?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -401,6 +415,7 @@ b) Vai to var izdarīt, izmantojot tikai $4$ gājienus?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -429,6 +444,7 @@ Doti astoņi skaitļi: $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$. Sadali tos divās
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -451,6 +467,7 @@ Vienādojumam $ax=b$, kur $a$ un $b$ – kaut kādi doti skaitļi, $x$ – main�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -473,6 +490,7 @@ Cik virsotņu ir izliektam daudzstūrim, kuram diagonāļu ir $14$ reizes vairā
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -505,6 +523,7 @@ $5.$ att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -533,6 +552,7 @@ Uz lapas uzrakstīti vairāki naturāli skaitļi, kas katrs dalās ar $3$. Visi 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -555,6 +575,7 @@ Kvadrātvienādojuma $3x^2+3ax+(x-1)b=0$ saknes ir $1$ un $2$. Noteikt skaitļus
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -579,6 +600,7 @@ Vai kvadrātu var sadalīt piecās daļās, no kurām viena ir trijstūris, otra
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -608,6 +630,7 @@ Atrast naturālu skaitli $n$, kam vienlaicīgi izpildās šādas divas īpašīb
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -642,6 +665,7 @@ Tātad der skaitlis $n=2521$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -674,6 +698,7 @@ Futbola turnīrā piedalījās piecas komandas: $A, B, C, D, E$. Katra ar katru 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -706,6 +731,7 @@ Tā kā $B$ ar $E$ spēlēja neizšķirti, tad, lai savāktu $6$ punktus, $B$ ar
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -728,6 +754,7 @@ Sacensībās piedalās sešas komandas. Katrai komandai ar katru citu komandu j�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -752,6 +779,7 @@ Izliekta četrstūra diagonāļu garumi ir $d_1$ un $d_2$, bet šaurais leņķis
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -790,6 +818,7 @@ Vai eksistē tāds naturāls skaitlis $n$, ka gan skaitļa $n$, gan skaitļa $n+
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -812,6 +841,7 @@ Pa apli stāv $24$ cilvēki; katrs no tiem vai nu vienmēr runā patiesību, vai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -838,6 +868,7 @@ ir divas dažādas saknes!
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -868,6 +899,7 @@ Dots izliekts četrstūris $ABCD$. Zināms, ka $\angle BAD = \angle CDA$. Malu $
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -900,6 +932,7 @@ Cik dažādos veidos skaitli $40$ var izteikt kā trīs naturālu skaitļu summu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -922,6 +955,7 @@ Uzrakstīti visi desmitciparu skaitļi, kas katrs satur visus ciparus. Kāds ir 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -950,6 +984,7 @@ $7.$ att.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -978,6 +1013,7 @@ $$x^6y+xy^6 \geq x^5y^2+x^2y^5.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1017,6 +1053,7 @@ Trijstūrī $ABC$ punkts $A_1$ ir malas $BC$ iekšējs punkts, $B_1$ ir malas $A
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1052,6 +1089,7 @@ Pa apli stāv $100$ bērni: $50$ zēni un $50$ meitenes. Divi zēni stāv blakus
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1074,6 +1112,7 @@ Dots naturāls skaitlis $n$. Pierādīt, ka abi skaitļi $2n+5$ un $3n+8$ vienla
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1096,6 +1135,7 @@ Kvadrāts sadalīts $10 \times 10$ vienādās kvadrātiskās rūtiņās. Katrā 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

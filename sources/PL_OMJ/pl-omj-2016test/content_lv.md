@@ -11,7 +11,8 @@ Pozitīvs skaitlis $a$, palielināts par 50%, ir vienāds ar pozitīvu skaitli $
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -35,7 +36,8 @@ Kuba $A$ virsmas laukums ir 4 reizes mazāks nekā kuba $B$ virsmas laukums. No 
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -61,7 +63,8 @@ Reālie skaitļi $a$ un $b$ apmierina nevienādību $a\geqslant b$. No tā izrie
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -88,7 +91,8 @@ Trijstūrī $ABC$ leņķis $ABC$ ir divreiz lielāks par leņķi $BAC$. Leņķa 
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -121,7 +125,8 @@ Skaitlis $\underbrace{33\ldots 3}_{n\ \text{trijnieki}}$ dalās ar 99. No tā iz
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -155,7 +160,8 @@ Reālie skaitļi $a$ un $b$ ir atšķirīgi no nulles, un skaitlis $a\sqrt2+b\sq
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -191,7 +197,8 @@ Sešstūris $ABCDEF$ ir apvilkts ap riņķa līniju ar centru $S$. No tā izriet
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -235,7 +242,8 @@ Skaitli $n$ var izteikt kā divu veselu skaitļu kvadrātu summu. No tā izriet,
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -269,7 +277,8 @@ Izliektam četrstūrim $ABCD$ ir tieši divas simetrijas asis. No tā izriet, ka
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -315,7 +324,8 @@ Racionālie skaitļi $a$, $b$, $c$ ir dažādi, un katrs no reizinājumiem $a\cd
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -337,7 +347,8 @@ Dots tāds trijstūris $ABC$, ka $\angle ACB=30^\circ$. Šim trijstūrim apvilkt
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -380,7 +391,8 @@ Eksistē pozitīvs vesels skaitlis $n$ ar šādu īpašību: skaitļa $2^n$ deci
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -406,7 +418,8 @@ Katra $n$-stūra prizmas šķautne tika nokrāsota vienā no trim krāsām tā, 
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -434,7 +447,8 @@ No kāda regulāra divpadsmitstūra virsotnēm izcēla septiņas. No tā izriet,
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -482,7 +496,8 @@ Kubu var sagriezt
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

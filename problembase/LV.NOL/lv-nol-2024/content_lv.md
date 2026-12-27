@@ -8,6 +8,7 @@ visi pieci ierakstītie cipari būtu dažādi un neviens no tiem nebūtu $2$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
@@ -40,6 +41,7 @@ Kāds mazākais skaits punktu jānodzēš, lai nekādi trīs no atlikušajiem pu
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_LatticeGrid,TRM_FiniteSet
@@ -83,6 +85,7 @@ sakrīt (figūras var pagriezt un apmest otrādi).
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
@@ -117,6 +120,7 @@ $4 \cdot 1+23=27$). Kāds ir pēdējais uzrakstītais skaitlis?
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PeriodicSequence,TRM_DigitProduct,TRM_NumberSequence,TRM_DivisionWithRemainder
 * _readingDifficulty: low
@@ -157,6 +161,7 @@ Vai iespējams, ka pēc atkārtotas automāta izmantošanas viṇai palika:
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_FixedInvariant
 * method:1:MTH_InvariantFixed
@@ -204,6 +209,7 @@ visi seši ierakstītie cipari būtu dažādi un neviens no tiem nebūtu $3$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -236,6 +242,7 @@ ja jābūt izgrieztām arī tieši divām 6.att. figūrām?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryColoring
 * solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring
@@ -286,6 +293,7 @@ ka abas figūras sakrīt (figūras var pagriezt un apmest otrādi).
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
@@ -319,6 +327,7 @@ Kāds ir pēdējais uzrakstītais skaitlis?
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PeriodicSequence,TRM_DigitProduct,TRM_NumberSequence,TRM_DivisionWithRemainder
 * _readingDifficulty: low
@@ -361,6 +370,7 @@ ko sauc par posmiem. Lauztu līniju, kuras galapunkti sakrīt, sauc par slēgtu 
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_FixedInvariant
 * solutionConcept:1:TRM_Polygon,TRM_EvenOddParity,TRM_SetPartition,TRM_ExistenceVsUniversal
@@ -402,6 +412,7 @@ katru ciparu tieši vienu reizi! (Iekavas lietot nedrīkst un jāievēro darbīb
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -432,6 +443,7 @@ Kāda lielākā ciparu summa var būt desmitciparu skaitlim, kas dalās ar $18$?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -470,6 +482,7 @@ Kāds var būt nogriežņa $AC$ garums, ja zināms, ka tas ir naturāls skaitlis
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_PositiveIntegers,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -520,6 +533,7 @@ salikt taisnstūri, kurā 16. att. figūras nesaskaras ne ar malu, ne ar stūri!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_Rotation,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -554,6 +568,7 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * topic:LinearOptimization
 * method:1:MTH_ExtremalElement
@@ -597,6 +612,7 @@ Vai iespējams, sareizinot sešus dažādus pirmskaiț̣us, iegūt sešciparu sk
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_PrimeFactorization
 * _readingDifficulty: low
@@ -628,6 +644,7 @@ $D$ un $E$ tā, lai $AE=AD$ un $\sphericalangle BAD=30^{\circ}$. Aprēk̄ināt l
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -676,6 +693,7 @@ kolonnā vai diagonālē, bet arī, piemēram, punkti $A, B, C$ (skat. 20. att.)
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_FiniteSet
@@ -713,6 +731,7 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ExtremalElement
 * method:2:MTH_ExtremalElement,MTH_PigeonholeBasic
@@ -763,6 +782,7 @@ viens skaitlis un katrā rindā un katrā kolonnā skaitli pieaugtu bultiņas no
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_TotalOrder,TRM_DirectedGraph,TRM_PositiveIntegers
@@ -804,6 +824,7 @@ un malu $K L$ un $M N$ vidusperpendikulu krustpunkts $X$ atrodas uz malas $K N$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
@@ -844,6 +865,7 @@ Pierādīt, ka $\sqrt{17-12 \sqrt{2}}+\sqrt{3-2 \sqrt{2}}+\sqrt{3+2 \sqrt{2}}=3$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * solutionConcept:1:TRM_PositiveAndNegative,TRM_IrrationalAndReals
@@ -911,6 +933,7 @@ Uz kvadrāta $ABCD$ diagonāles $BD$ atlikts punkts $E$. Pierādīt, ka $ED \cdo
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_ParallelPerpendicular,TRM_AxialSymmetry
@@ -961,6 +984,7 @@ Vai var gadīties, ka tagad visi kaķi atrodas tieši: **(A)** $8$ rūtiņās; *
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_Counting
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_GraphConcept
@@ -1008,6 +1032,7 @@ Pierādīt, ka $9$ reizes lielāka skaitļa ciparu summa ir $9$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -1047,6 +1072,7 @@ Pierādīt, ka $AC$ ir paralēla ar $BD$!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1077,6 +1103,7 @@ Doti reāli skaiții $x$ un $y$, kuriem $xy^{3}+1=x+y^{3}$. Pierādīt, ka $y x^
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1118,6 +1145,7 @@ iekšējus punktus $P$ un $Q$, ka nogriežnu $AP, AQ, BP$ un $BQ$ garumi ir izsa
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * _questionType: QTY_ProveExistence
@@ -1168,6 +1196,7 @@ Atrast visus tādus veselu skaitlu pārus $(a ; b)$, kuriem izpildās vienādīb
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:PolynomialTransformations
 * _questionType: QTY_FindAll
@@ -1232,6 +1261,7 @@ Vai var gadīties, ka tagad visas vardes atrodas tieši: **(A)** $24$ rūtiņās
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1265,6 +1295,7 @@ $A$ un $E$ un $OB = OC$. Pierādīt, ka punkti $O$, $A$, $B$ un $C$ atrodas uz v
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1298,6 +1329,7 @@ Pierādīt, ka $\frac{x^{2}+y^{2}}{x^{2}-y^{2}}+\frac{x^{2}-y^{2}}{x^{2}+y^{2}}<
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1349,6 +1381,7 @@ Aprēķināt $EC$ garumu!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:2:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
@@ -1413,6 +1446,7 @@ $a+\operatorname{LKD}(a, b)=b+\operatorname{LKD}(b, c)=c+\operatorname{LKD}(c, a
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1457,6 +1491,7 @@ Vai iespējams, ka: **(A)** $n=2024$; **(B)** $n=2025$?
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionNonexistence
 * _questionType:A: QTY_DecideExistence
@@ -1519,6 +1554,7 @@ Pierādīt, ka $DH$ ir leṇka $EDF$ bisektrise!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1552,6 +1588,7 @@ Pierādīt, ka $\frac{x^{2}+y^{2}}{x^{2}-y^{2}}+\frac{x^{2}-y^{2}}{x^{2}+y^{2}}>
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1601,6 +1638,7 @@ $BD=1, DE=3$. Aprēķināt $EC$ garumu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
@@ -1643,6 +1681,7 @@ ja sākumā kastē ir: **(A)** $20$; **(B)** $2024$ konfektes?
 
 * questionType:A: QTY_ConstructProcedure
 * questionType:B: QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_FixedInvariant
 * _questionType:A: QTY_DecideWinner
@@ -1684,6 +1723,7 @@ Atrast visus pirmskaitlu pārus $(p;q)$, kuriem izpildās vienādība $p^{q}=q^{
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_FindAll

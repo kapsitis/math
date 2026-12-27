@@ -5,6 +5,7 @@ Naturālu skaitli sauc par simetrisku, ja, izlasot tā decimālo pierakstu no ot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -42,6 +43,7 @@ Andris izvēlējies $55$ dažādus naturālus skaitļus, no kuriem neviens nepā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -95,6 +97,7 @@ Trijstūrī $\triangle ABC$ zināms, ka $\angle BAC = 2\angle ACB$ un $AC > AB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -135,6 +138,7 @@ ir tieši trīs dažādas reālas saknes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -195,6 +199,7 @@ Kādu lielāko daudzumu skaitļu var izrakstīt rindā tā, lai katru $5$ pēc k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -237,6 +242,7 @@ kur $a$ – parametrs, bet $x$ – mainīgais.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -268,6 +274,7 @@ Dots, ka $a$ un $b$ ir naturāli skaitļi, pie tam $a$ nedalās ar $5$. Skaitļu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -329,6 +336,7 @@ Trijstūri $\triangle ABC$ un $\triangle MNL$ ir ievilkti vienā un tai pašā r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -357,6 +365,7 @@ Kvadrāts ar malas garumu $n$ sadalīts $n^2$ vienādās kvadrātiskās rūtiņ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -387,6 +396,7 @@ Katrā šaha galdiņa rūtiņā ierakstīts skaitlis, kas pēc moduļa (absolūt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -424,6 +434,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -449,6 +460,7 @@ Naturālu skaitļu virknē $a_1,a_2,\ldots$ pirmo locekli $a_1$ izvēlas patvaļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -480,6 +492,7 @@ No trijstūra $ABC$ malas $BC$ iekšēja punkta $D$ vilkti perpendikuli pret tai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -516,6 +529,7 @@ Cik ir labu virkņu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -586,6 +600,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -646,6 +661,7 @@ Vai eksistē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -674,6 +690,7 @@ Telpā doti $4$ punkti, kas neatrodas vienā plaknē. Cik ir trijstūra prizmu, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -700,6 +717,7 @@ Dots, ka $ABC$ – šaurleņķu trijstūris ar īsāko malu $AB$. No tā virsotn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -740,6 +758,7 @@ augšējā rindiņā pēc kārtas izrakstīti naturāli skaitļi no $1$ līdz $5
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -800,6 +819,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

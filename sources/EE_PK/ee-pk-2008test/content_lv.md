@@ -7,7 +7,8 @@ Ieraksti tukšajās rūtiņās skaitļus tā, lai pēc pēdējās darbības izpi
 <small>
 
 * answer:17, 20 un 5
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -25,7 +26,8 @@ Skaitlim $2008$ atbilst skaitlis $1000$, skaitlim $2009$ atbilst skaitlis $1001$
 <small>
 
 * answer:3016
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -41,7 +43,8 @@ Kärta iedomājās naturālu skaitli starp $150$ un $270$. Šī skaitļa ciparu 
 <small>
 
 * answer:199
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -57,7 +60,8 @@ Cik starp skaitļiem $100$ un $200$ ir tādu naturālu skaitļu, kuru pierakstā
 <small>
 
 * answer:36
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -72,8 +76,10 @@ Pēdējo divu gadu laikā $3$ mēneši ir bijuši aukstāki par normu, bet visi 
 
 <small>
 
-* answer:87,5%
-* questionType:ShortAnswer
+* answer:87.5
+* answerUnit:%
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -89,7 +95,8 @@ Digitālais pulkstenis $24$ stundu režīmā rāda stundas un minūtes (piemēra
 <small>
 
 * answer:19:59
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -105,7 +112,8 @@ Koordinātu plaknē dots punkts $A(-2; 3)$. Atrodi visus no tā atšķirīgos pu
 <small>
 
 * answer:$(-2; -3)$, $(2; -3)$ un $(2; 3)$
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -122,8 +130,10 @@ Meklējamie punkti ir tieši visi iespējamie punkta $A$ simetriskie attēli att
 
 <small>
 
-* answer:$75^\circ$
-* questionType:ShortAnswer
+* answer:75
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -140,8 +150,10 @@ Atrodi iekrāsotā apgabala precīzu laukumu, ja ārējā riņķa diametrs ir $2
 
 <small>
 
-* answer:$\frac{3\pi}{8}$ cm$^2$
-* questionType:ShortAnswer
+* answer:$\frac{3\pi}{8}$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -159,7 +171,8 @@ $1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6 \quad 7 \quad 8 \quad 9 \quad 10 \qua
 <small>
 
 * answer:1, 2, 3 un 4
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerMultiSelect
 
 </small>
 
@@ -177,7 +190,8 @@ Ieraksti tukšajās rūtiņās skaitļus tā, lai pēc pēdējās darbības izpi
 <small>
 
 * answer:$\frac{4}{9}$, $\frac{1}{3}$ un $\frac{2}{3}$
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -194,8 +208,9 @@ Skaitlim 2008 atbilst skaitlis 999, skaitlim 2010 atbilst skaitlis 1001 utt., k�
 
 <small>
 
-* answer:$3018$
-* questionType:ShortAnswer
+* answer:3018
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -210,8 +225,9 @@ Atrodi mazāko naturālo skaitli, kas, dalot ar 5, dod atlikumu 3 un, dalot ar 7
 
 <small>
 
-* answer:$23$
-* questionType:ShortAnswer
+* answer:23
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -226,8 +242,9 @@ Cik ir tādu divciparu naturālu skaitļu, kuru pierakstā ir cipars 1 vai cipar
 
 <small>
 
-* answer:$34$
-* questionType:ShortAnswer
+* answer:34
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -242,8 +259,9 @@ Cik veidos no 5 skolēniem var izvēlēties 3 dalībnieku komandu, ja divi no vi
 
 <small>
 
-* answer:$7$
-* questionType:ShortAnswer
+* answer:7
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -259,7 +277,8 @@ Lai izvēlētos komandu, no 5 skolēniem 2 jāatstāj ārpusē. Ir 3 varianti, k
 <small>
 
 * answer:$5$ mm
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -275,7 +294,8 @@ Riņķa līnija iet caur punktiem $A(-3;-3)$, $B(5;-3)$, $C(5;3)$ un $D(-3;3)$. 
 <small>
 
 * answer:$(1;0)$
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -292,8 +312,10 @@ Trijstūris $ABC$ ir taisnleņķa trijstūris ar taisno leņķi pie virsotnes $A
 
 <small>
 
-* answer:$22,5^\circ$
-* questionType:ShortAnswer
+* answer:22.5
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -310,8 +332,9 @@ Trapeces $ABCD$ pamati ir $AB$ un $CD$. Nogriežņi $AE$ un $BF$ ir perpendikul�
 
 <small>
 
-* answer:$\frac{2}{5}$
-* questionType:ShortAnswer
+* answer:2/5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -329,7 +352,8 @@ $1$    $2$    $3$    $4$    $5$    $6$    $7$    $8$    $9$    $10$    $11$    $
 <small>
 
 * answer:$1$, $2$ un $3$
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerMultiSelect
 
 </small>
 
@@ -345,7 +369,8 @@ Ar cik dažādiem naturāliem skaitļiem dalās skaitlis $\frac{2008^2 - 1907^2}
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -361,7 +386,8 @@ Atrodi reizinājuma $2^{2008} \cdot 5^{2011}$ ciparu summu.
 <small>
 
 * answer:8
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -379,7 +405,8 @@ Skaitlim $1000$ atbilst skaitlis $2008$, skaitlim $999$ atbilst skaitlis $2006$ 
 <small>
 
 * answer:-4008
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -395,7 +422,8 @@ Reizinājums $5 \cdot 6$ dalās ar $N$ naturāliem skaitļiem, reizinājums $5 \
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -411,7 +439,8 @@ Atrodi $x + 2y$, ja zināms, ka $3x + 2y = 14$ un $x + 6y = 22$.
 <small>
 
 * answer:9
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -426,8 +455,10 @@ Dots riņķis ar laukumu $4\pi\ \text{cm}^2$ un trijstūris ar tādu pašu lauku
 
 <small>
 
-* answer:$4\pi$ cm
-* questionType:ShortAnswer
+* answer:$4\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -444,8 +475,10 @@ Trijstūri $ABC$ un $PQR$ ir vienādmalu. Atrodi leņķa $CXY$ lielumu.
 
 <small>
 
-* answer:$40^\circ$
-* questionType:ShortAnswer
+* answer:40
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -465,7 +498,8 @@ Juku ir zīmogs, kura nospiedums parādīts pa kreisi. Kāds ir mazākais zīmog
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -482,8 +516,10 @@ Uz taisnleņķa trijstūra $ABC$ katetes $AC$ atzīmēts punkts $M$ tā, ka tas 
 
 <small>
 
-* answer:$35\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:35
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -501,7 +537,8 @@ $1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6 \quad 7 \quad 8 \quad 9 \quad 10 \qua
 <small>
 
 * answer:1, 2, 3, 4 un 5
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerMultiSelect
 
 </small>
 

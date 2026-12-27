@@ -9,6 +9,7 @@ Sauksim naturālu skaitli par interesantu, ja tas nesatur ciparu $0$ un tā pirm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -34,6 +35,7 @@ Uz galda atrodas $6$ pēc ārējā izskata vienādas monētas. Ir zināms, ka pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -58,6 +60,7 @@ Kvadrāts sastāv no $8 \times 8$ vienādām kvadrātiskām rūtiņām. Dažās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -86,6 +89,7 @@ Taisnstūris sastāv no $8 \times 10$ rūtiņām. Tajā jāizmitina $2$ suņi, d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -110,6 +114,7 @@ Kāds ir mazākais naturālais skaitlis $n$ ar īpašību: skaitļi $n$ un $2n$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -134,6 +139,7 @@ Pieņemsim, ka $n=134\ldots$ Tad $n$ ceturtais un piektais cipars ir $\geq 5$, u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -164,6 +170,7 @@ tā, lai katrai figūrai būtu vismaz $1$ mm gara kopēja robeža ar trim pārē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -190,6 +197,7 @@ Autobusā brauca $60$ skolēni. Lai kurus $5$ skolēnus no tiem izvēlētos, vis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -214,6 +222,7 @@ Kvadrātā, kas sastāv no $4 \times 4$ rūtiņām, ierakstīti visi naturālie 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -240,6 +249,7 @@ Jānim pēc tam būs jānokrāso katra vītne balta, zaļa vai sarkana. Vai, nek
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -268,6 +278,7 @@ Vai 2.zīm. ir attēloti funkciju grafiki?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -292,6 +303,7 @@ Pierādīt, ka $AB=BK$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -316,6 +328,7 @@ Plaknē doti $6$ punkti. Daži no tiem savienoti ar taisnes nogriežņiem. No ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -346,6 +359,7 @@ Parādiet, kā tas, kas izdara pirmo gājienu, var uzvarēt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +382,7 @@ Kādu lielāko daudzumu dažādu naturālu skaitļu, kas nepārsniedz $100$, var
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -394,6 +409,7 @@ Vienādojumam $x^2 - |p|x + |q| = 0$ ir $2$ dažādas saknes. Cik dažādu sakņ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -416,6 +432,7 @@ Andrim vajadzēja sareizināt divus dažādus divciparu skaitļus. Izklaidības 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +459,7 @@ ja $a$, $b$, $c$, $d$ ir dažādi Fibonači skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -468,6 +486,7 @@ Aprēķināt $\angle ACE$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -504,6 +523,7 @@ Vai tas ir iespējams, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -534,6 +554,7 @@ Dots, ka $q_1 q_2<0$. Pierādīt, ka vismaz vienam no vienādojumiem $x^2+p_1x+q
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -556,6 +577,7 @@ Pierādīt, ka katru trijstūri var sagriezt $5$ vienādsānu trijstūros.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -584,6 +606,7 @@ Dots, ka $x$, $y$, $z$ - naturāli skaitļi un katrs no skaitļiem $xy-z$, $xz-y
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -608,6 +631,7 @@ Pieciem vienādiem kubiem katram uz vienas skaldnes uzrakstīts burts $A$. Kubi 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -650,6 +674,7 @@ Pirmais rūķītis iedod $1$ dālderi otrajam. Pēc tam otrais iedod $2$ dālder
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -696,6 +721,7 @@ Vai noteikti $x+\frac{1}{x}>y+\frac{1}{y}$, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -723,6 +749,7 @@ Pierādīt, ka starp izspēlētajām spēlēm var izvēlēties $12$ tādas, kur�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -745,6 +772,7 @@ Katrs naturāls skaitlis nokrāsots vienā krāsā. Ir zināms: ja divu naturāl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -769,6 +797,7 @@ Trijstūrī $ABC$ dots, ka $\angle ABC=60^{\circ}$. Uz malas $AB$ ņemts punkts 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -805,6 +834,7 @@ Ja uz tāfeles uzrakstīti polinomi $f$ un $g$, tad tur drīkst uzrakstīt arī 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -833,6 +863,7 @@ Kāds mazākais daudzums no skaitļiem $a$, $b$, $c$, $d$ var būt $0$, ja zinā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -873,6 +904,7 @@ Dots, ka nenegatīvu skaitļu $x_1$, $x_2$, $x_3$, $\ldots$, $x_n$ summa ir $1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -910,6 +942,7 @@ Zināms, ka naturāls skaitlis $n$ dalās ar pirmskaitli $p$ un $p>\sqrt{n}$. Pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -936,6 +969,7 @@ Dots, ka $ABCDEF$ ir riņķī ievilkts regulārs sešstūris, bet $P$ - patvaļ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -972,6 +1006,7 @@ Pasaku mežā dzīvojošie rūķīši nodibinājuši $2002$ zinātniskas biedrī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -998,6 +1033,7 @@ Pierādīt, ka $\left|\sin^3 x+\cos^4 x\right|\leq 1$ visiem reāliem $x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1022,6 +1058,7 @@ Aplūkojam skaitļus $\frac{1}{2}$, $\frac{1}{3}$, $\frac{1}{4}$, $\ldots$, $\fr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1051,6 +1088,7 @@ Uz trijstūra $ABC$ malām $AB$ un $BC$ kā uz pamatiem ārpus $\Delta ABC$ kons
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1079,6 +1117,7 @@ Skaitļu virkni $a_1$, $a_2$, $a_3$, $\ldots$, veido sekojoši $a_1=0$; $a_2=1$;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1106,6 +1145,7 @@ Plaknē atzīmēti $n$ punkti, $n\geq 2$. Lielākais attālums starp diviem no t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

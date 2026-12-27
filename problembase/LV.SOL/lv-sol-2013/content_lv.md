@@ -6,6 +6,7 @@ Par katru grāmatu izmaksājamā honorāra lielums var atšķirties.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -32,6 +33,7 @@ Tirmantiņš ir izcepis dīvainas formas torti (skat. $1.$ zīm.) un vēlas to s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -58,6 +60,7 @@ Kādu dienu Robinsons izrēķināja, ka nākamajās $1000$ dienās ceturtdienu b
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -80,6 +83,7 @@ Septiņciparu skaitļa $A$ ciparu summa ir divciparu skaitlis $B$, kura ciparu s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -121,6 +125,7 @@ Noteikt, cik dažādos veidos no rūtiņas $A$ var nonākt rūtiņā $B$ (skat. 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -147,6 +152,7 @@ Ar kādu mazāko naturālo skaitli jāreizina skaitlis $315$, lai reizinājumā 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +179,7 @@ Vinnijs Pūks un Sivēntiņš ir sadalījuši savā starpā torti. Pēc abu daļ
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -195,6 +202,7 @@ Taisnstūrveida zemes gabala katras malas garums izsakāms veselā skaitā metru
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -232,6 +240,7 @@ $3.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -258,6 +267,7 @@ Mazākais naturālais skaitlis, kuru var izteikt kā piecu dažādu naturālu sk
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -284,6 +294,7 @@ Daļskaitļa skaitītājs un saucējs ir naturāli skaitļi, kuru summa ir $2012
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -306,6 +317,7 @@ Uzzīmē slēgtu lauztu līniju, kurai ir a) $6$, b) $7$ posmi un kas pati sevi 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -341,6 +353,7 @@ Rūtiņu lapā uzzīmēts taisnstūris, kura malas iet pa rūtiņu malām. Šī 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -369,6 +382,7 @@ Divos televīzijas kanālos vienlaicīgi sāka demonstrēt vienu un to pašu fil
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -392,6 +406,7 @@ Pieraksts $\overline{KLM}$ nozīmē, ka skaitlī ir $M$ vieni, $L$ desmiti un $K
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -416,6 +431,7 @@ Cik starp pirmajiem $2012$ naturālajiem skaitļiem ir tādi, kas nedalās ne ar
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -438,6 +454,7 @@ Uz tāfeles uzrakstīti $n$ ($n>1$) dažādi naturāli skaitļi. Lielākais no t
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -476,6 +493,7 @@ Kvadrātisku rūtiņu lapā atzīmētas piecas virsotnes $A$, $B$, $C$, $D$ un $
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -506,6 +524,7 @@ Tūrists pārgājienā pavadīja $4{,}5$ stundas. Katrā vienu stundu garā laik
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal,QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -535,6 +554,7 @@ Par blakus lauciņiem sauc lauciņus, kam ir kopīga mala.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -564,6 +584,7 @@ Pieci veseli skaitļi $a$, $b$, $c$, $d$ un $e$ ir pēc kārtas sekojoši aritm�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -626,6 +647,7 @@ Trijstūrī $ABC$ izvēlēts malas $AB$ iekšējs punkts $D$ un novilkts nogriez
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -652,6 +674,7 @@ Ar kādu lielāko skaitļa $2013$ pakāpi dalās skaitlis $1 \cdot 2 \cdot 3 \cd
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -674,6 +697,7 @@ Kvadrātveida tabulā ar izmēriem $5 \cdot 5$ rūtiņas katrā rūtiņā ir ier
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -703,6 +727,7 @@ Vai, zinot **tikai šo informāciju**, citplanētieši var viennozīmīgi noteik
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -727,6 +752,7 @@ Atrisināt veselos skaitļos vienādojumu $x^3+y^3-x^2y-xy^2+x^2-y^2-10=0$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -783,6 +809,7 @@ Taisnstūra $ABCD$ diagonāle $BD$ ir taisnstūra $BDEF$ mala. Punkts $C$ atroda
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -809,6 +836,7 @@ Pierādīt, ka izteiksmes $19\cdot 8^n+17$ vērtība nav pirmskaitlis nevienai v
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -847,6 +875,7 @@ Atrast visus naturālos skaitļus, kuros ir vairāk nekā četri cipari, kas bei
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -869,6 +898,7 @@ Tabulā ar izmēriem $4 \times 4$ rūtiņas katrā rūtiņā ir ierakstīts skai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -895,6 +925,7 @@ Pierādīt, ka nav tādas ģeometriskās progresijas, kas satur visus trīs skai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -921,6 +952,7 @@ Tātad nav tādas ģeometriskās progresijas, kas satur visus trīs skaitļus $1
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -947,6 +979,7 @@ Pierādīt, ka ir bezgalīgi daudz tādu naturālu skaitļu $k$, ka $11k-2$ ir s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -974,6 +1007,7 @@ Regulāra trijstūra režģa (skat. 7. zīm.) katra no desmit virsotnēm nokrās
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1002,6 +1036,7 @@ Pierādīt, ka bezgalīgā rūtiņu lapā var novilkt riņķa līniju, kuras iek
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1038,6 +1073,7 @@ Kāda ir izteiksmes $\frac{a}{b+1}+\frac{b}{a+1}$ mazākā iespējamā vērtība
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1066,6 +1102,7 @@ $8.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1100,6 +1137,7 @@ Naturālu skaitļu virknes pirmie trīs locekļi ir vienādi ar $1$, bet katrs n
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1126,6 +1164,7 @@ Lauka forma ir taisnstūris ar malu garumiem $4\ \mathrm{km}$ un $6\ \mathrm{km}
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1148,6 +1187,7 @@ Naturālu skaitli sauksim par *jokainu*, ja tā pieraksts sastāv tikai no cipar
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

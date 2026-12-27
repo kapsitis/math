@@ -9,6 +9,7 @@ Ar kādu ciparu beidzas skaitlis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -54,6 +55,7 @@ Griezumiem jāiet pa rūtiņu līnijām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -81,6 +83,7 @@ Griezumiem jāiet pa rūtiņu līnijām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -103,6 +106,7 @@ Kvadrātā ar izmēriem $3 \times 3$ rūtiņas ierakstīt katrā rūtiņā pa na
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +131,7 @@ Uzrādīt $8$ monētu komplektu, kuru izmantojot, var samaksāt jebkuru naudas s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -181,6 +186,7 @@ No Smaragda pilsētas uz Rubīna pilsētu ved ceļš $1996$ km garumā. Gar to u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -203,6 +209,7 @@ Vai kuba šķautnes var sanumurēt ar skaitļiem no $1$ līdz $12$ (katru šķau
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -249,6 +256,7 @@ Kādu lielāko daudzumu trijstūru var iezīmēt zīmējumā paredzētajā rež�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -273,6 +281,7 @@ Kvadrāts sastāv no $6 \cdot 6$ rūtiņām. Tas pilnībā pārklāts ar $18$ ta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -295,6 +304,7 @@ Septiņu dažādu naturālu skaitļu summa ir $100$. Pierādīt, ka no tiem var 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -325,6 +335,7 @@ Ierakstīt katrā no tukšajiem trijstūrīšiem zīmējumā vai nu “$+1$”, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -349,6 +360,7 @@ Cik ir dažādu monomu, kam koeficients ir $1$, pakāpe $7$ un kas satur mainīg
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -373,6 +385,7 @@ Mežā dzīvo $10$ rūķīši. Katru vakaru daži no viņiem sēž mājās, bet 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -419,6 +432,7 @@ Kāds lielākais malu skaits var būt daudzstūrim, kura visas malas iet pa zīm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -447,6 +461,7 @@ Kādu lielāko daudzumu naturālu skaitļu var uzrakstīt rindā tā, lai vienla
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -488,6 +503,7 @@ Dots, ka $x^2+7x=11$, $y^2+7y=11$ un $x\ne y$. Aprēķināt $(1+x)(1+y)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -520,6 +536,7 @@ Dalot $1\cdot 2$ ar $3$, $2\cdot 3$ ar $4$, $3\cdot 4$ ar $5$, atlikumā iegūst
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -542,6 +559,7 @@ Katra kuba skaldne sadalīta $4$ vienādos kvadrātiņos. Katrs kvadrātiņš no
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -564,6 +582,7 @@ Konferencē piedalās $10$ cilvēki; katrs pazīstams ar vismaz $5$ citiem. Pier
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -586,6 +605,7 @@ Kāds lielākais malu skaits var būt izliektam daudzstūrim, kura visu leņķu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -612,6 +632,7 @@ kopā ir tieši $3$ dažādas saknes? Vienādojumiem nav kopīgu sakņu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -636,6 +657,7 @@ Vienam diskriminantam jābūt nullei, tātad $a=9$ vai $a=\pm 5$. Šīs vērtīb
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -665,6 +687,7 @@ Kvadrāts sastāv no $6\cdot 6$ rūtiņām. Kādu mazāko daudzumu tādu "stūr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -701,6 +724,7 @@ $$p(p-c)=(p-a)(p-b)=S$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -735,6 +759,7 @@ Robots "Robis" prot paņemt no plaukta trīs blakus stāvošas grāmatas un tād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_ProveUniversal
@@ -760,6 +785,7 @@ Vai pastāv tādi pozitīvi skaitļi $a,b,c$, ka $a+b+c=a^2+b^2+c^2=1$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -782,6 +808,7 @@ Daudzstūris ievilkts riņķī. Visi tā leņķi savā starpā vienādi, bet sta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -806,6 +833,7 @@ Riņķa centrs atrodas daudzstūra iekšpusē. Savienojot to ar daudzstūra virs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindOptimal
@@ -835,6 +863,7 @@ Trīs vienādas riņķa līnijas iet caur punktu $C$; divas no tām (ar centriem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -863,6 +892,7 @@ Bērnudārza grupā ir $10$ bērni; katrs draudzējas tieši ar $5$ citiem. Pier
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -885,6 +915,7 @@ Dots, ka $x+y+z=0$. Pierādīt, ka $x^3+y^3+z^3=3xyz$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -911,6 +942,7 @@ Divas riņķa līnijas krustojas punktos $M$ un $N$. Uz vienas no tām ārpus ot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -943,6 +975,7 @@ Dots, ka $a$ un $b$ -- naturāli skaitļi. Zināms, ka eksistē tāds naturāls 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -977,6 +1010,7 @@ Regulāra trijstūra laukums ir $9\ \mathrm{cm}^2$. Caur tā centru novilkta tai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1013,6 +1047,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām; $33$ rūtiņās ievietots pa zvaig
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1043,6 +1078,7 @@ $$\sin^2 x+\cos^4 x \ge \frac{3}{4}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1068,6 +1104,7 @@ Dots, ka $n$ -- pirmskaitlis, $n>5$. Pierādīt, ka $n^4-5n^2+4$ dalās ar $45$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1098,6 +1135,7 @@ Vai 46.3.zīm. var būt attēlota daudzskaldņa paralēlā projekcija plaknē? (
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1127,6 +1165,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1166,6 +1205,7 @@ Katrs no $100$ studentiem atnāca uz kafejnīcu, brīdi tajā uzkavējās un aiz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

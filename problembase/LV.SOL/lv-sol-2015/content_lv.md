@@ -5,6 +5,7 @@ Rindā uzrakstīti veselie skaitļi $1$, $2$, $3$, $\ldots$, $2014$, katrs vienu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Kvadrāts sastāv no $3 \cdot 3$ vienādām rūtiņām. Vai tās visas var pārs
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -59,6 +61,7 @@ $1.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -82,6 +85,7 @@ b) Vai var atrast tādu skaitli, kas dalot ar $4$, dod atlikumu $1$, bet, dalot 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -106,6 +110,7 @@ Vai var uzzīmēt plaknē $7$ starus tā, lai katrs no tiem krustotu tieši divu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -136,6 +141,7 @@ $2.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -162,6 +168,7 @@ Apskatām $10$ dažādus skaitļus un visas to starpības (no lielākā skaitļa
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -187,6 +194,7 @@ Vai tā var uzzīmēt trīs patvaļīgas līnijas?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -219,6 +227,7 @@ Rūķīši uz grīdas ir uzzīmējuši spēļu laukumu un spēlējas ar dāvanā
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -251,6 +260,7 @@ Cik ir tādu funkciju, kurām definīcijas kopa sastāv no četriem elementiem: 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -277,6 +287,7 @@ Dots, ka $SA = SB = AN = BM = MN$ (skat. 4. zīm.). Aprēķināt $\angle ASB$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -319,6 +330,7 @@ b) Kāds mazākais skaits no šīm summām var būt pāra skaitļi?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence,QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -354,6 +366,7 @@ Turnīrā piedalās $10$ komandas, katrai ar katru jāizspēlē viena spēle. Va
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -376,6 +389,7 @@ Komandas izspēlēto spēļu skaits var būt tikai $0, 1, 2, \ldots, 9$ (desmit 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -406,6 +420,7 @@ Katrā mazajā trijstūrītī (skat. 6. zīm.) ierakstīts naturāls skaitlis no
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -440,6 +455,7 @@ $$3\cdot x(x+2\cdot y+1)(7\cdot y+1)?$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -473,6 +489,7 @@ $$MA\cdot MC+MB\cdot MD=AB^2.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -523,6 +540,7 @@ Kvadrātos ir ierakstīti skaitļi $1$, $2$, $3$, $4$, $5$, $6$ (skat. 7. zīm.)
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -553,6 +571,7 @@ Turnīra beigās katrs spēlētājs bija saņēmis vienādu punktu skaitu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -579,6 +598,7 @@ Izliektam četrstūrim novilktas visu astoņu ārējo leņķu bisektrises. Pier�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -621,6 +641,7 @@ Tabulas $3\times 3$ rūtiņās ierakstītas nulles. Vienā gājienā atļauts do
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -653,6 +674,7 @@ Deviņciparu naturāla skaitļa $n$ ciparu summa ir $3$. Kāda var būt $n^3$ ci
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -687,6 +709,7 @@ Trapeces diagonāles ir vienādas. Pierādīt, ka ap šo trapeci var apvilkt ri�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -717,6 +740,7 @@ b) labajā augšējā stūrī?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

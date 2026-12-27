@@ -6,6 +6,7 @@ $x^{2}+5y^{2}+4xy-6y+9 \geq 0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -43,6 +44,7 @@ $\sphericalangle ADE=12 \beta$. Aprēķināt $\beta$ lielumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_FindValue
@@ -80,6 +82,7 @@ ar $7$ un kura ciparu summa ir $K$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_ProveUniversal
@@ -121,6 +124,7 @@ ka vienas rūtiņas mala ir vienu vienību gara?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * _questionType: QTY_FindOptimal
@@ -153,6 +157,7 @@ Pierādīt, ka trijstūra augstumi nevar būt $19, 37$ un $41$ vienību gari!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -190,6 +195,7 @@ y^{2}=x+2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -244,6 +250,7 @@ $AB$ trīs vienāda garuma nogriežņos!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -293,6 +300,7 @@ ar $13$ un kura ciparu summa ir $K$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_ProveUniversal
@@ -327,6 +335,7 @@ izteikti centimetros. Aprēkināt šī trijstūra laukumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Equations, DOM_Area
 * _questionType: QTY_FindValue
@@ -411,6 +420,7 @@ diētas vienlaicīgi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerConditions
 * _questionType: QTY_FindOptimal
@@ -468,6 +478,7 @@ Vai eksistē tāds naturāls skaitlis, kuram vienlaikus izpildās šādas trīs 
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_PrimeFactors, DOM_IntegerEquations
 * _questionType: QTY_DecideExistence
@@ -499,6 +510,7 @@ Pierādīt, ka $AB=CD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -558,6 +570,7 @@ uzrakstītais skaitlis netiek nodzēsts)?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericGamesAndAlgorithms
 * _questionType: QTY_DecideExistence
@@ -595,6 +608,7 @@ izteikti centimetros. Aprēķināt šī trijstūra laukumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Equations, DOM_Area
 * _questionType: QTY_FindValue
@@ -679,6 +693,7 @@ naturālu skaitli reizinājums dalās ar $N^{2}$. Kuri skaitlļi nav amizanti?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindAll
@@ -719,6 +734,7 @@ Atrisināt reālos skaitļos vienādojumu $x^{2}-\cos x+1=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Equations
 * _questionType: QTY_FindAll
@@ -745,6 +761,7 @@ Pierādīt, ka $EF=\frac{|AD+BC-AB-CD|}{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -825,6 +842,7 @@ pirmskaitlis!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveUniversal
@@ -881,6 +899,7 @@ izteikti centimetros. Aprēķināt šī trijstūra laukumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Area, DOM_Equations
 * _questionType: QTY_FindValue
@@ -943,6 +962,7 @@ $3 \times 3$ rūtiņas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_GridCut, DOM_GridColoring
 * _questionType: QTY_ProveUniversal

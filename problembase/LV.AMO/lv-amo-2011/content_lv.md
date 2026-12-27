@@ -12,6 +12,7 @@ nav $0$. Atrodi visus iespējamos atrisinājumus!
 * topic:IntegerFactorization
 * method:1:MTH_ProcedureCaseSearch
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * subdomain:DOM_Cryptarithm
@@ -68,6 +69,7 @@ skaitļu summas būtu vienādas. Ir zināmi trīs rūtiņās ierakstītie skait�
 * topic:NumTheoryExprVariables
 * topic:AlgebraicTransformations
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * subdomain:DOM_MagicConfigurations
@@ -111,6 +113,7 @@ Parādi, kā kvadrātu var sadalīt vairākos platleņķa trijstūros!
 * topic:ConstructionsSmallMovements
 * topic:CircleInscribedAngles
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_CuttingCoversColoring
 * statementConcept:TRM_SquareFigure,TRM_Triangle
@@ -150,6 +153,7 @@ starpība ir
 * topic:GraphProblems
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -198,6 +202,7 @@ Parādi, kā to var izdarīt, ja
 * topic:TreeTraversalBacktracking
 * questionType:A: QTY_ConstructExample
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: medium
@@ -231,6 +236,7 @@ $$a \cdot b \cdot(a+b)=20102011?$$
 
 * topic:IntegerFactorization
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_EquationConcept
 * method:1:MTH_ModularParity
@@ -267,6 +273,7 @@ kungiem. Cik starp šiem pensionāriem ir kungu un cik - kundžu?
 
 * topic:BipartiteGraphs
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_EquationSystem,TRM_DivisibilityRelation,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -303,6 +310,7 @@ atrast nevienu pilnībā baltu taisnstūri ar izmēriem $1 \times 3$ rūtiņas
 
 * topic:ExhaustionMethod
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -350,6 +358,7 @@ Vai, vairākkārt veicot šādus gājienus, var iegūt tabulu, kāda attēlota 4
 
 * topic:InvariantRemainder
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity
@@ -388,6 +397,7 @@ vienāds konfekšu skaits. Cik konfekšu sākumā bija katrai no māsām?
 
 * topic:AlgebraicTransformations
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_VariableExpression,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -437,6 +447,7 @@ Atrodi visus šos skaitļus!
 
 * topic:PrimesDistribution
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Cryptarithm
 * statementConcept:TRM_PrimeNumbers
@@ -504,6 +515,7 @@ pilsētā $B$ ierasties vienlaicīgi ar to, ja sarkanās automašīnas ātrums b
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * solutionConcept:1:TRM_DirectProportion,TRM_LinearEquation
@@ -550,6 +562,7 @@ dalot ar $2011$, atlikumā iegūst $3$.
 * topic:ArithmeticSeriesDivisibility
 * topic:ChineseRemainderTheorem
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Congruences
 * statementConcept:TRM_DivisionWithRemainder
@@ -582,6 +595,7 @@ kā to var izdarīt!
 
 * statementConcept:TRM_SquareFigure,TRM_Rectangle
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_PositiveIntegers,TRM_Rectangle,TRM_SquareFigure
@@ -614,6 +628,7 @@ vienas krāsas punktus, starp kuriem attālums centimetros ir vesels skaitlis.
 
 * statementConcept:TRM_PointLineSegmentRay,TRM_LengthDistance,TRM_WholeIntegers
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * method:1:MTH_PigeonholeBasic
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
@@ -654,6 +669,7 @@ nemainot to secību, ievieto aritmētisko darbību zīmes ("+", "-", " $\cdot$ "
 * topic:AlgorithmsOnSyntaxTrees
 * questionType:A: QTY_ConstructExample
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * seeAlso:LV.AMO.2010.8.1
 * subdomain:DOM_ExpressionBuilding
@@ -688,6 +704,7 @@ $MK,\ ML,\ MP$ un $MR$ viduspunkti, ir kvadrāts.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_QuadrilateralFamilies,TRM_CentralSymmetry,TRM_ParallelPerpendicular
@@ -726,6 +743,7 @@ vienādas. Nosaki visas iespējamās šo summu vērtības.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem
@@ -778,6 +796,7 @@ dalās ar **(A)** $17$; **(B)** $23$?
 * topic:CanonicalFactorization
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * statementConcept:TRM_DivisibilityRelation
@@ -836,6 +855,7 @@ spēlētājiem, pareizi spēlējot, uzvarēs? Apraksti, kā uzvarētājam jārī
 
 * topic:GameInvariant
 * questionType:QTY_Decide,QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumericGamesAndAlgorithms
 * method:1:MTH_ProcedureGameStrategy
@@ -880,6 +900,7 @@ $$\frac{1}{x^{2}+24}+\frac{1}{y^{2}+24}=\frac{2}{xy+24}$$
 
 * statementConcept:TRM_PositiveIntegers,TRM_OrderedPair
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_EquationSystem
@@ -934,6 +955,7 @@ $\sphericalangle BAC=\sphericalangle BMN$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_ParallelPerpendicular
@@ -975,6 +997,7 @@ racionāla sakne?
 
 * statementConcept:TRM_EquationConcept
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Equations
 * solutionConcept:1:TRM_QuadraticEquation,TRM_RationalNumbers,TRM_VariableExpression,TRM_ExistenceVsUniversal
@@ -1011,6 +1034,7 @@ ka katrs no tiem ir izsakāms kā divu naturālu skaitļu kvadrātu starpība?
 
 * statementConcept:TRM_PerfectSquares,TRM_DifferenceConcept
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_DivisibilityRelation
@@ -1052,6 +1076,7 @@ nevar, izpildot tikai atļautos gājienus?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom,Comb
 * subdomain:DOM_MakingMoves
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
@@ -1091,6 +1116,7 @@ sekojošu naturālu skaitļu summu? Saskaitāmo secība nav svarīga.
 * seeAlso:LV.AMO.2010.10.4
 * statementConcept:TRM_SumConcept,TRM_ConsecutiveIntegers
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1127,6 +1153,7 @@ laukumu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1160,6 +1187,7 @@ $$\left\{\begin{array}{l}
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1236,6 +1264,7 @@ riņķa līniju $19$ lokos. Pierādīt, ka ir loks, kurš nepārsniedz $2^{\circ
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1276,6 +1305,7 @@ Vai šo *torni* var salikt no
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1321,6 +1351,7 @@ dotajām virknēm!
 * statementConcept:TRM_ArithmeticProgression,TRM_NumberSequence
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_ProveUniversal
@@ -1383,6 +1414,7 @@ Pierādīt, ka $QXOY$ ir taisnstūris.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1418,6 +1450,7 @@ rūtiņu malām, taisnstūri var būt novietoti gan horizontāli, gan vertikāli
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Geom,Comb
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindValue
@@ -1462,6 +1495,7 @@ $$\begin{aligned}
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1503,6 +1537,7 @@ ir pirmskaitlis?
 
 * statementConcept:TRM_CircleAndDisk,TRM_PrimeNumbers
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1542,6 +1577,7 @@ katrā grupā aprēķināta tajā ietilpstošo skaitļu summa. Vai var būt, ka
 * statementConcept:TRM_SumConcept,TRM_PrimeNumbers
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1594,6 +1630,7 @@ Atrodi izteiksmes $\sin ^{38} x+\cos ^{38} x$ vislielāko un vismazāko vērtīb
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal
@@ -1662,6 +1699,7 @@ $BM=CO$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1714,6 +1752,7 @@ trijstūra virsotnēs un nekādi pieci no tiem neatrastos vienā plaknē?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1738,6 +1777,7 @@ $$x^{y}+y^{x}+x+y<1+\frac{1}{2011}$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

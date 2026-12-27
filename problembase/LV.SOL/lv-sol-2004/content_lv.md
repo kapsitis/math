@@ -5,6 +5,7 @@ Kvadrāts sastāv no $3\cdot 3$ rūtiņām. Katrā rūtiņā ierakstīts kāds s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Andris uzrakstīja rindā citu aiz cita $6$ skaitļus. Pirmos divus viņš izvē
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -52,6 +54,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -74,6 +77,7 @@ Pierādīt, ka eksistē tāds četrciparu skaitlis, kas dod atlikumu $3$, dalot 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -102,6 +106,7 @@ Vai $1$.zīm. attēloto režģi var salikt no tādām figūrām, kāda parādīt
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -128,6 +133,7 @@ Vai a) $10$, b) $11$ pēc kārtas ņemtu veselu skaitļu summa var būt $0$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +161,7 @@ $3.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -177,6 +184,7 @@ Doti $100$ zelta gabali, kuru masas ir $1\text{g}$, $2\text{g}$, $3\text{g}$, $4
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -200,6 +208,7 @@ Vai eksistē $10$ dažādi naturāli skaitļi ar īpašību: lai kā tos sadalī
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -225,6 +234,7 @@ Pierādīt: ir tādas trīs lampas, kas visas savienotas ar lentām cita ar citu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -250,6 +260,7 @@ Cik dažādu funkciju grafiki, kas ir taisnes nogriežņi vai lauztas līnijas, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -274,6 +285,7 @@ Vai noteikti uz taisnēm var izvēlēties virzienus tā, lai izpildītos īpaš�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -297,6 +309,7 @@ Vai noteikti uz taisnēm var izvēlēties virzienus tā, lai izpildītos īpaš�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -323,6 +336,7 @@ Kādā klasē ir $25$ skolēni. Sauksim skolēnu par noslēgtu, ja viņam klasē
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -345,6 +359,7 @@ Vai eksistē tādi naturāli skaitļi $a$, $b$, $c$, $d$, ka no $15$ skaitļiem:
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -370,6 +385,7 @@ Vai $\sqrt{3+\sqrt{8}}+\sqrt{7-\sqrt{40}}$ lielāks, mazāks vai vienāds ar $\s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -392,6 +408,7 @@ Apaļa ezera krastā atrodas $4$ pilsētas $A$, $B$, $C$, $D$ (tieši šajā sec
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -420,6 +437,7 @@ Uz tāfeles uzrakstīti $2003$ vieninieki. Ar vienu gājienu atļauts izvēlēti
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +460,7 @@ Izliektā $4$-stūrī $ABCD$ pastāv vienādība $\angle BAD=\angle CDA$. Malu $
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -468,6 +487,7 @@ Rindā uzrakstīti naturāli skaitļi no $1$ līdz $100$ ieskaitot, katrs tieši
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -501,6 +521,7 @@ Vai 5.zīm var būt attēloti funkciju $y=x^2+px+q$ un $y=qx+1$ grafiki?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -523,6 +544,7 @@ Dots, ka $p$ un $q$ – reāli skaitļi un vienādojumam $x^4+px+q=0$ ir reāla 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -545,6 +567,7 @@ Atrodiet mazāko pozitīvo veselo skaitli $x$ ar īpašību: $x^2-1$ dalās gan 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -569,6 +592,7 @@ Uz trijstūra ABC malas AB ņemts tāds punkts M, ka $AB=3\cdot AM$. Ir zināms,
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -595,6 +619,7 @@ Kvadrāts sastāv no $10\cdot 10$ rūtiņām. Desmit rūtiņas nokrāsotas melna
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -622,6 +647,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -656,6 +682,7 @@ Riņķī ar rādiusu $R$ ievilkts regulārs $14$-stūris $A_1A_2\ldots A_{14}$. 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -682,6 +709,7 @@ Naturālam skaitlim $n$ ir tādi divi dažādi naturāli dalītāji $a$ un $b$, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -704,6 +732,7 @@ Aļģirds un Benedikts katrs uzrakstīja vairākus naturālus skaitļus. Katrs n
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -726,6 +755,7 @@ Funkcija $f(x,y)$ definēta veseliem pozitīviem $x$ un $y$, un tās vērtības 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

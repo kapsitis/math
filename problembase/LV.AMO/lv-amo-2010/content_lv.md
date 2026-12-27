@@ -15,6 +15,7 @@ Kāds varēja būt **(A)** mazākais iegūtais skaitlis;
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -61,6 +62,7 @@ pa rūtiņu malām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -95,6 +97,7 @@ skaitļu summas būtu vienādas. Ir zināmi trīs rūtiņās ierakstītie skait�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem
 * _readingDifficulty: low
@@ -152,6 +155,7 @@ komplektā ir tieši viens kauliņš.)
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Tiling
 * _readingDifficulty: high
@@ -223,6 +227,7 @@ tieši $6$ balti kaimiņi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_Coloring,TRM_FiniteSet,TRM_LatticeGrid
 * _readingDifficulty: high
@@ -254,6 +259,7 @@ reizes lielāks par mazāko. Atrodi šos skaitļus!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_FiniteSequenceArrangement,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -300,6 +306,7 @@ cipariem!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_DivisibilityRelation
 * _readingDifficulty: medium
@@ -338,6 +345,7 @@ Figūras var būt arī pagrieztas vai apgrieztas "uz mutes".
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_AuxiliaryColoring,MTH_ModularParity
@@ -386,6 +394,7 @@ Vai, vairākkārt veicot šādus gājienus, var iegūt tabulu, kāda attēlota 9
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_WholeIntegers,TRM_StateSpaceProcess
@@ -425,6 +434,7 @@ Nosaki, kāda ir mazākā iespējamā $n$ vērtība, pie kuras iespējams to izd
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity,TRM_Tuple
@@ -483,6 +493,7 @@ Atrodi visus šos skaitļus!
 * statementConcept:TRM_PrimeNumbers
 * subdomain:DOM_NumericSets
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * method:1:MTH_ProcedureCaseSearch
 * method:2:MTH_ProcedureCaseSearch
 * domain:NT
@@ -542,6 +553,7 @@ Vai var gadīties, ka $AB>AC$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle
 * _readingDifficulty: medium
@@ -596,6 +608,7 @@ Pietiek parādīt vienu veidu, kā to var izdarīt.
 * topic:LinearSystemsApplications
 * topic:TreeTraversalBacktracking
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers
@@ -639,6 +652,7 @@ izmestas.)
 * seeAlso:LV.AMO.2009.7.5
 * topic:InvariantRemainder
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InvariantFixed
 * method:2:MTH_InvariantFixed
@@ -690,6 +704,7 @@ rūķīšiem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_FiniteSequenceArrangement
 * _readingDifficulty: high
@@ -742,6 +757,7 @@ Vai to var izdarīt?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -777,6 +793,7 @@ vismaz astoņi būs savā starpā atšķirīgi!
 * topic:NumTheoryExprForConcepts
 * topic:ExhaustionMethod
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSet,TRM_CartesianProduct
 * solutionConcept:2:TRM_PositiveIntegers
@@ -850,6 +867,7 @@ kvadrāts. Pierādi, ka $BDFH$ arī ir kvadrāts!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies
 * _readingDifficulty: medium
@@ -927,6 +945,7 @@ pieejami tikai:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_LinearEquation
@@ -997,6 +1016,7 @@ turnīra noslēgumā ir visvairāk punktu.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet,TRM_RationalNumbers
 * _readingDifficulty: medium
@@ -1038,6 +1058,7 @@ iespējams izdarīt, ja
 * statementConcept:TRM_PrimeNumbers,TRM_SumConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_CountingDouble
 * solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_SetPartition,TRM_EvenOddParity
@@ -1081,6 +1102,7 @@ vienlaicīgi gan $AB$, gan $CD$ viduspunkts!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Alg
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_QuadraticFunction,TRM_CoordinatePlane
 * _readingDifficulty: high
@@ -1157,6 +1179,7 @@ $d(n)$.
 * statementConcept:TRM_DivisorsSet
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_EvenOddParity,TRM_PrimeNumbers
 * _readingDifficulty: medium
@@ -1201,6 +1224,7 @@ Piemēram, skaitlis $19$ ierakstīts ceturtajā rindā, trešajā kolonnā.
 
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_LatticeGrid,TRM_NumberSequence,TRM_OrderedPair
@@ -1263,6 +1287,7 @@ nevar, izpildot tikai atļautos gājienus?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
@@ -1300,6 +1325,7 @@ $$\frac{x_{1}+x_{3}}{x_{1}+x_{2}}+\frac{x_{2}+x_{4}}{x_{2}+x_{3}}+\frac{x_{3}+x_
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1334,6 +1360,7 @@ $AB,\ AC$ un $BC$ ir mazāki par $1$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1377,6 +1404,7 @@ attiecība in $7:4$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1429,6 +1457,7 @@ sekojošu naturālu skaitļu summu? Saskaitāmo secība nav svarīga.
 * topic:CanonicalFactorization
 * topic:ExhaustionMethod
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_SumConcept,TRM_ConsecutiveIntegers
 * _questionType: QTY_FindValue
@@ -1483,6 +1512,7 @@ no žoga formas!
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindValue
@@ -1541,6 +1571,7 @@ dotajām virknēm!
 * statementConcept:TRM_ArithmeticProgression,TRM_NumberSequence
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_ProveUniversal
@@ -1618,6 +1649,7 @@ reālos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1658,6 +1690,7 @@ garums ir $2a$. Nosaki $ABCD$ laukumu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1698,6 +1731,7 @@ tas, kurš izdara otro gājienu?
 
 * statementConcept:TRM_DivisorsSet
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1766,6 +1800,7 @@ $2^{k}$ ir *sakarīgs*!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1807,6 +1842,7 @@ vērtību!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1861,6 +1897,7 @@ $AQ^{2}+PB^{2}=PQ^{2}$ Pierādi, ka $AC \cdot BC=2MC \cdot KC$!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1900,6 +1937,7 @@ skaits.)
 
 * statementConcept:TRM_ArithmeticProgression,TRM_DivisorsSet
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1931,6 +1969,7 @@ $$2\left(ah_{a}+bh_{b}+ch_{c}\right) \leq\left(ah_{b}+ah_{c}+bh_{a}+bh_{c}+ch_{a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1965,6 +2004,7 @@ tādu $n$, ka, pareizi spēlējot, otrais spēlētājs uzvar!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

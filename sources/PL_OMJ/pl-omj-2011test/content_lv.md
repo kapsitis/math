@@ -11,7 +11,8 @@ Eksistē tāda prizma, kuras šķautņu skaits ir vienāds ar
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -37,7 +38,8 @@ Eksistē 2011 tādi dažādi pirmskaitļi, ka
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -63,7 +65,8 @@ Skaitļi $a$, $b$, $c$ ir kāda trijstūra malu garumi, un $(a-b)(b-c)(c-a)=0$. 
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -87,7 +90,8 @@ Prece $X$ kļuva dārgāka par 20%, bet prece $Y$ kļuva dārgāka par 50%, un r
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -123,7 +127,8 @@ Pozitīvie skaitļi $a$, $b$ apmierina nosacījumu $a+b=1$. No tā izriet, ka
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -149,7 +154,8 @@ Veselie skaitļi $x$ un $y$ ir pozitīvi, un to summa ir skaitlis, kas dalās ar
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -173,7 +179,8 @@ Trijstūrī $ABC$ augstumi $AE$ un $BF$ ir vienādi. No tā izriet, ka
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -205,7 +212,8 @@ Pozitīvam veselam skaitlim $n$ ir tieši trīs dažādi pozitīvi dalītāji. N
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -235,7 +243,8 @@ Katras no divām šaurleņķa trijstūra malām garums ir 2. No tā izriet, ka
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -267,7 +276,8 @@ Starp jebkuriem pieciem dažādiem veseliem skaitļiem eksistē tādi divi, kuru
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -293,7 +303,8 @@ Taisnstūris $ABCD$ atrodas kvadrātā ar malas garumu 1, un neviens no punktiem
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -323,7 +334,8 @@ Doti tādi pozitīvi reāli skaitļi $a$, $b$, ka skaitļi $a^2+b^2$ un $ab$ ir 
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -355,7 +367,8 @@ Dots trijstūris $ABC$, kurā $\angle ACB=40^\circ$. Punkts $P$ atrodas trijstū
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -411,7 +424,8 @@ Skaitlis $\sqrt{3-2\sqrt2}-\sqrt2$ ir
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -437,7 +451,8 @@ Dota piramīda ar pāra skaitu virsotņu, kuras visas šķautnes ir vienāda gar
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

@@ -5,6 +5,7 @@ Apskatām pirmo $1990$ naturālu skaitļu kopu $S=\{1; 2; 3; \ldots; 1990\}$. Ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Uz tāfeles uzrakstīti četri pozitīvi skaitļi $a$, $b$, $c$, $d$, turklāt z
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -57,6 +59,7 @@ Pierādīt, ka kvadrātu var sagriezt trīs līdzīgos četrstūros, starp kurie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -85,6 +88,7 @@ Starp izliekta piecstūra $ABCDE$ malām un diagonālēm nav savstarpēji paral�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -115,6 +119,7 @@ Vai var atrast četrus tādus naturālus skaitļus, lai, katru divu reizinājuma
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -139,6 +144,7 @@ Uz leņķa malām ņemti punkti $M$ un $N$, kas atšķiras no virsotnes (katrs u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -161,6 +167,7 @@ Atrisināt naturālos skaitļos vienādojumu $7^x-3\cdot 2^y=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -210,6 +217,7 @@ Doti $7$ vektori. Katru $3$ vektoru summas garums vienāds ar $4$ pārējo vekto
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -260,6 +268,7 @@ Dots, ka $x^2+y^2+z^2=2$. Pierādīt, ka $x+y+z\le xyz+2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -302,6 +311,7 @@ Telpā atzīmēti $n$ punkti, $n\ge 4$. Nekādi $4$ no tiem neatrodas vienā pla
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -340,6 +350,7 @@ $$f(x)\le Ax+B$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -370,6 +381,7 @@ Plaknē doti $n$ punkti, $n\ge 3$. Atrodam visus attālumus starp diviem no tiem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -404,6 +416,7 @@ Vai eksistē tāda punktu kopa telpā, ka katra plakne satur tikai galīgu skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +455,7 @@ Kvadrāts sastāv no $n\times n$ rūtiņām un izkrāsots šaha galdiņa kārtī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -470,6 +484,7 @@ $A$ ir bezgalīga naturālu skaitļu kopa. Katrs $A$ elements ir ne vairāk kā 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

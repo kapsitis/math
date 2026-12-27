@@ -5,6 +5,7 @@
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +54,7 @@ Dots naturāls skaitlis $a>2$. Pierādīt, ka eksistē tikai galīgs skaits tād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -105,6 +107,7 @@ Aprēķināt izteiksmes $2^0\cdot x_0+2^1\cdot x_1+\cdots+2^{1993}\cdot x_{1993}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -166,6 +169,7 @@ Turnīrā piedalās $n$ komandas, $n\geq 2$. Katra spēlē ar katru tieši vienu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -228,6 +232,7 @@ Atrast visas šādas funkcijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll

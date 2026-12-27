@@ -5,6 +5,7 @@ Vai visu veselo pozitīvo skaitļu summa no $1$ līdz $1988$ ieskaitot ir pāra 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Uzrakstīt decimāldaļskaitli, kura ciparu summa ir tieši $20$ un kas atšķir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ Vai ar diviem cipariem "$1$" un četriem cipariem "$0$" var uzrakstīt skaitli, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +74,7 @@ Dots, ka $a+b=10$, $c+d=10$, $e+f=10$. Aprēķināt izteiksmes $ac+de+bd+ce+bc+d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +105,7 @@ Piezīme: katru kvadrātu krāso vienā krāsā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -126,6 +131,7 @@ Sakārtot pēc lieluma skaitļus $\frac{16}{17};\ \frac{442}{439};\ \frac{11}{12
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -154,6 +160,7 @@ Atrast naturālu skaitli, kuram ir tieši
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -182,6 +189,7 @@ Plaknē novilkts stars ar sākumpunktu $O$. Andris sāk pakāpeniski zīmēt cit
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -204,6 +212,7 @@ Pa apli stāv $1001$ cilvēks. Katrs nosauc naturālu skaitli. Pēc tam katrs sa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -226,6 +235,7 @@ Andris iedomājies vienu no skaitļiem $1;\ 2;\ 3$. Juris drīkst viņam uzdot j
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -252,6 +262,7 @@ Koordinātu plaknē atzīmēti visi tie punkti $(x, y)$, kuru koordinātas apmie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -274,6 +285,7 @@ Sadalīt izteiksmi $a^9+b^9$ trijos reizinātājos ar veseliem koeficientiem.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -296,6 +308,7 @@ Viena trijstūra divas malas un augstums no to kopējās virsotnes attiecīgi vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -320,6 +333,7 @@ Klasē katra meitene draudzējas ar $10$ zēniem un katrs zēns - ar $10$ meiten
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -342,6 +356,7 @@ Izliekta sešstūra virsotnes nokrāsotas sarkanas. Kāds ir mazākais zilo punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -364,6 +379,7 @@ Dots, ka $a>b$ un $x>y$. Pierādīt, ka $ax+by>ay+bx$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -387,6 +403,7 @@ Rūtiņas malas garums ir $1$. Rūtiņu lapā novilktas divas paralēlas taisnes
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -411,6 +428,7 @@ Pierādīt, ka tās periods nesatur vairāk kā $b-1$ ciparus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -433,6 +451,7 @@ Vai eksistē tāds trijstūris, kuram visas malas ir dažādas un kuru var sagri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -461,6 +480,7 @@ Kāds ir mazākais iespējamais rūtiņu skaits, kas pēc pārvietošanās palie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -487,6 +507,7 @@ Dots, ka skaitļi $a_1$, $a_2$, $a_3$, $\ldots$, $a_n$ veido aritmētisku progre
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -511,6 +532,7 @@ Dots, ka $x>1$, $x$ - naturāls skaitlis. Pierādīt, ka skaitlim $x^{12}-1$ ir 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -533,6 +555,7 @@ Dots izliekts četrstūris $ABCD$. Uz tā malām $AB$, $BC$, $CD$ un $DA$ atzīm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -555,6 +578,7 @@ Dots, ka $a^5-a^3+a=2$. Pierādīt, ka $a^6>3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -579,6 +603,7 @@ Pierādīt, ka no galvaspilsētas var aizlidot uz Tullu (varbūt ar pārsēšano
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -601,6 +626,7 @@ Dots, ka $\sin x=\sin 2x$. Vai no tā var secināt, ka $\sin x=\sin 3x$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -623,6 +649,7 @@ Izliektā sešstūrī $ABCDEF$ no sešu trijstūru $ABC$, $BCD$, $CDE$, $DEF$, $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -645,6 +672,7 @@ Pierādīt, ka katrā bezgalīgā decimāldaļā var tā pārkārtot ciparus, la
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -667,6 +695,7 @@ Rūtiņu lapā uzzīmēta riņķa līnija ar rādiusu $R$ un ar centru kādas r�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -689,6 +718,7 @@ Dots, ka $x$ un $y$ - racionāli skaitļi un $x^5+y^5=2x^2y^2$. Pierādīt, ka $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -719,6 +749,7 @@ $$(f_1 \cdot f_2 \cdot f_3 \cdot f_4)' = f_1' \cdot f_2 \cdot f_3 \cdot f_4 + f_
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -741,6 +772,7 @@ Dots, ka $a+b=1$, $a \geq 0$, $b \geq 0$. Atrast izteiksmes $ab^2$ lielāko iesp
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -767,6 +799,7 @@ Vai eksistē tāds izliekts daudzskaldnis ar $8$ skaldnēm, kura visas skaldnes 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -791,6 +824,7 @@ Izliektā piecstūrī $ABCDE$ punkti $M$, $K$, $N$, $L$ ir attiecīgi malu $AB$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -821,6 +855,7 @@ Rūtiņu lapā uzzīmēts daudzstūris, kura visas virsotnes atrodas rūtiņu vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -845,6 +880,7 @@ Vai eksistē tāds $x$, ka trīs no skaitļiem $\sin x$; $\cos x$; $\operatornam
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -871,6 +907,7 @@ Dots, ka summa $1+2+3+\ldots+(n-1)+n$ dalās ar $1988$. Atrast
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindOptimal
@@ -896,6 +933,7 @@ $$x_1^3+x_2=x_2^3+x_3=x_3^3+x_4=x_4^3+x_5=x_5^3+x_1=10.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -920,6 +958,7 @@ Regulāra trijstūra $ABC$ iekšpusē izraudzīti divi punkti $M$ un $N$. Vai no
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -942,6 +981,7 @@ Dotas regulāra $1988$-stūra virsotnes. Uzzīmēta slēgta lauzta līnija ar $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

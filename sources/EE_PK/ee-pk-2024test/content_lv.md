@@ -7,7 +7,8 @@ $987 + 654 + 321 - 876 - 543 - 210 =$
 <small>
 
 * answer:333
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -25,7 +26,8 @@ Pierakstā $2024*$ zvaigznīti aizstāj ar vienu ciparu tā, lai iegūtais piecc
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -40,8 +42,10 @@ Zvaigznītes vietā neder pāra cipari un $5$, jo skaitlis nedrīkst dalīties n
 
 <small>
 
-* answer:14 eiro
-* questionType:ShortAnswer
+* answer:14
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -57,7 +61,8 @@ Viens zēns un dažas meitenes apēda krekeru paciņu, kurā sākumā bija 150 k
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -75,7 +80,8 @@ Taisnstūris sadalīts 6 mazos taisnstūros. No tiem 3 mazo taisnstūru perimetr
 <small>
 
 * answer:9
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -92,8 +98,10 @@ Zīmējumā blakus ir divi vienādsānu trijstūri, kuru pamati atrodas uz viena
 
 <small>
 
-* answer:40°
-* questionType:ShortAnswer
+* answer:40
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -111,7 +119,8 @@ Uz skaitļu ass atzīmēti punkti $A(20)$, $B(24)$ un $C$. Punkts $C$ atrodas tr
 <small>
 
 * answer:23, 26
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -131,7 +140,8 @@ $$
 <small>
 
 * answer:48
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -159,7 +169,8 @@ jāieliek trīs plus zīmes tā, lai iegūtās izteiksmes vērtība būtu mazāk
 <small>
 
 * answer:927
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -175,7 +186,8 @@ Trīs naturāli skaitļi attiecas kā $2 : 3 : 4$, un to vidējais aritmētiskai
 <small>
 
 * answer:52
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -191,7 +203,8 @@ Kevins paņēma sev $\frac{2}{3}$ no kārbā bijušajiem mandarīniem. Liisa pa�
 <small>
 
 * answer:48
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -207,7 +220,8 @@ Koordinātu plaknē uzzīmēts paralelograms $ABCD$, kura trīs virsotnes ir $A(
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -228,8 +242,10 @@ Trijstūrī $ABC$ novelk bisektrisi $CL$. Zināms, ka leņķu $ACL$ un $CAL$ lie
 
 <small>
 
-* answer:$70^\circ$
-* questionType:ShortAnswer
+* answer:70
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -263,7 +279,8 @@ Cik dažādu iespēju ir vārdā TOSIN pārkārtot burtus tā, lai neviens burts
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -281,7 +298,8 @@ $(789 : 3 + 789 : 6) : (789 : 12) =$
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -297,7 +315,8 @@ Reizinot no cipariem $A$, $B$ un $C$ veidotu trīsciparu skaitli ar viencipara s
 <small>
 
 * answer:18
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -312,8 +331,9 @@ Pieņemsim, ka $a$, $b$ un $c$ ir pozitīvi skaitļi. Skaitlis $a$ ir 3 reizes m
 
 <small>
 
-* answer:1,25
-* questionType:ShortAnswer
+* answer:1.25
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -329,7 +349,8 @@ Divās kastītēs kopā ir 120 mellenes. Zināms, ka 20% no vienas kastītes mel
 <small>
 
 * answer:30
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -344,8 +365,10 @@ Uz šaurleņķa trijstūra $ABC$ augstuma $CL$ atzīmēts punkts $K$. Zināms, k
 
 <small>
 
-* answer:36 cm²
-* questionType:ShortAnswer
+* answer:36
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -366,8 +389,10 @@ Blakus esošo vienādsānu trijstūru $ABC$ un $BCD$ virsotnes leņķu $ACB$ un 
 
 <small>
 
-* answer:15°
-* questionType:ShortAnswer
+* answer:15
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -383,7 +408,8 @@ Skaitļus $x$ un $y$ izvēlas tā, ka $|x| = |x + y| = 9$. Atrodi visas iespēja
 <small>
 
 * answer:9, 27
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 

@@ -7,6 +7,7 @@ $$f(x-f(x-y))=f(x+y)-x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -41,6 +42,7 @@ Kvadrātu, kura izmēri ir $9\times 9$ rūtiņas, sagrieza tā, ka katra no ieg�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -65,6 +67,7 @@ Atrast visus tādus pirmskaitļus $p$, ka $3^{p^{2}-1}+20$ arī ir pirmskaitlis!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -91,6 +94,7 @@ Trijstūrī $ABC$ novilkta mediāna $CM$. Riņķa līnija ar diametru $CM$ krust
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -116,6 +120,7 @@ Vai eksistē tāda bezgalīga naturālu skaitļu virkne $(a_n)$, ka katram natur
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>

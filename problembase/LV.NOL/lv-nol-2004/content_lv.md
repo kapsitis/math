@@ -12,6 +12,7 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $10$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_WalkPathCycle,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -51,6 +52,7 @@ var sadalīt grupās tā, lai katras grupas skaitļu summa dalītos ar $3$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_SetPartition,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -87,6 +89,7 @@ sastāv šī figūra, ir tikpat lielas kā tās, kurās sadalīta kuba virsma.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_BasicSolids,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
@@ -122,6 +125,7 @@ viens kopīgs punkts ar kādu jau iekrāsoto taisnstūri?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_FiniteSet,TRM_Counterexample
 * _readingDifficulty: medium
@@ -160,6 +164,7 @@ iegūt virkni $\mathbf{aaaaabbbbb}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InvariantMonovariant,MTH_ProcedureLowerBound
 * solutionConcept:1:TRM_FiniteSequenceArrangement
@@ -205,6 +210,7 @@ vai Jānim?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_EquationSystem,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -237,6 +243,7 @@ spoguļattēli, uzskata par vienādiem.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_AxialSymmetry,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -271,6 +278,7 @@ reizinājumu, iegūst tā ciparu summu. Kuri divciparu naturāli skaitļi ir lab
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DigitProduct,TRM_LinearEquation
 * _readingDifficulty: low
@@ -302,6 +310,7 @@ tabulā ierakstīto skaitļu summa?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -342,6 +351,7 @@ ir tāds cilvēks, kurš pazīst visus pārējos ap galdu sēdošos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_BinaryRelation,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
@@ -379,6 +389,7 @@ lai katru divu atlikušo summa būtu salikts skaitlis?
 * topic:PrimesDistribution
 * topic:InvariantParity
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_FiniteSet
 * _readingDifficulty: low
@@ -419,6 +430,7 @@ $y=f(x)$ un $y=g(x)$ abas ir lineāras funkcijas.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_FunctionConcept,TRM_Counterexample,TRM_VariableExpression
 * _readingDifficulty: low
@@ -454,6 +466,7 @@ Cik garš ir nogrieznis $BD$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -493,6 +506,7 @@ vienāds ar abu pārējo reizinājumu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LinearInequality,TRM_PositiveIntegers,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -525,6 +539,7 @@ jāizgriež taisnstūrus ar izmēriem $1 \times 9$ rūtiņas. Kādu lielāko dau
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_AuxiliaryColoring
@@ -567,6 +582,7 @@ skaitļu reizinājums vienāds ar otras grupas visu skaitļu reizinājumu?
 * topic:EuclideanLemma
 * seeAlso:LV.NOL.2003.8.3
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_EvenOddParity
 * solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation
@@ -619,6 +635,7 @@ decimālais pieraksts sākas ar ciparu $1$?
 * topic:DecimalNotationDigits
 * topic:DefiningRecurrentSequences
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * seeAlso:LV.NOL.2005.8.1
 * solutionConcept:1:TRM_DigitRepresentation,TRM_NumberSequence,TRM_FiniteSet
@@ -669,6 +686,7 @@ ka piecstūris var arī nebūt izliekts.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Polygon,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -711,6 +729,7 @@ nekā vienā veidā, tad jāuzrāda tos visus.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_VariableExpression,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -754,6 +773,7 @@ mērķi? (Atbilde **varbūt** ir atkarīga no $a$ un $b$ vērtībām.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * solutionConcept:1:TRM_Triangle,TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
@@ -794,6 +814,7 @@ $$a^{2}+a b+b^{2} \geq 9(a+b-3)$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals
 * _readingDifficulty: low
@@ -826,6 +847,7 @@ var vienlaicīgi būt pirmskaitļi?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_LastDigit
 * _readingDifficulty: low
@@ -858,6 +880,7 @@ līnijai $W_{2}$ un kas nesakrīt ar $AB$, ir paralēlas savā starpā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_Angle,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -895,6 +918,7 @@ uzrakstīti $2004$ skaitļi, kas visi vienādi ar $1$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_Procedure
 * solutionConcept:1:TRM_StateSpaceProcess,TRM_WholeIntegers
@@ -933,6 +957,7 @@ draudzētos. Kāds ir mazākais iespējamais cilvēku skaits šajā kolektīvā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: medium
@@ -971,6 +996,7 @@ mazāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1002,6 +1028,7 @@ blakus uzrakstītu palindromu starpība, ja zināms, ka tā ir pirmskaitlis?
 
 * statementConcept:TRM_PalindromeNumbers
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1045,6 +1072,7 @@ noteikti šajā secībā). Kāds var būt šī četrstūra laukums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1091,6 +1119,7 @@ Atbildiet uz šo jautājumu, ja **(A)** $n=5$; **(B)** $n=6$.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1131,6 +1160,7 @@ $$f(a+b)=f(c+d+e),\ f(a+b+c)=f(d+e),\ f(e)=f(a+b+c+d)?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1158,6 +1188,7 @@ skaitļiem aprēķināja to summu. Kādu daudzumu dažādu summu Andris varēja 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1192,6 +1223,7 @@ $x^{n}-x$ dalās ar $10$.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1234,6 +1266,7 @@ $\sphericalangle OBC<2 \sphericalangle OBA$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1267,6 +1300,7 @@ apgabalu uz skaitļu ass aizpilda visu šo kvadrātvienādojumu visas saknes?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1316,6 +1350,7 @@ būtu apdraudētas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1363,6 +1398,7 @@ vienāds ar abu iepriekšējo locekļu summu. Noskaidrot, vai ar $6$ dalās
 * seeAlso:LV.NOL.2000.12.1
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1405,6 +1441,7 @@ $\sphericalangle BCD$ bisektrise,
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1455,6 +1492,7 @@ $a_{n} \neq 0$. Pierādīt:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -1493,6 +1531,7 @@ Atrisināt vienādojumu $x^{3}-13 \sqrt[3]{13x-12}+12=0$ reālos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1543,6 +1582,7 @@ nevienā komisijā nevienam deputātam nav aizspriedumu ne pret vienu citu?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal

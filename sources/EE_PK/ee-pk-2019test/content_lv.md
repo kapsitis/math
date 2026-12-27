@@ -7,7 +7,8 @@ $2019020190 : 2019 =$
 <small>
 
 * answer:100010
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -23,7 +24,8 @@ Skaitļi $a$ un $b$ ir tādi, ka $3a = 4b$ un $a \neq 0$. Atrodi daļas $\frac{6
 <small>
 
 * answer:7/9
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -39,7 +41,8 @@ Cik starp divdesmit skaitļiem $1, 2, 3, \ldots, 20$ ir tādu, kurus var izteikt
 <small>
 
 * answer:17
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -62,7 +65,8 @@ $$
 <small>
 
 * answer:14
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -78,7 +82,8 @@ No skaitļiem $2, 0, 1$ un $9$ izveido visus tādus skaitļu pārus, kuros pirma
 <small>
 
 * answer:18
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -95,8 +100,10 @@ Uz taisnleņķa trijstūra $ABC$ malas $AB$ atzīmē tādu punktu $D$, ka $|CD| 
 
 <small>
 
-* answer:33°
-* questionType:ShortAnswer
+* answer:33
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -113,8 +120,10 @@ Uz nogriežņa $AB$, kura garums ir $12$ cm, uzzīmē vienu pusriņķa līniju u
 
 <small>
 
-* answer:6π cm
-* questionType:ShortAnswer
+* answer:$6\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -132,7 +141,8 @@ Punktus $K$ un $L$ izvēlas attiecīgi uz kvadrāta $ABCD$ malām $AB$ un $CD$ t
 <small>
 
 * answer:1/3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -152,7 +162,8 @@ Punkti $A$, $B$, $C$ un $D$ atrodas uz skaitļu ass. Punkta $A$ attālums līdz 
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -180,7 +191,8 @@ No vienādām rūtiņām sastāvošas figūras perimetrs ir $P$. No šīs figūr
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -205,7 +217,8 @@ $$
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -221,7 +234,8 @@ Atrodi skaitli $a$, kuram $\frac{21}{19}=1+\frac{1}{a+\frac{1}{2}}$.
 <small>
 
 * answer:9
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -237,7 +251,8 @@ Cik starp trīsdesmit skaitļiem $1,2,3,\ldots,30$ ir tādu, kurus nevar izteikt
 <small>
 
 * answer:8
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -261,7 +276,8 @@ $$
 <small>
 
 * answer:26
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -277,7 +293,8 @@ Doti $n$ skaitļi, kuru vidējais aritmētiskais ir 20. Ja tiem pievieno vēl sk
 <small>
 
 * answer:15
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -298,8 +315,10 @@ Trijstūrī $ABC$ ir $|AC|=|BC|$. No punkta $D$, kas atrodas uz malas $AB$, nove
 
 <small>
 
-* answer:$128^\circ$
-* questionType:ShortAnswer
+* answer:128
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -316,8 +335,10 @@ No divām vienādām riņķa līnijām ar rādiusu 3 cm viena iet caur otras cen
 
 <small>
 
-* answer:$8\pi$ cm
-* questionType:ShortAnswer
+* answer:$8\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -334,8 +355,10 @@ Trijstūra viena leņķa lielums ir $54^\circ$, un tas ir par 40% mazāks nekā 
 
 <small>
 
-* answer:$36^\circ$
-* questionType:ShortAnswer
+* answer:36
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -352,8 +375,10 @@ Divi vienādi taisnstūri ar laukumu $4\ \mathrm{cm}^2$ novietoti viens uz otra 
 
 <small>
 
-* answer:$7\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:7
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -375,7 +400,8 @@ No vienādām rūtiņām sastāvošas figūras perimetrs ir $P$. No šīs figūr
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -400,7 +426,8 @@ $$
 <small>
 
 * answer:400
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -416,7 +443,8 @@ Atrodi naturālus skaitļus $m$ un $n$, ja $\frac{2019}{2009} = 1 + \frac{1}{200
 <small>
 
 * answer:m = 1, n = 9
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -439,7 +467,8 @@ $$
 <small>
 
 * answer:19
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -457,7 +486,8 @@ Cik starp pēc kārtas sekojošiem veseliem skaitļiem $1, 2, 3, \ldots, 2019$ i
 <small>
 
 * answer:385
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -473,7 +503,8 @@ Trīs naturālo skaitļu 2, 3 un $n$ vidējais aritmētiskais dalās gan ar skai
 <small>
 
 * answer:13
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -490,8 +521,10 @@ Uz regulāra piecstūra $ABCDE$ malas $AB$ uzzīmēts kvadrāts $ABLM$, un uz ma
 
 <small>
 
-* answer:39^\circ
-* questionType:ShortAnswer
+* answer:39
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -508,8 +541,10 @@ Nogriezni $AB$, kura garums ir 24 cm, ar punktiem $K$, $L$ un $M$ sadala četrā
 
 <small>
 
-* answer:10\pi cm
-* questionType:ShortAnswer
+* answer:$10\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -528,8 +563,10 @@ Trīs vienādi taisnstūri ar laukumu 16 cm$^2$ novietoti viens uz otra tā, ka 
 
 <small>
 
-* answer:12 cm^2
-* questionType:ShortAnswer
+* answer:12
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -548,8 +585,10 @@ Koka kuba visu skaldņu nokrāsošanai vajag 0,12 l krāsas. Kubu ar diviem perp
 
 <small>
 
-* answer:0,2 l
-* questionType:ShortAnswer
+* answer:0.2
+* answerUnit:l
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -567,7 +606,8 @@ Mežā ir četras takas, kuru garums ir 3 km, un viena taka, kuras garums ir 4 k
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

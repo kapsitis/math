@@ -11,7 +11,8 @@ Skaitlis $\sqrt[3]{9\cdot\sqrt[3]{27}}$ ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -35,7 +36,8 @@ Sajauca 1 litru 4% vārāmās sāls ūdens šķīduma ar 2 litriem 4% vārāmās
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -57,7 +59,8 @@ Izliekta četrstūra $ABCD$ diagonāles ir perpendikulāras. No tā izriet, ka
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -87,7 +90,8 @@ Katru kvadrāta malu palielināja par 20%. No tā izriet, ka šī kvadrāta lauk
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -115,7 +119,8 @@ Pozitīva vesela skaitļa $a$ ciparu summa ir 30. No tā izriet, ka skaitlis $a$
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -139,7 +144,8 @@ Vienādojumam $x^2-2|x|=0$ ir
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -161,7 +167,8 @@ Skaitļi $a$ un $b$ ir veseli. No tā izriet, ka skaitlis $2a(a+1)(a+2)+3b(b+1)$
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -191,7 +198,8 @@ Izliektā četrstūrī $ABCD$ trijstūru $ABC$ un $ADC$ laukumi ir vienādi. No 
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -217,7 +225,8 @@ Nevienādībai $(x^2+2)x<x$
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -257,7 +266,8 @@ Skaitlis $\sqrt{0,4444\ldots}$ ir
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -289,7 +299,8 @@ Punkta $E$ attālums līdz taisnei $AB$ ir mazāks nekā punkta $F$ attālums l�
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -317,7 +328,8 @@ Skaitlis $a^2$ ir iracionāls. No tā izriet, ka skaitlis
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -341,7 +353,8 @@ Kubu var ar vienu plakanu griezumu sagriezt divos daudzskaldņos tā, lai viens 
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -369,7 +382,8 @@ Dots regulārs 101-stūris $A_1A_2\ldots A_{101}$. No tā izriet, ka
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -395,7 +409,8 @@ Katru regulāra piecstūra malu un katru diagonāli nokrāsoja sarkanā vai zil�
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

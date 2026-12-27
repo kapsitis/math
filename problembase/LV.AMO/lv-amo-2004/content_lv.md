@@ -11,6 +11,7 @@ pirmais cipars par $2$ mazāks nekā visu citu ciparu summa.
 
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
@@ -52,6 +53,7 @@ ir jautājuma zīme?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_MagicConfiguration,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -98,6 +100,7 @@ dzīvoja blakus rūtiņās, arī kvadrātā dzīvotu blakus rūtiņās?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree
@@ -134,6 +137,7 @@ tādās daļās, kādas attēlotas 2.zīm.? Jābūt vismaz vienai katra veida da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_ExtremalElement
@@ -175,6 +179,7 @@ Vai līdzīgā veidā var uzrakstīt naturālos skaitļus no $1$ līdz $13$ iesk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT,Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DivisibilityRelation,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -205,6 +210,7 @@ tādas pašas grāmatas $22$ latus ar santīmiem. Cik maksā $1$ grāmata?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -237,6 +243,7 @@ izgriezt no 3.zīm. attēlotās figūras?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_FiniteSet
@@ -272,6 +279,7 @@ divas kaudzītes, kurās kopā ir tieši $13$ sērkociņu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: medium
@@ -307,6 +315,7 @@ Kas uzvar, pareizi spēlējot - pirmais vai otrais spēlētājs?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ProcedureGameStrategy
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_LatticeGrid
@@ -345,6 +354,7 @@ vienlaicīgi atrodas skaitļi $21;\ 27;\ 64;\ 180;\ 225$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantMonovariant
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
@@ -381,6 +391,7 @@ Pierādīt, ka $(x-y)(z-t)>0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_BinaryRelation
 * _readingDifficulty: medium
@@ -418,6 +429,7 @@ ir $180^{\circ}$.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
@@ -464,6 +476,7 @@ ir nesaīsināmas?
 * topic:PrimesDistribution
 * statementConcept:TRM_RationalNumbers
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_RationalNumbers,TRM_CoprimeIntegers
 * solutionConcept:2:TRM_RationalNumbers,TRM_GCD,TRM_CoprimeIntegers
@@ -511,6 +524,7 @@ un $FF_{1} \perp BC$. Pierādīt, ka $GG_{1} \perp CD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: high
@@ -544,6 +558,7 @@ diplomātus, kas savā starpā sazinoties lieto visas $3$ valodas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_Coloring,TRM_Triangle
 * _readingDifficulty: high
@@ -587,6 +602,7 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots
 * _readingDifficulty: low
@@ -624,6 +640,7 @@ nogriežņu $AB,\ BD,\ DC,\ CA$ viduspunkti. Pierādīt, ka $XZ \perp YT$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_QuadrilateralFamilies,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
@@ -662,6 +679,7 @@ $A=B$.
 * statementConcept:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * subdomain:DOM_DigitManipulation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_GCD,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -696,6 +714,7 @@ garumu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * method:1:MTH_CountingDouble
 * solutionConcept:1:TRM_DissectionIntoCongruent
@@ -737,6 +756,7 @@ rīkojamies tāpat, utt., kamēr paliek neizsvītrots viens skaitlis. Kurš tas 
 * statementConcept:TRM_NumberSequence
 * subdomain:DOM_MakingMoves
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT,Comb
 * method:1:MTH_InductionConstruction,MTH_CountingRecurrence
 * solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_RecurrentSequence
@@ -796,6 +816,7 @@ $x^{2}+p_{1}x+q_{1}=0$ un $x^{2}+p_{2}x+q_{2}=0$ arī eksistē atrisinājums.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -829,6 +850,7 @@ vienas cilts rūķīši, attālums starp kuriem ir vai nu $a$, vai $b$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Geom
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: high
@@ -867,6 +889,7 @@ $EM \perp BC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
@@ -905,6 +928,7 @@ rūķīšus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_FiniteSet
 * _readingDifficulty: high
@@ -948,6 +972,7 @@ Vai to var izdarīt, ja **(A)** $n=4$; **(B)** $n=5$?
 * statementConcept:TRM_SumConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveAndNegative,TRM_EvenOddParity
 * _readingDifficulty: high
@@ -1009,6 +1034,7 @@ $x^{2}-2x>y^{2}-2y$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1043,6 +1069,7 @@ hordas $MN$ garuma, nevis no tās novietojuma.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1082,6 +1109,7 @@ Dots, ka $n$ - naturāls skaitlis.
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindValue
@@ -1115,6 +1143,7 @@ amatieris? Tenisā neizšķirtu nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1151,6 +1180,7 @@ skaitļus, kas visi dod dažādus atlikumus, dalot ar $16$?
 
 * statementConcept:TRM_DivisionWithRemainder,TRM_DivisibilityRelation
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1185,6 +1215,7 @@ Vai eksistē tāds naturāls skaitlis $n$, ka $2004^{n}-1$ dalās ar $1500^{n}-1
 
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1216,6 +1247,7 @@ kopīga mala. Cik dažādi kvadrāta krāsojumi iespējami?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1242,6 +1274,7 @@ virsotnes $C$ un $D$ atrodas uz vienas riņķa līnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1275,6 +1308,7 @@ $$a^{a} \cdot b^{b} \geq a^{b}b^{a}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1307,6 +1341,7 @@ Kāda ir mazākā iespējamā $n$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1357,6 +1392,7 @@ skaitļi?
 
 * statementConcept:TRM_IntegerPolynomials
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1383,6 +1419,7 @@ $AA_{1}^{2}+CC_{1}^{2}=BB_{1}^{2}+DD_{1}^{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1429,6 +1466,7 @@ Atrast visas šādas funkcijas $f$ un pierādīt, ka citu bez jūsu atrastajām 
 
 * statementConcept:TRM_FunctionConcept,TRM_FunctionDomainRange
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1462,6 +1500,7 @@ ja $(n-1)!$ nedalās ne ar $n$, ne ar $n+2$.
 
 * statementConcept:TRM_PrimeNumbers,TRM_DivisibilityRelation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1519,6 +1558,7 @@ Kāda ir lielākā iespējamā $n$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

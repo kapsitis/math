@@ -5,6 +5,7 @@ Cik ir tādu veselu pozitīvu skaitļu $x$, ka $3x+5$ dalās ar $7$ un $x \le 19
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ Dots, ka $ABCD$ – kvadrāts, $M$ – malas $BC$ viduspunkts, $N$ – malas $CD
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ Dota skaitļu virkne $(a_n)$, kurai $a_1=2$, bet katram naturālam $n$ pastāv v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -88,6 +91,7 @@ Taisnstūris sadalīts kvadrātos tā, kā parādīts zīmējumā. Zināms, ka i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -140,6 +144,7 @@ Pierādīt, ka, vairākas reizes atkārtojot šādus gājienus, visas konfektes 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -167,6 +172,7 @@ Trijstūra piramīdā $ABCD$ skaldņu $ABC$, $BCD$, $ACD$, $ABD$ mediānu krustp
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -207,6 +213,7 @@ Vai eksistē tāda desmitstūra piramīda, ka var novilkt plakni, kura krusto $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -247,6 +254,7 @@ decimālajā pierakstā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -293,6 +301,7 @@ Ar $R(n)$ apzīmējam naturāla skaitļa $n$ visu ciparu reizinājumu. Piemēram
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_ProveExistence
@@ -334,6 +343,7 @@ $$x(x+2)(x+4)(x+6)-5^y=1983.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -370,6 +380,7 @@ $$\cos^6\alpha-\sin^6\alpha=\cos 2\alpha\left(1-\frac{1}{4}\sin^2 2\alpha\right)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -394,6 +405,7 @@ Pierādījums seko no trigonometrisko funkciju pamatidentitātēm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -428,6 +440,7 @@ Dots, ka $ABCD$ – paralelograms, $MN \parallel AD$, $KL \parallel AB$. Bez tam
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -450,6 +463,7 @@ Caur trijstūra piramīdas $ABCD$ katras šķautnes viduspunktu perpendikulāri 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -479,6 +493,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -509,6 +524,7 @@ Dots, ka $f(t)$ ir tāda funkcija, ka $\cos 5x=f(\cos x)$. Pierādīt, ka $\sin 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -535,6 +551,7 @@ Regulāra $9$-stūra centrs ir punkts $O$. Cik ir tādu trijstūru, kas pārklā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -573,6 +590,7 @@ Caur sfēras centru novilktas vairākas plaknes. Tām šķeļoties ar sfēras vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -601,6 +619,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -649,6 +668,7 @@ Divas dažādas riņķa līnijas savstarpēji pieskaras punktā $P$, pie tam vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

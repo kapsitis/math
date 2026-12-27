@@ -5,6 +5,7 @@ Kvadrāts sastāv no $5\cdot 5$ rūtiņām. Vai var rūtiņās ierakstīt natur�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ b) $8$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -56,6 +58,7 @@ Kvadrāts sastāv no $8\cdot 8$ rūtiņām. Parādiet, ka katru rūtiņu var izk
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -82,6 +85,7 @@ Apskatām naturālos skaitļus no $1$ līdz $12$. Izsvītrojiet no tiem dažus s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -108,6 +112,7 @@ Vai naturālos skaitļus no $1$ līdz $60$ var sadalīt $3$ grupās pa $20$ skai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -130,6 +135,7 @@ Kvadrāts sastāv no $4 \cdot 4$ rūtiņām. Katrā rūtiņā ierakstīts natur�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -159,6 +165,7 @@ b) kāds ir mazākais iespējamais skaitļa $n$ ciparu skaits?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -191,6 +198,7 @@ Vai kvadrātiņus, kas attēloti $1$. zīm., var pārvietot tā, lai tie veidotu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -217,6 +225,7 @@ Gan Jānis, gan Andris zina, ka astoņas pēc ārējā izskata vienādas monēta
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -243,6 +252,7 @@ Divu kvadrātu kontūrām krustojoties, tās sadalās taisnes nogriežņos (skat
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -275,6 +285,7 @@ Dots, ka $x$, $y$, $z$ - trīs dažādi skaitļi. Cik daudzi no skaitļiem $x(x-
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -299,6 +310,7 @@ Vai uz kuba skaldnēm var uzrakstīt naturālus skaitļus no $1$ līdz $6$ (uz k
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -321,6 +333,7 @@ Pa apli stāv $10$ cilvēki. Katru minūti tieši viens pāris blakus esošu cil
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -351,6 +364,7 @@ $4.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -386,6 +400,7 @@ $5.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -424,6 +439,7 @@ Dots, ka kvadrātvienādojumam $x^2+p\cdot x+q=0$ nav atrisinājuma reālos skai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -446,6 +462,7 @@ Pierādīt, ka katram naturālam $n$ skaitlis $n\cdot(n+1)\cdot(2\cdot n+1)$ dal
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -472,6 +489,7 @@ Dots, ka eksistē tādi nenegatīvi veseli skaitļi $x$ un $y$, ka $S=x^2+y^2+x\
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -498,6 +516,7 @@ Viegli pārbaudīt, ka $x^2+y^2+xy=(x+y)^2+y^2-(x+y)\cdot y$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -526,6 +545,7 @@ Uz šaha galdiņa novietotas dažas figūras, katrā lauciņā ne vairāk par vi
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -550,6 +570,7 @@ b) $x^2-7x=y^2$ un $x$ - pirmskaitlis?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -576,6 +597,7 @@ sasniedz savu mazāko vērtību?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -607,6 +629,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -643,6 +666,7 @@ Kvadrāts ar diagonāles garumu $d$ sagriezts $n$ taisnstūros, kuru diagonāļu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -677,6 +701,7 @@ $8$. zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -715,6 +740,7 @@ Naturālam skaitlim $A$ ir tieši $10$ dalītāju. Pierādīt, ka skaitlim $A^2$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -739,6 +765,7 @@ nav atrisinājumu reālos skaitļos.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -767,6 +794,7 @@ Taisne $l$ krusto nogriezni $AB$ punktā $C$. Kā ar cirkuli un lineālu konstru
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -797,6 +825,7 @@ Pierādīt, ka vienādojumam $\frac{1}{x}+\frac{1}{y}+\frac{1}{z}+\frac{1}{u}+\f
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -823,6 +852,7 @@ d) katram veselam $n$ ir spēkā $f(f(n+2)+2)=n$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

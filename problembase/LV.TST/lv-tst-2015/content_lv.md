@@ -5,6 +5,7 @@ Pierādīt, ka dažādiem reāliem skaitļiem $a$, $b$ un $c$ sakarība $a+b+c=0
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -29,6 +30,7 @@ Uz trijstūra $ABC$ malām $AC$ un $BC$ uz āru ir konstruēti kvadrāti $ACA_1A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -49,6 +51,7 @@ Naturālus skaitļus $x$ un $y$ sauc par *draudzīgiem*, ja $xy+1$ ir naturāla 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -72,6 +75,7 @@ $$f(x)+f(y)=f(x+2xy)+f(y-2xy).$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -126,6 +130,7 @@ Parlamentā, kurā ir $n \geq 2$ deputāti, darbojas $k \geq 0$ komisijas. Katr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>

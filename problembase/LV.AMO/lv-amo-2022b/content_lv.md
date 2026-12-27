@@ -8,6 +8,7 @@ cipari $0$ un $2$ un kurš dalās ar $15$?
 
 * statementConcept:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesLastDigits
@@ -50,6 +51,7 @@ rūtiņu malu, kas pilnībā atrodas uz robežas, skaits.
 
 * statementConcept:TRM_AreaConcept,TRM_PerimeterConcept,TRM_LatticeGrid,TRM_Polygon
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Polygons
 * topic:SquareGridShapes
@@ -89,6 +91,7 @@ septītdaļa – pensionāri. Cik biļetes tika pārdotas?
 
 * statementConcept:TRM_FractionOfQuantity,TRM_InequalityRelation
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:MutualPrimes
@@ -128,6 +131,7 @@ līdzsvarā? Atbildi pamatot!
 
 * statementConcept:TRM_EquationConcept
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:SystemsSubstituteVariables
@@ -180,6 +184,7 @@ Kāda krāsa patīk katrai meitenei? Atbildi pamatot!
 
 * statementConcept:TRM_StatementTruth
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:PartitioningInPairsBijections
@@ -226,6 +231,7 @@ Cik ir tādu skaitļu, kas ir apvilkti ar vismaz divām dažādām krāsām?
 
 * statementConcept:TRM_PositiveIntegers,TRM_DivisibilityRelation
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:OtherCountingSetOperations
@@ -286,6 +292,7 @@ Figūras var būt arī pagrieztas.
 
 * statementConcept:TRM_LatticeGrid,TRM_Polyomino,TRM_Rotation
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_CuttingCoversColoring
 * topic:SquareGridCutting
@@ -327,6 +334,7 @@ Vai var gadīties, ka Māris ieguva summu, kuras pēdējais cipars ir
 * statementConcept:TRM_PositiveIntegers,TRM_SumConcept,TRM_LastDigit
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Congruences
 * topic:PeriodicRemainders
@@ -410,6 +418,7 @@ līdzsvarā? Atbildi pamatot!
 
 * statementConcept:TRM_EquationConcept
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:SystemsSubstituteVariables
@@ -462,6 +471,7 @@ sestdiena – $56$, svētdiena – $57$. Cik ciema iedzīvotāji visu laiku melo
 
 * statementConcept:TRM_TruthTellersAndLiars,TRM_FunctionConcept
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:TrueAndFalseStatements
@@ -514,6 +524,7 @@ Cik dažādos veidos to var izdarīt?
 
 * statementConcept:TRM_Cryptarithm,TRM_DigitRepresentation,TRM_DivisibilityRelation
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesLastDigits
@@ -569,6 +580,7 @@ Vai var atrast **(A)** $5$; **(B)** $15$ naturālus skaitļus
 * statementConcept:TRM_SumConcept,TRM_ProductConcept
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Equations
 * topic:EquationsAndMonotonicity
@@ -610,6 +622,7 @@ lai uz katras no taisnēm būtu atzīmēti tieši trīs punkti!
 
 * statementConcept:TRM_PointLineSegmentRay
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
 * topic:CountingPointsSegmentsAndOthers
@@ -653,6 +666,7 @@ ja sākumā kaudzē ir **(A)** $6$ konfektes;
 * statementConcept:TRM_GamePosition,TRM_WinningLosingPositions
 * questionType:A: QTY_ConstructProcedure
 * questionType:B: QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility,FixedInvariant
 * method:1:MTH_InvariantFixed,MTH_ProcedureGameStrategy
@@ -709,6 +723,7 @@ Cik ciema iedzīvotāju visu laiku melo?
 
 * statementConcept:TRM_TruthTellersAndLiars,TRM_FunctionConcept
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:DoubleCounting
@@ -758,6 +773,7 @@ Cik dažādos veidos to var izdarīt?
 
 * statementConcept:TRM_DivisibilityRelation,TRM_Cryptarithm,TRM_DigitRepresentation
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesFor2And4
@@ -815,6 +831,7 @@ ja kopā viņš ieguva $13$ punktus?
 
 * statementConcept:TRM_ArithmeticOperations
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:NumTheoryInequalitySideComparison
@@ -873,6 +890,7 @@ ka $AD = BD$ un $AB = DC = AC$. Aprēķināt trijstūra $ABC$ leņķus!
 
 * statementConcept:TRM_Triangle
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:TriangleAngles,TrianglesIsosceles
@@ -935,6 +953,7 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 * statementConcept:TRM_WholeIntegers,TRM_DifferenceConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_ContradictionNonexistence
@@ -990,6 +1009,7 @@ Cik draugu saka taisnību?
 
 * statementConcept:TRM_TruthTellersAndLiars
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:TrueAndFalseStatements
@@ -1031,6 +1051,7 @@ var atbilst arī vienādi cipari.)
 
 * statementConcept:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_Cryptarithm
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRuleFor11
@@ -1081,6 +1102,7 @@ Vai noteikti $x + \frac{9}{x} > y + \frac{9}{y}$, ja **(A)** $x > y > 0$, **(B)*
 * statementConcept:TRM_InequalityRelation
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Inequalities
 * topic:PolynomialTransformations
@@ -1136,6 +1158,7 @@ Pierādīt, ka taisne $CH$ dala nogriezni $BK$ divās vienādās daļās!
 
 * statementConcept:TRM_SpecialTriangles,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:TrianglesIsosceles
@@ -1193,6 +1216,7 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 * statementConcept:TRM_WholeIntegers,TRM_DifferenceConcept
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_ContradictionNonexistence
@@ -1264,6 +1288,7 @@ Vai muzeja vadītājs var izveidot šādu maršrutu?
 * statementConcept:TRM_LatticeGrid,TRM_Rectangle,TRM_WalkPathCycle
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_ContradictionNonexistence,MTH_AuxiliaryColoring
 * subdomain:DOM_Graphs
@@ -1309,6 +1334,7 @@ Kāds ir skaitļa $2022^{2022}$ pēdējais cipars?
 
 * statementConcept:TRM_PowerConcept,TRM_LastDigit
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Congruences
 * _questionType: QTY_FindValue
@@ -1374,6 +1400,7 @@ grupas skaitļu summa ir pirmskaitlis, ja **(A)** $n = 8$,
 * statementConcept:TRM_PrimeNumbers,TRM_PositiveIntegers,TRM_SetPartition,TRM_SumConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumberRepresentation
 * method:1:MTH_InvariantFixed
@@ -1414,6 +1441,7 @@ abām katetēm. Aprēķināt trijstūra $ACB$ laukumu, ja $OB = 5$.
 
 * statementConcept:TRM_SpecialTriangles,TRM_AreaConcept,TRM_CircleAndDisk,TRM_ChordTangentSecant
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * topic:TriangleSimilarity
@@ -1462,6 +1490,7 @@ nav reālu sakņu!
 
 * statementConcept:TRM_EquationConcept,TRM_IrrationalAndReals,TRM_PolynomialAndRoots
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * subdomain:DOM_Equations
@@ -1507,6 +1536,7 @@ roku abiem saviem blakussēdētājiem!
 * solutionConcept:1:TRM_GraphConcept
 * solutionConcept:2:TRM_GraphConcept
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_ContradictionNonexistence
@@ -1598,6 +1628,7 @@ Vai skaitli 2022 var izteikt kā divu veselu skaitļu kubu summu?
 
 * statementConcept:TRM_SumConcept,TRM_PerfectCubes,TRM_WholeIntegers
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Congruences
 * method:1:MTH_ContradictionNonexistence
@@ -1650,6 +1681,7 @@ Kādām reālām $p$ vērtībām vienādojuma $x^2 + x + p = 0$ sakņu kvadrātu
 
 * statementConcept:TRM_QuadraticEquation,TRM_PowerConcept,TRM_SumConcept
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * subdomain:DOM_Equations
@@ -1685,6 +1717,7 @@ garumu, ja trijstūra leņķa $B$ lielums ir $120^{\circ}$.
 
 * statementConcept:TRM_Triangle,TRM_IncircleCircumcircle,TRM_Angle,TRM_ChordTangentSecant
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_CirclesAndRelatedAngles
 * method:1:MTH_AuxiliaryElement
@@ -1731,6 +1764,7 @@ $$x^2 + y^2 + z^2 - xy - yz - xz \leq 1.$$
 
 * statementConcept:TRM_InequalityRelation,TRM_PositiveIntegers,TRM_SumConcept
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
@@ -1786,6 +1820,7 @@ Kādām $m$ un $n$ vērtībām muzeja vadītājs var izveidot šādu maršrutu?
 
 * statementConcept:TRM_LatticeGrid,TRM_Rectangle,TRM_WalkPathCycle
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_ContradictionNonexistence
@@ -1857,6 +1892,7 @@ Vai skaitli $2023^2$ var izteikt kā trīs veselu skaitļu kubu summu?
 
 * statementConcept:TRM_WholeIntegers,TRM_PerfectCubes,TRM_SumConcept
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Congruences
 * method:1:MTH_ContradictionNonexistence
@@ -1913,6 +1949,7 @@ Kādām reālām $p$ vērtībām vienādojuma $x^2 + x + p$ sakņu kubu summa ir
 
 * statementConcept:TRM_IrrationalAndReals,TRM_PowerConcept,TRM_QuadraticEquation
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Equations
 * topic:PolynomialTransformations
@@ -1952,6 +1989,7 @@ augstuma no virsotnes $B$ garums ir $\sqrt{3}$. Kāds var būt šī trijstūra l
 
 * statementConcept:TRM_Triangle,TRM_TriangleSpecialLines,TRM_AreaConcept
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * method:1:MTH_AuxiliaryElement
@@ -2020,6 +2058,7 @@ Atrisināt reālos skaitļos vienādojumu $3 \sin x + 4 \cos x = 6$.
 
 * statementConcept:TRM_EquationConcept,TRM_IrrationalAndReals,TRM_TrigonometricFunctions
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:PolynomialTransformations
 * subdomain:DOM_Equations
@@ -2135,6 +2174,7 @@ punktu. Kuram spēlētājam ir uzvaroša stratēģija, ja **(A)** $n = 2021$; **
 * statementConcept:TRM_GamePosition,TRM_TableConcept,TRM_ProductConcept,TRM_StrategyConcept
 * questionType:A: QTY_DecideWinner
 * questionType:B: QTY_DecideWinner
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * _questionType:A: QTY_DecideWinner

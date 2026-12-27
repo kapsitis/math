@@ -9,6 +9,7 @@ Ar $[x]$ apzīmēsim lielāko veselo skaitli, kas nepārsniedz $x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ConstructExample
@@ -52,6 +53,7 @@ Ap trijstūri $ABC$ apvilkta riņķa līnija. Virsotnē $B$ tai novilkta pieskar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -90,6 +92,7 @@ Novelkam diametru $[BD]$. Tad $KB\perp BD$ pēc pieskares īpašības, $BA\perp 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -132,6 +135,7 @@ Vienādojuma $x^2+ax+b=0$ koeficienti pēc moduļa nepārsniedz $1980$. Vai šim
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -168,6 +172,7 @@ Kvadrātveida tabula, kas satur $5\times 5$ rūtiņas, katrā rūtiņā ierakst�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -196,6 +201,7 @@ Aprēķināt robežas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -231,6 +237,7 @@ Vai var būt, ka plkst. $9^{00}$ attālums starp tām bija $36$ km, plkst. $10^{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -267,6 +274,7 @@ kur “$+$” vai “$-$” zīmi katram konkrētam $n$ var brīvi izvēlēties.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -300,6 +308,7 @@ Pierādīt, ka no nokrāsotajiem nogriežņiem var izvēlēties trīs, kas nokr�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -330,6 +339,7 @@ Pierādīt, ka nogrieznis $MM_1$ paralēls trim dotajiem nogriežņiem.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -356,6 +366,7 @@ Dots, ka $\sin x+\cos x=a$. Aprēķināt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -400,6 +411,7 @@ Pierādīt, ka trijstūra piramīdā visu sešu divplakņu kaktu bisektorālās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -426,6 +438,7 @@ Vai var gadīties tā, ka abos četrstūros ierakstīti vieni un tie paši skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -458,6 +471,7 @@ Pierādīt, ka starpība nevarēja būt $123451$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -484,6 +498,7 @@ Vai var izrakstīt ciparus no $0$ līdz $9$ (katru ciparu vienu reizi) pa riņķ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -518,6 +533,7 @@ Atrisināt vienādojumu $\sin^2 x+\sin^2 2x=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -554,6 +570,7 @@ $AB=CD=10\ \mathrm{cm}$, $AC=BD=11\ \mathrm{cm}$, $AD=BC=15\ \mathrm{cm}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -595,6 +612,7 @@ Pierādīt, ka $abc\ge 2R$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -637,6 +655,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -677,6 +696,7 @@ Pierādīt, ka šajā virknē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal

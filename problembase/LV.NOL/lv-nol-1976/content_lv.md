@@ -5,6 +5,7 @@
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -39,6 +40,7 @@ Atrast visus divciparu skaitļus, kuru summa ar skaitli, kas pierakstīts ar tie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ Skaitļi $a^2$, $b^2$, $c^2$ veido aritmētisku progresiju, kuras diference nav 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +104,7 @@ Vienādsānu trapeces pamata mala ir $a$, bet diagonāle veido ar pamata malu le
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -149,6 +153,7 @@ Ap regulāru trijstūri $ABC$ apvilkta riņķa līnija ar rādiusu $R$. Cita ri�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -189,6 +194,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -263,6 +269,7 @@ Dota skaitļu virkne $1, 9, 7, 6, 3, \ldots$, kurā katrs nākamais elements, s�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -293,6 +300,7 @@ Riņķa līnijā ievilkta horda $AB$ un tās galapunktos novilktas pieskares $AC
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -343,6 +351,7 @@ Izmantojot tikai lineālu, sadalīt doto trapeci divās daļās, kuru laukumi ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -407,6 +416,7 @@ Dots taisnstūris, kura malas ir $11$ m un $17$ m. Taisnstūra centrā tup pele,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -436,6 +446,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -470,6 +481,7 @@ eksistē atrisinājums, un atrast šo atrisinājumu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -502,6 +514,7 @@ Atrast skaitļa $\left(\underbrace{888\cdots 88}_{1976}\right)^{\overbrace{333\c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -536,6 +549,7 @@ Aprēķināt leņķi starp mediānu un bisektrisi, kas vilktas taisnleņķa trij
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -572,6 +586,7 @@ Dotas $n$ taisnes. Jebkuras divas no tām krustojas. Pierādīt, ka visas dotās
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -604,6 +619,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -638,6 +654,7 @@ Atrisināt vienādojumu $\operatorname{tg}^2 x+\cos 4x=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -678,6 +695,7 @@ Atrisināt nevienādību $\log_{\frac{1}{2}}(\log_x(x+2))\ge -1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -708,6 +726,7 @@ Dots kubs $ABCDA'B'C'D'$. Caur virsotni $A$, šķautnes $DD'$ viduspunktu un ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -736,6 +755,7 @@ $n$ taisnleņķa trijstūros dots pa katetei ar garumiem $a_1,a_2,\ldots,a_n$, b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal

@@ -9,6 +9,7 @@ $1.$zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -35,6 +36,7 @@ Kvadrāts sastāv no $3\cdot 3$ rūtiņām. Vai var katrā rūtiņā ierakstīt 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ Pa apli izrakstīti naturāli skaitļi no $11$ līdz $20$, katrs tieši vienu re
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -86,6 +89,7 @@ Kvadrāts sastāv no $7\cdot 7$ rūtiņām. No tām $11$ rūtiņas nokrāsotas. 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -124,6 +128,7 @@ $3.$zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -150,6 +155,7 @@ $4.$zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -176,6 +182,7 @@ Cik ir tādu desmitciparu naturālu skaitļu, kas dalās ar $9$ un kuru pierakst
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -198,6 +205,7 @@ Vai var kvadrātā, kas sastāv no $3 \times 3$ rūtiņām, katrā rūtiņā ier
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -224,6 +232,7 @@ Vai kāds naturāls skaitlis, kuram katrs nākošais cipars (izņemot pirmo) ir 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -251,6 +260,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Sprīdītis sāk ceļu vienā no t
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -279,6 +289,7 @@ Dots, ka $a$, $b$, $c$, $d$ – konstantes un funkcija $y=\max(ax+b;cx+d)$ ir li
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -301,6 +312,7 @@ Ir zināms, ka no apgalvojumiem „$x^3$ dalās ar $2$”; „$x^3$ dalās ar $4
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -323,6 +335,7 @@ Trijstūra $ABC$ iekšpusē atrodas tāds punkts $O$, ka $AO=BO=CO$. Pierādīt,
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -357,6 +370,7 @@ Dotas $2010$ pēc ārējā izskata vienādas monētas; to masas visas ir atšķi
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -381,6 +395,7 @@ Dots, ka $0<x<1$, $0<y<1$, $0<z<1$, $0<t<1$. Pierādīt, ka vismaz viens no skai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -407,6 +422,7 @@ $$x^2 + y^2 + 1 \ge 2(xy - x + y).$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -431,6 +447,7 @@ Kādas ir iespējamās $x$; $y$; $z$; $t$; $v$ vērtības?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -455,6 +472,7 @@ Pierādīt, ka $OM \perp BK$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -481,6 +499,7 @@ Uz galda atrodas $7$ kartītes; uz tām uzrakstīti cipari $0$; $1$; $2$; $3$; $
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -509,6 +528,7 @@ Kuri naturālie skaitļi $x$ apmierina vienlaicīgi visas sekojošās prasības:
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -531,6 +551,7 @@ Vai eksistē naturāls skaitlis $n$, kura visus naturālos dalītājus (ieskaito
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -553,6 +574,7 @@ Ja naturālam skaitlim ir $2\cdot n$ dalītāji (tāds ir, piemēram, jebkurš s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -583,6 +605,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -605,6 +628,7 @@ Ir $100$ pēc ārējā izskata vienādas monētas. Dažas (vismaz viena) ir īst
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -634,6 +658,7 @@ $5.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -670,6 +695,7 @@ $$x^2+15x=2^y$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -694,6 +720,7 @@ Atrast izteiksmes $\dfrac{y}{x}$ mazāko iespējamo vērtību.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -726,6 +753,7 @@ $6.$zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -756,6 +784,7 @@ Kādā klasē ir $n$ zēni un $n$ meitenes. Katrai meitenei patīk $x$ zēni. Ka
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -786,6 +815,7 @@ Kvadrāts ar izmēriem $1\cdot 1$ sadalīts dažos izliektos četrstūros. Pier�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -818,6 +848,7 @@ Kādu mazāko daudzumu rūtiņu jāatzīmē kvadrātā, kas sastāv no $5 \times
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -848,6 +879,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -886,6 +918,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -922,6 +955,7 @@ Pierādīt, ka $\sqrt{a+b+c} \ge \sqrt{a-1}+\sqrt{b-1}+\sqrt{c-1}$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -964,6 +998,7 @@ Izstrādāt paņēmienu, kā no patvaļīgiem reāliem skaitļiem $a$, $b$, $c$,
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

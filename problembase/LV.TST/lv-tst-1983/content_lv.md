@@ -13,6 +13,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -45,6 +46,7 @@ Caur trijstūra $ABC$ virsotnēm $A$, $B$ un $C$ attiecīgi novilktas paralēlas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +73,7 @@ Dots, ka $n$-ciparu skaitlis $\overline{a_1a_2a_3\ldots a_{n-1}a_n}$, starp kura
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -93,6 +96,7 @@ Kvadrātveida tabula sastāv no $n\times n$ rūtiņām ($n\ge 2$). Katrā rūti�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -119,6 +123,7 @@ Riņķa līnijā novilkta horda $AB$. Atrast uz riņķa līnijas tādu punktu $P
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -147,6 +152,7 @@ Dots, ka $a, b, c$ ir kāda trijstūra malu garumi, kas izteikti centimetros, be
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -177,6 +183,7 @@ Izliektā daudzskaldnī katrai skaldnei ir pāra skaits malu. Pierādīt, ka kat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -205,6 +212,7 @@ Pierādīt, ka visi šīs virknes locekļi ir veseli skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -249,6 +257,7 @@ Plakne sadalīta kvadrātos kā rūtiņu lapa. Dots, ka $ABCDE$ ir izliekts piec
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -289,6 +298,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -321,6 +331,7 @@ Pa apli izrakstīti daži (vismaz trīs) dažādi skaitļi. Katrs skaitlis vien�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -361,6 +372,7 @@ Dots, ka $OA_1B_1C_1D_1$ un $OA_2B_2C_2D_2$ -- divi regulāri piecstūri, kas ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -399,6 +411,7 @@ ir $n$ dažādas saknes. Pierādīt, ka starp tām var atrast tādu sakni $r$, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -423,6 +436,7 @@ Pierādīt, ka katram pirmskaitlim $p$ var atrast tādus naturālus skaitļus $x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -451,6 +465,7 @@ Telpā doti $3n$ punkti. Nekādi $3$ no tiem neatrodas uz vienas taisnes un nek�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

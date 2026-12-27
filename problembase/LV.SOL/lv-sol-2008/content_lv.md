@@ -9,6 +9,7 @@ $1.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -41,6 +42,7 @@ Cik zilu zīmuļu ir Katrīnai?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +73,7 @@ Atrodiet iespējami daudzus veidus, kā to izdarīt. Pacentieties pamatot, kāp�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -99,6 +102,7 @@ Ar kādu mazāko gājienu skaitu var panākt, lai viss krekls būtu vienā krās
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -123,6 +127,7 @@ Parādiet, kā Andris var $5$ dienās apēst visas konfektes.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -151,6 +156,7 @@ Rūtiņas malas garums ir $1$ cm (skat. 2. zīm.). Parādiet, kā var uzzīmēt 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -177,6 +183,7 @@ Ja $x$ – naturāls skaitlis, kas nedalās ar $10$, tad ar $x'$ apzīmēsim ska
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -201,6 +208,7 @@ Kādai daļai skolēnu patīk matemātika?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +237,7 @@ Katri divi no $6$ profesoriem savā starpā sarakstās vai nu angliski, vai latv
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -259,6 +268,7 @@ Kuru rūtiņu virsotni jāizvēlas, lai attālumu summa no tās līdz atzīmēta
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -291,6 +301,7 @@ Dots, ka $a$, $b$ un $c$ ir dažādi naturāli skaitļi, $c$ dalās ar $a$ un $(
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -313,6 +324,7 @@ Plaknē novilktas $6$ taisnes. Vai var gadīties, ka ir tieši $16$ punkti (ne v
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -337,6 +349,7 @@ Tabula sastāv no $5\cdot 5$ vienādām kvadrātiskām rūtiņām. Vai var rūti
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -363,6 +376,7 @@ Apļveida šosejas garums ir $100$ km. Blakus tai atrodas $10$ ciemati. Katra ci
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -389,6 +403,7 @@ b) tieši $6$ melnas rūtiņas?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -425,6 +440,7 @@ b) pierādīt: ja $\frac{R}{n + 1}$ dalās ar $2$, tad tas dalās ar $128$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -449,6 +465,7 @@ Dots, ka $a$, $b$, $c$ – kāda trijstūra malu garumi. Pierādīt: vienādojum
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -471,6 +488,7 @@ Uz trijstūra ABC malām AB un BC ņemti attiecīgi punkti X un Y, kas nav trijs
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -505,6 +523,7 @@ Kvadrāts sastāv no $101 \cdot 101$ vienādām kvadrātiskām rūtiņām. Tas s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -527,6 +546,7 @@ Uz šaha galdiņa novietotas vairākas figūriņas; katra no tām pilnībā aiz�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -555,6 +575,7 @@ Regulārā $10$-stūrī atzīmētas $5$ virsotnes. Pierādīt: ir tādas $3$ atz
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -577,6 +598,7 @@ Pierādīt: ir bezgalīgi daudz tādu naturālu skaitļu, kas nav izsakāmi kā 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -601,6 +623,7 @@ Trapeces $ABCD$ pamati ir $AD$ un $BC$. Uz malas $AB$ atzīmēts tāds punkts $E
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -631,6 +654,7 @@ Apskatām kvadrātfunkciju $f(x)=ax^2-x+c$, $a \ne 0$. Ir dots, ka vienādojumam
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -653,6 +677,7 @@ Dotās $20$ pēc ārējā izskata vienādas monētas; vairāk nekā puse no tām
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -704,6 +729,7 @@ Pierādīt: ja $n$ – naturāls skaitlis, tad $n^2+n+4$ nedalās ar $9$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -726,6 +752,7 @@ Dots, ka $ABCD$ – trijstūra piramīda, $\angle ABC=\angle ADC=90^{\circ}$ un 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -748,6 +775,7 @@ Pierādīt, ka $a^6-6ab^5+5b^6\geq 0$ visiem reāliem $a$ un $b$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -771,6 +799,7 @@ $a^6+5b^6=a^6+b^6+b^6+b^6+b^6+b^6\ge 6\cdot\sqrt[6]{a^6\cdot b^6\cdot b^6\cdot b
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -799,6 +828,7 @@ Regulārā $2007$-stūrī katrā virsotnē un katrā diagonāļu krustpunktā ie
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -7,6 +7,7 @@ Ieraksti 1. att. aplīšos skaitļus no $1$ līdz $12$, katrā aplītī citu ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -34,6 +35,7 @@ Ieraksti burtu un zvaigznīšu vietā ciparus tā, lai būtu pareizs reizināša
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -59,6 +61,7 @@ Kāda ir mazākā iespējamā ciparu summa sešciparu skaitlim, kas dalās ar $2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -87,6 +90,7 @@ Parādi, kā $5 \times 7$ rūtiņu taisnstūri var sagriezt vienā $1 \times 3$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -116,6 +120,7 @@ ir pirmskaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -163,6 +168,7 @@ Pietiek parādīt vienu veidu, kā to izdarīt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -192,6 +198,7 @@ $1 \times 3$ rūtiņu taisnstūrī (11. att.) un $24$ ”T” veida figūrās
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -226,6 +233,7 @@ vienu veidu, kā to izdarīt. Atceries, ka skaitlis nevar sākties ar nulli!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -255,6 +263,7 @@ otrs uzrakstītais skaitlis SOKRATS nedalās ar $54$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -286,6 +295,7 @@ gadā no tā tika nosūtīts ne vairāk kā $15000$ telegrammu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -327,6 +337,7 @@ ir vai nu tieši $20$, vai arī tieši $30$ kaimiņi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -379,6 +390,7 @@ pārbīdot vai ”apmetot otrādi”, tās nevar uzlikt vienu uz otras tā, ka t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -403,6 +415,7 @@ Kāda ir mazākā iespējamā ciparu summa sešciparu skaitlim, kas dalās ar $9
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -446,6 +459,7 @@ Indriķis vai Oto, vienmēr var uzvarēt, pareizi spēlējot?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -484,6 +498,7 @@ Zināms, ka $3546$. gadā no Saturna kosmiskās stacijas startēja tieši par $5
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -515,6 +530,7 @@ Parādi, kā skaitli $2025$ var izteikt ar $9$ vieniniekiem, pēc vajadzības li
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_ArithmeticOperations
 * _readingDifficulty: low
@@ -545,6 +561,7 @@ Uz vienādsānu trijstūra $ABC$ sānu malām $AB$ un $BC$ izvēlēti attiecīgi
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
@@ -581,6 +598,7 @@ Bezgalīgā naturālu skaitļu virknē katru locekli, sākot no otrā, iegūst, 
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ContinuityDiscrete
 * solutionConcept:1:TRM_NumberSequence,TRM_EvenOddParity,TRM_DigitRepresentation
@@ -605,6 +623,7 @@ Ilmārs grib uznest augšā uz dzīvokli $150$ kg ķirbju. Zināms, ka katrs ķi
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality
 * _readingDifficulty: medium
@@ -634,6 +653,7 @@ LAPSA un SPALS ir divi piecciparu skaitļi, kuros cipari aizstāti ar burtiem, v
 <small>
 
 * questionType:QTY_Prove,QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: medium
@@ -667,6 +687,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -736,6 +757,7 @@ Uz trijstūra $ABC$ malas $AC$ izvēlēts tāds punkts $D$, ka trijstūra $ABD$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -769,6 +791,7 @@ Vai eksistē pirmskaitlis $p$, kuram $p \times p$ rūtiņu kvadrātu, griežot p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -794,6 +817,7 @@ Bezgalīgā veselu skaitļu virknē $1,2,3,6,1,\ldots$ katrs loceklis, sākot ar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -821,6 +845,7 @@ Ilmārs grib uznest augšā uz dzīvokli $255$ kg ķirbju. Zināms, ka katrs ķi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -856,6 +881,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -891,6 +917,7 @@ $EF$ viduspunkts. Kādā garumu attiecībā taisne $AC$ sadala nogriezni $MD$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -921,6 +948,7 @@ Aprēķināt šīs virknes $2025$. locekli.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -955,6 +983,7 @@ Piezīme: ar $LKD(x,y)$ un $MKD(x,y)$ apzīmē attiecīgi skaitļu $x$ un $y$ li
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1008,6 +1037,7 @@ Vai eksistē pirmskaitlis $p$, kuram $p \times p$ rūtiņu kvadrātu, griežot p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1035,6 +1065,7 @@ Piezīme: naturāla skaitļa $n$ faktoriāls $n!$ ir visu naturālo skaitļu no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1061,6 +1092,7 @@ Regulāra $9$-stūra virsotnēs un malu viduspunktos ierakstīti naturālie skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1099,6 +1131,7 @@ Cik dažādos veidos skaitli $12$ var izteikt kā vieninieku, divnieku un četri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1170,6 +1203,7 @@ himnu, ja tajā ir **(A)** $20$ **(B)** $21$ pantiņi?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1209,6 +1243,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1235,6 +1270,7 @@ Cik ir tādu sešciparu skaitļu, kas nesatur nevienu no cipariem $5,6,7,8,9,0$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1292,6 +1328,7 @@ $\angle ABE=\angle CBD=23^\circ$. Aprēķināt $\angle DBE$ lielumu grādos!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1337,6 +1374,7 @@ kas kopā var nodziedāt šillišallu himnu, ja tajā ir **(A)** $34$ **(B)** $3
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1361,6 +1399,7 @@ Doti tādi naturāli skaitļi $x$ un $y$, ka $x+2y+1$ ir pirmskaitlis. Pierādī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

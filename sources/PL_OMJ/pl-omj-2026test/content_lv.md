@@ -11,7 +11,8 @@ Trīs kastēs sadalīja 7 bumbiņas, neatstājot nevienu kasti tukšu. No tā iz
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -41,7 +42,8 @@ Eksistē tādi divdesmit divi veseli skaitļi, ka visu šo skaitļu reizinājums
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -79,7 +81,8 @@ Eksistē vesels skaitlis $n$ ar īpašību, ka skaitļa $n$ ciparu summa un skai
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -111,7 +114,8 @@ Katru $4\times4$ laukuma rūtiņu nokrāsoja baltā vai melnā krāsā tā, ka n
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -149,7 +153,8 @@ Eksistē taisnleņķa trijstūris, kurā divu malu garumi ir veseli skaitļi, be
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -183,7 +188,8 @@ Eksistē tādi no nulles atšķirīgi skaitļi $x$ un $y$, ka skaitlis $(x+y)^2$
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -213,7 +219,8 @@ Kvadrātveida papīra lapu var sagriezt $n$ daļās, no kurām katra ir vienāds
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -239,7 +246,8 @@ Eksistē divciparu naturāls skaitlis ar nenulles cipariem, kas, samainot vietā
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -281,7 +289,8 @@ Eksistē tāds piecstūris, kurā
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -327,7 +336,8 @@ Reālie skaitļi $a$, $b$ apmierina nevienādības $a^2>b^2$ un $a+b<0$. No tā 
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -357,7 +367,8 @@ Katrā $3\times3$ tabulas rūtiņā ierakstīja veselu skaitli tā, ka skaitļu 
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -383,7 +394,8 @@ Dota trapece $ABCD$ ar pamatiem $AB$ un $CD$, kurā $AB=AC=BD$. No tā izriet, k
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -447,7 +459,8 @@ Pozitīvi veseli skaitļi $a$, $b$ ir tādi, ka $\frac1a+\frac1b=\frac1{12}+\fra
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -485,7 +498,8 @@ Pjotrs atzīmēja uz lapas četrus dažādus punktus, no kuriem nekādi trīs ne
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -517,7 +531,8 @@ Uz kuba ar šķautni 2 virsmas atzīmēja 20 punktus: visas virsotnes un visu š
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

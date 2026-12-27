@@ -10,6 +10,7 @@ $$\mathbf{123456789=19}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,NT
 * solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -43,6 +44,7 @@ reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -83,6 +85,7 @@ pārī meitene garāka par zēnu?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_TotalOrder,TRM_OrderedPair,TRM_Counterexample,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -139,6 +142,7 @@ viena ar otru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_DivisorsSet,TRM_PrimeNumbers
 * _readingDifficulty: low
@@ -172,6 +176,7 @@ virsotnes, kura malas vērstas bultiņu virzienos?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_QuadrilateralFamilies,TRM_FiniteSet
 * _readingDifficulty: low
@@ -207,6 +212,7 @@ bija guvušas abas komandas kopā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_ArithmeticMean,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -241,6 +247,7 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -277,6 +284,7 @@ Vai eksistē tādi naturāli skaitļi $x$ un $y$, ka
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_EvenOddParity,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -309,6 +317,7 @@ $1234567 \ldots$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -345,6 +354,7 @@ Kāda ir mazākā iespējamā $n$ vērtība?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Coloring,TRM_GraphConcept
 * _readingDifficulty: medium
@@ -384,6 +394,7 @@ $x=a^{3},\ y=b^{4},\ a$ un $b$ - naturāli skaitļi?
 * topic:CanonicalFactorization
 * topic:StandardIdentities
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_RationalNumbers,TRM_PerfectCubes,TRM_PrimeFactorization
 * _readingDifficulty: low
@@ -423,6 +434,7 @@ ka Maija noteikti ēd torti sev visizdevīgākajā veidā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Alg
 * solutionConcept:1:TRM_GamePosition,TRM_DecisionTree,TRM_Counterexample
 * _readingDifficulty: medium
@@ -457,6 +469,7 @@ vidējais svars ir $71~\mathrm{kg}$. Pierādīt, ka cīkstoņu skaits dalās ar 
 * topic:NumTheoryInequalityMethod
 * topic:IntegerFactorization
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_ArithmeticMean,TRM_LinearEquation,TRM_DivisibilityRelation,TRM_GCD,TRM_CoprimeIntegers
 * _readingDifficulty: low
@@ -495,6 +508,7 @@ Vai eksistē
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_QuadrilateralFamilies,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -528,6 +542,7 @@ no otra tieši par $1$. Kāda ir lielākā iespējamā $n$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_AuxiliaryColoring,MTH_ModularParity
 * solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring
@@ -574,6 +589,7 @@ laimīgi. Pierādīt, ka viens no tiem dalās ar $10$.
 * topic:SequenceGaps
 * topic:InvariantParity
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -609,6 +625,7 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * subdomain:DOM_GridColoring
 * method:1:MTH_AuxiliaryColoring
@@ -643,6 +660,7 @@ $a^{2}+b^{2}+c^{2} \neq ab+ac+bc$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_LinearInequality
 * _readingDifficulty: low
@@ -676,6 +694,7 @@ cepuri viņa valkāja iepriekšējā dienā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_PeriodicSequence,TRM_DivisionWithRemainder,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -712,6 +731,7 @@ $K$. Pierādīt, ka $K$ atrodas uz $\sphericalangle ABC$ bisektrises.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_Angle
 * _readingDifficulty: low
@@ -747,6 +767,7 @@ $3^{32}-2^{32}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_PrimeFactorization
 * _readingDifficulty: low
@@ -784,6 +805,7 @@ Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -827,6 +849,7 @@ $n$ reizes.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_UnorderedSelection,TRM_FiniteSet,TRM_Polygon,TRM_Triangle
 * _readingDifficulty: medium
@@ -864,6 +887,7 @@ sakņu kvadrātu summa vienāda ar otrā kvadrāttrinoma sakņu kvadrātu summu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_LinearEquation,TRM_VariableExpression
 * _readingDifficulty: low
@@ -903,6 +927,7 @@ ceļš, kura garums nav mazāks par $125 ~\mathrm{km}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_ArithmeticMean,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -938,6 +963,7 @@ kā $17$ pēc kārtas ņemtu naturālu skaitļu summu.
 * topic:GcdAndLcmProperties
 * topic:SeriesArithmeticSum
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -966,6 +992,7 @@ Dots, ka $f(x)=x^{2}+8x+12$. Atrisināt vienādojumu $f(f(f(f(x))))=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1001,6 +1028,7 @@ Zināms, ka $CH$ ir šī trijstūra augstums, $CM=2 \cdot HM$ un $KM \perp AB$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1028,6 +1056,7 @@ $\left(1+x^{2}\right)\left(1+y^{2}\right) \geq x\left(1+y^{2}\right)+y\left(1+x^
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1061,6 +1090,7 @@ vienādā skaitā. Atrast mazāko iespējamo $n$ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindOptimal
@@ -1100,6 +1130,7 @@ Pierādīt, ka punkti $A;\ Y;\ Z;\ M$ atrodas uz vienas riņķa līnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1135,6 +1166,7 @@ tikpat, cik otra. Atrast mazāko iespējamo $n$ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindOptimal
@@ -1166,6 +1198,7 @@ dažādas saknes. Pierādīt, ka kvadrāttrinomam $g(x)$ sakņu nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1196,6 +1229,7 @@ daudzumu nuļļu var beigties skaitlis $f(n)$?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1237,6 +1271,7 @@ Vai var būt, ka **(A)** $n=8$, **(B)** $n=7$, **(C)** $n=10$, **(D)** $n=16$?
 * questionType:B:
 * questionType:C:
 * questionType:D:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1295,6 +1330,7 @@ Cik ir labu virkņu? Atbilde jādod decimālā pierakstā.
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1327,6 +1363,7 @@ b. skaitļa $n$ visu naturālo dalītāju summa (ieskaitot $1$ un $n$) ir $2n$?
 
 * seeAlso:LV.NOL.2007.12.3
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1358,6 +1395,7 @@ $$\cos \left(x^{2}\right)+\cos \left(y^{2}\right)-\cos (xy)<3$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1390,6 +1428,7 @@ nesakrīt ar $A$. Pierādīt, ka $AF \parallel BC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1437,6 +1476,7 @@ izpildās šādas prasības:
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal

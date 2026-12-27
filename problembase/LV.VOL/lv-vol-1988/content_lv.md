@@ -5,6 +5,7 @@ Vai eksistē tāda kvadrātfunkcija $y=ax^2+bx+c$, kurai vienlaikus ir spēkā �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -44,6 +45,7 @@ Dotās $4$ aritmētiskās progresijas. To diferences ir attiecīgi $3$, $4$, $5$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -70,6 +72,7 @@ Apskatām tikai pozitīvus dalītājus; punktos **(A)** un **(B)** runa iet par 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -100,6 +103,7 @@ Sauksim divus trijstūrus par gandrīz vienādiem, ja viena trijstūra divas mal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -122,6 +126,7 @@ Divi spēlētāji pēc kārtas iekrāso rūtiņas kvadrātā, kas sastāv no $8 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -150,6 +155,7 @@ Skaitļu virknē $a_1, a_2, a_3, \ldots$ pastāv sakarība $a_{n+1}=a_n-a_{n-1}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -178,6 +184,7 @@ Dots, ka $ABCD$ ir izliekts četrstūris. Paralelograma divas virsotnes atrodas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -218,6 +225,7 @@ Pierādīt, ka neviens no šo virkņu locekļiem nav lielāks par $1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -251,6 +259,7 @@ Dots, ka $n$ — naturāls skaitlis. Pierādīt, ka kvadrātu var sadalīt $3 \c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -291,6 +300,7 @@ Nuļļu un vieninieku virkni sauc par $k$-universālu, ja tā satur kā fragment
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -320,6 +330,7 @@ Nuļļu un vieninieku virkni sauc par $k$-universālu, ja tā satur kā fragment
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -345,6 +356,7 @@ Pierādīt, ka $20^{15}-1$ dalās ar $19 \cdot 31$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -372,6 +384,7 @@ $AB^2+BC^2+CD^2+DA^2=2(AO^2+BO^2+CO^2+DO^2)$. Pierādīt, ka vai nu četrstūra 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -414,6 +427,7 @@ Doti $10$ skaitļi. Neviena skaitļa modulis nav mazāks par visu $9$ pārējo s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -440,6 +454,7 @@ Dots, ka $0<x<\pi$ un $0<y<1$. Pierādīt, ka $(\sin x)\cdot y<\sin(xy)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -469,6 +484,7 @@ Vai tiesa, ka katrā platleņķa trijstūrī pastāv nevienādība $m_1+m_2+m_3\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -493,6 +509,7 @@ Pierādīt nevienādību $\cos(x+y)+2\cos x+2\cos y+3\ge0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -535,6 +552,7 @@ Dots, ka $2^n$ un $5^n$ sākas ar vienu un to pašu ciparu ($n$ – naturāls sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -581,6 +599,7 @@ Aprēķināt $\lim\limits_{n\to\infty}\int_{\frac{1}{n}}^{n}\left\lfloor \log_a\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -635,6 +654,7 @@ eksistē atrisinājums.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

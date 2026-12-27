@@ -5,6 +5,7 @@ Uzzīmēt astoņus taišņu nogriežņus tā, lai katrs no tiem krustotu tieši 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Uzzīmēt visas dažādas figūras, kas sastāv no $5$ rūtiņām. Figūru un t�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ Jānis saka Andrim, ka viņš (Jānis) ir saskaitījis trīs dažādus veselus p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -81,6 +84,7 @@ Vai var ierakstīt 10. zīmējumā attēlotajā figūrā katrā aplītī pa vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -105,6 +109,7 @@ Tabulā, kas sastāv no $4 \times 4$ rūtiņām, katrā rūtiņā ierakstīta "$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -129,6 +134,7 @@ Trīs futbolkomandas - $A$, $B$ un $C$ - katra ar katru nospēlēja vienu spēli
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -151,6 +157,7 @@ Atrast kaut vienu sešciparu skaitli, kas satur ciparus $1$, $2$, $3$, $4$, $5$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +180,7 @@ Uz riņķa līnijas atzīmēts $21$ punkts. Andris izvēlas vienu no tiem un, s�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -197,6 +205,7 @@ Aplūkosim taisnstūrveida tabulu, kas sastāv no $63 \times 37$ rūtiņām. No 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -223,6 +232,7 @@ Vai var atrast $5$ skaitļus ar tādu īpašību?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -249,6 +259,7 @@ Ierakstiet 12. zīmējumā attēlotajā tabulā tukšajās rūtiņās skaitļus 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -273,6 +284,7 @@ Cik malu var būt divu izliektu četrstūru šķēlumam? Uzrādiet visas iespēj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -295,6 +307,7 @@ Pierādiet, ka no $12$ pēc kārtas ņemtiem veseliem pozitīviem skaitļiem vis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -327,6 +340,7 @@ Vai 13. zīm. attēlotās tabulas rūtiņās var ierakstīt pa ciparam tā, lai 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -352,6 +366,7 @@ Dots, ka $25$ punkti izvietoti kvadrātiska režģa veidā. Kāds ir mazākais i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -378,6 +393,7 @@ $$x(x+1)+(x+2)(x+3)<x(x+3)+(x+1)(x+2).$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -404,6 +420,7 @@ Izliektā četrstūrī $ABCD$ tā iekšējo leņķu $A$, $B$ un $C$ bisektrises 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -428,6 +445,7 @@ Paralelogramā $ABCD$ caur diagonāles $AC$ patvaļīgu punktu $P$ novilktas tai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -456,6 +474,7 @@ No sākuma dots skaitlis $1$. Kā ar šādām operācijām, izmantojot tikai aut
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -484,6 +503,7 @@ Dota kvadrātveida tabula ar $8 \times 8$ rūtiņām. Vai var katrā tās rūti�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -514,6 +534,7 @@ Atrast mazāko no tiem veselajiem pozitīvajiem skaitļiem, kas dalās ar $99$ u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -538,6 +559,7 @@ Sākumā dots skaitlis $2$. Kādus skaitļus no tā var iegūt, izmantojot tikai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -578,6 +600,7 @@ Dots trijstūris, kura visas malas ir dažāda garuma. Pierādīt, ka to var sag
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -602,6 +625,7 @@ Vai eksistē bezgalīga augoša aritmētiskā progresija, kuras visi locekļi ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -624,6 +648,7 @@ Rūtiņu lapā rūtiņas malas garums ir $1$. Šajā lapā atzīmētas piecas r�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -646,6 +671,7 @@ Aprēķināt $\lim_{x\to\infty}\frac{[x]}{x}$. Ar $[x]$ apzīmēta skaitļa $x$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -670,6 +696,7 @@ Plaknē doti $10$ vektori. Katru $9$ vektoru summas garums mazāks par visu $10$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -696,6 +723,7 @@ Dota bezgalīga skaitļu virkne $(x_n)$. Katram naturālam $a>1$ virknes $x_a,\ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -723,6 +751,7 @@ Izliektā piecstūrī $ABCDE$ visas malas ir vienādas. Bez tam dots, ka $\angle
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -749,6 +778,7 @@ Plaknē doti $10$ punkti. Aplūkojam visus taišņu nogriežņus, kas savieno ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -771,6 +801,7 @@ Pierādīt identitāti $\sin^2 2x-\sin x \cdot \sin 3x=\sin^2 x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -795,6 +826,7 @@ Dotas divas trijstūra piramīdas. Katrai no tām šķautņu garumi ir $2$ cm, $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -819,6 +851,7 @@ $$\begin{cases}\sin x=y\\ \sin y=z\\ \sin z=x.\end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -851,6 +884,7 @@ Polinoma $P(x)$ vērtības ir vesels skaitlis tad un tikai tad, ja $x$ ir vesels
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -880,6 +914,7 @@ Pierādīt, ka var izgriezt vismaz $33$ melnus rombus, no kuriem katrs sastāv n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -902,6 +937,7 @@ Atrisināt vienādojumu $\sqrt{x-1}+\sqrt{x-16}=15$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -924,6 +960,7 @@ Uzzīmēt lauztu līniju (ne obligāti noslēgtu), kas katru savu posmu krusto t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -952,6 +989,7 @@ Pierādīt, ka intervālā $[0;\ 1]$ eksistē vismaz divi tādi dažādi skaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -976,6 +1014,7 @@ Dots kubs, kura šķautnes garums ir $1$. Tā iekšpusē atrodas izliekts daudzs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1002,6 +1041,7 @@ Direktors dodas komandējumā. Viņam ir četri vietnieki. Direktors grib, lai *
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1

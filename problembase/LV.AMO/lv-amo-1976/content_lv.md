@@ -5,6 +5,7 @@ Atrisināt vienādojumu $\left[\left(6\frac{3}{7}-\frac{0,75x-2}{0,35}\right)\cd
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Kvadrātā $ABCD$, kura mala ir $1$ m gara, virsotne $A$ savienota ar virsotni $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -53,6 +55,7 @@ Skaitlim $34$ pa kreisi un pa labi pierakstīt pa ciparam tā, lai iegūtais ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -77,6 +80,7 @@ Jānis un Andris pēc kārtas pieskaita nullei skaitli no $1$ līdz $10$. Uzvar 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -99,6 +103,7 @@ Dots riņķis, kurā novilkti $2$ rādiusi. Novilkt hordu, kuru šie rādiusi sa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -123,6 +128,7 @@ Dotie rādiusi ir $OA$ un $OB$ (skat. 3.2. zīm.). Uz taisnes $AB$ atliekam punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -153,6 +159,7 @@ Kvadrātā $ABCD$, kura malas garums ir $a$, novilkta diagonāle $AC$ un patvaļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -193,6 +200,7 @@ x_8+x_1+x_2=2.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +237,7 @@ Pierādīt vienādību $\sqrt{\underbrace{111\cdots111}_{2n\ \text{ciparu}}-\und
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -251,6 +260,7 @@ Konstruēt trijstūri $ABC$, ja dota taisne, uz kuras atrodas mala $AC$, un punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -275,6 +285,7 @@ Ja vilciens brauc ar ātrumu $60$ km/h, tad tā ekspluatācijas izdevumi stundas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -297,6 +308,7 @@ Pierādīt nevienādību $\underbrace{\sqrt{c+\sqrt{c+\sqrt{c+\cdots+\sqrt{c}}}}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -333,6 +345,7 @@ $$\begin{cases}6x^2-2y=\left(1+\frac{a}{|a|}\right)\left(x^4-y-\frac{4}{5}\right
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -357,6 +370,7 @@ Dots taisnstūris un patvaļīgs punkts $M$, kurš nesakrīt ar tā virsotnēm. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -389,6 +403,7 @@ Divas riņķa līnijas ārēji pieskaras punktā $P$. Tām novilkta kopējā ār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -413,6 +428,7 @@ Atrisināt vienādojumu $\operatorname{tg}^{2} x=\frac{1-\cos |x|}{1-\sin |x|}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -451,6 +467,7 @@ Regulāras sešstūra piramīdas sānu skaldnes laukums ir $S$. Atrast tā šķ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -473,6 +490,7 @@ Atrast visus desmitciparu skaitļus, kuru pirmais cipars vienāds ar nuļļu ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -495,6 +513,7 @@ Kādām naturālām $n$ vērtībām eksistē slēgta lauzta līnija ar $n$ posmi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -521,6 +540,7 @@ Vai eksistē tādi polinomi $f(x,y,z,\alpha,\beta,\gamma)$, $g(x,y,z,\alpha,\bet
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -543,6 +563,7 @@ Dots regulārs trijstūris, kura mala ir $100$ m gara. Tā virsotnēs pulksteņa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -565,6 +586,7 @@ Vai uz riņķa līnijas var uzrakstīt skaitļus $1$, $2$, $3,\ldots$, $11$, $12
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -587,6 +609,7 @@ Ap šaurleņķa trijstūri apvilktās riņķa līnijas rādiuss ir $R$. Ap trijs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -609,6 +632,7 @@ Dots izliekts daudzskaldnis ar tukšu iekšpusi. Katra tā skaldne izstaro gaism
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -631,6 +655,7 @@ Atrisināt naturālos skaitļos vienādojumu $x^4+x^3+x^2+x=y^2+y$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -5,7 +5,8 @@ Atrodi izteiksmes $3 \cdot 2 \cdot 2 \cdot 2 \cdot 2 \cdot 3 \cdot 5 \cdot 5 \cd
 <small>
 
 * answer:270000
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -21,7 +22,8 @@ Atrodi daļu $\frac{1}{2}$, $\frac{2}{3}$, $\frac{3}{5}$, $\frac{4}{7}$ un $\fra
 <small>
 
 * answer:8/9
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -37,7 +39,8 @@ Tests sākas pulksten $9.48$ un ilgst tieši divas ar ceturtdaļu stundas. Cikos
 <small>
 
 * answer:12.03
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -53,7 +56,8 @@ Atrodi lielāko viencipara skaitli, ar kuru dalās summa $1 \cdot 3 \cdot 5 \cdo
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -69,7 +73,8 @@ Divu draugu vecumi pilnos gados ir starp $10$ un $20$, un viņu vecumu reizināj
 <small>
 
 * answer:12 un 18
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -86,8 +91,10 @@ Trijstūra $ABC$ malas $AB$ un $AC$ ir vienāda garuma, un leņķa $ACB$ lielums
 
 <small>
 
-* answer:30°
-* questionType:ShortAnswer
+* answer:30
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -104,8 +111,10 @@ Taisnstūra $ABCD$ malas $AB$ garums ir $10\ \text{cm}$. Uz malas $AB$ atrodas t
 
 <small>
 
-* answer:30 cm^2
-* questionType:ShortAnswer
+* answer:30
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -123,7 +132,8 @@ Pelēku kvadrātu sadala $5$ vienādos taisnstūros, kā parādīts zīmējumā,
 <small>
 
 * answer:1/5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -140,8 +150,10 @@ Trijstūra leņķu lielumi $\alpha$, $\beta$ un $\gamma$ ir tādi, ka $\alpha + 
 
 <small>
 
-* answer:15°
-* questionType:ShortAnswer
+* answer:15
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -156,8 +168,10 @@ Masīvkoka taisnstūra paralēlskaldnim, kura izmēri ir $3\ \text{cm} \times 4\
 
 <small>
 
-* answer:24 cm^2
-* questionType:ShortAnswer
+* answer:24
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -172,8 +186,9 @@ Atrodi izteiksmes $\frac{2013 - 2014}{3} + \frac{2014 - 2015}{3} - \frac{2015 - 
 
 <small>
 
-* answer:$-\frac{1}{3}$
-* questionType:ShortAnswer
+* answer:-1/3
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -189,7 +204,8 @@ Zināms, ka $g + f = 5$ un $g \cdot f = 3$. Atrodi $g^2 + f^2$.
 <small>
 
 * answer:19
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -214,7 +230,8 @@ Par cik apakšējā rindā esošo skaitļu summa ir lielāka par augšējā rind
 <small>
 
 * answer:50
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -230,7 +247,8 @@ Atrodi mazāko naturālo skaitli, ar kuru skaitlis $1 \cdot 2 \cdot 3 \cdot 4 \c
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -246,7 +264,8 @@ Trim draugiem kopā ir 75 automašīnu modeļi. Karlam ir tieši 2 reizes mazāk
 <small>
 
 * answer:30
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -263,8 +282,10 @@ Trijstūra leņķu lielumi $\alpha$, $\beta$ un $\gamma$ ir tādi, ka $\alpha + 
 
 <small>
 
-* answer:$90^\circ$
-* questionType:ShortAnswer
+* answer:90
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -281,8 +302,9 @@ Kvadrātā, kā parādīts zīmējumā, uzzīmē kvadrātus ar laukumiem $A$ un 
 
 <small>
 
-* answer:$\frac{8}{9}$
-* questionType:ShortAnswer
+* answer:8/9
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -305,8 +327,10 @@ Augšējā kvadrāta laukums $A$ ir 4 reizes lielāks par virs šī kvadrāta es
 
 <small>
 
-* answer:$130^\circ$
-* questionType:ShortAnswer
+* answer:130
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -323,8 +347,10 @@ Uz riņķa līnijas ar centru $O$ ņem punktus $A$ un $B$ tā, ka loks $AB$ veid
 
 <small>
 
-* answer:$54^\circ$
-* questionType:ShortAnswer
+* answer:54
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -339,8 +365,10 @@ Masīvkoka taisnstūra paralēlskaldnim, kura izmēri ir $3\ \text{cm} \times 4\
 
 <small>
 
-* answer:$54\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:54
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -356,7 +384,8 @@ Atrodi izteiksmes $\frac{601}{6} + \frac{301}{3} - \frac{201}{2}$ vērtību.
 <small>
 
 * answer:100
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -387,7 +416,8 @@ Kurā rindā esošo skaitļu summa ir $2015$?
 <small>
 
 * answer:81
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -405,7 +435,8 @@ Allas un Paula telefonu grāmatās kopā ir $120$ dažādi telefona numuri. Alla
 <small>
 
 * answer:85
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -430,7 +461,8 @@ Atrodi mazāko naturālo skaitli, ar kuru skaitlis $1 \cdot 2 \cdot 3 \cdot 4 \c
 <small>
 
 * answer:11
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -445,8 +477,10 @@ Trijstūra leņķu lielumi $\alpha$, $\beta$ un $\gamma$ ir tādi, ka $\alpha + 
 
 <small>
 
-* answer:110^\circ
-* questionType:ShortAnswer
+* answer:110
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -463,8 +497,10 @@ Taisne $a$ krusto taisnes $s$ un $t$ punktā $A$, bet taisne $b$ krusto taisnes 
 
 <small>
 
-* answer:50^\circ
-* questionType:ShortAnswer
+* answer:50
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -481,8 +517,10 @@ Taišņu $a$ un $b$ paralelitātes dēļ $\angle ACB = y$. Tagad no trijstūra $
 
 <small>
 
-* answer:12 cm
-* questionType:ShortAnswer
+* answer:12
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -499,8 +537,10 @@ Saskaņā ar uzdevuma nosacījumiem trijstūri $ABD$ un $DBC$ ir līdzīgi pēc 
 
 <small>
 
-* answer:34 cm
-* questionType:ShortAnswer
+* answer:34
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -517,8 +557,10 @@ Kvadrātā ar malas garumu 8 cm uzzīmē kvadrātu ar malas garumu 2 cm. Kvadrā
 
 <small>
 
-* answer:6 cm^2
-* questionType:ShortAnswer
+* answer:6
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -533,8 +575,10 @@ Masīvkoka taisnstūra paralēlskaldnim, kura izmēri ir 3 cm $\times$ 4 cm $\ti
 
 <small>
 
-* answer:94 cm^2
-* questionType:ShortAnswer
+* answer:94
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

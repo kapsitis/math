@@ -9,6 +9,7 @@ vērtība nevar būt negatīva.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Ar kādiem pirmskaitļiem var dalīties sešciparu skaitlis $\overline{ababab}$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ Centieties atrast vismaz $7$ dažādus sadalījumus, kas viens no otra nav iegū
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +104,7 @@ Pierādīt, ka iesvītroto un neiesvītroto trijstūru laukumu summas ir vienād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -129,6 +133,7 @@ Dotas $7$ pēc ārējā izskata vienādas monētas. Sešām no tām ir vienādas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -167,6 +172,7 @@ sakņu kvadrātu summas atšķiras viena no otras.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -206,6 +212,7 @@ Vai skaitli $1$ var izteikt kā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -250,6 +257,7 @@ Tātad skaitli $1$ var izteikt arī kā $1997$ dažādu naturālu skaitļu apgri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -292,6 +300,7 @@ atrisinājumus pozitīvos skaitļos;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindAll
@@ -342,6 +351,7 @@ Pieņemsim, ka $n$ ir kaut kāds naturāls skaitlis. Doti patvaļīgi $3n+1$ nat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -370,6 +380,7 @@ Izmantojot Dirihlē principu, no šejienes seko prasītais.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -398,6 +409,7 @@ Dots, ka $a$, $b$, $c$, $d$ – veseli skaitļi. Pierādīt, ka $|a-b|+|b-c|+|c-
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -423,6 +435,7 @@ Divas riņķa līnijas iekšēji pieskaras punktā $M$. Lielākās riņķa līni
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -455,6 +468,7 @@ Dots, ka $0 \le x \le 1$ un $0 \le y \le 1$. Atrast izteiksmes $x^2y-y^2x$ liel�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -481,6 +495,7 @@ Uz riņķa līnijas sākotnēji atzīmēti $n$ sarkani punkti, $n \ge 3$. Sienā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -505,6 +520,7 @@ $$0<\sin^2 x+\cos^4 x \le 1$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -535,6 +551,7 @@ $$\sin^2 x+\cos^4 x\le \sin^2 x+\cos^2 x=1.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindAll
@@ -568,6 +585,7 @@ Trapeces diagonāles ir savstarpēji perpendikulāras.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -614,6 +632,7 @@ Vai taisne $MK$ noteikti perpendikulāra plaknei $ABCD$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -644,6 +663,7 @@ Pierādīt, ka spēle nekad nebeigsies, lai kā arī rūķīši censtos to pabei
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

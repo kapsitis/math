@@ -5,6 +5,7 @@ Jānis no grāmatas bija izlasījis $50$ lappuses, kad šo pašu grāmatu sāka 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Kvadrātisku rūtiņu režģī dažas virsotnes atzīmētas (sk. $20.$ zīm.). C
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ Vai eksistē $6$ pēc kārtas ņemti naturāli skaitļi, no kuriem nevienam cipa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -79,6 +82,7 @@ Kvadrāts sadalīts $8 \times 8$ kvadrātiskās rūtiņās. Labajā augšējā r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -111,6 +115,7 @@ Pierādīt, ka šie strādnieki var vienlaicīgi strādāt katrs ar savu instrum
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue,QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -133,6 +138,7 @@ Grāmatnīcā $A$ ir par $10\%$ vairāk grāmatu nekā grāmatnīcā $B$. Grāma
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -159,6 +165,7 @@ Plaknē atzīmēja punktus $A(-1;\ 4)$, $B(1;\ 2)$ un $C(-3;\ -6)$. Pēc tam koo
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -181,6 +188,7 @@ Uz tāfeles uzrakstīti $1983$ skaitļi "$-1$" un $1984$ skaitļi "$+1$". Atļau
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -203,6 +211,7 @@ Kvadrāts sadalīts $5 \times 5$ rūtiņās. Kādu lielāko rūtiņu daudzumu va
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -229,6 +238,7 @@ Var iekrāsot $15$ rūtiņas tā kā parādīts 11.2. zīmējumā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -251,6 +261,7 @@ Atrast visas tās veselās $k$ vērtības, pie kurām $(k-2)(k+4)$ ir pirmskaitl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -273,6 +284,7 @@ Punkts $B$ atrodas trijstūra $ADC$ iekšpusē. Pierādīt, ka leņķis $ABC$ li
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -303,6 +315,7 @@ Dota kartīte, uz kuras uzrakstīts skaitlis $2$, un divi automāti $A$ un $B$. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -330,6 +343,7 @@ Bērnudārza grupā ir $12$ bērni. Kāds ir lielākais iespējamais dienu skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -354,6 +368,7 @@ Plaknē doti $4000$ punkti. Nekādi trīs no tiem neatrodas uz vienas taisnes. P
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -376,6 +391,7 @@ Dots, ka $n$ un $n^2+9$ ir pirmskaitļi. Atrast visas iespējamās $n$ vērtība
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -400,6 +416,7 @@ $$1+\frac{1}{2+\frac{1}{3+\frac{1}{4+x}}}=\frac{53}{37}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -422,6 +439,7 @@ Doti $8$ nogriežņi. Neviens no tiem nav īsāks par $1$ cm un neviens nav gar�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -448,6 +466,7 @@ Regulārs $12$-stūris sagriezts paralelogramos. Pierādiet, ka vismaz $3$ no š
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -474,6 +493,7 @@ Dotas vairākas pēc ārējā izskata vienādas monētas, kuru masas visas ir da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_FindOptimal,QTY_ConstructProcedure
@@ -499,6 +519,7 @@ Dots, ka $x+y=a+b$ un $xy=ab$. Pierādīt, ka vai nu $x=a$ un $y=b$, vai arī $x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -523,6 +544,7 @@ Kvadrāts sastāv no $16\times 16$ rūtiņām. Viena no tām nokrāsota melna. P
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -551,6 +573,7 @@ Pierādīt, ka izliekta sešstūra $ABCDEF$ perimetrs ir lielāks par $\frac{2}{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -573,6 +596,7 @@ Pulksteņa ciparnīca tās centrā piestiprināta pie tāfeles un var pagrieztie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -595,6 +619,7 @@ Riņķī, kura rādiuss ir $r$, ievilkts daudzstūris ar laukumu $S$; riņķa ce
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -617,6 +642,7 @@ Apskatām divas skaitļu virknes $(a_n)$ un $(b_n)$. Dots, ka $\lim_{n \to \inft
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -645,6 +671,7 @@ Figūra atrodas plaknē. Tās ortogonālā projekcija uz katru taisni šajā pla
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -674,6 +701,7 @@ No trīsciparu naturāla skaitļa atņem tā ciparu kubu summu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -707,6 +735,7 @@ Aplūkojam nevienādību $|x^2+px+q|\leq 2$, kur $p$ un $q$ ir konstantes. Pier�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -741,6 +770,7 @@ Plauktā novietoti $30$ sējumu kopotie raksti numuru pieaugšanas kārtībā. A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -763,6 +793,7 @@ Vai var gadīties, ka trīsplakņu kaktā triju virsotnes leņķu summa vienāda
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -785,6 +816,7 @@ Pierādīt, ka starp skaitļiem $6n+3$, kur $n$ - naturāls skaitlis, ir bezgal�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -817,6 +849,7 @@ Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -850,6 +883,7 @@ Valsts teritorijai ir kvadrāta forma, kvadrāta malas garums $1000$ km. Valstī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -878,6 +912,7 @@ Plaknē dotas $6$ taisnes. Apskatām visus regulāros trijstūrus, kuru malas at
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -902,6 +937,7 @@ Pierādīt nevienādību $\sin^6 x+\cos^6 x \geq \sin^8 x+\cos^8 x$. Kad pastāv
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -930,6 +966,7 @@ Regulāra trijstūra $ABC$ iekšpusē ņemts punkts $O$. Taisne $AO$ krusto $BC$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -954,6 +991,7 @@ Uz $50$ kartītēm uzrakstīti dažādi skaitļi, uz katras kartītes viens skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -976,6 +1014,7 @@ Trijstūra piramīdas $ABCD$ skaldnē $BCD$ ņemts punkts $A_1$, skaldnē $ACD$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1004,6 +1043,7 @@ Vai eksistē tāds naturāls skaitlis $n$, ka $2^n$ beidzas ar cipariem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

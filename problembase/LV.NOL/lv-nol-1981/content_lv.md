@@ -5,6 +5,7 @@ Atrast lielāko piecciparu skaitli, kas dalās ar $3$ un kam visi cipari dažād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -29,6 +30,7 @@ $$81=\pm 64\pm 32\pm 16\pm 8\pm 4\pm 2\pm 1\ ?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -54,6 +56,7 @@ Kādā mēnesī trīs trešdienas bija pāru datumos. Kāda nedēļas diena bija
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -80,6 +83,7 @@ $49$ punkti izvietoti kvadrātiska režģa virsotnēs (skat. 31.1. zīm.) Cik ir
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -114,6 +118,7 @@ Pierādīt, ka kubu var sagriezt $148$ kubos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -136,6 +141,7 @@ Pierādīt, ka skaitlis $\underbrace{111\ldots 11}_{27\text{ vieninieki}}$ dalā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -160,6 +166,7 @@ Jānim bija vairākas divdesmitkapeiku un vairākas piecpadsmitkapeiku monētas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -190,6 +197,7 @@ Vai var astoņstūra virsotnēs ierakstīt skaitļus no $1$ līdz $8$ (katrā vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -212,6 +220,7 @@ Kā sagriezt kvadrātu $5$ daļās, no kurām viena ir trijstūris, otra – če
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -242,6 +251,7 @@ Ciemā ir $7$ mājas. Tās ar šoseju savieno ceļi, kā parādīts 31.2. zīmē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -272,6 +282,7 @@ Vai eksistē galīga punktu kopa, kas attēlojas pati par sevi, pagriežot to ap
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -300,6 +311,7 @@ Pēc tam punktus pārbīdīja pa skaitļu asi tā, ka to kārtība nemainījās,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -340,6 +352,7 @@ Tās novāca nost un pēc tam atkal kaut kā citādi novietoja pa vienai figūra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -374,6 +387,7 @@ Pierādīt, ka, vairākas reizes atkārtojot šo operāciju, monētas var sakār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -412,6 +426,7 @@ Dots naturāls skaitlis $n$. Pierādīt, ka abi skaitļi $2n+5$ un $3n+8$ vienla
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -436,6 +451,7 @@ Atrast sākumā doto daļskaitli.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -468,6 +484,7 @@ ja $x$ un $y$ – pozitīvi skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -496,6 +513,7 @@ Atrast vislielāko pozitīvo skaitli, ar kuru dalās katrs skaitlis, kas satur v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -520,6 +538,7 @@ Cik virsotņu ir izliektam daudzstūrim, kuram diagonāļu ir $14$ reizes vairā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -544,6 +563,7 @@ Pierādīt, ka var novilkt riņķa līniju, kas iet caur trim no šiem punktiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -576,6 +596,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -612,6 +633,7 @@ Aprēķināt šīs progresijas visu $1981$ locekļu summu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -640,6 +662,7 @@ Izliekta četrstūra diagonāļu garumi ir $d_1$ un $d_2$, bet šaurais leņķis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -681,6 +704,7 @@ ir divas reālas saknes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -715,6 +739,7 @@ Tātad polinomam $f(x)$ ir divas reālas saknes; viena -- intervālā $(a,b)$, o
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -744,6 +769,7 @@ Skaitļi $a$, $b$ un $c$ dotajā kārtībā ir pirmais, otrais un trešais locek
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -772,6 +798,7 @@ Kuba $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir paralēlas;
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -819,6 +846,7 @@ Atrast tā punkta koordinātes, kuram skudra pakāpeniski tuvojas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -857,6 +885,7 @@ Vai eksistē bezgalīga ciparu virkne $a_1,a_2,a_3,\ldots$, kas vienlaicīgi apm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -892,6 +921,7 @@ Katru reizi, kad spriedumā tiek izmantota kāda no aksiomām, tas jānorāda.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -942,6 +972,7 @@ Pierādīt, ka attālums starp taisnēm $t_1$ un $t_2$ nepārsniedz $\sqrt{ab}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -970,6 +1001,7 @@ $$\cos^2 \alpha+\cos^2(\alpha+120^{\circ})+\cos^2(\alpha-120^{\circ})=\frac{3}{2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1012,6 +1044,7 @@ Kāds ir mazākais iespējamais punktu skaits kopā $M$ ?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1040,6 +1073,7 @@ $$|ac-bd+ad+bc|\leq \sqrt{2}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1078,6 +1112,7 @@ $$f(x)=x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1113,6 +1148,7 @@ $$(\sin(x+y)+1)\cdot(2\sin(2x-y)+1)=6.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1156,6 +1192,7 @@ Regulārā četrstūra piramīdā caur pamata šķautni $AB$ vilkta plakne, kas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1192,6 +1229,7 @@ $$P(x)=\sin x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1224,6 +1262,7 @@ ir pirmskaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1252,6 +1291,7 @@ Kādu vislielāko summas moduli var panākt otrais spēlētājs, ja pirmais spē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

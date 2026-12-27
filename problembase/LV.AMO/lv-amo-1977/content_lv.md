@@ -5,6 +5,7 @@ Atrisināt nevienādību $\frac{(7-x)(x+5)}{x-3}>0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Uz papīra lapas uzzīmēts šaurleņķa trijstūris. Vienai no malām atzīmēt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ Par kādu naturālu skaitli zināms tikai tas, ka tajā ir vairāk par vienu cip
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -75,6 +78,7 @@ Jānim pieder akmeņu kolekcija. Zināms, ka neviens akmens nesver vairāk par $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -105,6 +109,7 @@ Vai var uzzīmēt tādu slēgtu lauztu līniju, kas katru savu posmu krusto tie�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -133,6 +138,7 @@ Skaitļi $x$, $y$, $z$ veido ģeometrisko progresiju. Skaitļi $z-1$, $y$, $x$ v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -161,6 +167,7 @@ Plaknē dots punkts $P$ un taisne $k$. Atrast visu to taišņu $t$ kopu, kurām 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -183,6 +190,7 @@ Dots šaurs leņķis. Starp tā malām doti divi punkti. Izmantojot cirkuli un l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -211,6 +219,7 @@ Plakne nokrāsota $3$ dažādās krāsās tā, ka katrs punkts nokrāsots vienā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -239,6 +248,7 @@ $$0\leq \left[1{,}5\left\{\frac{x-1}{3}\right\}\right]+2\left[\frac{x+1}{3}\righ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -263,6 +273,7 @@ Cik ir tādu septiņciparu skaitļu, kas dalās ar $4$ un kuru decimālajā pier
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -287,6 +298,7 @@ Dots šaurs leņķis. Starp tā malām doti divi punkti. Izmantojot cirkuli un l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * sameAs: LV.AMO.1977.8.3
 * _questionType: QTY_ConstructProcedure
@@ -316,6 +328,7 @@ Divas riņķa līnijas pieskaras viena otrai ārēji, un abas iekšēji pieskara
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -342,6 +355,7 @@ atrisinājumi veido uz skaitļu ass nogriezni, kas nav īsāks par $1$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -364,6 +378,7 @@ Atbilde: $a=1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -388,6 +403,7 @@ Dotas trīs riņķa līnijas, kas visas krustojas vienā punktā $A$. Otrās un 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -412,6 +428,7 @@ Atrisināt rēbusu sistēmu (zīm.), ja zināms, ka vienādiem burtiem atbilst v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -434,6 +451,7 @@ Vai funkcijas $f=\frac{\sin x}{1+\sqrt{2}\sin^2 x}$ un $g=\frac{\sin x}{1+\sin^2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -456,6 +474,7 @@ Plakne nokrāsota $3$ dažādās krāsās tā, ka katrs punkts nokrāsots vienā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * sameAs: LV.AMO.1977.8.4
 * _questionType: QTY_ProveUniversal
@@ -484,6 +503,7 @@ Kāda valsts izveidota okeānā uz $1977$ salām. No dažām salām uz dažām c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -507,6 +527,7 @@ $$\begin{cases}\sin x+\sin y=1,\\ \cos x+\cos y=\sqrt{3}.\end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -536,6 +557,7 @@ Dota rindiņa, kas sastāv no $12$ rūtiņām (2. zīm.). Divi spēlētāji pēc
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -558,6 +580,7 @@ Trijstūra piramīdā divas šķērsas šķautnes ir savstarpēji perpendikulār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -580,6 +603,7 @@ Dota koka lode, cirkulis un lineāls. Kā konstruēt uz papīra nogriezni, kura 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -606,6 +630,7 @@ Dots, ka $a$, $b$ un $c$ ir nenegatīvi skaitļi un $a+b+c=1$. Pierādīt, ka $a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

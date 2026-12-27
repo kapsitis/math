@@ -9,6 +9,7 @@ Kopā saliktas divas skalas. Iezīmes, kas uz pirmās skalas atbilst skaitļiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Kādu skaitļu no $1$ līdz $100$ ieskaitot ir vairāk: tādu, kam ciparu summa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -66,6 +68,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -92,6 +95,7 @@ Uzzīmēt $5$ nogriežņus tā, lai katram no tiem viens galapunkts atrastos kā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -118,6 +122,7 @@ Glāzē atradās melna kafija. Jānis nodzēra $1$ karoti un pielēja glāzē $1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -145,6 +150,7 @@ Atbildiet uz jautājumu atkarībā no $a$ un $b$ vērtībām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -176,6 +182,7 @@ Pierādīt, ka $x+y+z=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -200,6 +207,7 @@ Kādā mājā dzīvo tikai ģimenes. Katrā ģimenē ir tēvs, māte un vismaz v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -226,6 +234,7 @@ Atrodiet, pa kādām līnijām var salocīt 40.2. zīmējumā attēloto figūru,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -258,6 +267,7 @@ Vai var gadīties, ka, dažādos veidos izvēloties šīs $5$ taisnes, visu iera
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -280,6 +290,7 @@ Dots, ka $a^2=b^2(b-c)$. Zināms, ka no skaitļiem $a$, $b$ un $c$ viens ir pozi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -306,6 +317,7 @@ Pierādīt, ka formula $\frac{1}{2}(x+y+|x-y|)$ izsaka lielāko no skaitļiem $x
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -332,6 +344,7 @@ Vai kādam desmitstūrim $6$ diagonāles var krustoties vienā punktā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -354,6 +367,7 @@ Skaitli $A$ pareizinot ar $3$, tā ciparu summa nemainās. Pierādīt, ka $A$ da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -376,6 +390,7 @@ Kvadrāts sastāv no $13\times 13$ rūtiņām. Sagriezt to $5$ taisnstūros tā,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -402,6 +417,7 @@ Dots četrstūris $ABCD$, kura diagonāles krustojas punktā $O$. Dots, ka trijs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -430,6 +446,7 @@ Vai no $12$ divniekiem, $14$ trijniekiem un $16$ pieciniekiem var izveidot vair�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -456,6 +473,7 @@ $$CP^2+PQ^2+CQ^2=\frac{2}{3}AB^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -494,6 +512,7 @@ Kādu mazāko daudzumu pirmskaitļu var izveidot no cipariem $1$, $2$, $3$, $4$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -518,6 +537,7 @@ Uz tāfeles uzrakstīti $10$ skaitļi. Ar vienu gājienu atļauts nodzēst jebku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -553,6 +573,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -575,6 +596,7 @@ Izliekta četrstūra diagonāles sadala to četros trijstūros. Trijiem no tiem 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -603,6 +625,7 @@ Trīs pirmskaitļi veido aritmētisku progresiju ar diferenci $20$. Atrast šos 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -641,6 +664,7 @@ eksistē tāds atrisinājums, kura visu mainīgo vērtības ir dotie skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -667,6 +691,7 @@ Tie visi atrodas intervālā no $1$ līdz $132$. Tā kā aplūkojamo skaitļu ko
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -703,6 +728,7 @@ Konstruēt zīmējumā 40.1. kuba $ABCDA_1B_1C_1D_1$ šķēlumu ar plakni, kas i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -737,6 +763,7 @@ Dots, ka $\sin 17x=0$ un $\sin 3x=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -766,6 +793,7 @@ Atrast skaitļu $a_{1989}$ un $a_{1990}$ lielāko kopīgo dalītāju.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -801,6 +829,7 @@ Dots, ka punkti $A$, $K$, $M$ un $C$ atrodas uz vienas riņķa līnijas, un punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -841,6 +870,7 @@ Vai var gadīties, ka pēc vairākkārtējas šādu gājienu izpildes uz tāfele
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -870,6 +900,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -904,6 +935,7 @@ Ne trijstūris $\triangle ABC$, ne punkti $Q$ un $P$ nav mums pieejami. Visas ko
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_ConstructProcedure
@@ -941,6 +973,7 @@ Trijstūra $\triangle ABC$ iekšpusē ņemts punkts $P$. Dots, ka $AC=AP$, $PB=P
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -977,6 +1010,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1036,6 +1070,7 @@ Pierādīt, ka starp četriem pēc kārtas ņemtiem naturāliem skaitļiem visma
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1058,6 +1093,7 @@ Dots, ka $\sin x+\cos x<0$. Pierādīt, ka $\sin^3 x+\cos^3 x<0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1083,6 +1119,7 @@ Dots, ka $a+b=c+d$ un $a^2+b^2=c^2+d^2$. Pierādīt, ka $a^{1990}+b^{1990}=c^{19
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1118,6 +1155,7 @@ Divas riņķa līnijas $\omega_1$ un $\omega_2$ atrodas viena ārpus otras. Novi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1172,6 +1210,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1200,6 +1239,7 @@ Trijstūra piramīdas visas šķautnes ir vienāda garuma. Katra šķautne ar $2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

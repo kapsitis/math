@@ -5,6 +5,7 @@ Plaknē novietotas $16$ taisnes. Kāds ir lielākais nogriežņu daudzums, kāds
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Cik tādu funkciju ir?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ atrisinājums ir negatīvs.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +104,7 @@ Vai $a+b$ var būt pirmskaitlis?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +131,7 @@ Pierādīt, ka zēnu ir divas reizes vairāk nekā meiteņu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -159,6 +164,7 @@ vērtību, ja $x=37^2$, $a=19^2$, $b=17^2$, $c=13^2$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -203,6 +209,7 @@ nav vesels.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -256,6 +263,7 @@ Pierādīt, ka $MNKL$ ir paralelograms.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -290,6 +298,7 @@ Vai var būt pionieru pulciņš ar $10$ biedriem, kuriem draugu skaits šajā pu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -318,6 +327,7 @@ Pierādīt, ka $\frac{1}{a}+\frac{1}{b}+\frac{1}{c}\leq \frac{41}{42}$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -356,6 +366,7 @@ Uzrakstīt tās parabolas vienādojumu, kuru iegūst no parabolas $y=x^2$, pārb
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -382,6 +393,7 @@ $$\frac{x}{1+y}+\frac{y}{1+x}\leq 1.$$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -414,6 +426,7 @@ Dots, ka $abc=1$ un $a+b+c=\frac{1}{a}+\frac{1}{b}+\frac{1}{c}$. Pierādīt, ka 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -454,6 +467,7 @@ kur $a$, $b$ ir katetes, bet $c$ – hipotenūza.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -498,6 +512,7 @@ Uzrādīt kaut vienu $100$-ciparu skaitli, kas nesatur nevienu ciparu $0$ un dal
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -522,6 +537,7 @@ Konstruēt kuba $ABCDA_1B_1C_1D_1$ šķēlumu ar plakni, kas iet caur šķautņu
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -574,6 +590,7 @@ Dots, ka $\sin x=\sin y$ un $\cos x=\cos y$. Pierādīt, ka $\frac{x-y}{\pi}$ ir
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -601,6 +618,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -637,6 +655,7 @@ Dots, ka naturāli skaitļi $a$, $b$, $c$, $d$ katrs dalās ar skaitli $a\cdot b
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -682,6 +701,7 @@ Pierādīt, ka skaitļa $2^n$ ciparu summa nevar būt $3$, ja $n$ naturāls skai
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -712,6 +732,7 @@ atvasinājumu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -743,6 +764,7 @@ Atrast kosinusu leņķim starp kuba $ABCDA_1B_1C_1D_1$ skaldņu diagonālēm $CD
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -771,6 +793,7 @@ Kādiem naturāliem skaitļiem $n$ skaitlis $n^3+3$ dalās ar $n^2-n+1$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -809,6 +832,7 @@ ir vismaz trīs dažādas saknes.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -843,6 +867,7 @@ Katrā bezgalīgas rūtiņu lapas rūtiņā ierakstīts pa naturālam skaitlim, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -881,6 +906,7 @@ Atrast laukumu, ko ierobežo parabolas $y=(x-2)^2$ un $y=-4+6x-x^2$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -921,6 +947,7 @@ Vai eksistē daudzskaldnis ar $6$, $1988$, $1989$ skaldnēm, kuram visas skaldne
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -963,6 +990,7 @@ Vai šis apgalvojums paliek spēkā, ja ieraksta veselus skaitļus?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1009,6 +1037,7 @@ Aprēķināt $\sin a_2$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1057,6 +1086,7 @@ Vai zirdziņš var staigāt tā, lai rezultātā visas rūtiņas kļūtu baltas?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

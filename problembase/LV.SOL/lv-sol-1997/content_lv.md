@@ -9,6 +9,7 @@ katru ciparu izmainīt par $1$ tā, lai atkal iegūtu pareizu vienādību. Pieti
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -37,6 +38,7 @@ b) $116$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ Pēc kāda laika sienāži ieņēma tās pašas vietas, ko sākumā, tikai bija 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -95,6 +98,7 @@ Kādu lielāko daudzumu rūtiņu var iekrāsot kvadrātā ar izmēriem $5 \cdot 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -129,6 +133,7 @@ Vai dažas rūtiņas burtnīcas lapā var nokrāsot melnas tā, lai katrs taisns
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +160,7 @@ Vai var izvēlēties $4$ skaitļus (starp tiem var būt arī vienādi) tā, ka k
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -183,6 +189,7 @@ ir vesels?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -218,6 +225,7 @@ Pierādīt, ka var atrast tādu rūtiņu, kurai ir kopīga mala ar vismaz divām
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -240,6 +248,7 @@ Naturālu skaitli katru minūti var vai nu reizināt, vai dalīt vai nu ar $2$, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -262,6 +271,7 @@ Vai dažas rūtiņas burtnīcas lapā var nokrāsot melnas tā, lai katrs taisns
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -294,6 +304,7 @@ formā $ax+b$, kur $a$ un $b$ – veseli skaitļi.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -328,6 +339,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -352,6 +364,7 @@ Uzrādiet visas iespējas un pamatojiet, ka citu nav.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -406,6 +419,7 @@ Jānis un Juris nopirka $100$ litrus "Fanta"-s pudelēs pa $0{,}5\,\mathrm{l}$, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -430,6 +444,7 @@ Vai kvadrātu ar izmēriem $7\times 7$ rūtiņas var sagriezt kvadrātos, kuru i
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -458,6 +473,7 @@ Saīsināt daļu $\dfrac{x^8-1}{x^2+1}$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -488,6 +504,7 @@ Vai šajā virknē ir sastopams cipars $7$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -520,6 +537,7 @@ Pierādīt, ka $CD>2$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -554,6 +572,7 @@ Pierādīt, ka no tiem var izvēlēties divus tādus, kuru reizinājums ir vesel
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -584,6 +603,7 @@ Istabas forma ir astoņstūris (varbūt ieliekts). Pierādīt, ka to var pilnīb
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -608,6 +628,7 @@ $$\frac{a}{b(a+b)}+\frac{b}{c(c+b)}+\frac{c}{a(a+c)}=\frac{b}{a(a+b)}+\frac{c}{b
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -646,6 +667,7 @@ Kvadrāts sastāv no $3\times 3$ rūtiņām. Vai var rūtiņās ierakstīt natur
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -676,6 +698,7 @@ ir pirmskaitļi?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -708,6 +731,7 @@ Dots, ka $MN=20$. Aprēķināt iesvītrotās daļas laukumu.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -740,6 +764,7 @@ Jānim ir $5$ lati piecu, desmit un divdesmit santīmu monētās; monētu pavisa
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -789,6 +814,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -833,6 +859,7 @@ Kvadrātā ievilkta riņķa līnija ar rādiusu $R$. Taisne, kas tai pieskaras, 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -879,6 +906,7 @@ Vai kvadrātu, kas sastāv no $15 \times 15$ rūtiņām, var pārklāt ar $225$ 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -901,6 +929,7 @@ Nē, nevar. Iekrāsosim doto kvadrātu šaha galdiņa kārtībā. Tad melno un b
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -941,6 +970,7 @@ Pierādīt, ka $a+b+c+d$ nav pirmskaitlis.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -979,6 +1009,7 @@ nav mazāks par $3$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1023,6 +1054,7 @@ Taisnleņķa trijstūra $ABC$ laukums ir $1$. Katrai $ABC$ virsotnei atrodam sim
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1074,6 +1106,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1121,6 +1154,7 @@ c) nekādi divi sarkanie skaitļi nedalās viens ar otru.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1147,6 +1181,7 @@ Mēneša laikā katra klases skolēna draugu skaits mainījās tieši par $1$ (v
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1183,6 +1218,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1218,6 +1254,7 @@ Vai tornis var apstaigāt šaha galdiņu tā, lai katru divu rūtiņu kopējo ma
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1248,6 +1285,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1274,6 +1312,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1300,6 +1339,7 @@ Saskatiet Pitagora teorēmas pierādījumu 5. zīm. un pierakstiet to ar visiem 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

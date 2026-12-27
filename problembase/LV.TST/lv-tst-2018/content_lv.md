@@ -5,6 +5,7 @@ Pierādīt, ka $\sqrt[3]{99}<\sqrt[3]{5}+\sqrt[3]{25}<\sqrt[3]{100}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -59,6 +60,7 @@ Divas vienādas riņķa līnijas $\omega_1$ un $\omega_2$ iekšēji pieskaras tr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -83,6 +85,7 @@ Pierādīt, ka vienādojumam $5m^{2}-6mn+7n^{2}=20182018$ nav atrisinājuma natu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -107,6 +110,7 @@ Dota tukšu rūtiņu lenta garumā $n$. Divi spēlētāji pamīšus veic gājien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -136,6 +140,7 @@ Atrast visas funkcijas $f$, kas definētas reāliem skaitļiem, pieņem reālas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>

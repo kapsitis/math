@@ -11,6 +11,7 @@ Aprēķināt $f(27)$ un $f(2017)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -59,6 +60,7 @@ Doti divi nesakrītoši regulāri $n$-stūri $PA_1A_2\ldots A_{n-1}$ un $PB_1B_2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -82,6 +84,7 @@ Atrast visus tādus pirmskaitļu pārus $(a;b)$, ka $a^bb^a+1$ arī ir pirmskait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -102,6 +105,7 @@ Katrs no $10$ skolēniem nopirka tieši $3$ grāmatas. Zināms, ka jebkuriem div
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>
@@ -130,6 +134,7 @@ Pierādīt, ka $\frac{1}{3}+\frac{1}{5}+\frac{1}{7}+\cdots+\frac{1}{117}+\frac{1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 
 </small>

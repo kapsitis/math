@@ -5,6 +5,7 @@ Dots, ka $n$ – naturāls skaitlis un $n+1$ dalās ar $24$. Pierādīt, ka skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Vai var plaknē izvēlēties $17$ taisnes tā, lai tām kopā būtu tieši $101$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -65,6 +67,7 @@ Dots, ka $x$ un $y$ – pozitīvi skaitļi un $x^2+y^2=1$. Pierādīt, ka $x^3+y
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -97,6 +100,7 @@ Paralelograma $ABCD$ iekšpusē ņemts punkts $P$. Zināms, ka $\angle ABP=2\ang
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -131,6 +135,7 @@ Kādā pilsētā dzīvo $n$ pļāpas; katrai mājās ir telefons. Pļāpas vienl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -179,6 +184,7 @@ Izsakiet skaitli $1992$ kā naturālu skaitļu summu tā, lai to reizinājums b�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -217,6 +223,7 @@ ir vesela sakne?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -247,6 +254,7 @@ Vienādsānu trapecē ievilkts rombs; tā virsotnes pa vienai atrodas uz visām 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -275,6 +283,7 @@ Vai naturālos skaitļus no $1$ līdz $1918$ ieskaitot var sadalīt $4$ daļās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -301,6 +310,7 @@ Kādā pilsētā dzīvo $n$ pļāpas; katrai mājās ir telefons. Pļāpas vienl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -332,6 +342,7 @@ Riņķī ievilkts četrstūris. Tā diagonāļu krustpunkta projekcijas uz četr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -372,6 +383,7 @@ eksistē vismaz $2$ atrisinājumi naturālos skaitļos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -396,6 +408,7 @@ Vai plakni var pārklāt ar septiņstūriem, kam visiem vienāds laukums un vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -422,6 +435,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -478,6 +492,7 @@ Kādā pilsētā dzīvo $n$ pļāpas; katrai mājās ir telefons. Pļāpas vienl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -509,6 +524,7 @@ Pierādīt, ka eksistē bezgalīgi daudz naturālu skaitļu kvadrātu, kurus var
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -531,6 +547,7 @@ Savienojot pēc kārtas izliekta piecstūra malu viduspunktus, iegūst jaunu izl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -559,6 +576,7 @@ Pierādīt, ka visi locekļi, sākot ar otro, ir nepāra skaitļi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -593,6 +611,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -629,6 +648,7 @@ Pierādiet, ka profesors Cipariņš var sasniegt savu mērķi, uzdodot ne vairā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

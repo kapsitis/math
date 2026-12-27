@@ -7,6 +7,7 @@ Uzrādiet visas iespējas un pierādiet, ka citu bez uzrādītajām iespējām n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -33,6 +34,7 @@ Pierādiet, ka, lai arī kā uzrādītu $11$ skaitļus, noteikti starp tiem atra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -57,6 +59,7 @@ Taisnstūra izmēri ir $10$ cm $\times$ $12$ cm. Parādiet, kā to var sagriezt 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -81,6 +84,7 @@ Atrast mazāko veselo pozitīvo skaitli, kura ciparu reizinājums ir $840$ un ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -107,6 +111,7 @@ Pietiek parādīt vienu veidu, kā to izdarīt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -131,6 +136,7 @@ Kvadrāts sadalīts $10 \times 10$ rūtiņās. Iezīmēt dažās rūtiņās pa v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +161,7 @@ Vai eksistē tāds vesels pozitīvs skaitlis $n$, ka visu veselo pozitīvo skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -177,6 +184,7 @@ Ja kvadrātveida istabas vidū novieto sveci, tā pilnībā apgaismo visas šīs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -201,6 +209,7 @@ Katras divas no $7$ pilsētām $A$, $B$, $C$, $D$, $E$, $F$, $G$ savienotas ar c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -227,6 +236,7 @@ Pierādiet, ka katram cilvēkam ir tieši $1$ rublis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -249,6 +259,7 @@ Dots, ka $n$ naturāls skaitlis, bet $n^2$ beidzas ar ciparu $6$. Kāds var būt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -273,6 +284,7 @@ Pozitīvā divciparu skaitlī neviens no cipariem nav $0$. Pierādiet, ka dalot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -305,6 +317,7 @@ Pierādiet, ka kvadrātu var sagriezt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -337,6 +350,7 @@ Divos trijstūros katras malas garums ir $1$ m. Tie novietoti tā, ka to kontūr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -369,6 +383,7 @@ Plaknē novietoti vairāki vienādu izmēru riņķi. Daži savā starpā pieskar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -395,6 +410,7 @@ Kādām veselām $n$ vērtībām skaitlis $\frac{3n+6}{2n+1}$ ir vesels?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -421,6 +437,7 @@ Cik daļās plakni var sadalīt $3$ riņķa līnijas, no kurām nekādas divas n
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -443,6 +460,7 @@ Atrast izteiksmes $|x-1|+|x-3|+|x-5|+|x-7|+|x-11|$ mazāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -471,6 +489,7 @@ Dots, ka $ABCD$ - trapece, bet $O$ - viduslīnijas viduspunkts. Caur $O$ novilkt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -501,6 +520,7 @@ Kvadrāts sastāv no $4 \times 4$ rūtiņām. Četras rūtiņas nokrāsotas meln
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -526,6 +546,7 @@ Atrast visu to naturālo skaitļu summu, kas lielāki par $1000$, mazāki par $2
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -548,6 +569,7 @@ Riņķī ievilkts $7$-stūris. Tā visi leņķi ir vienādi. Pierādīt, ka šis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -574,6 +596,7 @@ Trijstūra malu garumi ir $a$, $b$ un $c$, turklāt $a \leq b \leq c$. Trijstūr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -598,6 +621,7 @@ $$(\text{Piemērs: }\frac{1}{1}+\frac{1}{2}+\frac{1}{3}+\frac{1}{1 \cdot 3}+\fra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -630,6 +654,7 @@ Risinājumu pamatot.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -659,6 +684,7 @@ Caur kuba centru novilkta plakne. Vai tās šķēlums ar kubu var būt piecstūr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -681,6 +707,7 @@ Doti $50$ veseli skaitļi, kuru summa ir $0$. No tiem jāizvēlas $2$ skaitļi t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -707,6 +734,7 @@ Vairāk nekā $49$ pārus, kuros abu skaitļu summa nebūtu negatīva, var arī 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -729,6 +757,7 @@ Uz taisnes $t$ ņemts punkts $O$. No tā atlikti $1983$ vienības vektori tā, k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -753,6 +782,7 @@ Vai var tā izvēlēties $a_1$, lai virknes pirmie $1983$ locekļi būtu pāra s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -775,6 +805,7 @@ Kurš no skaitļiem $\frac{\sin 2}{2}$ vai $\frac{\sin 3}{3}$ ir lielāks? Pamat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -798,6 +829,7 @@ Kādām naturālām $n$ vērtībām $\left[\frac{n^2}{3}\right]$ ir pirmskaitlis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -828,6 +860,7 @@ Apskatām visus tādus trijstūrus, kam visas $3$ virsotnes atrodas dota regulā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -850,6 +883,7 @@ Pierādīt, ka telpā iespējams konstruēt $9$ posmu slēgtu lauztu līniju tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -875,6 +909,7 @@ $$\frac{x_0^3}{1-3x_0+3x_0^2}+\frac{x_1^3}{1-3x_1+3x_1^2}+\cdots+\frac{x_{11}^3}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -897,6 +932,7 @@ Atrast izteiksmes $\sin^8 x+\cos^8 x$ iespējamo vērtību kopu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -919,6 +955,7 @@ Trijstūra piramīdā novilktas visu skaldņu mediānas. Katras divas mediānas,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -949,6 +986,7 @@ Regulāra $n$-stūra iekšpusē ņemts punkts $O$. No tā novilkti perpendikuli 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -973,6 +1011,7 @@ Atrisināt naturālos skaitļos vienādojumu $x!+15=y^2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -995,6 +1034,7 @@ Uz plaknes novietota trijstūra piramīda, kuras visas šķautnes vienādas. Ar 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

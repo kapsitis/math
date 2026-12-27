@@ -7,6 +7,7 @@ Pierādīt, ka $\frac{1}{a+c}+\frac{1}{b+c}=\frac{2}{a+b}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_ProveUniversal
@@ -40,6 +41,7 @@ atrodas uz $\sphericalangle ASC$ bisektrises.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -72,6 +74,7 @@ Vai tas ir iespējams, ja **(A)** $n=10$, **(B)** $n=11$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType:A: QTY_DecideExistence
@@ -114,6 +117,7 @@ Kādu lielāko torņu daudzumu Andrim var izdoties novietot?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MagicConfigurations
 * subdomain: DOM_MakingMoves
@@ -149,6 +153,7 @@ viens aiz otra uzrakstīti pa apli.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveExistence
@@ -194,6 +199,7 @@ Pierādīt, ka $a+b+c-abc \leq 2$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -223,6 +229,7 @@ Aprēķināt $\sphericalangle AOE$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_FindAll
@@ -254,6 +261,7 @@ Kāds vislielākais pirmskaitlis var būt uzrakstīts uz tāfeles?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericSets
 * _questionType: QTY_FindOptimal
@@ -294,6 +302,7 @@ virsotnes, pie tam šī trijstūra katetes paralēlas kvadrāta malām?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_GridColoring
 * _questionType: QTY_FindOptimal
@@ -335,6 +344,7 @@ svaru kausa kaut kas tiek mainīts, tā jau skaitās cita svēršana)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialAlgorithms
 * seeAlso: LV.NOL.2006.10.5
@@ -381,6 +391,7 @@ $$(x+y)(1+xy) \geq 4xy$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -406,6 +417,7 @@ kvadrāts?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
 * _questionType: QTY_FindAll
@@ -439,6 +451,7 @@ un $CF$ - augstumi. Pierādīt, ka $OA \perp EF$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity, DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -478,6 +491,7 @@ ir tieši viens atrisinājums reālos skaitļos $(x,\ y,\ z)$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ParametrizedEquations, DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -518,6 +532,7 @@ Vai noteikti var panākt, ka visas konfektes atrodas uz viena šķīvja?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _subdomain: DOM_MakingMoves
@@ -565,6 +580,7 @@ tikai no hordas $AB$ garuma, bet ne no tās novietojuma.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -601,6 +617,7 @@ iedomāto skaitli ar $3$ jautājumiem, ja
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_NumberPartitionsCompositions, DOM_Logic
 * _questionType:A: QTY_DecideExistence
@@ -631,6 +648,7 @@ mazākais iespējamais $M$ virsotņu skaits?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Polygons
 * _questionType: QTY_FindOptimal
@@ -664,6 +682,7 @@ ir lielākā iespējamā $n$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_RealSequences, DOM_Extremes
 * _questionType: QTY_FindOptimal
@@ -711,6 +730,7 @@ skaitļa kubs.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ProveUniversal

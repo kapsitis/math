@@ -5,6 +5,7 @@ Atrast lielāko veselo četrzīmju skaitli, kas dalās ar $6$ un dalījumā dod 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Gar taisnu ceļu vienādos attālumos cits no cita aug koki. Attālums no $1.$ l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -49,6 +51,7 @@ Pašapkalpošanās veikalā Jānis no stenda paņēma krāsu komplektu par $1$ r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -77,6 +80,7 @@ un piecas figūras
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -101,6 +105,7 @@ Atzīmēt plaknē sešus punktus tā, lai būtu iespējams novilkt $12$ nogriež
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +132,7 @@ $$4-(3-(2-3(2-x)))=2x.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -149,6 +155,7 @@ Noskaidrot, kuri no skaitļiem $42171$, $68975$, $683$, $1010101$ ir pirmskaitļ
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +180,7 @@ Koordinātu plaknē atzīmēti punkti $A(0;0)$, $B(0;1)$, $C(0;2)$, $D(1;0)$, $E
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -201,6 +209,7 @@ Attēlot koordinātu plaknē punktu kopu $M$, kas sastāv no $20$ punktiem un ap
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -224,6 +233,7 @@ Futbolkomandā ir $11$ spēlētāju. Trijiem no tiem ir uzvārds Alksnis, četri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -246,6 +256,7 @@ Skolā zilacainu skolēnu skaits attiecas pret brūnacainu skolēnu skaitu kā $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -268,6 +279,7 @@ Kvadrātā, kura izmēri ir $4 \times 4$ rūtiņas, iekrāsot $10$ rūtiņas tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -292,6 +304,7 @@ Dota taisne $t$ un punkti $A$ un $B$ dažādās pusēs no tās. Izmantojot cirku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -320,6 +333,7 @@ Ja dota $x$ vērtība, tad $x^5$ vērtību var aprēķināt, izmantojot četras 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -346,6 +360,7 @@ Uzrakstīt skaitļus $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$ rindā tādā kārt�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +383,7 @@ Atrisināt nevienādību $\frac{x-1}{x-3}\geq 0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -390,6 +406,7 @@ $x\in(-\infty,1]\cup(3,\infty)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -422,6 +439,7 @@ Vienādība izpildās, ja $BD\perp AC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -454,6 +472,7 @@ $$11\left(\frac{1}{(x-1)(x+10)}+\frac{1}{(x-2)(x+9)}+\cdots+\frac{1}{(x-10)(x+1)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -484,6 +503,7 @@ No vesela pozitīva četrciparu skaitļa atņēma tā ciparu summu, no rezultāt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -506,6 +526,7 @@ Apgalvojums būs pierādīts, ja mēs pierādīsim, ka ne vēlāk kā pēc $999$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -532,6 +553,7 @@ Attēlot koordinātu plaknē $Oxy$ to punktu $(x,y)$ kopu, kas apmierina nevien�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -556,6 +578,7 @@ Funkcijas $y=x^2$ grafiku krusto divas paralēlas taisnes. Pirmā taisne krusto 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -578,6 +601,7 @@ Pierādīt, ka $31^{11}<17^{14}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -602,6 +626,7 @@ Dots, ka $AEFB$, $BFGC$, $CGHD$ ir kvadrāti (skat. 4. zīm.). Pierādīt, ka $\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -632,6 +657,7 @@ Skaitļu virknē $(x_n)$ pirmais loceklis $x_1=\frac{1}{1979}$, bet katru nākam
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -677,6 +703,7 @@ Konstruēt kuba šķēlumu ar plakni, kas iet caur trim dotajiem punktiem uz kub
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -709,6 +736,7 @@ Apskatām taisni $t$, kas pieskaras funkcijas $y=\frac{1}{x}$ grafikam punktā $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -731,6 +759,7 @@ Kā zināms, lai noskaidrotu, vai skaitlis $N$ dalās ar $3$ vai ar $9$, nav sva
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -757,6 +786,7 @@ Apskatām rūtiņu lapu. Rūtiņas malas garums ir $1$. Atrast minimālo perimet
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -781,6 +811,7 @@ Pierādīt identitāti $\cos^2 x-\cos^2 2x-\cos^2 3x+\cos^2 4x=-2\sin x\sin 2x\c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -809,6 +840,7 @@ Kvadrāta malas garums ir $1$. Konstruēti četri riņķi ar centriem kvadrāta 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -835,6 +867,7 @@ Dots, ka $\cos x=y$ un $\cos y=x$. Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -864,6 +897,7 @@ Viena trijstūra piramīda atrodas otras iekšpusē. Vai iekšējās piramīdas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -892,6 +926,7 @@ Pierādīt, ka šajā valstī nav vairāk kā $10$ pilsētu. Vai var būt, ka ta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
@@ -917,6 +952,7 @@ Atrisināt vienādojumu $\sin^4 x+\sin^4 2x+\sin^4 3x=\cos^4 x+\cos^4 2x+\cos^4 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -949,6 +985,7 @@ Atrisināt vienādojumu $x^2=2^x$, ja $x>0$. Cik tam ir atrisinājumu, ja $x \le
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -975,6 +1012,7 @@ Dota rūtiņu papīra lapa, kuras rūtiņas malas garums ir $1$. Aplūkojam trij
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_FindOptimal
@@ -998,6 +1036,7 @@ Naturāliem skaitļiem $a_1,\ a_2,\ldots,\ a_n$ pa pāriem nav kopīgu dalītāj
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1020,6 +1059,7 @@ Trijstūra piramīdas iekšpusē ņemts punkts $O$. Caur $O$ paralēli katrai pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -11,6 +11,7 @@ dažādi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -55,6 +56,7 @@ gadu skaits?
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
 * questionType:D: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_Counterexample,TRM_ExistenceVsUniversal,TRM_FiniteSet
@@ -109,6 +111,7 @@ otras tā, ka abas figūras pilnīgi sakrīt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation,TRM_AxialSymmetry
 * _readingDifficulty: low
@@ -141,6 +144,7 @@ $$7, a, b, c, d, e, f, 9$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_EquationSystem,TRM_PeriodicSequence
 * _readingDifficulty: low
@@ -180,6 +184,7 @@ var uzvarēt (neatkarīgi no pretinieka gājieniem), ja sākumā konfekšu kaudz
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ProcedureGameStrategy
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_DivisibilityRelation
@@ -229,6 +234,7 @@ $$\frac{1}{a}+\frac{1}{b}+\frac{1}{c}=\frac{4}{5}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -271,6 +277,7 @@ dalībnieki?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Counterexample,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -315,6 +322,7 @@ doto figūru un $22$ figūrām, kādas dotas 4.att.? Figūras drīkst pagriezt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * method:1:MTH_AuxiliaryColoring
 * solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Rotation
@@ -358,6 +366,7 @@ pamato, ka citu nav!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit
 * solutionConcept:2:TRM_DigitRepresentation,TRM_LastDigit,TRM_LinearEquation
@@ -420,6 +429,7 @@ var uzvarēt (neatkarīgi no pretinieka gājieniem), ja sākumā konfekšu kaudz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ProcedureGameStrategy
 * solutionConcept:1:TRM_WinningLosingPositions,TRM_GamePosition,TRM_DivisionWithRemainder
@@ -469,6 +479,7 @@ stāvu zemāk. Kāds mazākais logu skaits var būt šīs mājas ceturtajā stā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_EvenOddParity,TRM_VariableExpression,TRM_LinearInequality
 * _readingDifficulty: low
@@ -515,6 +526,7 @@ ka vismaz četras no tām ir vienā krāsā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_Counterexample
 * _readingDifficulty: low
@@ -557,6 +569,7 @@ un $\sphericalangle EFG=60^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Angle,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -600,6 +613,7 @@ ciparus!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_Permutation
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_Permutation
@@ -684,6 +698,7 @@ Pierādit, ka iekrāsotajās rūtiņās ierakstīto skaitļu summa ir $34$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ArithmeticMean
 * _readingDifficulty: low
@@ -726,6 +741,7 @@ $a^{2}+\frac{1}{a^{2}}+2$; **(B)** $a^{4}+\frac{1}{a^{4}}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals
 * _readingDifficulty: low
@@ -769,6 +785,7 @@ būtu trīs meitenes, kas izvēlējās vienu un to pašu lenšu krāsu komplektu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_Counterexample
 * _readingDifficulty: medium
@@ -826,6 +843,7 @@ nekā $PQ$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines
 * _readingDifficulty: low
@@ -876,6 +894,7 @@ trīs skaitļu summa?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -935,6 +954,7 @@ Pierādīt, ka iekrāsotajās rūtiņās ierakstīto skaitļu summa ir $34$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ArithmeticMean
 * _readingDifficulty: low
@@ -981,6 +1001,7 @@ bija maršruts?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: medium
@@ -1019,6 +1040,7 @@ vispār neko. Vai noteikti ir divi skolēni, kas pasūtīja vienu un to pašu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: low
@@ -1061,6 +1083,7 @@ Pierādīt, ka punkts $F$ ir $BC$ viduspunkts!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_TriangleSpecialLines,TRM_PointLineSegmentRay,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -1098,6 +1121,7 @@ Vai var atrast tādus veselus skaitļus $x$ un $y$, ka $20x^{3}-17y^{2}+1=2018$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_WholeIntegers,TRM_DivisibilityRelation,TRM_EvenOddParity
 * solutionConcept:2:TRM_WholeIntegers,TRM_DivisibilityRelation
@@ -1176,6 +1200,7 @@ pieņemot, ka rūtiņas malas garums ir viena vienība!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid
@@ -1225,6 +1250,7 @@ un cik - gliemezis!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1263,6 +1289,7 @@ lielākais skaits skolēnu, kas noteikti pasūtīja vienu un to pašu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1303,6 +1330,7 @@ $\sphericalangle KLD=90^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1345,6 +1373,7 @@ trīs izveidoto skaitļu summa?
 * method:1:MTH_ContradictionNonexistence
 * method:2:MTH_ContradictionNonexistence
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerConditions
 * _questionType: QTY_FindOptimal
@@ -1423,6 +1452,7 @@ pieņemot, ka rūtiņas malas garums ir viena vienība!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * _questionType: QTY_FindOptimal
@@ -1474,6 +1504,7 @@ $23$ bildes, tad vismaz viena lapa paliktu tukša. Cik lapu ir fotoalbumā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1513,6 +1544,7 @@ $30$ gadi vai $4$ tādus, kuru gadu skaits ir vienāds!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1556,6 +1588,7 @@ viduspunktā!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1605,6 +1638,7 @@ kādu lielāko nuļļu skaitu var beigties trīs izveidoto skaitļu summa?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1660,6 +1694,7 @@ visiem reāliem skaitļiem $a, b, c, d$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1712,6 +1747,7 @@ sniegu Sūnu ciemā notīrītu, ja strādātu tikai otrā sniega tīrāmā maš�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1760,6 +1796,7 @@ skaitļus, kuru ciparu summas ir vienādas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1813,6 +1850,7 @@ vienas riņķa līnijas!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1859,6 +1897,7 @@ Doti naturāli skaitļi $a$ un $b$. Pierādīt
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1889,6 +1928,7 @@ saknes!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

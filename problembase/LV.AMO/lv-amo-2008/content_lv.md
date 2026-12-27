@@ -8,6 +8,7 @@ virzienā, piemēram, no latviešu valodas uz lietuviešu valodu, bet ne otrādi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph,TRM_WalkPathCycle
 * _readingDifficulty: high
@@ -48,6 +49,7 @@ skaitļi būtu ierakstīti tabulā tā, kā parādīts 2.zīm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_Procedure
 * solutionConcept:1:TRM_StateSpaceProcess,TRM_WholeIntegers
@@ -80,6 +82,7 @@ stūriem.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
@@ -113,6 +116,7 @@ reizinājuma $k \times k$ ciparu summa ir $24$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_PerfectSquares,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -150,6 +154,7 @@ divus spēlētājus ar vienādiem iegūto punktu daudzumiem.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet
@@ -192,6 +197,7 @@ divos gadījumos:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_EquationSystem,TRM_PositiveAndNegative,TRM_ArithmeticMean
 * _readingDifficulty: medium
@@ -228,6 +234,7 @@ rūtiņas? Griezumiem jāiet pa rūtiņu līnijām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid
@@ -260,6 +267,7 @@ vai trīsciparu), kurā nav vienādu ciparu un kas dalās ar $3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
@@ -293,6 +301,7 @@ no šiem reizinājumiem ar $A$. Kāda ir mazākā iespējamā $A$ vērtība?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DigitProduct,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -336,6 +345,7 @@ ar $11,\ 12$ utt., uzrakstiet labāko no savām atrastajām.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_DecisionTree
 * _readingDifficulty: high
@@ -376,6 +386,7 @@ pierakstu?
 * seeAlso:LV.AMO.2007.7.1
 * statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT,Comb
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -411,6 +422,7 @@ būt, ka ne $x$, ne $y$ nesatur savā pierakstā nevienu ciparu $0$?
 * topic:StandardIdentities
 * statementConcept:TRM_DigitRepresentation
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_LastDigit,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -448,6 +460,7 @@ $670 \leq n \leq 1339$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ExtremalElement
 * solutionConcept:1:TRM_Tree,TRM_FiniteSet,TRM_ExistenceVsUniversal
@@ -485,6 +498,7 @@ trijstūrī $ACE$ visas malas vienādas savā starpā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_Polygon
 * _readingDifficulty: medium
@@ -522,6 +536,7 @@ lai nevienam trijstūrim ar trim sarkanām virsotnēm visas malas nebūtu vienā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Comb
 * method:1:MTH_ProcedureGreedy
 * solutionConcept:1:TRM_Coloring,TRM_Triangle,TRM_FiniteSet
@@ -561,6 +576,7 @@ Pierādīt, ka $x_{1}+x_{2}=x_{3}+x_{4}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation
 * _readingDifficulty: low
@@ -590,6 +606,7 @@ Dots, ka $\frac{a}{b}=\frac{b}{c}=\frac{c}{a}$. Pierādīt, ka $a=b=c$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_EquationSystem
 * _readingDifficulty: low
@@ -628,6 +645,7 @@ $a_{1}+a_{2}+\ldots+a_{k}=n \cdot\left(\frac{1}{a_{1}}+\frac{1}{a_{2}}+\ldots+\f
 * topic:TelescopicSums
 * statementConcept:TRM_PrimeNumbers,TRM_SumConcept
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_DivisorsSet
 * _readingDifficulty: low
@@ -666,6 +684,7 @@ Pierādīt, ka $AD=BD$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_Triangle
 * _readingDifficulty: medium
@@ -704,6 +723,7 @@ turnīra noslēgumā ir visvairāk punktu.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_RationalNumbers
 * _readingDifficulty: high
@@ -741,6 +761,7 @@ gadīties, ka tieši $23$ no šiem skaitļiem (ne vairāk un ne mazāk) dalās a
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRelation
 * _readingDifficulty: high
@@ -779,6 +800,7 @@ grafiki?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_FunctionComposition,TRM_CoordinatePlane
 * _readingDifficulty: medium
@@ -810,6 +832,7 @@ Pierādīt, ka $MX \perp NY$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_Angle
 * _readingDifficulty: medium
@@ -850,6 +873,7 @@ grupai. Kāds ir mazākais iespējamais grupu skaits?
 
 * statementConcept:TRM_SetPartition
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT,Comb
 * method:1:MTH_PigeonholeGeneralized
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_SetPartition
@@ -900,6 +924,7 @@ mala pieder
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_LatticeGrid,TRM_EvenOddParity
@@ -940,6 +965,7 @@ ar $10\ 000\ 001$?
 * seeAlso:LV.AMO.2007.10.1
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -970,6 +996,7 @@ $y=ax^{2}+2bx+c$, $y=bx^{2}+2cx+a$ un $y=cx^{2}+2ax+b$ grafiki?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1000,6 +1027,7 @@ atrodas uz vienas taisnes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1039,6 +1067,7 @@ gājieniem.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1071,6 +1100,7 @@ nokrāsotām rūtiņām nav kopīgu robežas punktu.
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_ProveUniversal
@@ -1110,6 +1140,7 @@ $\frac{1}{1^{4}+1^{2}+1}+\frac{2}{2^{4}+2^{2}+1}+\frac{3}{3^{4}+3^{2}+1}+\ldots+
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1148,6 +1179,7 @@ Atrast visas tādas funkcijas $f$ un pierādīt, ka citu bez Jūsu atrastajām n
 
 * statementConcept:TRM_FunctionConcept,TRM_FunctionalEquationConcept
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1203,6 +1235,7 @@ dalītāji, ja $n$ - pāra skaitlis?
 * statementConcept:TRM_DivisorsSet
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1248,6 +1281,7 @@ ka stars $AD$ ir $\sphericalangle XAY$ bisektrise.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1283,6 +1317,7 @@ uzlikto masu starpību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * topic: WeighingIndistinguishableStates
 * topic: WeighingWithNumericReadout
@@ -1346,6 +1381,7 @@ $A,\ B,\ M,\ N,\ K$ - punkti, kas atrodas kvadrātiska režģa virsotnēs (skat.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1380,6 +1416,7 @@ c. katras daļas visu skaitļu vidējais aritmētiskais arī piederētu šai da�
 
 * statementConcept:TRM_ArithmeticMean
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1428,6 +1465,7 @@ $x+y+z>3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1459,6 +1497,7 @@ pārējiem skaitļiem?
 
 * statementConcept:TRM_DivisibilityRelation,TRM_PerfectSquares
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1492,6 +1531,7 @@ kvadrātu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

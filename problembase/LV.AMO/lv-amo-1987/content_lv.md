@@ -13,6 +13,7 @@ Uzzīmēt piemēru, kas parāda, ka taisne var sadalīt astoņstūri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -40,6 +41,7 @@ Cik ir tādu divciparu skaitļu, kas nesatur ne ciparu $0$, ne ciparu $9$? Atras
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -62,6 +64,7 @@ Naturāla skaitļa $n$ pierakstā ir tikai cipari $0$, $1$ un $2$, turklāt vien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -86,6 +89,7 @@ Pa Ziedu pilsētas telegrāfu var noraidīt 30. zīmējumā attēlotās zīmes. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -110,6 +114,7 @@ Kvadrāts sastāv no $7 \times 7$ rūtiņām. Tās visas sākumā ir baltas. Kā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -140,6 +145,7 @@ Vai līdzīgu uzdevumu var atrisināt tabulai ar $2$ rindiņām un $10$ kolonnā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -170,6 +176,7 @@ Pa apli uzrakstīti $1987$ skaitļi. Katru skaitli pareizināja ar tam sekojošu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -193,6 +200,7 @@ Istabā vienmērīgi nosēžas putekļi - katru diennakti $1$ g. Mazgājot grīd
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -215,6 +223,7 @@ Vai var uzcelt mūra sienu astoņstūra formā un ārpus tās nostādīt sargkar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -239,6 +248,7 @@ Karalim ir $33$ bruņinieki; katru vakaru karalis sūta sardzē $9$ vai $10$ no 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -263,6 +273,7 @@ Koordinātu plaknē konstruēti funkciju $y=ax+b$ un $y=cx+d$ grafiki (33. zīm.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -293,6 +304,7 @@ Vai iespējams taisnstūri ar izmēriem sagriezt tādās figūrās, kāda attēl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -325,6 +337,7 @@ Vai var uzcelt mūra sienu sešstūra kontūra formā un tās iekšpusē nostād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -349,6 +362,7 @@ Vai kvadrātu var sagriezt mazākos kvadrātos tā, lai starp griežot iegūtaji
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -375,6 +389,7 @@ Uz šaha galdiņa novietoti vairāki torņi tā, ka katrs neaizņemtais lauciņ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -405,6 +420,7 @@ Atrisināt nevienādību $x(x+1)(x+2)>0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -427,6 +443,7 @@ Vai var uz skaitļu ass atzīmēt $3$ nogriežņus tā, ka katra nogriežņa gar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -449,6 +466,7 @@ No $1987$ vienādiem kubiņiem jāsaliek taisnstūra paralēlskaldnis. Kubiņa i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -471,6 +489,7 @@ Sešciparu skaitļa $\overline{abcdef}$ ciparus pārlika citā kārtībā un ieg
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -493,6 +512,7 @@ Jānim ir $6$ atsvaru komplekts. Ar atsvariem no šī komplekta var līdzsvarot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -515,6 +535,7 @@ Taisnleņķa trijstūrim apvilktās riņķa līnijas rādiuss ir $10$ cm, ievilk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -539,6 +560,7 @@ Dota bezgalīga aritmētiskā progresija $a_1$, $a_2$, $a_3$, ... . Zināms, ka 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -561,6 +583,7 @@ Izliektā piecstūrī novilktas visas diagonāles, kas sadala piecstūri $11$ da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -589,6 +612,7 @@ zvaigznītes var aizstāt ar "$>$" vai "$<$" zīmēm tā, lai iegūtajai nevien�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -615,6 +639,7 @@ Uz tāfeles uzrakstīti veseli pozitīvi skaitļi no $1$ līdz $n$ ieskaitot. Di
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideWinner
 * _questionType:B: QTY_DecideWinner
@@ -640,6 +665,7 @@ Atrisināt vienādojumu $\cos 2x=\sin x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -666,6 +692,7 @@ Dots, ka $0<y<1$. Pierādīt, ka $y$ var izsacīt kā $10$ bezgalīgu decimālda
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -690,6 +717,7 @@ $$f\left(\frac{1}{100}\right)+f\left(\frac{2}{100}\right)+\ldots+f\left(\frac{99
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -714,6 +742,7 @@ Kāds mazākais daudzums tādu figūru, kas parādītas 35.zīmējumā, jāievie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -742,6 +771,7 @@ Kvadrāts sastāv no $3 \times 3$ rūtiņām. Rūtiņās jāieraksta pa vienam v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -771,6 +801,7 @@ Atrisināt vienādojumu $\cos 2x=\sin x+\cos x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -797,6 +828,7 @@ Trijstūra $ABC$ iekšpusē atrodas punkts $O$. Taisnes $AO$, $BO$, $CO$ sadala 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -825,6 +857,7 @@ $$x_1^2+x_2^2+\cdots+x_{10}^2=y_1^2+y_2^2+\cdots+y_{10}^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -858,6 +891,7 @@ Vai kubu, kura izmēri ir $6 \times 6 \times 6$, var sagriezt $20$ daļās tā, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -882,6 +916,7 @@ Noskaidrot, kuram spēlētājam ir uzvaroša stratēģija, un atrast to.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -904,6 +939,7 @@ Kādiem naturāliem $n$ skaitlis $2^n + 65$ ir naturāla skaitļa kvadrāts?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -936,6 +972,7 @@ Trijstūrī $ABC$ leņķi $A$ un $B$ sadalīti katrs $5$ vienādās daļās. Pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -958,6 +995,7 @@ Pierādīt, ka katrā trijstūrī, kura leņķa lielumi ir $\alpha$, $\beta$ un 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -986,6 +1024,7 @@ Kvadrāts sastāv no $n \times n$ rūtiņām. Katrā rūtiņā ierakstīts skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1012,6 +1051,7 @@ Divas vienādas regulāras četrstūra piramīdas novietotas tā, ka to pamati s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

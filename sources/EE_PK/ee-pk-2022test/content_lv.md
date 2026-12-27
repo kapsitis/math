@@ -5,7 +5,8 @@ Pulkstenis ir 20.45. Cik pulkstenis būs tieši 20 stundas un 22 minūtes vēlā
 <small>
 
 * answer:17.07
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -25,7 +26,8 @@ kur $\overline{AA}$ ir divciparu un $\overline{AAA}$ trīsciparu naturāls skait
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -41,7 +43,8 @@ Atrodi mazāko naturālo skaitli, ar kuru skaitlis 20222022 nedalās.
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -57,7 +60,8 @@ Grozā ir par 15 tomātiem vairāk nekā maisā. Cik tomātu jāpārliek no groz
 <small>
 
 * answer:11
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -73,7 +77,8 @@ Par četriem dažādiem naturāliem skaitļiem $a$, $b$, $c$ un $d$ zināms, ka 
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -90,8 +95,10 @@ Vienādmalu trijstūris ar perimetru 27 cm sadalīts vienādmalu trijstūrī un 
 
 <small>
 
-* answer:21 cm
-* questionType:ShortAnswer
+* answer:21
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -108,8 +115,10 @@ Uz taisnstūra $ABCD$ malas $CD$ atrodas punkts $E$, kuram $\angle EAB = 45^\cir
 
 <small>
 
-* answer:28 cm²
-* questionType:ShortAnswer
+* answer:28
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -127,7 +136,8 @@ Riņķī novilkti divi diametri, starp kuriem ir leņķis $40^\circ$. Atrodi maz
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -153,7 +163,8 @@ Cik ir dažādu augļu izvēles iespēju? Divas izvēles ir dažādas, ja tās a
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -176,7 +187,8 @@ Trīs vienāda lieluma kubiņi salīmēti kopā ar skaldnēm un iegūts zīmēju
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -193,7 +205,8 @@ $$\frac{202,2}{2,021}\cdot\frac{202,1}{20,22}$$
 <small>
 
 * answer:1000
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -210,7 +223,8 @@ Atrodi ciparu $A$ un $B$ summu, ja ir spēkā vienādība $\overline{AAAA}=\over
 <small>
 
 * answer:1
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -226,7 +240,8 @@ Atrodi mazāko pirmskaitli, kas ne ar vienu ciparu $X$ nevar būt piecciparu ska
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -242,7 +257,9 @@ Zināms, ka $250$ mililitri mannas sver $0,2$ kilogramus. Cik gramu sver $0,4$ l
 <small>
 
 * answer:320
-* questionType:ShortAnswer
+* answerUnit:g
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -258,7 +275,8 @@ Doti divi pozitīvi skaitļi $a$ un $b$. Skaitlis $a$ veido $60\%$ no skaitļa $
 <small>
 
 * answer:180
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -275,8 +293,10 @@ Zīmējumā liels kvadrāts sadalīts divos kvadrātos ar perimetriem $20$ cm un
 
 <small>
 
-* answer:26 cm
-* questionType:ShortAnswer
+* answer:26
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -293,8 +313,10 @@ Uz taisnstūra $ABCD$ malas $CD$ atrodas punkts $E$, kuram $\angle EAD=47^\circ$
 
 <small>
 
-* answer:$24,5\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:24.5
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -311,8 +333,10 @@ Ir divas riņķa līnijas ar kopīgu centru un rādiusiem $3$ cm un $2$ cm. Sekt
 
 <small>
 
-* answer:$72^\circ$
-* questionType:ShortAnswer
+* answer:72
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -328,7 +352,8 @@ Cik ir trīsciparu skaitļu, kas dalās ar skaitli $4$ un kuru pēdējais cipars
 <small>
 
 * answer:45
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -346,7 +371,8 @@ Skaitlis dalās ar $4$ tieši tad, ja no tā diviem pēdējiem cipariem veidotai
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -362,7 +388,8 @@ Atrodi skaitli $x$ no vienādības $\frac{1}{2}-\frac{3}{4}+\frac{x}{6}=\frac{3}
 <small>
 
 * answer:11
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -378,7 +405,8 @@ Atrodi ciparu $A$ un $B$ summu, ja ir spēkā vienādība $\overline{BA}\cdot B\
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -394,7 +422,8 @@ Cik ir tādu divciparu naturālu skaitļu, kuru visi par 1 lielākie dalītāji 
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -410,7 +439,8 @@ No skolas sporta dienas dalībniekiem zēni veidoja 52%, bet meiteņu bija par 6
 <small>
 
 * answer:150
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -425,8 +455,9 @@ Pozitīvu skaitļu $a$ un $b$ reizinājums $ab$ ir četras reizes lielāks par d
 
 <small>
 
-* answer:2,5
-* questionType:ShortAnswer
+* answer:2.5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -443,8 +474,10 @@ Punkti $B$ un $C$ atrodas attiecīgi uz paralēlām taisnēm $s$ un $t$. Leņķa
 
 <small>
 
-* answer:72°
-* questionType:ShortAnswer
+* answer:72
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -465,8 +498,10 @@ Pusriņķī ar rādiusu 6 cm ievilkts taisnstūris, kura garākā mala atrodas u
 
 <small>
 
-* answer:36 cm^2
-* questionType:ShortAnswer
+* answer:36
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -487,8 +522,10 @@ Vienādmalu trijstūris sadalīts vienādmalu trijstūrī un četrstūrī tā, k
 
 <small>
 
-* answer:20 cm
-* questionType:ShortAnswer
+* answer:20
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -504,7 +541,8 @@ Cik dažādos veidos var ievietot tieši divus komatus starp izteiksmē $\frac{2
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -524,7 +562,8 @@ Piecus vienāda lieluma kubiņus salīmē kopā ar skaldnēm tā, ka salīmējam
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

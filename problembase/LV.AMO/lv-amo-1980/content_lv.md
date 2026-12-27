@@ -9,6 +9,7 @@ Ir uzrakstīts sešciparu skaitlis, kura pēdējie trīs cipari ir $261$. Zinām
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_ConstructExample
@@ -32,6 +33,7 @@ Taisnstūra paralēlskaldnis ar izmēriem $5\ \mathrm{cm} \cdot 6\ \mathrm{cm} \
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -54,6 +56,7 @@ Starp ceļotāju kluba biedriem ir $50$ tādi, kas zina angļu valodu, $50$ tād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -86,6 +89,7 @@ Trīsciparu skaitlī pārlika ciparus citā kārtībā un iegūto skaitli saskai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -112,6 +116,7 @@ Lielu lauku ceļu šķērso taisns ceļš. Laukā ieraktas četras vertikālas a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -136,6 +141,7 @@ Cik ir tādu veselu skaitļu, kuri ir lielāki par $9123135678$ un reizē mazāk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -160,6 +166,7 @@ Kā sagriezt $7.$ zīmējumā attēloto figūru $3$ daļās, no kurām var salik
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -184,6 +191,7 @@ Piecas pilsētas katru ar katru savieno ceļš. No viena ceļa uz otru var nogri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -208,6 +216,7 @@ Dotas $2$ sarkanas, $2$ zilas, $2$ baltas un $2$ melnas lodītes. Divi spēlēt�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -230,6 +239,7 @@ Uz galda atrodas $101$ pēc ārējā izskata pilnīgi vienādas monētas. No tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -252,6 +262,7 @@ Sastādīt vienādojumu, kura sakņu kopa ir $\{0;\ 1;\ 2\}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -274,6 +285,7 @@ Uzrādīt kopu, kas sastāv no četriem dažādiem veseliem skaitļiem un kurai 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -296,6 +308,7 @@ Divi spēlētāji pēc kārtas iekrāso pa vienai rūtiņai kvadrātā, kas sast
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -320,6 +333,7 @@ Izteiksmē $x^2+*x+*$ divi spēlētāji pēc kārtas zvaigznīšu vietā ierakst
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -342,6 +356,7 @@ Kāds ir lielākais iespējamais daļu skaits, kādā plakni var sadalīt $10$ t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -366,6 +381,7 @@ Punkti $A$, $B$, $C$ un $D$ atrodas vienā plaknē. Nogriežņu $AB$, $BC$ un $C
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -388,6 +404,7 @@ Punkts $E$ atrodas uz trapeces $ABCD$ pamata $AD$. Dots, ka trijstūru $ABE$, $B
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -412,6 +429,7 @@ Vai var uzrakstīt garāku skaitli ar šādām īpašībām, izmantojot tikai ci
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -442,6 +460,7 @@ Jāatrod visas atbildes un jāpierāda, ka citu bez atrastajām nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -472,6 +491,7 @@ Pierādīt, ka skaitlis $\frac{1}{\sqrt{2}+\sqrt{3}}$ pieder kopai $S$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -500,6 +520,7 @@ Cik ir veselu pozitīvu trīsciparu skaitļu, kas sastādīti no cipariem $1$, $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -533,6 +554,7 @@ $ABCDEF$ ir regulārs sešstūris, $M$ - malas $BC$ viduspunkts, $N$ - malas $CD
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -557,6 +579,7 @@ Plaknē dotas divas riņķa līnijas. Leņķis, kas izgatavots no caurspīdīga 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -579,6 +602,7 @@ Dots, ka $f(x)=ax^2+bx+c$. Dots arī, ka vienādojumam $f(x)=x$ nav atrisinājum
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -601,6 +625,7 @@ Veselam pozitīvam skaitlim $n$ ir $22$ cipari. Tā pirmie $10$ cipari ir vienin
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -627,6 +652,7 @@ Kā izteikt skaitli $99$ kā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -658,6 +684,7 @@ Izvēloties uz kuba šķautnes virzienu, iegūstam vektoru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -689,6 +716,7 @@ Skaitļu virknē $(a_n)$ pirmais loceklis $a_1>0$, bet visiem naturāliem $n$ pa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_ProveUniversal
@@ -717,6 +745,7 @@ Dots, ka $0<a<b<c<d$. Pierādīt, ka $\frac{a}{b}+\frac{b}{c}+\frac{c}{d}+\frac{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -741,6 +770,7 @@ Pierādīt, ka tabulā ir tāda kolonna, kuru izsvītrojot, atlikušajā tabulas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -763,6 +793,7 @@ Divi spēlētāji pēc kārtas ieraksta izteiksmē $x^3+*x^2+*x+*$ zvaigznīšu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -785,6 +816,7 @@ Pierādīt, ka visiem $x$ pastāv nevienādība $\sin^4 x+\cos^4 x\geq \frac{1}{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -807,6 +839,7 @@ Izvēloties uz trijstūra piramīdas šķautnes virzienu, iegūstam vektoru. Vai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -829,6 +862,7 @@ Andris ierakstījis katrā šaha galdiņa rūtiņā naturālu skaitli no $1$ lī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -857,6 +891,7 @@ Dots, ka $0<a_1,\ a_2,\ a_3,\ldots,\ a_n<90^{\circ}$ un $(1+\cos a_1)+(1+\cos a_
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -893,6 +928,7 @@ Uzrakstīt nevienādību, kuras atrisinājumu kopa ir $(-\infty;-3]\cup\{2;4\}\c
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -917,6 +953,7 @@ Atrisināt vienādojumu $\sin x+\sin 1=\sin(x+1)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -945,6 +982,7 @@ Divplakņu kakta skaldnes ir $P$ un $Q$, bet šaurais leņķis ir $\alpha$; kakt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -969,6 +1007,7 @@ Atrast visas funkcijas $f(x)$, kas apmierina šos nosacījumus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1001,6 +1040,7 @@ $b_n$ ir skaitļa $a_n$ pēdējais cipars. Noskaidrot,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_DecideExistence,QTY_FindOptimal

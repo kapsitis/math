@@ -7,7 +7,8 @@ $$1001 - 2332 + 5445 - 6776 + 9889 =$$
 <small>
 
 * answer:7227
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -29,7 +30,8 @@ Atrodi skaitļus $a$ un $b$.
 <small>
 
 * answer:a = 4, b = 11
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -45,7 +47,8 @@ Cik reizes viens metrs ir lielāks par pusi centimetra?
 <small>
 
 * answer:200
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -61,7 +64,8 @@ Vienpadsmitciparu skaitlis $\overline{2013abc2014}$ dalās ar skaitli 9, un arī
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -77,7 +81,8 @@ Ja kastē esošos ābolus sadala klases skolēniem tā, lai katrs saņemtu 5 āb
 <small>
 
 * answer:61
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -95,7 +100,8 @@ $$1 \cdot 2 - 3 + 4 \cdot 5 - 6 = 7$$
 <small>
 
 * answer:3 jāaizstāj ar 9
-* questionType:ShortAnswer
+* questionType:QTY_ConstructExample
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -112,8 +118,10 @@ Liels taisnstūris sadalīts piecos vienādos kvadrātos un sešos vienādos tai
 
 <small>
 
-* answer:48 cm
-* questionType:ShortAnswer
+* answer:48
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -130,8 +138,10 @@ Zīmējumā attēlotajā četrstūrī $|AB| = |CD|$. Atrodi leņķa $ABC$ lielum
 
 <small>
 
-* answer:65°
-* questionType:ShortAnswer
+* answer:65
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -148,8 +158,10 @@ Rūtiņu tīkla laukums ir $90\ \text{cm}^2$. Atrodi tumši iekrāsotās figūra
 
 <small>
 
-* answer:15 cm²
-* questionType:ShortAnswer
+* answer:15
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -167,7 +179,8 @@ Zīmējumā dots kuba virsmas izklājums, kurā viena virsotne apzīmēta ar bur
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -187,7 +200,8 @@ $$
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -203,7 +217,8 @@ Pieņemsim, ka $a$ un $b$ ir tādi naturāli skaitļi, ka $a - b = 2014$ un $a +
 <small>
 
 * answer:3992
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -219,7 +234,8 @@ Annai ir divreiz vairāk uzkrājumu nekā Bertai. Bertai ir trīsreiz vairāk uz
 <small>
 
 * answer:40
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -235,7 +251,8 @@ Skaitļi $x$ un $y$ ir tādi, ka $x + y < 0$, $x \cdot y < 0$ un $x < y$. Sakār
 <small>
 
 * answer:$x < -y < y < -x$
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -251,7 +268,8 @@ Cik veselu skaitļu intervālā no 201 līdz 699 dalās gan ar 4, gan ar 5?
 <small>
 
 * answer:24
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -273,7 +291,8 @@ mazāko iespējamo veselo vērtību, ja $a$, $b$ un $c$ ir trīs pēc kārtas se
 <small>
 
 * answer:1
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -292,8 +311,10 @@ Trijstūris $ABC$ ir taisnleņķa. Punkts $K$ atrodas uz malas $AC$ un $|KB| = 1
 
 <small>
 
-* answer:30 cm
-* questionType:ShortAnswer
+* answer:30
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -310,8 +331,10 @@ Leņķa $ACB$ bisektrise krustojas ar leņķa $CBD$ bisektrisi punktā $E$. Atro
 
 <small>
 
-* answer:31°
-* questionType:ShortAnswer
+* answer:31
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -328,8 +351,10 @@ Rūtiņu tīkla laukums ir $88\ \text{cm}^2$. Atrodi tumši iekrāsotās daļas 
 
 <small>
 
-* answer:26,4 cm^2
-* questionType:ShortAnswer
+* answer:26.4
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -347,7 +372,8 @@ Zīmējumā dots kuba virsmas izklājums, kurā viena virsotne apzīmēta ar bur
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -363,7 +389,8 @@ Skaitlis $a$ ir naturāls skaitlis. Cik veselu skaitļu ir lielāki par $2014a^2
 <small>
 
 * answer:2012999
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -379,7 +406,8 @@ Pieņemsim, ka $a$, $b$, $c$ un $d$ ir tādi skaitļi, ka $abc = 4$, $bcd = 12$ 
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -397,7 +425,8 @@ Kuba formas ēkas tilpums ir par $2699900\%$ lielāks nekā šīs ēkas maketa t
 <small>
 
 * answer:30
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -413,7 +442,8 @@ Cik nepāra naturālu dalītāju ir skaitlim $6^{2014}$?
 <small>
 
 * answer:2015
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -435,7 +465,8 @@ mazāko iespējamo veselo vērtību, ja $a$, $b$ un $c$ ir trīs pēc kārtas se
 <small>
 
 * answer:17
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -450,8 +481,9 @@ Atrodi $\frac{y}{z}$, ja $\frac{1}{x} + \frac{2}{y} + \frac{3}{z} = 0$ un $\frac
 
 <small>
 
-* answer:$-1$
-* questionType:ShortAnswer
+* answer:-1
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -468,8 +500,10 @@ Trijstūrī $ABC$ novilkta viduslīnija $KL$. Četrstūra $ABKL$ perimetrs ir $3
 
 <small>
 
-* answer:14 cm
-* questionType:ShortAnswer
+* answer:14
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -488,8 +522,10 @@ Hordas $AC$ un $BD$ krustojas punktā $K$. Loks $AB$ veido $\frac{1}{10}$ no ri�
 
 <small>
 
-* answer:$54^\circ$
-* questionType:ShortAnswer
+* answer:54
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -506,8 +542,10 @@ Rūtiņu tīkla laukums ir $40$ cm$^2$. Tumši iekrāsotais cipars $9$ sastāv n
 
 <small>
 
-* answer:$(9+\pi)\text{ cm}^2$
-* questionType:ShortAnswer
+* answer:$9+\pi$
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -525,7 +563,8 @@ Zīmējumā dots kuba virsmas izklājums, kurā viena virsotne apzīmēta ar bur
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

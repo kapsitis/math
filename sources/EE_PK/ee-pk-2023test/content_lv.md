@@ -5,7 +5,8 @@ Aprēķini: $1248 \cdot 12 : 48 =$
 <small>
 
 * answer:312
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -21,7 +22,8 @@ Atrodi mazāko naturālo skaitli $a$, kura ciparu summa ir 20 un kuram skaitlis 
 <small>
 
 * answer:398
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -39,7 +41,8 @@ Atrodi skaitli $a + 2b - 3c$, ja skaitlis $a$ ir par 2 mazāks nekā skaitlis $b
 <small>
 
 * answer:-5
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -59,7 +62,8 @@ Rindā ir trīs grozi, kuros kopā ir 50 āboli. Divos kreisajos grozos kopā ir
 <small>
 
 * answer:30
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -75,7 +79,8 @@ Atrodi naturālu skaitli, kura kvadrāts ir simt reizes lielāks par miljonu.
 <small>
 
 * answer:10000
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -92,8 +97,10 @@ Simts ir $10^2$, miljons ir $10^6$. Tātad meklējamā skaitļa kvadrāts ir $10
 
 <small>
 
-* answer:75°
-* questionType:ShortAnswer
+* answer:75
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -117,7 +124,8 @@ Punktu $E$ uz taisnstūra $ABCD$ malas $BC$ izvēlas tā, ka četrstūra $ABED$ 
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -148,7 +156,8 @@ Cik ir dažādu iespēju skaitlī 2023 aizstāt vienu ciparu ar kādu citu cipar
 <small>
 
 * answer:12
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -172,8 +181,10 @@ Ir divu garumu sērkociņi: īsi un gari. No sešiem īsiem un trim gariem sērk
 
 <small>
 
-* answer:31,5 cm
-* questionType:ShortAnswer
+* answer:31.5
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -193,7 +204,8 @@ Vienu kubiņu no figūras var noņemt, ja vismaz 3 tā skaldnes ir redzamas. Vis
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -214,8 +226,9 @@ Uzraksti kā nesaīsināmu daļu: $\dfrac{7\cdot 88+8\cdot 77}{77\cdot 88}=$
 
 <small>
 
-* answer:$\frac{2}{11}$
-* questionType:ShortAnswer
+* answer:2/11
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -230,8 +243,9 @@ Atrodi naturālu skaitli, kas mazāks par 80, ar kuru skaitlis 80 dalās, bet sk
 
 <small>
 
-* answer:$16$
-* questionType:ShortAnswer
+* answer:16
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -246,8 +260,9 @@ Atrodi skaitli $x$, ja skaitļi $a$ un $b$ ir dažādi un ir spēkā $ax-8b=bx-8
 
 <small>
 
-* answer:$-8$
-* questionType:ShortAnswer
+* answer:-8
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -262,8 +277,9 @@ Anni ir 3 reizes vairāk konfekšu nekā Benno. Benno ir par 8 konfektēm mazāk
 
 <small>
 
-* answer:$16$
-* questionType:ShortAnswer
+* answer:16
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -278,8 +294,9 @@ No trim pēc kārtas sekojošiem naturāliem skaitļiem vidējais, dalot ar skai
 
 <small>
 
-* answer:$6$
-* questionType:ShortAnswer
+* answer:6
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -294,8 +311,10 @@ Platleņķa trijstūra šaurā leņķa bisektrise sadala šo trijstūri divos ma
 
 <small>
 
-* answer:$10^\circ$
-* questionType:ShortAnswer
+* answer:10
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -316,8 +335,10 @@ Kvadrāts ar malas garumu 6 cm ar malām paralēliem nogriežņiem sadalīts 3 v
 
 <small>
 
-* answer:$5\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:5
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -340,8 +361,9 @@ Cik var izveidot tādu četrciparu naturālu skaitļu, kuru cipari ir 2, 0, 2 un
 
 <small>
 
-* answer:$9$
-* questionType:ShortAnswer
+* answer:9
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -358,8 +380,10 @@ Stiepli, kuras garums ir 12 cm, sagrieza 12 gabalos. No tiem izveidoja lielu tai
 
 <small>
 
-* answer:$8\ \mathrm{cm}$
-* questionType:ShortAnswer
+* answer:8
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -380,8 +404,9 @@ Vienu kubiņu no figūras var noņemt, ja vismaz 3 tā skaldnes ir redzamas. Vis
 
 <small>
 
-* answer:$5$
-* questionType:ShortAnswer
+* answer:5
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -402,8 +427,9 @@ Aprēķini: $1236 : (12 + 36) \cdot (12 - 36) =$.
 
 <small>
 
-* answer:$-618$
-* questionType:ShortAnswer
+* answer:-618
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -422,8 +448,9 @@ Atrodi mazāko naturālo skaitli $n$, kuram skaitlis $97n + 8$ dalās ar skaitli
 
 <small>
 
-* answer:$6$
-* questionType:ShortAnswer
+* answer:6
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -438,8 +465,9 @@ Zināms, ka $a = 2b$ un $3b = 4c$, kur $a$, $b$ un $c$ ir no nulles atšķirīgi
 
 <small>
 
-* answer:$4$
-* questionType:ShortAnswer
+* answer:4
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -458,8 +486,10 @@ Par trīs galda spēļu A, B un C cenām zināms, ka spēles B un C kopā maksā
 
 <small>
 
-* answer:55 eiro
-* questionType:ShortAnswer
+* answer:55
+* answerUnit:€
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -474,8 +504,9 @@ Trīs dažādi naturāli skaitļi $a$, $b$ un $c$, dalot ar skaitli 9, visi dod 
 
 <small>
 
-* answer:$1$
-* questionType:ShortAnswer
+* answer:1
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -490,8 +521,9 @@ Cik ir par skaitli 2023 lielāku četrciparu skaitļu, kuru ciparu summa ir 7 un
 
 <small>
 
-* answer:$8$
-* questionType:ShortAnswer
+* answer:8
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -508,8 +540,10 @@ Taisnes $a$ un $b$ ir paralēlas, nogriežņi $CB$ un $AB$ ir vienāda garuma. Z
 
 <small>
 
-* answer:$40^\circ$
-* questionType:ShortAnswer
+* answer:40
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -535,8 +569,10 @@ Trijstūra $ABC$ laukums ir $16\ \text{cm}^2$. Atrodi pelēki iekrāsotā apgaba
 
 <small>
 
-* answer:$6\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:6
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -557,8 +593,9 @@ No riņķa ar diametriem $AB$ un $CD$ un centru $O$ izgriezts sektors $BOD$. No 
 
 <small>
 
-* answer:$\frac{1}{6}$
-* questionType:ShortAnswer
+* answer:1/6
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -575,8 +612,9 @@ Zīmējumā dots no pilnīgi pelēkiem un baltiem kubiņiem izveidotas figūras 
 
 <small>
 
-* answer:$4$
-* questionType:ShortAnswer
+* answer:4
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

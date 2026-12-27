@@ -11,7 +11,8 @@ Eksistē pirmskaitlis, kas, dalot ar 6, dod atlikumu
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -39,7 +40,8 @@ Reālie skaitļi $a$, $b$ apmierina nosacījumu $a+b>0$. No tā izriet, ka
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -69,7 +71,8 @@ Bartekam bija jāaprēķina izteiksmes $a+b\cdot c$ vērtība kādiem pozitīvie
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -99,7 +102,8 @@ Eksistē tāds trijstūris $ABC$, kurā $AB=AC=1$ un kura laukums
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -143,7 +147,8 @@ Riņķa līnijā ievilkts kvadrāts, bet šajā kvadrātā ievilkta mazāka riņ
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -177,7 +182,8 @@ Barteks 100 reizes meta sešskaldņu spēļu kauliņu, bet pēc tam sareizināja
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -203,7 +209,8 @@ Katru pozitīvu veselu skaitli var izteikt kā summu
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -233,7 +240,8 @@ Pozitīvu veselu skaitli $a$ samazināja par 70%, bet pēc tam iegūto rezultāt
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -267,7 +275,8 @@ Eksistē tādi veseli skaitļi $a>1$ un $b>1$, ka
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -299,7 +308,8 @@ Kādā izliektā piecstūrī visas diagonāles ir vienāda garuma. No tā izriet
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -327,7 +337,8 @@ Kādā grupā, kas sastāv no vismaz trim cilvēkiem, katrs pazīst tieši vienu
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -361,7 +372,8 @@ Skaitļi $a$, $b$, $c$ ir naturāli, un $a+b+c$ ir pāra skaitlis. No tā izriet
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -387,7 +399,8 @@ Punkti $A$, $B$, $C$, $D$ atrodas uz riņķa līnijas ar rādiusu 1, turklāt ho
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -425,7 +438,8 @@ Paralēli kvadrāta ar malas garumu 4 malām novilka taisnes, kas sadala šo kva
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -453,7 +467,8 @@ Dots taisnstūra paralēlskaldnis ar pamatiem $ABCD$, $KLMN$ un sānu šķautnē
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

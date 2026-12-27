@@ -5,6 +5,7 @@ Sareizinot ģeometriskās progresijas $1$, $x$, $x^2$, $x^3$, ..., $x^{2n}$ loce
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -27,6 +28,7 @@ Starp šaura leņķa $\alpha$ malām dots punkts $P$, kura attālumi līdz šī 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ No riņķa līnijas punkta $M$ novilktas trīs hordas. Pierādīt, ka šo hordu 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -83,6 +86,7 @@ Divi tūristi dodas no punkta $A$ uz punktu $B$. Pirmais tūrists pirmajā pusē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -111,6 +115,7 @@ Izliekta $2k$-stūra iekšpusē ņemts punkts $P$. Caur katru virsotni un punktu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -133,6 +138,7 @@ Dots izliekts četrstūris. Ārpus tā novilktas četras riņķa līnijas; katra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -159,6 +165,7 @@ Vai skaitļa $2^n+n^2$ ($n$ -- naturāls skaitlis) pēdējais cipars var būt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -192,6 +199,7 @@ Pierādīt, ka $a_{50}+b_{50}>20$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -226,6 +234,7 @@ Dots vienādsānu trijstūris $A_1B_1C$ ($CA_1=CB_1$) ar leņķi pie pamata $\al
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -262,6 +271,7 @@ Taisnstūra paralēlskaldni $ABCDA_1B_1C_1D_1$ šķautņu $AA_1$, $AB$ un $AD$ g
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -284,6 +294,7 @@ Dots izliekts četrstūris. Ārpus tā novilktas četras riņķa līnijas; katra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -310,6 +321,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -334,6 +346,7 @@ Vai skaitļa $2^n+n^2$ ($n$ -- naturāls skaitlis) pēdējais cipars var būt $5
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -358,6 +371,7 @@ Simtciparu skaitlis vienāds ar savu ciparu summu plus visu iespējamo savu cipa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -408,6 +422,7 @@ Taisnstūra paralēlskaldni $ABCDA_1B_1C_1D_1$ šķautņu $AA_1$, $AB$ un $AD$ g
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -430,6 +445,7 @@ Plaknē doti seši nogriežņi, kas vienādi ar piramīdas $ABCD$ šķautnēm (i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -470,6 +486,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -509,6 +526,7 @@ $F_n=2^{2^n}+1$, kur $n=1,2,3,\ldots$. Pierādīt, ka katram naturālam $n$ skai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -533,6 +551,7 @@ Vai to var izdarīt, ja **(A)** $n=1977$; **(B)** $n=1978$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -567,6 +586,7 @@ Riņķa līnija, kuras garums ir $1$, bez slīdēšanas ripo pa ārpusi riņķa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

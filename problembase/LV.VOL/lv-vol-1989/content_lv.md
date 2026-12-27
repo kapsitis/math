@@ -5,6 +5,7 @@ No naturālu skaitļu virknes izsvītrots vieninieks, kā arī visi pāra skait�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Kvadrātvienādojumiem $x^2 + ax + b = 0$ un $x^2 + px + q = 0$ ir kopīga sakne
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -70,6 +72,7 @@ Izliekta četrstūra $ABCD$ diagonāles ir savstarpēji perpendikulāras. Caur m
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -96,6 +99,7 @@ Izliektā $100$-stūrī nekādas $3$ diagonāles nekrustojas vienā punktā. Pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -122,6 +126,7 @@ Klasē mācās $n$ skolēnu. Katram no tiem šajā klasē ir tieši $3$ draugi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -153,6 +158,7 @@ Kubā $ABCDA_1B_1C_1D_1$ šķautnes $AA_1$, $BB_1$, $CC_1$, $DD_1$ ir savstarpē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -175,6 +181,7 @@ Dots, ka $a$ un $b$ – naturāli skaitļi. To lielākais kopīgais dalītājs i
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -211,6 +218,7 @@ Tā kā reizinājums dalās gan ar $3$, gan ar $8$, tad tas dalās ar $24$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -245,6 +253,7 @@ Trijstūra iekšpusē atzīmēts punkts $O$. Caur to novilktas taisnes $MN$, $KL
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -275,6 +284,7 @@ Dota naturālu skaitļu virkne $n_1, n_2, n_3, \ldots$. Zināms, ka katram $k$ p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -305,6 +315,7 @@ Vai var katru kuba virsotni ar vektoru savienot ar vienas skaldnes centru tā, l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -327,6 +338,7 @@ Atrast izteiksmes $\sin 5x+\sin 1989x$ lielāko iespējamo vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -349,6 +361,7 @@ Trijstūrī $ABC$ ievilkta riņķa līnija, kas pieskaras malām punktos $M$, $N
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -377,6 +390,7 @@ Pļavā stāv $1989$ skolēni; visi attālumi starp viņiem ir atšķirīgi. Kat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -407,6 +421,7 @@ Pierādīt, ka $n$ dalās ar $4$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -435,6 +450,7 @@ Dots, ka funkcijai $f(x)$ eksistē atvasinājums visos skaitļu ass punktos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindAll
@@ -464,6 +480,7 @@ Trijstūrī novilktas mediānas, kas sadala to sešos mazos trijstūrīšos; ap 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -493,6 +510,7 @@ Kvadrāts, kura izmēri ir $10 \times 10$ rūtiņas, pārklāts ar $50$ domino k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -525,6 +543,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -569,6 +588,7 @@ būtu $5$ veselas saknes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

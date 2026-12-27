@@ -11,7 +11,8 @@ Doti tādi pozitīvi skaitļi $a$ un $b$, ka $30\%$ no skaitļa $a$ ir vienādi 
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -43,7 +44,8 @@ Divu taisnleņķa trijstūra malu garumi ir $3$ un $4$. No tā izriet, ka šī t
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -75,7 +77,8 @@ Skaitlis $9^{16}-16^9$ dalās ar
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -105,7 +108,8 @@ Jebkuri divi no trim pozitīviem veseliem skaitļiem $a$, $b$, $c$ ir dažādi. 
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -136,7 +140,8 @@ Punkts $I$ ir trijstūrī $ABC$ ievilktās riņķa līnijas centrs, turklāt $\a
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -176,7 +181,8 @@ Trijstūri $T$ sagrieza pa nogriezni divos trijstūros $T_1$ un $T_2$, bet trijs
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -207,7 +213,8 @@ Reālie skaitļi $x$, $y$ apmierina nevienādību $x(x+2)<y(y+2)$. No tā izriet
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -254,7 +261,8 @@ Katru kuba virsotni nokrāsoja vienā no divām krāsām. No tā izriet, ka
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -286,7 +294,8 @@ Anteks, skrienot ar ātrumu $x$ km/h, vienu kilometru veic $x$ minūtēs, kur $x
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -318,7 +327,8 @@ Daudzstūrim $A$ ir vismaz astoņas virsotnes un divreiz vairāk malu nekā daud
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -348,7 +358,8 @@ Katru riņķa līnijas $\omega$ ar rādiusu $1$ punktu nokrāsoja melnā vai bal
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -382,7 +393,8 @@ Skaitlis $\sqrt{2}\cdot\sqrt[3]{2}\cdot\sqrt[6]{2}$ ir
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -410,7 +422,8 @@ Pozitīva vesela skaitļa $n$ ciparu reizinājums ir $4^{100}$. No tā izriet, k
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -474,7 +487,8 @@ Katras kāda četrstūra malas garums ir mazāks nekā $1$. No tā izriet, ka
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -524,7 +538,8 @@ Regulāru trijstūra prizmu sagrieza ar plakni divos daudzskaldņos, šķēlumā
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

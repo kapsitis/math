@@ -5,6 +5,7 @@ Atrast mazāko naturālo skaitli, kura ciparu reizinājums ir lielāks vai vien�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Mūzikas akadēmijas absolventi katrs māk spēlēt vismaz vienu mūzikas instru
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -66,6 +68,7 @@ $1.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -92,6 +95,7 @@ Vienā gadā bija tikpat trešdienu, cik piektdienu. Vai noteikti šajā gadā b
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -116,6 +120,7 @@ Aizmežu tirgū tirdzniecība notiek izmantojot $1$, $2$, $5$, $10$ un $20$ sant
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -140,6 +145,7 @@ Cik ir tādu naturālu skaitļu, kuru decimālā pieraksta ciparu reizinājums i
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -165,6 +171,7 @@ Visi septiņciparu *palindromi* sakārtoti augošā secībā. Noteikt, kurš *pa
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -192,6 +199,7 @@ Parādīt zīmējumā, kā to var izdarīt.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -218,6 +226,7 @@ Piecstūra un sešstūra malu garumi centimetros ir pēc kārtas sekojoši natur
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -245,6 +254,7 @@ Noteikt, kurā no lādītēm atrodas dimants, ja tikai viens no šiem apgalvojum
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -279,6 +289,7 @@ c) Cik starp šiem vienādojumiem ir tādu, kuriem nav sakņu?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -307,6 +318,7 @@ b) $2011$ taisnes?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -333,6 +345,7 @@ Dota virkne $u_{1},u_{2},\ldots$, kur $u_{1}=u_{2}=1$ un katrs nākamais virknes
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -361,6 +374,7 @@ Vienādmalu trijstūra, kura malas garums ir $2$ cm, iekšpusē atzīmēti pieci
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -388,6 +402,7 @@ Pēteris uzvar, ja sešciparu skaitlis, kas izveidojas beigās, dalās ar $13$. 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -414,6 +429,7 @@ Koordinātu plaknē konstruēti funkciju $y=a\cdot x+k$ un $y=b\cdot x+m$ grafik
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -440,6 +456,7 @@ Divi vienādsānu trīsstūri $ABC$ ($AB=AC$) un $DEF$ ($DE=DF$) savstarpēji no
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -476,6 +493,7 @@ Skaitļi $a_1,a_2,\ldots,a_n$ ir visi naturālie skaitļi no $1$ līdz $n$ kaut 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -498,6 +516,7 @@ Augošas naturālu skaitļu virknes $1, 7, 11, 13,\ldots$ locekļi ir visi tie s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -522,6 +541,7 @@ Draugu portālā ir reģistrējušies $N$ zēni un $M$ meitenes. Katrs zēns dra
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -560,6 +580,7 @@ Dots, ka $x$, $y$, $z$, $t$ ir pozitīvi skaitļi un $x^2<y$, $y^2<z$, $z^2<t$ u
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -582,6 +603,7 @@ Tā kā visu doto nevienādību abās puses ir pozitīvi skaitļi, varam visas �
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -612,6 +634,7 @@ Vienādojuma $x^2-27x+113=0$ saknes ir taisnleņķa trijstūra katešu garumi, i
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -642,6 +665,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -674,6 +698,7 @@ Atrast lielāko strēmeļu kopgarumu, kuru Svirpulnieks var paņemt, neatkarīgi
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -702,6 +727,7 @@ Doti tādi veseli skaitļi $a$ un $b$, ka $3a+5b$ dalās ar $11$. Pierādīt, ka
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -728,6 +754,7 @@ $7.$ zīm.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -760,6 +787,7 @@ Zināms, ka $a$ un $\frac{a^2+a-1}{2a+1}$ ir veseli skaitļi. Atrast visas iesp�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -797,6 +825,7 @@ Vai nevienādība $a_n>\frac{2^n}{3}$ ir patiesa, ja 1) $n=2011$; 2) $n=2012$?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -823,6 +852,7 @@ Pukstiņš un Svirpulnieks spēlē šādu spēli: vispirms Pukstiņš sadala $9 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -855,6 +885,7 @@ ir vienāds sakņu skaits?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -889,6 +920,7 @@ Ja $a>1$, tad $D<0$ un $V_1$ sakņu nav. Vienādojuma $V_2$ sakņu nav, kad $\co
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -923,6 +955,7 @@ Zināms, ka $x$, $y$ un $z$ ir naturāli skaitļi, $7x^2-3y^2+4z^2=8$ un $16x^2-
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -980,6 +1013,7 @@ Skudra atrodas punktā $\mathrm{A}$ (skat. $8.$ zīm.) un viņai jānonāk punkt
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1014,6 +1048,7 @@ Laura un Dace no naturālu skaitļu kopas $A=\{1,\,2,\,3,\,4,\,6,\,8,\,12,\,16,\
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

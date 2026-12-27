@@ -9,6 +9,7 @@ ir veseli skaitļi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_DecideExistence
@@ -41,6 +42,7 @@ garumu. Aprēķināt hipotenūzas un īsākās katetes garumu attiecību!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_FindValue
@@ -95,6 +97,7 @@ izvēlēties $81$ trīsciparu skaitli tā, lai vienlaicīgi izpildītos šādas 
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_DigitManipulation
 * subdomain: DOM_CombinatorialCounterexamples
@@ -140,6 +143,7 @@ smagums.)
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_CombinatorialAlgorithms
 * seeAlso: LV.AMO.2015.7.5
@@ -190,6 +194,7 @@ summā ir **(A)** $48$, **(B)** $49$ punkti?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_WordProblems
 * _questionType:A: QTY_DecideExistence
@@ -228,6 +233,7 @@ $$|||x-2011|-2011|-2011|=|||x-1201|-1201|-1201|$$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_Equations
 * _questionType: QTY_FindAll
@@ -269,6 +275,7 @@ ka $AO=OK$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -307,6 +314,7 @@ līnijām jāiet pa rūtiņu malām.)
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * _questionType:A: QTY_DecideExistence
@@ -344,6 +352,7 @@ $f(2011)=100$, bet $f(11)=1000$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:PolynomialDifferenceDivisibility
 * topic:AdvancedIdentities
@@ -376,6 +385,7 @@ nesakrīt.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_ObjectSystemsGeometry
 * _questionType: QTY_FindOptimal
@@ -459,6 +469,7 @@ $-1 \leq am+bn+cp \leq 1$. $(a, b, c, m, n, p$ - reāli skaitļi).
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -489,6 +500,7 @@ viduspunktā.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -524,6 +536,7 @@ pirmskaitlis.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
 * _questionType: QTY_FindAll
@@ -568,6 +581,7 @@ Kāda ir visu uzrakstīto skaitļu summa?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_CountingObjects
 * _questionType: QTY_FindValue
@@ -613,6 +627,7 @@ atradīsies šī trijstūra iekšpusē vai uz tā malām.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_ObjectSystemsGeometry
 * _questionType: QTY_ProveUniversal
@@ -651,6 +666,7 @@ $\sqrt[3]{6}+\sqrt[3]{12}-2 \sqrt[3]{2}$ ir lielāks?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_FindValue
@@ -684,6 +700,7 @@ $Y$. Pierādīt, ka $AX=XY=YC$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -718,6 +735,7 @@ vienādība $(2n)^{2n}-1=m^{3}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_ProveUniversal
@@ -750,6 +768,7 @@ $g(g(x))+g(x)=2x$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_FunctionalEquationsReal
 * _questionType: QTY_FindAll
@@ -783,6 +802,7 @@ virkne satur vismaz $55$ ciparus.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_PigeonholeBasic,MTH_InductionStepOne
 * _subdomain: DOM_CombinatorialStructures

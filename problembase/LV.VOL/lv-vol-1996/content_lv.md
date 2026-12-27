@@ -5,6 +5,7 @@ Uz katras no $3$ kartiņām uzrakstīts naturāls skaitlis no $1$ līdz $10$ (st
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +62,7 @@ Riņķa līnijā ievilktam četrstūrim katra diagonāle vienu leņķi sadala di
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -108,6 +110,7 @@ $$OA+OB+OC=2\cdot(OD+OE+OF).$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -168,6 +171,7 @@ Trīs spēlētāji spēlē novusu. Katras partijas zaudētājs noiet malā, dodo
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -196,6 +200,7 @@ $$x_1^2+x_2^2+\ldots+x_{10}^2=y_1^2+y_2^2+\ldots+y_{10}^2$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -252,6 +257,7 @@ Katram no kvadrātvienādojumiem $ax^2+2bx+a=0$, $cx^2+2ax+c=0$ un $bx^2+2cx+b=0
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -290,6 +296,7 @@ Dots, ka $\triangle ABC$ ir platleņķa trijstūris; $\angle A > 90^{\circ}$. Pu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -390,6 +397,7 @@ Vai var rindā izrakstīt $1996$ dažādus skaitļus, kas vienlaikus apmierina �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -419,6 +427,7 @@ Skaitli $n$ sauc par labu, ja to var izsacīt kā $n = x^2 + 2y^2$, kur $x$ un $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -472,6 +481,7 @@ Cik partijas izspēlēja katrs spēlētājs?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -500,6 +510,7 @@ Dots, ka $x^4 + y^4 = x^3y + xy^3$. Pierādīt, ka $x=y$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -524,6 +535,7 @@ Tātad $x^3-y^3=0$ vai $x-y=0$. Tātad jebkurā gadījumā $x=y$, kas arī bija 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -564,6 +576,7 @@ Pierādīt, ka ne triju, ne četru, ne piecu pēc kārtas sekojošu naturālu sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -612,6 +625,7 @@ Dotas $9$ pēc ārējā izskata vienādas monētas. No tām $7$ ir īstas (visas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -650,6 +664,7 @@ Dots, ka $x_0=1$ un $x_{n+1}=\frac{2x_n+\sqrt{x_n^2+2}}{3}$, $n=0;\ 1;\ 2;\ ...\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -684,6 +699,7 @@ Dots, ka skaitļi $\frac{a+b}{2}$, $\frac{b+c}{2}$, $\frac{c+d}{2}$, $\frac{d+e}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -718,6 +734,7 @@ Dots, ka $x$ un $y$ – naturāli skaitļi, kuru lielākais kopīgais dalītājs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -746,6 +763,7 @@ Pierādīt, ka šie $4$ perpendikuli krustojas vienā punktā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -776,6 +794,7 @@ Kādā valstī ir $n$ pilsētas un vismaz $2n-1$ vienvirziena ceļi. Ceļu krust
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -822,6 +841,7 @@ Pierādīt, ka arī vienādība $f(x+y)=f(x)+f(y)$ ir identitāte.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

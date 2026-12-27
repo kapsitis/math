@@ -7,6 +7,7 @@ Pierādīt, ka riņķa līnijas, kas apvilktas ap trijstūriem $AMB$, $BNC$ un $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -41,6 +42,7 @@ Vai to noteikti var apgalvot, ja tiek izvēlēti $1\ 000\ 000$ skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -73,6 +75,7 @@ Trapeces nedrīkst pārklāties; taisnstūra iekšpusē nedrīkst palikt tukšas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -100,6 +103,7 @@ Pieņemsim, ka dota kaut kāda tabula, kurā citu pēc cita sāk izdarīt gājie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -138,6 +142,7 @@ Atbildiet uz šo jautājumu, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -198,6 +203,7 @@ $$|b_{n+1}-a_{n+1}| \leq \frac{|b-a|}{2^n}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -236,6 +242,7 @@ Vai izliekta $1980$-stūra piramīda, kurai piemīt īpašības **(A)** un **(B)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -277,6 +284,7 @@ Aprēķināt $f(x)$, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
@@ -336,6 +344,7 @@ var tā izvēlēties “$+$” un “$-$” zīmes, ka $|s|\le \sqrt{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -384,6 +393,7 @@ Pierādīt, ka vismaz vienam no četrstūriem, kuros sadalīts kvadrāts, virsot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -453,6 +463,7 @@ ir tieši viens atrisinājums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -487,6 +498,7 @@ Pierādīt, ka plakne $ABC$ visu laiku iet caur vienu fiksētu taisni.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -513,6 +525,7 @@ Atrast $a$ un $b$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -541,6 +554,7 @@ Vai var uzrakstīt tādu formulu, neizmantojot simbolu $[\,]$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -571,6 +585,7 @@ Pierādīt, ka, izmantojot tikai gaisa satiksmi, ceļotājs var apmeklēt katru 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

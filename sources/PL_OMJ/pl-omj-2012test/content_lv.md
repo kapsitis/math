@@ -11,7 +11,8 @@ Kāda trijstūra leņķu lielumi $\alpha$, $\beta$, $\gamma$ apmierina nosacīju
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -33,7 +34,8 @@ Kāda kvadrāta diagonāles garums ir iracionāls skaitlis. No tā izriet, ka
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -67,7 +69,8 @@ Eksistē naturāls skaitlis ar ciparu summu $2012$, kas dalās ar
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -91,7 +94,8 @@ Nevienādībai $\sqrt{x^2-1}>x$
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -113,7 +117,8 @@ Doti tādi veseli skaitļi $a$ un $b$, ka skaitļi $a+b$ un $a-b$ dalās ar $12$
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -137,7 +142,8 @@ Trijstūris $ABC$ ir pamats tādai piramīdai $ABCS$, ka leņķi $ASB$, $BSC$, $
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -159,7 +165,8 @@ Pozitīvie skaitļi $a$ un $b$ ir veseli, un to lielākais kopīgais dalītājs 
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -187,7 +194,8 @@ Eksistē tāda regulāra septiņstūra piramīda, kuras sānu šķautne ir
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -211,7 +219,8 @@ Pozitīvs vesels skaitlis $d$ ir pozitīva vesela skaitļa $a$ dalītājs. Skait
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -237,7 +246,8 @@ Dots trijstūris $ABC$, kurā $BC=AC$. Leņķa $BAC$ bisektrise krusto nogriezni
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -266,7 +276,8 @@ Skaitlis $\frac{2}{1+\sqrt3}+\frac{1}{2+\sqrt3}$ ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -298,7 +309,8 @@ Tetraedrā $ABCD$ ievilktā sfēra pieskaras skaldnēm $ABC$ un $ABD$ attiecīgi
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -328,7 +340,8 @@ Uz nogriežņa ar garumu $1$ izvēlējās trīs dažādus punktus, sadalot šo n
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -368,7 +381,8 @@ Doti tādi skaitļi $a$, $b$, ka $a>b$ un skaitļi $a(b+1)$ un $b(a+1)$ ir racio
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -405,7 +419,8 @@ Tetraedrā $ABCD$ leņķi $ABC$ un $BCD$ ir taisni. No tā izriet, ka
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

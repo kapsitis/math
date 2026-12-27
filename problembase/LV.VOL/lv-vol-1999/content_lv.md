@@ -5,6 +5,7 @@ Dots, ka $a$ un $b$ – pozitīvi skaitļi. Pierādīt, ka vienādojumam $\frac{
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -42,6 +43,7 @@ Dots, ka $ABC$ – vienādmalu trijstūris, $M$ malas $AB$ iekšējais punkts, $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -72,6 +74,7 @@ Noskaidrot, kādam lielākajam $n$ eksistē $n$-ciparu naturāls skaitlis, kam v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -107,6 +110,7 @@ Trapeces $ABCD$ pamatu $AD$ un $BC$ viduspunkti ir atbilstoši $M$ un $N$. Uz ta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -141,6 +145,7 @@ Kvadrāts sastāv no $7\cdot 7$ rūtiņām. Vienā no tām ievelk krustiņu. Tā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -169,6 +174,7 @@ Sastādīt kaut vienu vienādojumu ar veseliem koeficientiem, kam viena no sakn�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -191,6 +197,7 @@ Atrast mazāko naturālo $n$ ar īpašību: no katriem dažādiem $n$ veseliem s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -215,6 +222,7 @@ Dots, ka $a$, $b$, $c$ – pozitīvi skaitļi. Pierādīt, ka trijstūris ar mal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -237,6 +245,7 @@ Uz izliekta četrstūra $ABCD$ malas $BC$ ņemti punkti $M$ un $N$ ($M$ atrodas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -279,6 +288,7 @@ Matemātikas pulciņā darbojas divi Andri, divi Jāņi, divi Pēteri, divi Mār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -301,6 +311,7 @@ Cik atrisinājumu reālos skaitļos var būt vienādojumam $\left|\left||x-1|-1\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -329,6 +340,7 @@ Vai pozitīviem skaitļiem $x$, $y$, $z$ var vienlaicīgi izpildīties nevienād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +380,7 @@ Gājiena rezultātā nonākot kādā lauciņā, zirdziņš apēd visus tur esoš
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -392,6 +405,7 @@ Atzīmēsim, ka zirdziņš no melna lauciņa vienmēr pāriet uz baltu, bet no b
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -424,6 +438,7 @@ Kvadrāts ar izmēriem $4\cdot 4$ sadalīts $16$ rūtiņās ar izmēriem $1\cdot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -463,6 +478,7 @@ Atrisināt vienādojumu $2\cos x=x^2-2x+3$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -487,6 +503,7 @@ Divas riņķa līnijas $\omega_1$ un $\omega_2$ ar centriem atbilstoši $O_1$ un
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -519,6 +536,7 @@ Trijstūra piramīdā $ABCD$ ievilkta lode. Katrai skaldnei novilkta tai paralē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -565,6 +583,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -607,6 +626,7 @@ Telpā doti $8$ punkti. Katri divi no tiem savienoti ar līniju, kas neiet caur 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal

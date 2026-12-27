@@ -9,6 +9,7 @@ Dots, ka $x^3>2$. Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -38,6 +39,7 @@ Pierādīt, ka $x \cdot y$ nedalās ar $1995$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -64,6 +66,7 @@ Divu koncentrisku riņķa līniju rādiusi ir $R$ un $r$ ($R>r$). Taisnstūra $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindValue
@@ -101,6 +104,7 @@ Plaknē doti $1995$ sarkani punkti; nekādi $3$ no tiem neatrodas uz vienas tais
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -129,6 +133,7 @@ Katrs klases skolēns apmeklē divus pulciņus. Katriem diviem skolēniem var at
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -157,6 +162,7 @@ Pierādīt, ka $(\alpha-\gamma)(\beta-\gamma)(\alpha-\delta)(\beta-\delta)=(q-p)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +215,7 @@ Neviens no četriem naturāliem skaitļiem $a; b; c; d$ nedalās ar $5$. Pierād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -245,6 +252,7 @@ Pierādīt, ka $R \leq \frac{2L}{P}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -277,6 +285,7 @@ Zināms, ka turnīrā ir tikai viens laureāts. Pierādīt, ka viņš uzvarējis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -311,6 +320,7 @@ Aplūkosim visas ciparu virknes garumā $n$, kas sastāv tikai no nullēm un vie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -345,6 +355,7 @@ Atrast kaut vienu tādu naturālu skaitli $A$, kas vienlaicīgi apmierina šāda
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -369,6 +380,7 @@ Uz $n$ kartītēm uzrakstīts pa vienam pozitīvam skaitlim (starp tiem var būt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -403,6 +415,7 @@ Pierādīt, ka iesvītroto $4$ rūtiņu kopējais laukums ir $\frac{1}{4}$ no $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -450,6 +463,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -486,6 +500,7 @@ Izliektā $n$-stūrī jānovelk $n-3$ diagonāles tā, lai tas sadalītos $n-2$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -543,6 +558,7 @@ $4\sin x\cdot\cos x=\operatorname{tg}x+\operatorname{ctg}x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -581,6 +597,7 @@ Pierādīt, ka katram naturālam $n$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -714,6 +731,7 @@ Figūra $CIBA$ sastāv no $4$ vienādiem kubiņiem; daži no tiem saskaras pa sk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_DecideExistence
@@ -751,6 +769,7 @@ Konferencē piedalās $25$ zinātnieki; daži no tiem ir pazīstami savā starp�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -791,6 +810,7 @@ Pierādīt: ja $n$ — pāra skaitlis, tad $a_n$ ir naturāla skaitļa kvadrāts
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

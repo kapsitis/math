@@ -5,6 +5,7 @@ Zināms, ka $a, x, y, z$ -- dažādi cipari. Apskatīsim trīsciparu skaitļu vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Kādu mazāko skaitu mazo trijstūrīšu var nokrāsot melnus tā, lai katram ma
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -57,6 +59,7 @@ Divi piecciparu skaitļi katrs satur visus ciparus no $1$ līdz $5$ ieskaitot. P
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -79,6 +82,7 @@ Uzrādīt $8$ monētu komplektu, kuru izmantojot, var samaksāt jebkuru naudas s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -113,6 +117,7 @@ Kāsītis sastāv no diviem vienāda garuma stienīšiem, kas ar galiem salodēt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -144,6 +149,7 @@ Vai iespējama vienādība $a,bc=\overline{ab}:c$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -166,6 +172,7 @@ Vai skaitļu $1+\frac{3}{5}, 1+\frac{3}{6}, 1+\frac{3}{7}, \ldots, 1+\frac{3}{19
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -192,6 +199,7 @@ Pierādīt, ka sešciparu skaitlis dalās ar $13$ tādā un tikai tādā gadīju
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -218,6 +226,7 @@ Kvadrāts sastāv no $6\cdot 6$ rūtiņām. Tas pilnībā pārklāts ar $18$ tai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -240,6 +249,7 @@ Klasē daži skolēni draudzējas, bet citi -- nē (draudzības ir abpusējas). 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -262,6 +272,7 @@ Jānim ir trīs reizes vairāk pastmarku nekā Andrim. Ja Jānis atdos $10$ past
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -294,6 +305,7 @@ Kādu lielāko daudzumu naturālu skaitļu var uzrakstīt rindā tā, ka vienlai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -321,6 +333,7 @@ Plaknē uzzīmēti trīs leņķi, kuru kopīgā daļa ir daudzstūris.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_FindAll
@@ -350,6 +363,7 @@ Vai var atrast $10$ tādus naturālus skaitļus, lai katru divu skaitļu summas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -372,6 +386,7 @@ Dots, ka $n$ -- kaut kāds naturāls skaitlis. Skaitlim $2^n$ atrodam ciparu sum
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -394,6 +409,7 @@ Mainīgie lielumi $x$ un $y$, kā arī $z$ un $t$ ir apgriezti proporcionāli sa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -416,6 +432,7 @@ Kāds lielākais malu skaits var būt daudzstūrim, kura visu leņķu lielumi iz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -444,6 +461,7 @@ Abu leņķu malas pieskaras riņķa līnijai. Pierādīt, ka trijstūru $BMK$ un
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -474,6 +492,7 @@ Vai eksistē tādi $4$ dažādi naturāli skaitļi, ka katru divu reizinājums d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -502,6 +521,7 @@ Pierādīt, ka visu ierakstīto skaitļu summa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -531,6 +551,7 @@ nav kopēju sakņu, bet abiem kopā ir tieši $3$ dažādas saknes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -553,6 +574,7 @@ Izliektā četrstūrī $ABCD$ leņķu $\angle ABC$ un $\angle ADC$ bisektrises p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -587,6 +609,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -614,6 +637,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
@@ -641,6 +665,7 @@ Aprēķināt trijstūra $ABC$ leņķus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -663,6 +688,7 @@ Kas lielāks: $\sqrt{1997}-\sqrt{1996}$ vai $\sqrt{1996}-\sqrt{1995}$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -697,6 +723,7 @@ $$c+h=a+b\ ?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -734,6 +761,7 @@ Pierādīt, ka $MN\parallel AB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -770,6 +798,7 @@ pēc kārtas ņemtiem naturāliem skaitļiem var izvēlēties vienu tā, ka tas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -798,6 +827,7 @@ Iestādē strādā $100$ cilvēku. Katrs draudzējas ar $67$ saviem kolēģiem (
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -822,6 +852,7 @@ $$|a-b|+|b-c|+|c-d|+|d-e|+|e-a|=1997?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -848,6 +879,7 @@ Dots, ka $a$ un $b$ -- naturāli skaitļi. Zināms, ka eksistē tāds naturāls 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -878,6 +910,7 @@ Dots, ka $a+b+c+d=0$. Apzīmējam $x=ab+ac+cd$ un $y=ad+bc+bd$. Vai abas izteiks
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -909,6 +942,7 @@ Pierādīt, ka nogriežņi $SM$ un $SN$ ir vienādi un perpendikulāri savā sta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -945,6 +979,7 @@ Jānis un Andris spēlē sekojošu spēli. Rindā uzrakstīti naturāli skaitļi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -971,6 +1006,7 @@ Atrisināt vienādojumu $\sin 3x+\sin 2x=\sin x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1009,6 +1045,7 @@ dalās ar $45$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1043,6 +1080,7 @@ Pierādīt, ka nav iespējams ap visiem iezīmētajiem četrstūriem apvilkt ri�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1079,6 +1117,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1125,6 +1164,7 @@ Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal

@@ -6,6 +6,7 @@ $$AC \cdot AN = AB \cdot AM + AD \cdot AK.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -40,6 +41,7 @@ ja $p$ ir pirmskaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -80,6 +82,7 @@ ja visi skaitļi $a_1,a_2,\ldots,a_n,b_1,b_2,\ldots,b_n$ ir pozitīvi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -116,6 +119,7 @@ Atrast funkcijas $f$ un $g$ un pierādīt, ka citu bez jūsu atrastajām nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -140,6 +144,7 @@ Plakne sadalīta vienādos kvadrātiņos kā rūtiņu lapa. Uz tās novietoja ku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

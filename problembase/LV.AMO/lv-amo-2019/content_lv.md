@@ -13,6 +13,7 @@ perimetrs?
 
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_DirectProportion,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -58,6 +59,7 @@ pirmais vai otrais - vienmēr var uzvarēt?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_SymmetryStrategy
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
@@ -96,6 +98,7 @@ kopā būtu tieši $6$ krustpunkti?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb,Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_FiniteSet,TRM_GraphConcept,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -127,6 +130,7 @@ Pamato, ka tas ir mazākais iespējamais skaits!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -166,6 +170,7 @@ visi tādi skaitļi un citu vairs nav!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: medium
@@ -207,6 +212,7 @@ $$\frac{16}{17}; \frac{441}{439}; \frac{11}{12}; \frac{391}{389}; \frac{21}{23}$
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_TotalOrder
 * solutionConcept:2:TRM_RationalNumbers,TRM_TotalOrder
@@ -267,6 +273,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_SymmetryStrategy
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
@@ -311,6 +318,7 @@ plkst. 14:00; **(B)** plkst. 13:40?
 
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Angle,TRM_Rotation
 * _readingDifficulty: low
@@ -357,6 +365,7 @@ apgāztas otrādi.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid
@@ -391,6 +400,7 @@ naturālie skaitļi no $1$ līdz $99$) dalās ar $9$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -433,6 +443,7 @@ pozitīvs, negatīvs skaitlis vai nulle!
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_RealFunctions
 * topic:LinearFunctions
@@ -469,6 +480,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * method:1:MTH_InvariantFixed
@@ -515,6 +527,7 @@ mazāki nekā $180^{\circ}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * method:1:MTH_AuxiliaryElement
@@ -557,6 +570,7 @@ no vienādiem regulāriem trijstūriem. Uzzīmē šādu piecstūri!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridReorder
 * topic:PolygonsInLattices
@@ -594,6 +608,7 @@ ciparu)?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_ProductConcept
 * subdomain:DOM_NumeralSystems
@@ -664,6 +679,7 @@ malējiem stabiem. Cik bija stabu, ja viņš nostaigāja $840~\mathrm{m}$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:SeriesArithmeticSum
@@ -739,6 +755,7 @@ uzvarēt?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * method:1:MTH_InvariantFixed
@@ -779,6 +796,7 @@ $DE$ ir perpendikulārs $AF$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * topic:AlternateAngles
@@ -824,6 +842,7 @@ naturāla skaitļa kubs. Kādām $m$ vērtībām tas ir iespējams?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_InductionConstruction
@@ -879,6 +898,7 @@ nesakrīt ar kāda cita skaitļa pēdējo ciparu)?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_ProductConcept
 * subdomain:DOM_NumeralSystems
@@ -944,6 +964,7 @@ slīpas taisnes. Cik paralelogramu izveido šīs taisnes?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb,Geom
 * subdomain:DOM_Quadrilaterals,DOM_CountingObjects
 * topic:StandardCombinatorialNumbers
@@ -998,6 +1019,7 @@ otrais - vienmēr var uzvarēt?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * method:1:MTH_InvariantFixed,MTH_SymmetryStrategy
@@ -1045,6 +1067,7 @@ $QNBC$ ir rombs!
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * method:1:MTH_AuxiliaryElement
@@ -1111,6 +1134,7 @@ būtu par $500290$ lielāks nekā sākotnējais. Atrast doto sešciparu skaitli!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * method:1:MTH_InvariantFixed
@@ -1173,6 +1197,7 @@ $$(\sqrt{2020}-2 \sqrt{2019}+\sqrt{2018})(\sqrt{2020}+\sqrt{2019})(\sqrt{2019}+\
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * statementConcept:TRM_QuadraticEquation
 * subdomain:DOM_AlgebraicOperations
@@ -1224,6 +1249,7 @@ $$6+24+60+\cdots+n(n+1)(n+2)=\frac{n(n+1)(n+2)(n+3)}{4}$$
 
 * topic:NumTheoryMathInduction
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * statementConcept:TRM_EquationConcept
 * method:1:MTH_InductionStepOne
@@ -1276,6 +1302,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1310,6 +1337,7 @@ novilkts augstums $EG$. Pierādīt, ka $\sphericalangle AGC=\sphericalangle AFC$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1344,6 +1372,7 @@ kvadrāts?
 
 * topic:StandardIdentities
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_PerfectSquares
 * _questionType: QTY_FindAll
@@ -1398,6 +1427,7 @@ dimanti kopā. Cik dimantu ir karalienei?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1471,6 +1501,7 @@ $$\frac{(x-20)^{19} \cdot(x+4)}{\left(\sqrt{x^{2}+4}\right)\left(9-x^{2}\right)}
 
 * statementConcept:TRM_InequalityRelation
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1519,6 +1550,7 @@ otrais - vienmēr var uzvarēt?
 * seeAlso:LV.AMO.2019.12.2
 * statementConcept:TRM_DivisorsSet
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1576,6 +1608,7 @@ $FH=GH$.
 
 * statementConcept:TRM_Triangle,TRM_IncircleCircumcircle
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1622,6 +1655,7 @@ ir lielākais iespējamais šo skaitļu reizinājums?
 * statementConcept:TRM_ProductConcept
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -1682,6 +1716,7 @@ skaitlis!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1732,6 +1767,7 @@ $$\cos 3x \cos 2x+\sin 2x \sin 3x=\left(\cos \frac{\pi}{10}-\sin \frac{\pi}{10}\
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1773,6 +1809,7 @@ otrais - vienmēr var uzvarēt?
 * seeAlso:LV.AMO.2019.11.2
 * statementConcept:TRM_DivisorsSet
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1841,6 +1878,7 @@ punktos $E$ un $F$ un nogriezni $BD$ punktā $G$. Pierādīt, ka $EG=FG$.
 
 * statementConcept:TRM_QuadrilateralFamilies
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1886,6 +1924,7 @@ svarīga). Ar kādu lielāko trijnieka pakāpi dalās $N$?
 * topic:RuleOfProduct
 * topic:ValuationProperties
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1964,6 +2003,7 @@ Cik biedru ir šajā klubā?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

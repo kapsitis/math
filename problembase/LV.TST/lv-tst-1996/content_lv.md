@@ -11,6 +11,7 @@ Apskatām kopu $X_n=\{1; 2; \ldots; n\}$, $n\ge 3$. Par tās apakškopas $K$ sva
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -79,6 +80,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -133,6 +135,7 @@ Atrast visus tādus pirmskaitļus $p$, ka $p \cdot (2^{p-1}-1)$ ir naturāla ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -197,6 +200,7 @@ Pierādīt, ka to daļu laukumi, kurās tā sadala kuba virsmu, ir vienādi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -231,6 +235,7 @@ Pierādīt, ka nekādi trīs no tiem neveido ģeometrisku progresiju.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

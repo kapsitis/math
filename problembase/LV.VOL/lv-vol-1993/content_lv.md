@@ -5,6 +5,7 @@ Vienādmalu trijstūra $ABC$ iekšpusē atrodas punkts $O$. Pierādīt, ka eksis
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -39,6 +40,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -67,6 +69,7 @@ Sešstūris $ABCDEF$ ievilkts riņķī, kura diametri ir $AD$, $BE$ un $CF$. Pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -97,6 +100,7 @@ Ar $[x]$ apzīmēsim lielāko veselo skaitli, kas nepārsniedz $x$. Cik no $1$ l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -121,6 +125,7 @@ Kāds lielākais karavīru skaits var būt Ilīrijas armijā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -147,6 +152,7 @@ Dots, ka $a+b=1$. Pierādīt, ka $a^3+b^3\geq \frac{1}{4}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -176,6 +182,7 @@ Izliektā četrstūrī $ABCD$ malu $BC$ un $AD$ viduspunkti ir atbilstoši $M$ u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -209,6 +216,7 @@ $n^2+(n+1)^2=m^4+(m+1)^4$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -248,6 +256,7 @@ Tātad vienādojumam atrisinājuma naturālos skaitļos nav.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -278,6 +287,7 @@ Ar $A$ apzīmēsim patvaļīgu $25$-ciparu skaitli. Pierādīt, ka eksistē tād
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -306,6 +316,7 @@ vērtību, izsakot to kā nesaīsināmu daļu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -344,6 +355,7 @@ Pierādīt, ka šaurleņķa trijstūrī divu malu reizinājums lielāks par ievi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -396,6 +408,7 @@ Vai var uzzīmēt plaknē galīgu punktu kopu $S$ tā, lai katra tāda nogriež�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -424,6 +437,7 @@ Atrast vislielāko pāra skaitli, kuru nevar izsacīt kā divu saliktu nepāra s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -480,6 +494,7 @@ Pēc parlamenta ievēlēšanas izveidoja $12$ frakcijas (katrs deputāts ietilpa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -508,6 +523,7 @@ Riņķī ar rādiusu $R$ novilktas divas savstarpēji perpendikulāras hordas. D
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -558,6 +574,7 @@ Izsacīt izteiksmi $a^4+b^4+c^4+d^4-4abcd$ kā tādu izteiksmju kvadrātu summu,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -584,6 +601,7 @@ Izliektā četrstūrī $ABCD$ zināms, ka $\cos A+\cos B+\cos C+\cos D=0$. Pier�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -657,6 +675,7 @@ kur $[F]$ apzīmē figūras $F$ laukumu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -729,6 +748,7 @@ Rindā izrakstīti $64$ naturāli skaitļi; starp tiem ir tikai $6$ dažādi. Pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

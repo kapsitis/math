@@ -11,7 +11,8 @@ Pozitīvs skaitlis $a$ ir mazāks nekā 1. No tā izriet, ka
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -37,7 +38,8 @@ Eksistē tāds piecstūris, kurā
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -77,7 +79,8 @@ Skaitļi $a$, $b$, $c$, $d$ ir pozitīvi. Skaitlis $b$ ir par $100\%$ lielāks n
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -103,7 +106,8 @@ Eksistē tāds trijstūris, kura divu malu garumi ir 5 un 10, bet trešā mala i
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -135,7 +139,8 @@ Veseli skaitļi $a$, $b$, $c$, $d$ ir pozitīvi, turklāt daļas $\frac{a}{b}$ u
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -161,7 +166,8 @@ Veseli skaitļi $a$, $b$, $c$, $d$ ir pozitīvi, turklāt skaitļi $a+b$, $b+c$,
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -187,7 +193,8 @@ Punkti $A$, $B$, $C$, $D$ tieši šādā secībā atrodas uz vienas riņķa līn
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -227,7 +234,8 @@ Kāda taisnstūra paralēlskaldņa tilpums ir 8. No tā izriet, ka
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -253,7 +261,8 @@ Eksistē tāds taisnstūris ar laukumu 36, ko var sagriezt kvadrātos, kuru katr
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -279,7 +288,8 @@ Reālie skaitļi $a$, $b$, $c$, $d$ ir atšķirīgi no 0 un apmierina nosacījum
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -305,7 +315,8 @@ $n$ cilvēku grupā katram ir tieši trīs paziņas (pieņemam, ka, ja cilvēks 
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -339,7 +350,8 @@ Katrs no kādiem sešiem dažādiem cipariem ir atšķirīgs no nulles. No tā i
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -365,7 +377,8 @@ No kuba ar šķautni 1 ar plakanu griezumu var nogriezt piramīdu ar tilpumu
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -403,7 +416,8 @@ Anteks sadalīja 100 konfektes saviem 15 draugiem, turklāt katrs no viņiem sa�
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -433,7 +447,8 @@ Katru pozitīvu veselu skaitli var izteikt kā starpību starp
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

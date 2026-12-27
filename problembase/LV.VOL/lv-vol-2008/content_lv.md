@@ -6,6 +6,7 @@ skaitlis, kas dalās gan ar $x$, gan ar $y$, nav $x+y$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveUniversal
@@ -35,6 +36,7 @@ $ab=\frac{c-a+1}{b}=\frac{c+1}{2}$. Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_ProveUniversal
@@ -65,6 +67,7 @@ virsotnes ir baltas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType: QTY_ProveUniversal
@@ -96,6 +99,7 @@ $XY$ nav garāks par $\triangle ABC$ pusperimetru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_InequalitiesGeometry
 * _questionType: QTY_ProveUniversal
@@ -130,6 +134,7 @@ vidējais aritmētiskais ir $18$. Cik lodīšu var būt baltajā kastē?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_WordProblems
 * _questionType: QTY_FindAll
@@ -174,6 +179,7 @@ $(1+ab)(1+ac)(1+bc) \geq 8abc$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Inequalities
 * _questionType: QTY_ProveUniversal
@@ -200,6 +206,7 @@ ciparus, iegūst $\sqrt[3]{x}$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_DigitManipulation
 * _questionType: QTY_FindAll
@@ -235,6 +242,7 @@ $n=[x, y]+[y, z]+[z, x]$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindAll
@@ -286,6 +294,7 @@ atzīmēti $M$ un $N$ tā, ka $XM \parallel AB$ un $YN \parallel BC$ (skat.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -323,6 +332,7 @@ nosacījumi joprojām izpildītos.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_ProveExistence
@@ -355,6 +365,7 @@ apakšējā stūra uz labo augšējo stūri?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
@@ -386,6 +397,7 @@ $$\bigg|\ldots \Big| \big| |x-1|-10 \big|-10^{2} \Big|-\ldots-10^{2007}\bigg|=10
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * _subdomain: DOM_Equations
@@ -419,6 +431,7 @@ $11$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveUniversal
@@ -462,6 +475,7 @@ Stars $t$ ir $\sphericalangle AOB$ bisektrise, $CA \perp OA$ un $DB \perp OB$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MetricRelations
 * _questionType: QTY_ProveUniversal
@@ -493,6 +507,7 @@ vismaz $4$ krāsas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_ProveUniversal
@@ -524,6 +539,7 @@ $a+b+c=\frac{1}{a}+\frac{1}{b}+\frac{1}{c}=0$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_DecideExistence
@@ -555,6 +571,7 @@ punktos. Pierādīt, ka šie $4$ punkti atrodas uz vienas riņķalīnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Locus
 * _questionType: QTY_ProveUniversal
@@ -584,6 +601,7 @@ $x^{2}+(x+1)^{2}=y^{2}$, ja $x \leq 200$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll
@@ -627,6 +645,7 @@ punktos $P$ un $Q$. Pierādīt, ka $PO=HQ$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -669,6 +688,7 @@ Maija cenšas to nepieļaut?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialGames
 * _questionType: QTY_DecideWinner

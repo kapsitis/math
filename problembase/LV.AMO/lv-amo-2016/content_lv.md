@@ -7,6 +7,7 @@ $DLV; MMXVI; CMXCIV; XXXVII$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -38,6 +39,7 @@ $14 \cdot a+2 \cdot b+1=2016$ ?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
@@ -75,6 +77,7 @@ iekavas tā, lai iegūtu patiesu vienādību!
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_RationalNumbers
 * _readingDifficulty: low
@@ -107,6 +110,7 @@ daļas nedrīkst pārklāties, daļas drīkst pagriezt, bet nedrīkst apgāzt ot
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_Rotation
 * _readingDifficulty: low
@@ -139,6 +143,7 @@ viens otram!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -175,6 +180,7 @@ risinājumu!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_EquationSystem
 * _readingDifficulty: low
@@ -207,6 +213,7 @@ $14 \cdot a+15=2016-6 \cdot b$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
@@ -246,6 +253,7 @@ tantītes piedalījās sacensībās?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -295,6 +303,7 @@ taisnstūrī būtu vismaz viena iekrāsota rūtiņa?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Tiling,TRM_Coloring
@@ -332,6 +341,7 @@ laukuma) daļās! Gabali attiecībā viens pret otru drīkst būt gan pagriezti,
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_PlaneTransformation
 * _readingDifficulty: low
@@ -367,6 +377,7 @@ funkcijas grafiku un iet caur punktu $(1; 43)$!
 
 * questionType:A: QTY_FindAll
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_RealFunctions
 * topic:LinearFunctions
@@ -412,6 +423,7 @@ centu). Cik samaksāja Brālītis?
 * topic:NumTheoryExprForConcepts
 * topic:NumTheoryInequalityMethod
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerSequences
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_LinearEquation
@@ -458,6 +470,7 @@ Pierādīt, ka $\sphericalangle ANC=90^{\circ}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:TriangleCongruence
@@ -514,6 +527,7 @@ tūbiņu?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:CongruenceEquationsLinear
@@ -557,6 +571,7 @@ Pierādīt, ka varde ir apēdusi vismaz $21$ mušu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantPeriodic
 * subdomain:DOM_MakingMoves
@@ -595,6 +610,7 @@ $$\frac{2000016 \cdot 1999984}{5^{12} \cdot 2^{13}-128}$$
 
 * topic:StandardIdentities
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * statementConcept:TRM_VariableExpression
 * subdomain:DOM_AlgebraicOperations
@@ -633,6 +649,7 @@ Vai var atrast tādus veselus skaitļus $a$ un $b$, ka $ab(a+43b)=434343$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:ModularParity
@@ -681,6 +698,7 @@ lielākais ciparu skaits, kas var būt šajā skaitlī?
 * topic:DivisibilityRulesOther
 * topic:ExhaustionMethod
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DivisibilityRelation
 * subdomain:DOM_NumeralSystems
@@ -734,6 +752,7 @@ Pierādīt, ka $\triangle MNB=\triangle CKM$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * topic:TriangleCongruenceSSS
@@ -783,6 +802,7 @@ pareizi spēlējot, uzvar, ja **(A)** $N=7$, **(B)** $N=8$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * method:1:MTH_InductionConstruction,MTH_ProcedureGameStrategy
@@ -827,6 +847,7 @@ Atrisināt nevienādību $\frac{x-1}{x^{2}-4} \leq 0$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Inequalities
 * topic:InequalitySolvingWithTransformations
@@ -863,6 +884,7 @@ $x, y$ un $z$, ka $x^{3}-2016xyz=10$ ?
 
 * seeAlso:LV.AMO.2016.10.2
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:ModularArithmeticContradiction
@@ -907,6 +929,7 @@ $CDM$ ir vienādmalu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:SimilarTriangleSideRatio
@@ -959,6 +982,7 @@ reizinājumu. Kāds ir šīs virknes $2016.$ loceklis?
 
 * statementConcept:TRM_NumberSequence,TRM_DigitProduct
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerSequences
 * method:1:MTH_InvariantPeriodic
@@ -1023,6 +1047,7 @@ pārbaudot ne vairāk kā četrus podus!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Logic
 * method:1:MTH_ProcedureCaseSearch
@@ -1078,6 +1103,7 @@ pirmā kabeļa katra metra masa. Kādi var būt kabeļu garumi?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1110,6 +1136,7 @@ Vai var atrast tādus veselus skaitļus $x, y$ un $z$, ka $x^{3}-2016xyz=120$ ?
 * topic:ModularArithmetic
 * topic:ModularArithmeticContradiction 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * seeAlso:LV.AMO.2016.9.2
 * _questionType: QTY_DecideExistence
@@ -1166,6 +1193,7 @@ veselu skaitļu kvadrātu summu!
 * topic:StandardIdentities
 * topic:CompletingSquare
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_ArithmeticProgression,TRM_SumConcept,TRM_PerfectSquares
 * _questionType: QTY_ProveUniversal
@@ -1207,6 +1235,7 @@ $PD$ krusto nogriezni $BQ$ punktā $M$. Pierādīt, ka $PM=MD$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1241,6 +1270,7 @@ taisnstūri nepārklājas. Pierādīt, ka nenoklāta paliek laukuma centrālā r
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1274,6 +1304,7 @@ kuram ir vislielākais laukums!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1303,6 +1334,7 @@ $x^{2}+y^{2}+z^{2}=\underbrace{1111 \ldots 1}_{2016}$ ?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1351,6 +1383,7 @@ $$\frac{1}{\sqrt{1}+\sqrt{3}}+\frac{1}{\sqrt{2}+\sqrt{4}}+\frac{1}{\sqrt{3}+\sqr
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1386,6 +1419,7 @@ trijstūra $AFG$ laukums ir vienāds ar četrstūra $GHJK$ laukumu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1437,6 +1471,7 @@ zaļi, $15$ zili un $16$ sarkani hameleoni?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1468,6 +1503,7 @@ $4 \cdot\left(\frac{2}{3}\right)^{\sin x}+9 \cdot\left(\frac{3}{2}\right)^{\sin 
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1502,6 +1538,7 @@ skaitļos!
 
 * statementConcept:TRM_EquationConcept
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1531,6 +1568,7 @@ $2x^{2}+xy+xz < 0$. Pierādīt, ka izpildās arī nevienādība $y^{2} > 8xz$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1571,6 +1609,7 @@ $BCD$ augstumi. Pierādīt, ka nogrieznis $PQ$ krusto malu $AC$ tās viduspunkt�
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1617,6 +1656,7 @@ vienu īsto monētu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * seeAlso: LV.AMO.2006.12.4
 * topic: WeighingToFindAuthenticObject

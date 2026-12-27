@@ -6,6 +6,7 @@ skaitļi, saknes ir divu dažādu naturālu skaitļu kvadrāti?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_DecideExistence
@@ -39,6 +40,7 @@ un $N$ var novilkt riņķa līniju. Atrast $\sphericalangle BAC$ vērtību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_FindValue
@@ -77,6 +79,7 @@ Kāds lielākais daudzums pēc kārtas sekojošu naturālu skaitļu visi var bū
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_FindOptimal
@@ -113,6 +116,7 @@ Cik no $8$ šo divu taisnstūru virsotnēm var vienlaicīgi piederēt arī otram
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerLattices
 * _questionType: QTY_FindAll
@@ -211,6 +215,7 @@ rūtiņas ir vienā krāsā, ja
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_MakingMoves
 * _questionType:A: QTY_DecideExistence
@@ -255,6 +260,7 @@ $$\frac{a}{b+c-a}+\frac{b}{a+c-b}+\frac{c}{a+b-c} \geq 3$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -303,6 +309,7 @@ Pierādīt, ka $a_{1}=a_{2}=a_{3}=\ldots=a_{20}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_SequenceProperties
 * _questionType: QTY_ProveUniversal
@@ -335,6 +342,7 @@ $\sphericalangle MDN \geq \sphericalangle BAC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -387,6 +395,7 @@ tāda diena, kurā viņi abi ir uzstājušies?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_FindOptimal
@@ -441,6 +450,7 @@ $2 \times 3$ rūtiņas un vienā stūrītī ![](LV.VOL.2010.10.5.png)?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * subdomain:DOM_GridCut
 * _subdomain: DOM_CuttingCoversColoring
@@ -480,6 +490,7 @@ Pierādīt, ka $ab+ac+ad+bc+bd+cd-a^{2}-b^{2}-c^{2}-d^{2} \leq 8$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -522,6 +533,7 @@ $$a_{1}^{3}+a_{2}^{3}+\ldots+a_{k}^{3}=\left(a_{1}+a_{2}+\ldots+a_{k}\right)^{2}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * method:1:MTH_InductionStrong
 * _subdomain: DOM_RealSequences
@@ -567,6 +579,7 @@ $\omega$ pieskare un $AT=TB$. Pierādīt, ka $AB=AC$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles, DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -627,6 +640,7 @@ virknes loceklis, kas dalās ar $n$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ProveUniversal
@@ -683,6 +697,7 @@ ka no katras pilsētas ir iespējams aizbraukt uz katru citu, braucot tikai pa c
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * _questionType:A: QTY_ProveUniversal
@@ -742,6 +757,7 @@ $$\left|x_{1}^{3}+x_{2}^{3}+\ldots+x_{n}^{3}\right| \leq 2 n$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Inequalities, DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -779,6 +795,7 @@ Pierādīt, ka $p=q=1$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InductionStrong
 * _subdomain: DOM_IntegerSequences
@@ -840,6 +857,7 @@ Pierādīt, ka trijstūru $OHD$ un $OEJ$ laukumi ir vienādi.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Area
 * _questionType: QTY_ProveUniversal
@@ -917,6 +935,7 @@ Vai ir iespējams, ka **(A)** $k=7$, **(B)** $k=8$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Congruences
 * _questionType:A: QTY_DecideExistence
@@ -965,6 +984,7 @@ noskaidrot, kurā no visām kredītkartēm ir lielākā naudas summa.
 
 * questionType:A: QTY_Prove
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStrong
 * _subdomain: DOM_CombinatorialAlgorithms

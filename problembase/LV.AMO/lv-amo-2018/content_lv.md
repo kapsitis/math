@@ -9,6 +9,7 @@ burkā, ja Artūrs apēdīs visus atlikušos gurķīšus? (Artūrs ēda tikai gu
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion
 * _readingDifficulty: low
@@ -49,6 +50,7 @@ Kāds ir $999.$ loceklis Raimonda virknē un kāds - Laines virknē?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_NumberSequence,TRM_PeriodicSequence,TRM_RecurrentSequence,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
@@ -96,6 +98,7 @@ vertikāli) būtu vismaz viena iekrāsota rūtiņa?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -139,6 +142,7 @@ skaitlis?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity
@@ -191,6 +195,7 @@ naudaszīmju komplektu!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FrobeniusType,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -259,6 +264,7 @@ $25~\mathrm{cm^{2}}$.
 <small>
 
 * questionType:QTY_FindOptimal,QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion,TRM_PerfectSquares
 * _readingDifficulty: low
@@ -299,6 +305,7 @@ Kāds ir $1000.$ loceklis Viļņa virknē un kāds - Armanda virknē?
 <small>
 
 * questionType:QTY_FindAll,QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_NumberSequence,TRM_PeriodicSequence,TRM_RecurrentSequence,TRM_DigitSum
 * _readingDifficulty: medium
@@ -347,6 +354,7 @@ nevarētu izgriezt $2 \times 3$ rūtiņu taisnstūri, kam visas rūtiņas ir bal
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Coloring,TRM_Tiling
@@ -381,6 +389,7 @@ burti apzīmē vienādus ciparus, dažādi -- dažādus, turklāt $A$ nav $0$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -420,6 +429,7 @@ iegūt tieši tikpat dažādos veidos, kā metot divus parastus metamos kauliņu
 
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_Tuple
 * _readingDifficulty: medium
@@ -488,6 +498,7 @@ cipariem $2,\ 0,\ 1,\ 8$ ?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CountingStrings
 * topic:RuleOfProduct
@@ -535,6 +546,7 @@ locekļu summu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_SequenceProperties
 * method:1:MTH_InvariantPeriodic
@@ -590,6 +602,7 @@ ka $CD>\frac{1}{2}(CA+CB-AB)$.
 
 * statementConcept:TRM_Triangle
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TriangleInequality
@@ -630,6 +643,7 @@ $(n-2021)(n-2018)(n-2017)(n-2016)=2016$ būtu patiesa!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:NumTheoryEqualityToConstant
@@ -668,6 +682,7 @@ spoguļattēlā.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_InductionConstruction
@@ -714,6 +729,7 @@ $\left(x^{2}-2 x+1\right)\left(x^{4}+1\right)^{2}\left(x^{2}+2x+1\right)\left(x^
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_AlgebraicOperations
 * topic:StandardIdentities
@@ -750,6 +766,7 @@ Kāds ir šīs virknes $2018.$ loceklis?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_NumberSequence,TRM_DigitProduct
 * subdomain:DOM_SequenceProperties
@@ -794,6 +811,7 @@ zināms, ka $ABCD$ laukums ir $100$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
 * topic:ParallelogramArea
@@ -843,6 +861,7 @@ centrālajā rūtiņā ir ierakstīts skaitlis $\frac{n^{2}+1}{2}$, ja **(A)** $
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * topic:DoubleCounting
@@ -905,6 +924,7 @@ neiekrāsotas?
 
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * method:1:MTH_PigeonholeBasic,MTH_ContradictionNonexistence
@@ -964,6 +984,7 @@ reālas saknes?
 
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_ParametrizedEquations
 * topic:QuadraticEquationRootConditions
@@ -1020,6 +1041,7 @@ trīs dažādos veidos: $4=1+1+1+1=1+3=3+1$.
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_NumberPartitionsCompositions
 * method:1:MTH_InductionConstruction
@@ -1091,6 +1113,7 @@ ir līdzīgi!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:FourPointsOnCircle
@@ -1133,6 +1156,7 @@ un kuram neviens cipars nav $0$.
 
 * statementConcept:TRM_DivisibilityRelation,TRM_DigitSum
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:NotationFragments
@@ -1179,6 +1203,7 @@ $5 \times 8$ rūtiņas, lai katrā šī taisnstūra $2 \times 3$ rūtiņu taisns
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * method:1:MTH_PigeonholeBasic
@@ -1242,6 +1267,7 @@ laukums ir naturāls skaitlis!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1310,6 +1336,7 @@ atšķiras izdarīto lēcienu secība.)
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1374,6 +1401,7 @@ $MN$ garums ir vienāds ar pusi no trijstūra $ABC$ perimetra!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1411,6 +1439,7 @@ Pierādīt, ja $x$ - naturāls skaitlis, tad $x^{8}-x^{2}$ dalās ar $252$.
 * topic:ModularArithmetic
 * topic:PolynomialDifferenceDivisibility
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_DivisibilityRelation
 * _questionType: QTY_ProveUniversal
@@ -1529,6 +1558,7 @@ vienu šādu četru naudaszīmju komplektu!
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1591,6 +1621,7 @@ $1^{3}+2^{3}+3^{3}+\cdots+n^{3}=(1+2+3+\cdots+n)^{2}$.
 <small>
   
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -1650,6 +1681,7 @@ $1 \times 4$.
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1714,6 +1746,7 @@ $\sphericalangle QAR=2 \sphericalangle XAY$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1750,6 +1783,7 @@ Vai eksistē tādi naturāli skaitļi $m$ un $n$, ka $m^{2}-n^{2}=2mn$ ?
 <small>
   
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1809,6 +1843,7 @@ Aprēķināt šī trijstūra laukumu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1867,6 +1902,7 @@ $$\log _{81} 96=\frac{14-\log _{48} 54}{16 \log _{48} 54-4}$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1909,6 +1945,7 @@ dažādi.)
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1959,6 +1996,7 @@ $EBD^{\prime}$ ievilktās riņķa līnijas rādiusu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2003,6 +2041,7 @@ ciparus. Zināms, ka $A+B=10^{45}$. Pierādīt, ka gan $A$, gan $B$ dalās ar $5
   
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -2068,6 +2107,7 @@ Trijstūri sauc par vienkrāsas, ja tam visas malas ir nokrāsotas vienā krās�
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_PigeonholeBasic
 * _questionType:A: QTY_ProveUniversal

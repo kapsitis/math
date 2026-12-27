@@ -5,7 +5,8 @@ Atrodi naturālu skaitli $n$ tā, lai būtu spēkā vienādība $\frac{2^{100}+2
 <small>
 
 * answer:99
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -25,7 +26,8 @@ Atrodi mazāko naturālo skaitli $a$, kuram skaitlis $2011+a$ dalās ar skaitli 
 <small>
 
 * answer:200
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -41,7 +43,8 @@ Juku šajā ceturksnī matemātikā ir tikai trīs divnieki. Cik piecnieku Juku 
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -61,7 +64,8 @@ $$
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -77,7 +81,8 @@ Cik ir tādu naturālu skaitļu $n$, ka $n\leqslant 100$ un daļa $\frac{n}{22}$
 <small>
 
 * answer:45
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -95,7 +100,8 @@ Koordinātu plaknē ir taisnstūris, kura virsotņu koordinātas ir $(1; 1)$, $(
 <small>
 
 * answer:(6; 4)
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -114,8 +120,10 @@ Zīmējumā attēloti divi vienādsānu trijstūri ar virsotnes leņķiem $40^\c
 
 <small>
 
-* answer:45°
-* questionType:ShortAnswer
+* answer:45
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -134,8 +142,10 @@ Zīmējumā redzamā figūra sastāv no trim kvadrātiem, un tās tumši iekrās
 
 <small>
 
-* answer:9 dm^2
-* questionType:ShortAnswer
+* answer:9
+* answerUnit:dm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -153,7 +163,8 @@ Pulksteņa minūšu rādītāja garums ir $10\text{ cm}$. Cik ilgā laikā minū
 <small>
 
 * answer:2 stundās 45 minūtēs
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -173,7 +184,8 @@ Mandarīnus var noņemt, paceļot tos pa vienam. Lai noņemtu mandarīnu, viņa 
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -189,7 +201,8 @@ Atrodi naturālu skaitli $n$ tā, lai būtu spēkā vienādība $\frac{2^{2011}+
 <small>
 
 * answer:2009
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -206,7 +219,8 @@ Atrodi mazāko naturālo skaitli $a$, kuram skaitlis $2011+a$ dalās ar skaitli 
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -222,7 +236,8 @@ Maisā ir tikai sarkani un zaļi āboli. Sarkano ābolu skaits veido $\frac{3}{4
 <small>
 
 * answer:3/7
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -239,7 +254,8 @@ $$\frac{b}{2}-\frac{b}{3}=\frac{1}{a}.$$
 <small>
 
 * answer:1, 2, 3, 6
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -255,7 +271,8 @@ Cik ir tādu naturālu skaitļu $n$, ka gan $\frac{n}{2}$, gan $2n$ ir trīscipa
 <small>
 
 * answer:150
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -273,7 +290,8 @@ Koordinātu plaknē ir taisnstūris, kura virsotņu koordinātas ir $(1;1)$, $(5
 <small>
 
 * answer:(4; -4)
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -292,8 +310,10 @@ Zīmējumā attēlotā četrstūra viena virsotne atrodas riņķa līnijas centr
 
 <small>
 
-* answer:130°
-* questionType:ShortAnswer
+* answer:130
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -313,7 +333,8 @@ Zīmējumā ir vienādsānu trapece, kuras viens pamats ir 5 reizes garāks par 
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -333,7 +354,8 @@ Zīmējumā attēlotajā rūtiņu tīklā var veidot vārdus, pārvietojoties no
 <small>
 
 * answer:50
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -359,7 +381,8 @@ Mandarīnus var noņemt, paceļot tos pa vienam. Lai noņemtu mandarīnu, viņa 
 <small>
 
 * answer:3
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -375,7 +398,8 @@ Atrodi naturālu skaitli $n$ tā, lai būtu spēkā vienādība $\frac{2^{2011} 
 <small>
 
 * answer:2007
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -394,7 +418,8 @@ Atrodi naturālus skaitļus $a$ un $b$ tā, ka $2011 = 11a + b$, kur $b < 11$.
 <small>
 
 * answer:a=182, b=9
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -409,8 +434,9 @@ Mācību ceturkšņa laikā bija jāpilda 5 pārbaudes testi. Par katru testu va
 
 <small>
 
-* answer:80 punkti
-* questionType:ShortAnswer
+* answer:80
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -429,7 +455,8 @@ $$
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -445,7 +472,8 @@ Cik ir tādu naturālu skaitļu $n$, ka gan $\frac{n}{3}$, gan $3n$ ir četrcipa
 <small>
 
 * answer:112
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -463,7 +491,8 @@ Koordinātu plaknē ir taisnstūris, kura virsotņu koordinātas ir $(1;1)$, $(5
 <small>
 
 * answer:(-5;3)
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -482,8 +511,10 @@ Atrodi zīmējumā ar burtiem $x$ un $y$ atzīmēto leņķu lielumu summu.
 
 <small>
 
-* answer:150°
-* questionType:ShortAnswer
+* answer:150
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -501,7 +532,8 @@ Divas dažāda lieluma riņķa līnijas pieskaras viena otrai no ārpuses. Vien�
 <small>
 
 * answer:5 cm un 3 cm
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -519,7 +551,8 @@ Cik dažādas lauztas līnijas, kuru virsotnes ir uz riņķa līnijas atzīmēti
 <small>
 
 * answer:96
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -548,7 +581,8 @@ Mandarīnus var noņemt, paceļot tos pa vienam. Lai noņemtu mandarīnu, viņa 
 <small>
 
 * answer:5
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

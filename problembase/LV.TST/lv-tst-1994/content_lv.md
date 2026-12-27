@@ -9,6 +9,7 @@ Pierādīt, ka $x-y$, $3x+3y+1$ un $4x+4y+1$ ir naturālu skaitļu kvadrāti.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -47,6 +48,7 @@ Vai var atrast tādus $2^{1994}$ dažādus naturālu skaitļu pārus $(a_i,b_i)$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -90,6 +92,7 @@ Plaknē dots riņķis ar rādiusu $1$. Sauksim nogriežņu sistēmu par nosedzo�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
@@ -143,6 +146,7 @@ Vai pirmais spēlētājs noteikti var sasniegt savu mērķi, pat ja otrais cenš
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -167,6 +171,7 @@ Pierādīt, ka $\triangle$ laukums ir vismaz $9$ reizes lielāks par trijstūra 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

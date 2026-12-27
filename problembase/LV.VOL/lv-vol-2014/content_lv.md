@@ -5,6 +5,7 @@ Kādu mazāko vērtību var pieņemt izteiksme $x+\frac{2014}{x}$, ja $x>0$?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_Extremes
 * _questionType: QTY_FindOptimal
@@ -50,6 +51,7 @@ pirmajiem **(A)** $100$, **(B)** $2014$ locekļiem ir tādi, kas dalās ar $5$?
 
 * questionType:A: QTY_FindValue
 * questionType:B: QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerSequences
 * _questionType:A: QTY_FindValue
@@ -90,6 +92,7 @@ perpendikulārs $AY$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -135,6 +138,7 @@ iespējams panākt, ka pret savu plāksnīti atradīsies vairāk par vienu diplo
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_MakingMoves
@@ -182,6 +186,7 @@ sakņu kubu summu.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_Equations
 * _questionType: QTY_FindValue
@@ -234,6 +239,7 @@ kur $x$, $y$, $z$ - veseli nenegatīvi skaitļi.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll
@@ -276,6 +282,7 @@ $\frac{n^{3}+3}{n+3}$, gan $\frac{n^{4}+4}{n+4}$ ir veseli skaitļi.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:PolynomialLongDivision
 * topic:DivisorNumberAndSum
@@ -407,6 +414,7 @@ ir lielākā summa, kuru nav iespējams apmaksāt izmantojot tikai šīs pastmar
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:ArithmeticSeriesAll
 * topic:NumTheoryInequalityLargeIntervals
@@ -492,6 +500,7 @@ vidusperpendikulu punktā $F$. Pierādīt, ka $BC=2AF$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -548,6 +557,7 @@ nē. Kāds ir lielākais iespējamais partiju skaits, kas gatavojas vēlēšanā
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_FindOptimal
@@ -595,6 +605,7 @@ naturālajam skaitlim, iegūtie skaitļi ir vienādi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_DecideExistence
@@ -629,6 +640,7 @@ $a,\ a+14,\ a+22,\ a+32,\ a+46$ var būt pirmskaitļi.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_PrimeFactors
 * _questionType: QTY_FindOptimal
@@ -675,6 +687,7 @@ ierakstīto četru skaitļu summa būtu vienāda ar $M$. Vai to var izdarīt, ja
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_MagicConfigurations
 * _questionType:A: QTY_DecideExistence
@@ -724,6 +737,7 @@ $P,\ Q$ un $R$. Pierādīt, ka $A$ ir trijstūra $PQR$ bisektrišu krustpunkts.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
@@ -791,6 +805,7 @@ skaitļu kvadrātu summu.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumberRepresentation
 * _questionType: QTY_ProveUniversal
@@ -835,6 +850,7 @@ lielākais "+" zīmju skaits var būt šajā izteiksmē?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_Extremes
 * _questionType: QTY_FindOptimal
@@ -875,6 +891,7 @@ spēkā sakarība $n+f(1)+f(2)+\ldots+f(n-1)=nf(n)$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * _subdomain: DOM_RealSequences
@@ -937,6 +954,7 @@ ir trijstūra $AEO$ augstums. Aprēķināt leņķa $AED$ lielumu grādos.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_FindValue
@@ -999,6 +1017,7 @@ iespējamais kopējais šaha partiju skaits, kas ir izspēlētas šajā festivā
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic,MTH_InductionStrong
 * _subdomain: DOM_Graphs
@@ -1085,6 +1104,7 @@ naturālo dalītāju, izņemot $1$ un $n$, kvadrātu summa vienāda ar $n^{2}$.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_DecideExistence

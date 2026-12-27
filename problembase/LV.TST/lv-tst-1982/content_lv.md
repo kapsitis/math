@@ -11,6 +11,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -37,6 +38,7 @@ $A, B, C, D, E, F$ ir izliekta sešstūra pēc kārtas ņemtu malu viduspunkti. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +73,7 @@ Vai iespējams ar šaha zirdziņu apiet visus lauciņus uz galdiņa ar izmēriem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -93,6 +96,7 @@ Riņķa līnijā ievilkts regulārs $10$-stūris un regulārs $9$-stūris, pie t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -123,6 +127,7 @@ Vai var izrakstīt rindā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -155,6 +160,7 @@ Skaitļa $1982^{1982}+1$ ciparu summa ir $A$. Skaitļa $A$ ciparu summa ir $B$. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -183,6 +189,7 @@ Tenisa turnīrā piedalījās $n$ vīrieši $2n$ jaunieši. Katrs dalībnieks ar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -214,6 +221,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -244,6 +252,7 @@ Vai plaknē var izvietot galīga skaita punktu sistēmu tā, lai katram punktam 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -272,6 +281,7 @@ Vai noteikti var panākt, lai visās $25$ rūtiņās ierakstītie skaitļi vienl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -294,6 +304,7 @@ Plaknē doti $1982$ punkti, no kuriem nekādi trīs neatrodas uz vienas taisnes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -320,6 +331,7 @@ Kāds ir mazākais šaurlenķa trijstūru skaits, kādā var sagriezt kvadrātu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -346,6 +358,7 @@ Taisne $t$ krusto trīs trijstūra piramīdas augstumus. Pierādīt, ka $t$ krus
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -368,6 +381,7 @@ Dots, ka vienādojumam $x^4+ax^3+bx+c=0$ ir četras dažādas reālas saknes. Pi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -390,6 +404,7 @@ Katrā no trim valstīm dzīvo tieši $n$ zinātnieki. Katrs no viņiem sarakst�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

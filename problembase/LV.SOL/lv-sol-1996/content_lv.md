@@ -11,6 +11,7 @@ Vai ar šādiem gājieniem, veicot tos pēc patikas ilgi jebkādā secībā var 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -39,6 +40,7 @@ b) no $1$ līdz $99$ ieskaitot ?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -71,6 +73,7 @@ Deju ansamblī ir $5$ zēni un $5$ meitenes. Vai var būt, ka visām meitenēm i
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -99,6 +102,7 @@ Divi velosipēdisti, starp kuriem attālums bija $24$ km, devās viens otram pre
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -125,6 +129,7 @@ Kvadrāts sastāv no $4 \cdot 4$ rūtiņām. Vai tajā var $8$ rūtiņas nokrās
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -151,6 +156,7 @@ Saskaitot $6$ dažādus naturālus skaitļus, summā ieguva $24$. Kādi varēja 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -181,6 +187,7 @@ Uzzīmēt trijstūri un četrstūri tā, lai to kopīgā daļa būtu daudzstūri
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -207,6 +214,7 @@ No skaitļa $1230123012301230$ jāizsvītro vairāki cipari tā, lai iegūtais s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -235,6 +243,7 @@ b) septiņstūra malas.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -269,6 +278,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -305,6 +315,7 @@ Jāņa solis par $10$ procentiem īsāks par Pētera soli, bet stundā viņš ve
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -337,6 +348,7 @@ Kādā valstī ir tikai $5$ dilleru un $4$ dilleru naudas zīmes. Pierādīt, ka
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -378,6 +390,7 @@ Kādu lielāko daudzumu figūru, kāda parādīta $1.$ zīm., var izgriezt no ta
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -404,6 +417,7 @@ Pierādīt, ka skaitļu $19951995$ un $19952003$ lielākais kopīgais dalītājs
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -428,6 +442,7 @@ Pierādīt: lai kā arī būtu sapakota krava, to var aizvest ar $5$ platformām
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -458,6 +473,7 @@ dalās ar $15$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -492,6 +508,7 @@ Vai var gadīties, ka kopā ņemtu balto un melno skaitļu vidējais aritmētisk
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -534,6 +551,7 @@ Ar $\overline{xyz}$ apzīmēsim trīsciparu skaitli ar cipariem $x$, $y$, $z$. P
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -588,6 +606,7 @@ sēdēja sākumā.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _domain: Comb
 * _domainSource: domains/prompt-v1
@@ -613,6 +632,7 @@ Kāds ir lielākais iespējamais paralēlo malu skaits $1995$-stūrī?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -644,6 +664,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -690,6 +711,7 @@ Dotas divas baltas, divas sarkanas un divas zaļas lodītes. Divu krāsu lodīte
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -716,6 +738,7 @@ Atrast visus naturālos divciparu skaitļus, kam piemīt īpašība: saskaitot s
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -749,6 +772,7 @@ Trijstūrī $ABC$ leņķa $A$ bisektrise krusto malu $BC$ punktā $D$. Uz malas 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -786,6 +810,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -818,6 +843,7 @@ Aplūkojam kvadrātfunkciju $f(x)=ax^2+bx+c$. Zināms, ka $f(-1)>-1$, $f(0)<0$ u
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -859,6 +885,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -889,6 +916,7 @@ Ar $\overline{xyz}$ saprotam trīsciparu skaitli ar cipariem $x$, $y$, $z$. Pier
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -931,6 +959,7 @@ Plaknē uzzīmēts kvadrāts ar izmēriem $3\times 3$. Tas jāpārklāj ar kvadr
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -961,6 +990,7 @@ Kādā klasē darbojas $5$ pulciņi. Katru pulciņu apmeklē vairāk nekā puse 
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1001,6 +1031,7 @@ Dots, ka $x+y=a$ un $x^2+y^2=b$. Aprēķināt $x^3+y^3$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1037,6 +1068,7 @@ Vai eksistē $3$ viens otram sekojoši skaitļi, kuru reizinājums ir $199419951
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1062,6 +1094,7 @@ $$
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1098,6 +1131,7 @@ Uz paralelograma $ABCD$ malām konstruēti kvadrāti ārpus tā (skat. $3$. zīm
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1148,6 +1182,7 @@ Pierādīt, ka ir tāda pilsēta, no kuras var aizbraukt uz visām citām
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1176,6 +1211,7 @@ $$(a-\beta)\cdot(b-\gamma)\cdot(c-\alpha)=(a-\gamma)\cdot(b-\alpha)\cdot(c-\beta
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1218,6 +1254,7 @@ Vai $19^{95}+95^{19}$ dalās ar $3$ ?
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1246,6 +1283,7 @@ Pierādīt, ka $|\cos \alpha|+|\cos \beta|+|\cos \gamma|\geq 1$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1298,6 +1336,7 @@ Pierādīt, ka $RM=SM$.
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1335,6 +1374,7 @@ Pierādīt, ka ar $n$ gājieniem pietiek, lai iegūtu jebkuru mums vēlamu kart�
 <small>
    
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

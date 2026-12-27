@@ -9,6 +9,7 @@ Atrast
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -38,6 +39,7 @@ Vai var atrast tādus divus skaitļus $a$ un $b$, lai vienlaikus būtu spēkā �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -78,6 +80,7 @@ Trijstūrī $ABC$ novilktas iekšējo leņķu bisektrises, kas to sadala $6$ maz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -141,6 +144,7 @@ Kubam katra skaldne sadalīta $4$ vienādos kvadrātos. Katrs no iegūtajiem $24
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -167,6 +171,7 @@ Doti atsperu svari ar skalu, kuras iedaļas vērtība ir $1$ g, un četras monē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -201,6 +206,7 @@ Aplūkosim funkciju $f(x)=ax^3+bx^2+cx+d$ ($a,b,c,d$ -- konstantes). Dots, ka $g
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -263,6 +269,7 @@ Plaknē doti $5$ punkti $A$, $B$, $C$, $D$ un $E$. Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveUniversal
@@ -308,6 +315,7 @@ Konstruēt kaut vienu funkciju $f(x)$, kas vienlaikus apmierina šādas trīs ī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -346,6 +354,7 @@ Autobusā brauc $10$ cilvēki. Ir zināms, ka starp jebkuriem trim no šiem cilv
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -380,6 +389,7 @@ Jānis iedomājies naturālu skaitli no $1$ līdz $16$. Andris drīkst viņam uz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructProcedure
 * _questionType:B: QTY_ConstructProcedure
@@ -429,6 +439,7 @@ $$\cos^8\alpha-\sin^8\alpha=\cos 2\alpha\left(1-\frac{1}{2}\sin^2 2\alpha\right)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -460,6 +471,7 @@ Ir zināms, ka divu skolēnu apgalvojumi ir aplami, bet $28$ – patiesi, turkl�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -488,6 +500,7 @@ Kubs atrodas vienā pusē no plaknes $\alpha$. Pierādīt, ka tā virsotnes var 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -510,6 +523,7 @@ Apskatām labirintu, kura gaiteņi ir izliekta $n$-stūra visas malas un visas d
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -534,6 +548,7 @@ Pa apli pēc kārtas izrakstīti $64$ skaitļi $a_1; a_2; \ldots; a_{64}$; katrs
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -582,6 +597,7 @@ $ABCD$ – trijstūra piramīda. Pierādīt, ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -616,6 +632,7 @@ $a^2 + b^2 + c^2 + d^2 + e^2 \geq a(b + c + d + e)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -647,6 +664,7 @@ $\sin 4\alpha = 8 \sin \alpha \sin \left(\alpha + \frac{\pi}{4}\right) \sin \lef
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -696,6 +714,7 @@ Kvadrātiska tabula sastāv no $n \times n$ rūtiņām. Šajās rūtiņās ierak
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindOptimal
@@ -727,6 +746,7 @@ Plakne sadalīta kvadrātiņos kā rūtiņu lapa; rūtiņas malas garums ir $1$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

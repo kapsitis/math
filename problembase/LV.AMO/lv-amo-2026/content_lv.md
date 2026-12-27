@@ -16,6 +16,7 @@ Vai var atrast *jauku* skaitli, kuram ir tieši:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -43,6 +44,7 @@ Doti četri pēc izskata vienādi akmeņi, bet ar dažādu masu, un sviras svari
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -69,6 +71,7 @@ $1.$ att.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -99,6 +102,7 @@ Kristīnes dzimšanas diena $2025.$ gadā bija svētdienā. Kurā nedēļas dien
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +131,7 @@ Kurš sivēntiņš apēda cepumu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -149,6 +154,7 @@ Vieglatlētikas sacensībām tika pieteikti $50$ skolēni, tomēr sacensību die
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -180,6 +186,7 @@ Skaitli sauksim par *skaistu*, ja tam vienlaicīgi izpildās šādas četras īp
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -217,6 +224,7 @@ Dotas sešas pēc izskata vienādas monētas. Četras no tām ir īstas, bet div
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -253,6 +261,7 @@ Kāds mazākais rūtiņu skaits jāiekrāso, lai nevarētu izgriezt nevienu 2.at
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -300,6 +309,7 @@ Kuras valsts komanda ieguva kausu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -326,6 +336,7 @@ Pirmdien desmitnieku matemātikā saņēma pieci klases skolēni, otrdien – as
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -348,6 +359,7 @@ Dotas astoņas pēc izskata vienādas monētas, starp kurām var būt viena vilt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -373,6 +385,7 @@ Dārzniekam ir taisnstūra formas dārzs, kura perimetrs ir $28m$ un laukums ir 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -399,6 +412,7 @@ Atrast visus tādus pirmskaitļus $p$, kam $p+10$ un $p+20$ arī ir pirmskaitļi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -421,6 +435,7 @@ Maisā ir $100$ konfektes. Milana un Kristīne izdara gājienus pēc kārtas un 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -443,6 +458,7 @@ Milana uzrakstīja divciparu skaitli, kura cipari ir dažādi. Kristīne tam pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -465,6 +481,7 @@ Dotās sešas pēc izskata vienādas monētas, no kurām divas ir viltotas (vilt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -491,6 +508,7 @@ Punkti $A$, $B$ un $C$ atrodas uz vienas taisnes tā, ka $CA = AB$. Kvadrāts $A
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -519,6 +537,7 @@ Naturālu skaitli sauksim par *smieklīgu*, ja to var uzrakstīt formā $6x + 7y
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -545,6 +564,7 @@ Doti $67$ kvadrātiņi ar izmēriem $1 \times 1$ vai $2 \times 2$, no katra veid
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -569,6 +589,7 @@ Noskaidrot, vai ir patiess apgalvojums: ja $a$ un $b$ ir naturāli skaitļi un $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -591,6 +612,7 @@ Dotas piecas pēc izskata vienādas monētas. Trīs no tām ir īstas un katras 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -615,6 +637,7 @@ Punkti $M$ un $N$ ir attiecīgi taisnstūra $ABCD$ malu $AB$ un $BC$ viduspunkti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -645,6 +668,7 @@ Sākumā uz tāfeles uzrakstīts skaitlis $8$. Katrā gājienā uz tāfeles tobr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -672,6 +696,7 @@ Rindā novietoti $100$ dažādas vērtības žetoni. Divi spēlētāji pēc kār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -694,6 +719,7 @@ Atrast visus veselos skaitļus $n$, kuriem $n^2+2n-120$ ir pirmskaitlis!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -723,6 +749,7 @@ Dotas $32$ pēc izskata vienādas lodītes, kurām visām ir atšķirīga masa. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -745,6 +772,7 @@ Taisne, kas ir paralēla trapeces pamatiem, krusto trapeces sānu malas punktos 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -775,6 +803,7 @@ Tātad $\triangle DAC \sim \triangle KAN(\ell\ell)$, jo $\angle AKN=\angle ADC$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_FindOptimal
@@ -810,6 +839,7 @@ Spēles sākumā $10 \times 10$ rūtiņu laukuma augšējā labajā stūrī atro
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -840,6 +870,7 @@ Doti reāli skaitļi $a$ un $b$. Vienādojuma $x^2+ax+b+1=0$ saknes ir naturāli
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -862,6 +893,7 @@ Doti sviras svari un četras vienāda izskata monētas, no kurām viena ir vilto
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -886,6 +918,7 @@ Nogriežnis $AD$ ir trijstūra $ABC$ bisektrise. Riņķa līnija $\omega_1$ ir a
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -922,6 +955,7 @@ Doti veseli skaitļi $a$ un $b$, kam ir spēkā sakarība $a>b>1$ un $b$ ir liel
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -948,6 +982,7 @@ $4.$ att.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -982,6 +1017,7 @@ Pierādīt, ka neeksistē tādi naturāli skaitļi $a$ un $b$, ka gan $a^2+2b$, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1004,6 +1040,7 @@ Starp $n$ monētām ($n \ge 3$) tieši viena ir viltota, turklāt viltotā monē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1030,6 +1067,7 @@ $$x^2 - 6[x] + 7 = 0$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1056,6 +1094,7 @@ Dots taisnleņķa trijstūris $ABC$ ($\angle ACB = 90^{\circ}$), punkts $M$ ir �
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1084,6 +1123,7 @@ Klasē ir $n$ skolēni. Starp jebkuriem pieciem skolēniem ir vismaz viens pāri
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

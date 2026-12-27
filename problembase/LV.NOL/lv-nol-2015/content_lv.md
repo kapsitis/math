@@ -9,6 +9,7 @@ Braukšanas ātrums visā ceļa posmā bija viens un tas pats.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DirectProportion,TRM_ArithmeticMean
 * _readingDifficulty: medium
@@ -45,6 +46,7 @@ palīgiem?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
@@ -91,6 +93,7 @@ grozīt, bet nedrīkst apmest otrādi.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Tiling,TRM_Rotation,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -128,6 +131,7 @@ citu nav!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_PrimeFactorization
@@ -180,6 +184,7 @@ nav iespējams precīzi noteikt tajā esošā ūdens daudzumu.
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_MultiplesSet
 * _readingDifficulty: medium
@@ -227,6 +232,7 @@ eiro un otrās - $21$ eiro! (Pakas cena veidojas, saskaitot tajā ielikto
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_EquationSystem,TRM_LinearEquation,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -261,6 +267,7 @@ darbības, var panākt, ka kādā brīdī visās lādēs būs vienāds skaits mo
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
@@ -302,6 +309,7 @@ Vai iespējams, ka neviena no šīm summām nav pirmskaitlis?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -338,6 +346,7 @@ rūtiņu malām.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_LatticeGrid
@@ -396,6 +405,7 @@ vērtības!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -432,6 +442,7 @@ Atrisini vienādojumu $\frac{8a-5}{5}-\frac{2a-7}{2}=-3$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_RationalNumbers,TRM_VariableExpression
 * _readingDifficulty: low
@@ -475,6 +486,7 @@ tieši $2015$ mājlopus?
 * topic:InvariantRemainder
 * topic:InvariantParity
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
@@ -529,6 +541,7 @@ Vai iespējams, ka visas iegūtās summas ir pirmskaitļi?
 * topic:PrimesDistribution
 * topic:ExhaustionMethod
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers
 * solutionConcept:2:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_ChessboardColoring
@@ -572,6 +585,7 @@ skaitlis?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Tiling,TRM_PositiveIntegers,TRM_RationalNumbers,TRM_Counterexample
 * _readingDifficulty: low
@@ -612,6 +626,7 @@ atsvariem var noteikt katra veida monētu skaitu?
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DecisionTree
 * _readingDifficulty: medium
@@ -663,6 +678,7 @@ Pierādi, $ka$
 * topic:CongruenceClasses
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_EvenOddParity
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_EvenOddParity
@@ -721,6 +737,7 @@ iespējams, ka "Šrotiņā" kāda mēneša $21.$ datumā būs tieši $2015$ maš
 
 * topic:InvariantRemainder
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_InvariantFixed
 * method:2:MTH_InvariantFixed
@@ -777,6 +794,7 @@ vismazākais, ja zināms, ka $a>b>c>d>0$? Pamato atbildi!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_LinearInequality,TRM_VariableExpression,TRM_PositiveAndNegative,TRM_TotalOrder
 * _readingDifficulty: low
@@ -834,6 +852,7 @@ $\sphericalangle MAN+\sphericalangle MCN=60^{\circ}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -873,6 +892,7 @@ naturāls skaitlis. Vai kvadrāta $ABCD$ perimetrs noteikti ir naturāls skaitli
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -912,6 +932,7 @@ Atrisināt vienādojumu $\frac{5}{x^{2}-9}-\frac{1}{3-x}=\frac{1}{2}$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression,TRM_FunctionDomainRange
 * _readingDifficulty: low
@@ -972,6 +993,7 @@ ierakstīts skaitlis $2014$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity,TRM_Polygon
@@ -1013,6 +1035,7 @@ līdzīgos trijstūros?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_ParallelPerpendicular,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -1078,6 +1101,7 @@ izdarīt!
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_ArithmeticMean,TRM_DivisibilityRelation,TRM_DivisionWithRemainder,TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -1144,6 +1168,7 @@ Pierādīt, ka visu šādu funkciju grafikiem ir divi kopīgi punkti!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_CoordinatePlane,TRM_IrrationalAndReals
 * _readingDifficulty: low
@@ -1191,6 +1216,7 @@ $N(-3;-1)$. Noteikt koeficientus $a$, $b$ un $c$!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1256,6 +1282,7 @@ Vai, atkārtoti izpildot šīs darbības, no skaitļa $30$ var iegūt skaitli $2
 * topic:DivisibilityRulesFor3And9
 * topic:Invariant
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1301,6 +1328,7 @@ pieņemt mazākais no šiem saskaitāmajiem?
 * topic:CanonicalFactorization
 * topic:ExhaustionMethod
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1393,6 +1421,7 @@ ir veselu skaitļu pakāpes ar naturālu kāpinātāju, kas lielāks nekā $1$
 * method:2:MTH_ContradictionNonexistence
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1463,6 +1492,7 @@ taisnleņķa!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1500,6 +1530,7 @@ Atrisināt nevienādūbu $|x-2|-6+\frac{5}{|x-2|}>0$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1557,6 +1588,7 @@ ierakstīts skaitlis $2015$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1597,6 +1629,7 @@ $a+b$, $a+c$, $b+c$ ir naturālu skaitļu kvadrāti?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1658,6 +1691,7 @@ $ACB$ un $ABX$ bisektrises krustojas punktā $D$. Pierādīt, ka $AD=AB$!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1718,6 +1752,7 @@ $4 \times 4$ rūtiņas?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * _questionType:A: QTY_DecideExistence
@@ -1783,6 +1818,7 @@ $(x-2) \log _{\sqrt{6}}\left(x^{2}-5x\right)=2x-\log _{\sqrt{6}} 36$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1846,6 +1882,7 @@ Vai, atkārtoti izpildot šīs darbības, no skaitļa $139$ var iegūt skaitli
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1886,6 +1923,7 @@ kuriem neviens nav $0$ un neviens neatkārtojas vairāk kā divas reizes?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1921,6 +1959,7 @@ Pierādīt, ka $S_{BFL}+S_{CMG}+S_{DNH}+S_{AKE}=S_{KLMN}$ !
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1971,6 +2010,7 @@ Vai eksistē tādi naturāli skaitļi $a,\ b$ un $c$, ka skaitļa $a^{2}+b^{2}+c
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence

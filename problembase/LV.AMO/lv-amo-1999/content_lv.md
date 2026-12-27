@@ -7,6 +7,7 @@ Cik konfektes apēda Edgars?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Cik no $1$ līdz $1999$ ieskaitot ir tādu naturālu skaitļu, kuru ciparu summa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -55,6 +57,7 @@ Apskatām taisnstūrus, kuru malu garumi ir veseli skaitļi un augstums nepārsn
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -79,6 +82,7 @@ Astoņstūra virsotnēs ierakstīja pa naturālam skaitlim. Katras malas viduspu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -103,6 +107,7 @@ Konferencē piedalījās $17$ zinātnieki. Katrs no viņiem konstatēja, ka konf
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -127,6 +132,7 @@ Pieci bērni apēd $5$ mandarīnus $5$ minūtēs. Cik bērni apēd $50$ mandarī
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -155,6 +161,7 @@ Katra kuba skaldne sadalīta $4$ vienādās kvadrātiskās rūtiņās. Vai kuba 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -181,6 +188,7 @@ Kādas vērtības var pieņemt ciparu summa naturālam skaitlim, kas dalās ar $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -211,6 +219,7 @@ Pa apli kaut kādā kārtībā uzrakstīti visi nenulles cipari, katrs vienu rei
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -236,6 +245,7 @@ $$(1+2+3+\cdots+9)\cdot 111=45\cdot 111=4995.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -262,6 +272,7 @@ Kādu lielāko daudzumu naturālu skaitļu, kas dalās ar $3$, var uzrakstīt, l
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -294,6 +305,7 @@ Atrisināt uzdevumu, ja
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -319,6 +331,7 @@ Dots, ka $a,\ b,\ c,\ d$ - naturāli skaitļi un $a+b=c+d$. Pierādīt, ka skait
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -343,6 +356,7 @@ Dots, ka $ABC$ ir vienādmalu trijstūris. Uz malas $BC$ ņemts punkts $M$, kas 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -373,6 +387,7 @@ Dotas $13$ pēc ārējā izskata vienādas monētas. No tām $12$ monētas ir ar
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -401,6 +416,7 @@ Dots, ka $a+b+c=0$ un $a \neq 0$. Pierādīt, ka vienādojumam $ax^2+bx+c=0$ ir 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -423,6 +439,7 @@ Dots, ka $ABC$ ir vienādsānu trijstūris, $AB=BC$. Uz malas $AC$ ņemts punkts
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -451,6 +468,7 @@ Jānis raksta uz tāfeles skaitļus. Pirmais skaitlis ir $23$, katrs nākošais 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -475,6 +493,7 @@ Rindā kaut kādā kārtībā jāizraksta naturālie skaitļi no $1$ līdz $13$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -507,6 +526,7 @@ Pierādīt, ka spēlētājs, kas izdara pirmo gājienu, var panākt, lai iegūt�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -532,6 +552,7 @@ $$\begin{cases}x^2+y=1,\\x+y^2=1.\end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -565,6 +586,7 @@ Dots, ka $k$ ir naturāls skaitlis. Pierādīt:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -594,6 +616,7 @@ Punkts $M$ ir paralelograma $ABCD$ malas $AD$ viduspunkts. Punkts $K$ ir tā per
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -620,6 +643,7 @@ Uz riņķa līnijas atzīmēti $n$ punkti, $n>3$. Pakāpeniski novelkam pa viena
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -652,6 +676,7 @@ Vai taisnība, ka konfektes var apvienot vienā visas kaudzē neatkarīgi no to 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -677,6 +702,7 @@ Dots, ka $x^2+y^2=1$, $x$ un $y$ - pozitīvi skaitļi. Kādas vērtības var pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -727,6 +753,7 @@ $$(x^2+x+1)^3+(x^2-2x-2)^3=(2x^2-x-1)^3.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -761,6 +788,7 @@ Trijstūrī $ABC$ novilkta bisektrise $BD$. Trijstūrim $BDC$ apvilktā riņķa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -805,6 +833,7 @@ Pierādīt, ka izdarot šādus gājienus pietiekami ilgi, uz tāfeles uzrakstīt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -837,6 +866,7 @@ Jānis uzrakstījis naturālus skaitļus no $1$ līdz $20$ (katru vienu reizi) r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -877,6 +907,7 @@ Doti sviras svari bez atsvariem un sešas pēc ārējā izskata vienādas monēt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -905,6 +936,7 @@ Smaragda pilsētas armijā ir $n$ karavīri. Cik dažādos veidos var sarīkot p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -936,6 +968,7 @@ Dots, ka $x^2+y^2+z^2=t^2$, kur $x,\ y,\ z,\ t$ - naturāli skaitļi. Cik no ska
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -966,6 +999,7 @@ Dots, ka $A_1A_2A_3\ldots A_n$ - regulārs $n$-stūris. Tā virsotnēs atbilsto�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1004,6 +1038,7 @@ $$-1\leq ab+bc+cd+da\leq 0.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1042,6 +1077,7 @@ $$x^{3}+x^{2}+1=0?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1078,6 +1114,7 @@ Atrast visas šādas funkcijas $f(x)$ un pierādīt, ka citu bez atrastajām nav
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * seeAlso: LV.NOL.1981.10.5
 * _questionType:A: QTY_FindAll
@@ -1126,6 +1163,7 @@ Vai telpā var novietot $5$ punktus tā, lai vienlaicīgi izpildītos sekojošas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1154,6 +1192,7 @@ Katram naturālam skaitlim no $1$ līdz $2^{n}$ atrodam lielāko nepāra skaitli
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1190,6 +1229,7 @@ Andris norāda uz divām figūriņām. Pierādīt, ka ar šādu gājienu palīdz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

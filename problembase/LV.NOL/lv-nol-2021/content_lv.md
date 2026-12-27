@@ -7,7 +7,7 @@ kas dalās ar $3$. Kāda ir uzrakstīto skaitļu summa?
 
 * answer:165
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_MultiplesSet,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -38,7 +38,7 @@ Kāda ir divu mazāko pirmskaitļu summa?
 
 * answer:5
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers
 * _readingDifficulty: low
@@ -72,7 +72,7 @@ ja katrā kastē ir vismaz $10$ konfektes?
 
 * answer:7
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_NumberSequence
 * _readingDifficulty: low
@@ -112,7 +112,7 @@ vienāds olu skaits?
 
 * answer:82
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_PrimeFactorization
 * _readingDifficulty: medium
@@ -148,8 +148,9 @@ attēlā redzama figūra, kas sastāv no četrām 5-rūtiņu figūrām.
 <small>
 
 * answer:408
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * method:1:MTH_CountingRecurrence
 * solutionConcept:1:TRM_Polygon,TRM_LatticeGrid
@@ -193,8 +194,9 @@ pārtraukt, lai to turpinātu otra darbiniece. Kāds ir īsākais laiks
 <small>
 
 * answer:50
+* answerUnit:min
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -236,7 +238,7 @@ nopirka Mārtiņš?
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_LinearDiophantine
 * _readingDifficulty: low
@@ -271,7 +273,7 @@ Cik krustpunktu ir trīs dotajām taisnēm (skat. att.)?
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -307,8 +309,9 @@ centimetros!
 <small>
 
 * answer:18189
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_Polygon
 * _readingDifficulty: low
@@ -341,7 +344,7 @@ Cik skaitļi intervālā no $1$ līdz $200$ dalās ar $7$?
 
 * answer:28
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -370,7 +373,7 @@ Kāds atlikums rodas, ja $10003$ dala ar $4$?
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -404,7 +407,7 @@ figūra, ja zināms, ka no augšas tā izskatās, kā parādīts 2.att.?
 
 * answer:23
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_BasicSolids
 * _readingDifficulty: low
@@ -441,8 +444,9 @@ $$25~\mathrm{t}~50~\mathrm{kg} + 13~\mathrm{t}~950~\mathrm{kg} –
 <small>
 
 * answer:32203
+* answerUnit:kg
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_WholeIntegers
 * _readingDifficulty: low
@@ -471,7 +475,7 @@ Vai skaitlis $2021$ dalās ar $5$?
 
 * answer:N
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerYesNo
 * domain:NT
 * solutionConcept:1:TRM_LastDigit,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -505,7 +509,7 @@ Cik trijstūri redzami dotajā zīmējumā?
 
 * answer:24
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_Triangle
 * _readingDifficulty: low
@@ -547,8 +551,9 @@ Kāds ir flīzes perimetrs centimetros, ja pusriņķa rādiuss ir $4~\mathrm{cm}
 <small>
 
 * answer:64
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -580,8 +585,9 @@ naturāli skaitļi. Kāds ir taisnstūra perimetrs centimetros?
 <small>
 
 * answer:144
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PositiveIntegers,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -620,7 +626,7 @@ Kura no figūrām ir visvieglākā?
 
 * answer:C
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Alg
 * solutionConcept:1:TRM_TotalOrder,TRM_QuadrilateralFamilies,TRM_Triangle,TRM_CircleAndDisk
 * _readingDifficulty: medium
@@ -664,7 +670,7 @@ uz punktu $B$? Pa ceļiem var pārvietoties tikai bultiņu norādītajā virzien
 
 * answer:4
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_DirectedGraph,TRM_WalkPathCycle
 * _readingDifficulty: low
@@ -703,7 +709,7 @@ atrodas grāmata, kas maksā 7 eiro?
 
 * answer:N
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Comb
 * solutionConcept:1:TRM_SetDifference,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -739,7 +745,7 @@ $20$ dalītāji atrodas aplī. Kurā plaknes dalā atrodas skaitlis $5$?
 
 * answer:M
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -773,7 +779,7 @@ Telpā ir $3$ cilvēki. Cik dažādās secībās viņi var pamest šo telpu?
 
 * answer:6
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -805,7 +811,7 @@ Kāda ir pirmo $10$ pirmskaitļu summa?
 
 * answer:129
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers
 * _readingDifficulty: low
@@ -847,7 +853,7 @@ D. vairāk nekā $1000000$
 
 * answer:B
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_GeometricProgression,TRM_ArithmeticMean
 * _readingDifficulty: low
@@ -899,8 +905,9 @@ figūra, kas sastāv no četrām šādi saliktām T-veida figūrām.
 <small>
 
 * answer:156
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -939,8 +946,9 @@ garāks nekā iepriekšējais!
 <small>
 
 * answer:60
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -973,7 +981,7 @@ Cik krustpunktu ir četrām dotajām taisnēm (skat. att.)?
 
 * answer:6
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -1004,7 +1012,7 @@ tad rezultātā iegūst skaitli $127$. Nosaki $A$ vērtību!
 
 * answer:5
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_PerfectCubes,TRM_LastDigit
 * _readingDifficulty: low
@@ -1043,8 +1051,9 @@ veicot $369~\mathrm{cm}$. Nosaki trijstūra malas garumu centimetros!
 <small>
 
 * answer:3
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_DivisionWithRemainder,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -1084,8 +1093,9 @@ minūtēs, kurā viņas var apkalpot visas septiņas klientes?
 <small>
 
 * answer:50
+* answerUnit:min
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -1124,7 +1134,7 @@ Cik skaitļu intervālā no $1$ līdz $600$ dalās ar $7$?
 
 * answer:85
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_MultiplesSet,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -1154,8 +1164,9 @@ olimpiādē?
 <small>
 
 * answer:20
+* answerUnit:%
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers
 * _readingDifficulty: low
@@ -1189,7 +1200,7 @@ atrastos līdzsvarā?
 
 * answer:A
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Alg
 * solutionConcept:1:TRM_EquationSystem,TRM_LinearEquation
 * _readingDifficulty: medium
@@ -1229,7 +1240,7 @@ Kāds atlikums rodas, ja $10035$ dala ar $6$?
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_EvenOddParity,TRM_DigitSum
 * _readingDifficulty: low
@@ -1264,7 +1275,7 @@ ja zināms, ka no augšas tā izskatās, kā parādīts 2.att.?
 
 * answer:28
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_BasicSolids,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -1298,8 +1309,9 @@ $$(2~\mathrm{h}~41~\mathrm{min} + 5~\mathrm{h}~59~\mathrm{min}) : 2 – 28~\math
 <small>
 
 * answer:232
+* answerUnit:min
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_ArithmeticMean,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -1331,7 +1343,7 @@ Vai skaitlis $20212021$ dalās ar $5$?
 
 * answer:N
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerYesNo
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -1362,7 +1374,7 @@ Cik trijstūri redzami dotajā zīmējumā?
 
 * answer:24
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -1404,8 +1416,9 @@ Kāds ir taisnstūra perimetrs, ja riņķa līnijas rādiuss ir $4~\mathrm{cm}$?
 <small>
 
 * answer:112
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_CircleAndDisk
 * _readingDifficulty: low
@@ -1442,7 +1455,7 @@ rūtiņu pa labi. Cik dažādos veidos varde no rūtiņas $A$ var nokļūt rūti
 
 * answer:7
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_LatticePath,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -1482,7 +1495,7 @@ dalītos ar $90$?
 
 * answer:6
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
@@ -1515,8 +1528,9 @@ nenokrāsoti, ja kastes škautnes garums ir $7~\mathrm{cm}$?
 <small>
 
 * answer:196
+* answerUnit:cm^2
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_BasicSolids,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -1549,7 +1563,7 @@ Cik dažādās secībās $3$ skolēni var nostāties rindā pie kases?
 
 * answer:6
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -1586,7 +1600,7 @@ grāmata, kas maksā $17$ eiro?
 
 * answer:N
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_EvenOddParity,TRM_SetDifference,TRM_EulerVennDiagrams
 * _readingDifficulty: medium
@@ -1621,7 +1635,7 @@ atrodas aplī. Kurā plaknes daļā atrodas skaitlis $10$?
 
 * answer:L
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_MultiplesSet,TRM_SetIntersection
 * _readingDifficulty: low
@@ -1650,7 +1664,7 @@ Cik dažādos veidos $5$ skolēni var nostāties rindā?
 
 * answer:120
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -1685,7 +1699,7 @@ lai skaitļi pa apli būtu uzrakstīti pretējā secībā?
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_Permutation
 * _readingDifficulty: low
@@ -1719,7 +1733,7 @@ virsotnēm bija attēloti sākotnējā zīmējumā?
 
 * answer:5
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom,Comb
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -1753,7 +1767,7 @@ $$A(1;3.5) \quad B(8;6) \quad C(-12;-1) \quad D(-5;1)$$
 
 * answer:C
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Geom
 * solutionConcept:1:TRM_CoordinatePlane,TRM_LinearFunction,TRM_PointLineSegmentRay,TRM_OrderedPair
 * _readingDifficulty: low
@@ -1800,7 +1814,7 @@ Nosaki ceturtās virsotnes koordinātu summu!
 
 * answer:0
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_CoordinatePlane,TRM_QuadrilateralFamilies,TRM_OrderedPair
 * _readingDifficulty: low
@@ -1834,7 +1848,7 @@ Cik mazos trijstūrīšus ieguva?
 
 * answer:49
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_NumberSequence
 * _readingDifficulty: low
@@ -1868,8 +1882,9 @@ viņai pietrūktu. Cik centu ir Dacei?
 <small>
 
 * answer:380
+* answerUnit:centi
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_EquationSystem,TRM_DirectProportion
 * _readingDifficulty: low
@@ -1911,7 +1926,7 @@ kur redzamas pirmās trīs figūras). No cik divu posmu leņķīšiem
 
 * answer:26
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * method:1:MTH_CountingRecurrence
 * solutionConcept:1:TRM_LatticeGrid,TRM_Tiling
@@ -1951,7 +1966,7 @@ Cik krustpunktu ir trīs dotajām taisnēm un staram (skat.att.)
 
 * answer:4
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -1983,7 +1998,7 @@ Kāds ir galarezultāta pēdējais cipars?
 
 * answer:0
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -2023,7 +2038,7 @@ malas garums ir $4~\mathrm{cm}$?
 
 * answer:BC
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Geom
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_Triangle,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -2060,8 +2075,9 @@ olimpiādē. Cik procentu no skolas skolēniem piedalījās olimpiādē?
 <small>
 
 * answer:20
+* answerUnit:%
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_ArithmeticMean
 * _readingDifficulty: low
@@ -2094,8 +2110,9 @@ Kāda ir riņka un kvadrāta masa, ja trijstūra masa ir $5$ kg?
 <small>
 
 * answer:1;2
+* answerUnit:kg
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerOpen
 * domain:Alg
 * solutionConcept:1:TRM_EquationSystem,TRM_LinearEquation,TRM_Triangle,TRM_QuadrilateralFamilies
 * _readingDifficulty: medium
@@ -2139,7 +2156,7 @@ Kāds atlikums rodas, ja $2021$ dala ar $4$?
 
 * answer:1
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -2172,7 +2189,7 @@ tagadējais klucǐšu izkārtojums redzams attēlā?
 
 * answer:36
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_BasicSolids
 * _readingDifficulty: low
@@ -2207,7 +2224,7 @@ būtu patiesa?
 
 * answer:12
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_LinearEquation,TRM_LCM
 * _readingDifficulty: low
@@ -2237,7 +2254,7 @@ dalītos ar $36$?
 
 * answer:8
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -2278,7 +2295,7 @@ Iekrāsotajās rūtiņās ir škēēslis, tajās varde neiet.
 
 * answer:34
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Comb
 * solutionConcept:1:TRM_LatticePath,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -2323,7 +2340,7 @@ grāmata, kas maksā $27$ eiro?
 
 * answer:N
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_EulerVennDiagrams
 * _readingDifficulty: medium
@@ -2360,7 +2377,7 @@ $15$ dalītāji atrodas aplī. Kurā plaknes dalā atrodas skaitlis $45$?
 
 * answer:K
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain:Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_DivisorsSet,TRM_EulerVennDiagrams
 * _readingDifficulty: low
@@ -2393,8 +2410,9 @@ līniju centros un taisnstūra $LMNO$ perimetrs ir $112~\mathrm{cm}$?
 <small>
 
 * answer:24
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_CircleAndDisk,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -2428,7 +2446,7 @@ atrastos uz funkcijas $y = 3x − 71$ grafika?
 
 * answer:25
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_LinearEquation,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -2459,7 +2477,7 @@ $y=71x+2021$ grafikam un iet caur punktu $A(2;200)$. Nosaki $b$ vērtību!
 
 * answer:58
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain:Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_ParallelPerpendicular,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -2490,7 +2508,7 @@ Kāda ir pirmo $10$ pirmskaitļu summa?
 
 * answer:129
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: NT
 * solutionConcept:1:TRM_PrimeNumbers
 * _readingDifficulty: low
@@ -2528,7 +2546,7 @@ bija Mārim trešajā naudas skaitīšanas reizē?
 
 * answer:40
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Alg
 * method:1:MTH_CountingRecurrence
 * solutionConcept:1:TRM_StateSpaceProcess,TRM_FiniteSequenceArrangement
@@ -2569,7 +2587,7 @@ Cik dažādos veidos $6$ skolēni var nostāties rindā?
 
 * answer:720
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -2602,7 +2620,7 @@ $1, 4, 3, 6, 5, 8, 7, 2$, skatoties pulksteņa rādītāja kustības virzienā?
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Permutation
 * _readingDifficulty: low
@@ -2638,7 +2656,7 @@ tikai visas kvadrātu virsotnes. Cik kvadrāti ar dotajām virsotnēm bija attē
 
 * answer:5
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Geom,Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_QuadrilateralFamilies
 * _readingDifficulty: medium
@@ -2671,7 +2689,7 @@ $$A(-1;3.5) \quad B $(-8;6) \quad C(12;-1) \quad D(5;1).$$
 
 * answer:C
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain: Geom,Alg
 * solutionConcept:1:TRM_CoordinatePlane,TRM_PointLineSegmentRay,TRM_LinearFunction,TRM_EquationSystem
 * _readingDifficulty: low
@@ -2710,7 +2728,7 @@ trijstūrīšus ieguva?
 
 * answer:225
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_NumberSequence
 * _readingDifficulty: low
@@ -2751,7 +2769,7 @@ malas garums ir $1~\mathrm{cm}$.
 
 * answer:24
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Geom,Comb
 * solutionConcept:1:TRM_Triangle,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -2788,8 +2806,9 @@ Cik centu ir Inese?
 <small>
 
 * answer:380
+* answerUnit:centi
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_VariableExpression,TRM_ArithmeticMean
 * _readingDifficulty: medium
@@ -2830,7 +2849,7 @@ kas sastāv no 50 rūtiņām?
 
 * answer:24
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Geom
 * solutionConcept:1:TRM_LatticeGrid,TRM_Tiling,TRM_PositiveIntegers
 * _readingDifficulty: medium
@@ -2866,7 +2885,7 @@ iegūtajam rezultātam pieskaitīja $2$. Kāds ir galarezultāta desmitu
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisionWithRemainder,TRM_LastDigit
 * _readingDifficulty: low
@@ -2904,7 +2923,7 @@ malas robots apstājās, ja katras trijstūra malas garums ir $7~\mathrm{cm}$?
 
 * answer:AC
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain: Geom
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_Triangle,TRM_PeriodicSequence
 * _readingDifficulty: medium
@@ -2941,7 +2960,7 @@ $2 \sqrt{50}+x>20$ būtu patiesa?
 
 * answer:6
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality,TRM_PerfectSquares
 * _readingDifficulty: low
@@ -2981,8 +3000,9 @@ $60~\mathrm{cm}$. Cik gara ir trijstūra pamata mala centimetros?
 <small>
 
 * answer:12
+* answerUnit:cm
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_DirectProportion,TRM_LinearEquation
 * _readingDifficulty: low
@@ -3019,7 +3039,7 @@ būtu patiesa?
 
 * answer:2
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_EquationSystem,TRM_PrimeFactorization
 * _readingDifficulty: low
@@ -3048,7 +3068,7 @@ Cik skaitli intervālā no $1$ līdz $1000$ dalās ar $7$?
 
 * answer:142
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -3080,7 +3100,7 @@ vienā dienā izlasīja Rihards?
 
 * answer:9
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Alg
 * solutionConcept:1:TRM_ArithmeticMean
 * _readingDifficulty: low
@@ -3111,8 +3131,9 @@ Nosaki leņķu $\alpha$ un $\beta$ summu (grādos)!
 <small>
 
 * answer:120
+* answerUnit:°
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Geom
 * solutionConcept:1:TRM_Angle,TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -3145,8 +3166,9 @@ abu pamata pieleņu summa. Cik grādus liels ir virsotnes leņkis?
 <small>
 
 * answer:80
+* answerUnit:°
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -3179,7 +3201,7 @@ un ordinātas kvadrāta summa?
 
 * answer:2
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_LinearEquation,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -3209,8 +3231,9 @@ olimpiādē. Cik procentu no skolas skolēniem nepiedalījās olimpiādē?
 <small>
 
 * answer:80
+* answerUnit:%
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers
 * _readingDifficulty: low
@@ -3247,7 +3270,7 @@ Kurā plaknes daļā atrodas grāmata, kas maksā $37$ eiro?
 
 * answer:N
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain: Comb
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_SetDifference,TRM_CircleAndDisk
 * _readingDifficulty: medium
@@ -3283,7 +3306,7 @@ dalītāji atrodas aplī. Kurā plaknes daļā atrodas skaitlis $8$?
 
 * answer:L
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerChoice
 * domain: Comb,NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_SetIntersection
 * _readingDifficulty: low
@@ -3315,7 +3338,7 @@ Kāds atlikums rodas, ja $10003$ dala ar $4$?
 
 * answer:3
 * questionType:
-* responseFormat:RSP_Answer
+* responseFormat:RSP_AnswerNumeric
 * domain: NT
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -3354,6 +3377,7 @@ Cik dalībniekiem patīk tikai matemātika?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_EulerVennDiagrams,TRM_FiniteSet,TRM_SetIntersection
 * _readingDifficulty: low
@@ -3414,6 +3438,7 @@ Vai ar 2.att. figūrām, kas sastāv no $4$ rūtiņām, var noklāt rūtiņu lau
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Tiling,TRM_DivisibilityRelation,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -3464,6 +3489,7 @@ ja ceļš $CD$ ir slēgts (tas ir, pa ceļu $CD$ nedrīkst braukt)?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_GraphConcept,TRM_WalkPathCycle,TRM_EvenOddParity
@@ -3514,6 +3540,7 @@ Zināms, ka katram no skolēniem patīk vismaz viens no šiem priekšmetiem. Cik
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_EulerVennDiagrams,TRM_FiniteSet,TRM_SetIntersection,TRM_SetUnion
 * _readingDifficulty: low
@@ -3566,6 +3593,7 @@ ja tām ir kopīga mala.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: low
@@ -3604,6 +3632,7 @@ lai no tām noteikti varētu izveidot divciparu skaitli, kurš dalās ar $7$
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_SetPartition
@@ -3659,6 +3688,7 @@ $y=ax+b$, $y=bx-c$ un $y=cx+a$ grafiki (grafiki nav doti mērogā)?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_PositiveAndNegative,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -3708,6 +3738,7 @@ Naturālu skaitli sauc par īpašu, ja tas ir vienāds ar četru savu dažādu d
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_EvenOddParity,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -3752,6 +3783,7 @@ spēlējot, un kā vinam jārīkojas?
 <small>
 
 * questionType:QTY_Decide,QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_CentralSymmetry
 * _readingDifficulty: medium
@@ -3799,6 +3831,7 @@ funkciju grafiki krustojas vienā punktā!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearFunction,TRM_CoordinatePlane,TRM_VariableExpression
 * _readingDifficulty: low
@@ -3840,6 +3873,7 @@ kur $n$ ir kāds vesels skaitlis?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PositiveAndNegative,TRM_WholeIntegers,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -3942,6 +3976,7 @@ ja zināms, ka $\Varangle BAC=120^{\circ}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
@@ -3997,6 +4032,7 @@ stāvošā ūdenī ir vienādi un upes straumes ātrums ir $5~\mathrm{km}/\mathr
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: medium
@@ -4046,6 +4082,7 @@ $y=bx^{2}+cx+a$ grafiki? Funkciju grafiki nav zīmēti mērogā.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticFunction,TRM_QuadraticEquation,TRM_PositiveAndNegative
 * _readingDifficulty: low
@@ -4099,6 +4136,7 @@ Aprēḳināt $S_{CED}$, ja $AB=1$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_VariableExpression
 * _readingDifficulty: low
@@ -4142,6 +4180,7 @@ nevienam pirmskaitlim $p$ skaitlis $p+1$ nav naturāla skaitļa $k$-tā pakāpe.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PositiveIntegers,TRM_Counterexample
 * _readingDifficulty: low
@@ -4185,6 +4224,7 @@ rindā augošā secībā, tad 22. un 99. skaitļa summa arī būtu lielāka nek�
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain: Comb,Alg
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_TotalOrder
 * _readingDifficulty: low
@@ -4224,6 +4264,7 @@ atrisinājuma uzrakstīšanai nekā Marutai?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4266,6 +4307,7 @@ kurus saista sakarība $a+18b=2021$. Pierādīt, ka visu šo funkciju grafikiem 
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4302,6 +4344,7 @@ Aprēķināt četrstūra $DGHI$ laukumu.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4388,6 +4431,7 @@ Pierādīt, ka nevienai naturālai $n$ vērtībai izteiksmes $n^{2}-n+36$ vērt�
 
 * questionType:A: QTY_Prove
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -4475,6 +4519,7 @@ rindā augošā secībā, tad 146. un 376. skaitļu summa būtu lielāka nekā $
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4514,6 +4559,7 @@ progresijas pirmo piecu locekļu summu.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4607,6 +4653,7 @@ kas atrodas intervālā $[-1;1]$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4645,6 +4692,7 @@ kuram var apvilkt riņķa līniju. Pierādīt, ka divi no četrstūra $PQRS$ le�
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4681,6 +4729,7 @@ Pierādīt, ka jebkuru divu *tīri jauku* skaitļu summa arī ir *tīri jauks* s
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4738,6 +4787,7 @@ Vai iespējams, ka turnīrā piedalījās **(A)** $15$ dalībnieki, **(B)** $16$
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -4785,6 +4835,7 @@ Ar kādu ātrumu brauc Māris un Mārtiņš?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4840,6 +4891,7 @@ Dots, ka $8ac + 2bc + c^{2}<0$. Pierādīt, ka $b^{2}-8ac>0$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4885,6 +4937,7 @@ Taisnstūris salikts no četriem vienības kvadrātiem. Aprēḳināt iekrāsot�
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -4961,6 +5014,7 @@ gan $b^{2}+a$ ir pirmskaitli. Pierādīt, ka $a+b$ un $a b+1$ ir savstarpēji pi
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -5018,6 +5072,7 @@ ir sakārtoti augošā secībā.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

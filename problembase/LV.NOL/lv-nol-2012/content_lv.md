@@ -11,6 +11,7 @@ Parādīt, kā no skaitļa $5$ var iegūt skaitli $21$, vairakkārt pielietojot 
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_StateSpaceProcess,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -40,6 +41,7 @@ Cik rūtiņas liels ir kvadrāta $ABCD$ laukums (skat. 1.zīm.)?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -74,6 +76,7 @@ cipariem $1,\ 2,\ 3,\ 4,\ 5,\ 7,\ 8$ izmantots tieši vienu reizi.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -116,6 +119,7 @@ uzziedētu atšķirīgas krāsas tulpes un lai katrā rindā jebkuras trīs pēc
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_EvenOddParity,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -164,6 +168,7 @@ $2$: $11,\ 12,\ 22,\ 21$.)
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_WalkPathCycle,TRM_EulerPath
 * _readingDifficulty: medium
@@ -195,6 +200,7 @@ summa dalās ar $5$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitSum,TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -225,6 +231,7 @@ skaitlis $53421$?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
@@ -262,6 +269,7 @@ un riņķa līniju, kas krusto uzzīmētā daudzstūra katru malu tieši vienā 
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -303,6 +311,7 @@ jebkuru divu blakus stāvošu skaitļu summa būtu pirmskaitlis?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * method:1:MTH_ModularParity
 * solutionConcept:1:TRM_EvenOddParity,TRM_PrimeNumbers,TRM_Polygon
@@ -342,6 +351,7 @@ var uzdot tieši vienu jautājumu, uz kuru viņš var atbildēt tikai ar "jā" v
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_TotalOrder
 * _readingDifficulty: medium
@@ -399,6 +409,7 @@ vairākas reizes jebkādā secībā?
 
 * topic:GraphAlgorithms
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_StateSpaceProcess,TRM_GraphConcept
 * _readingDifficulty: medium
@@ -433,6 +444,7 @@ starp kuriem ir astoņstūris.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Polygon,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -464,6 +476,7 @@ skaitļu reizinājumus. Cik no šiem septiņiem reizinājumiem ir pozitīvi?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_CircleAndDisk
 * _readingDifficulty: medium
@@ -507,6 +520,7 @@ Pierādīt, ka $1004041$ nav pirmskaitlis.
 
 * topic:DivisibilityRulesOther
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation
@@ -553,6 +567,7 @@ ar malas garumu $2$ un kuros ierakstīto skaitļu summa ir vismaz $18$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_FiniteSet
 * _readingDifficulty: low
@@ -587,6 +602,7 @@ reizinātājiem ir lielāks nekā $1$.
 
 * topic:StandardIdentities
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_WholeIntegers
 * _readingDifficulty: low
@@ -619,6 +635,7 @@ Pierādīt, ka punkts $F$ ir malas $BC$ viduspunkts.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -653,6 +670,7 @@ vieni.)
 * topic:DivisibilityRuleFor11
 * topic:EuclideanLemma
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitProduct,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -683,6 +701,7 @@ uzzīmētie punkti atrastos tieši $1~\mathrm{cm}$ attālumā.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_CoordinatePlane,TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: low
@@ -719,6 +738,7 @@ uzskatāmi par vienādiem.)
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_Rotation,TRM_AxialSymmetry
 * _readingDifficulty: medium
@@ -752,6 +772,7 @@ $a+b=2012$. Pierādīt, ka visu šādu funkciju grafikiem ir divi kopīgi punkti
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_IrrationalAndReals,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -782,6 +803,7 @@ izvēles.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -816,6 +838,7 @@ katrā grupā būtu tieši $5$, $6$ vai $7$ cilvēki?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_NumberPartitions,TRM_DivisionWithRemainder,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -863,6 +886,7 @@ divu iepriekšējo locekļu kvadrātu summas pēdējo ciparu.
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_RecurrentSequence,TRM_PeriodicSequence,TRM_EvenOddParity,TRM_LastDigit
 * _readingDifficulty: low
@@ -906,6 +930,7 @@ ka šo skaitļu summa dalās ar $n$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_CoprimeIntegers,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: low
@@ -943,6 +968,7 @@ $n$.
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -978,6 +1004,7 @@ taisnleņķa trijstūris.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1013,6 +1040,7 @@ pirmskaitli $p$, ka tieši viens no dotajiem skaitļiem dalās ar $p$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:ArithmeticSeriesGaps
 * subdomain:DOM_IntegerConditions
@@ -1048,6 +1076,7 @@ uzrakstīti viens aiz otra. Cik cipari uzrakstīti?
 
 * topic:DigitsInOperationResult
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * seeAlso:LV.NOL.2013.10.4
 * _questionType: QTY_FindValue
@@ -1087,6 +1116,7 @@ attiecībā pret galveno diagonāli, skat. 1.zīm. iekrāsoto diagonāli).
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1120,6 +1150,7 @@ simetrisku $8$-ciparu skaitli?
 
 * statementConcept:TRM_PalindromeNumbers
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1152,6 +1183,7 @@ $$\left\{\begin{array}{l}
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1207,6 +1239,7 @@ summa?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1241,6 +1274,7 @@ pakāpe jebkuram naturālam $k \geq 2$.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1274,6 +1308,7 @@ svēršanām atrast **vismaz** vienu monētu, kas sver $7$ gramus?
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * seeAlso: LV.NOL.2013.11.3
 * seeAlso: LV.NOL.2019.10.2
@@ -1312,6 +1347,7 @@ $a>-\frac{1}{2}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1337,6 +1373,7 @@ skaldnei ir nepāra skaits virsotņu.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1364,6 +1401,7 @@ $MN$ krustojas punktā $X$. Pierādīt, ka $\triangle NBX \sim \triangle PBC$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1399,6 +1437,7 @@ Kādiem pirmskaitļiem $p$ skaitlim $p^{2}+23$ ir tieši četri naturāli dalīt
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1440,6 +1479,7 @@ $A_{l}$, $E$ būtu starp $A_{l}$ un $A_{i}$. Kādām $i, j, k, l$ vērtībām pu
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

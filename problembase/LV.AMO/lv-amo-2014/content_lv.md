@@ -15,6 +15,7 @@ dzeltenas, bet pārējās- zilas. Aprēķini:
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
 * questionType:C: QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_Coloring,TRM_DirectProportion
 * _readingDifficulty: low
@@ -53,6 +54,7 @@ gadīties, ka viens skaitlis ir tieši trīs reizes lielāks nekā otrs skaitlis
 
 * topic:IntegerCongruence
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
@@ -91,6 +93,7 @@ nekā otra mala.
 
 * topic:Rectangles
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * statementConcept:TRM_Rectangle,TRM_AreaConcept,TRM_PerimeterConcept
 * solutionConcept:1:TRM_Rectangle,TRM_PositiveIntegers,TRM_LinearEquation,TRM_EquationSystem
@@ -142,6 +145,7 @@ būt pagrieztas jebkurā stāvoklī)?
 
 * topic:SquareGridCutting
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
@@ -177,6 +181,7 @@ trīs, gan kā divu dažādu divciparu naturālu skaitļu reizinājumu?
 * topic:NumTheoryInequalityLargeIntervals
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_ProductConcept
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PositiveIntegers
@@ -221,6 +226,7 @@ pašai palika $1$ metrs makšķerauklas. Cik gara bija makšķeraukla pašā sā
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_LinearEquation
 * _readingDifficulty: low
@@ -255,6 +261,7 @@ reizinājumi abās grupās ir vienādi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_SetPartition
 * _readingDifficulty: medium
@@ -292,6 +299,7 @@ Atbildi pamatot!
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_VariableExpression,TRM_LinearEquation,TRM_LinearInequality
 * _readingDifficulty: medium
@@ -330,6 +338,7 @@ Aprēķināt iekšējā taisnstūra perimetru!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_Polygon,TRM_QuadrilateralFamilies
@@ -370,6 +379,7 @@ iespējamais!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -404,6 +414,7 @@ garums, ja $ED=4~\mathrm{cm}$ un $DC=5~\mathrm{cm}$ ?
 
 * statementConcept:TRM_Triangle,TRM_TriangleSpecialLines
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_ProcedureCaseSearch
 * subdomain:DOM_Triangles
@@ -458,6 +469,7 @@ $$a \cdot(3a+5b) \cdot 7b=7654321$$?
 
 * topic:ModularParity
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * method:1:MTH_ContradictionNonexistence
@@ -514,6 +526,7 @@ Visām skrūvēm svars ir vienāds, visām naglām arī.
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Inequalities
 * topic:InequalitiesEquivalentTransformations
@@ -578,6 +591,7 @@ Atrodiet visas iespējamās vērtības un pamatojiet, ka citu nav!
 
 * topic:NumTheoryExprVariables
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:FormingEquations
@@ -625,6 +639,7 @@ līnijām.)
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * method:1:MTH_PigeonholeGeneralized
@@ -667,6 +682,7 @@ Kurš skaitlis lielāks -- sākotnējais vai iegūtais?
 * topic:PeriodicRemainders
 * topic:NumericAlgorithms
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_RationalNumbers
 * subdomain:DOM_DigitManipulation
@@ -725,6 +741,7 @@ to pirmo ciparu, samazinās $15$ reizes!
 * topic:NotationFragments
 * topic:FormingEquations
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_SpecialNumbers
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_DivisibilityRelation
@@ -774,6 +791,7 @@ ka, izvēloties jebkurus $5$ punktus, tie būs savienoti ar vismaz $3$ šķautn�
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * topic:Subgraphs
@@ -823,6 +841,7 @@ $\sphericalangle ABC$ un $\sphericalangle CDE$ ir lielāks?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topics:SimilarShapes
@@ -877,6 +896,7 @@ ierakstīts skaitlis **(A)** $7$, **(B)** $17$?
 * topic:FormingEquations
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem
@@ -936,6 +956,7 @@ kvadrāts (skat. 10.zīm.). Aprēķināt iekrāsoto daļu laukumu summu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Area
 * topic:RotationByAnyAngle
@@ -982,6 +1003,7 @@ var izveidot no šiem cipariem, summa ir $1276$. Atrast dotos četrus ciparus!
 
 * statementConcept:TRM_SumConcept
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumericSets
 * topic:StandardCombinatorialNumbers
@@ -1024,6 +1046,7 @@ Zināms, ka $AC \| PQ$. Aprēķināt $\sphericalangle BAC$ vērtību!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_CircleAndDisk,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
@@ -1075,6 +1098,7 @@ mazākais skaitlis, kas var būt ierakstīts tabulas centrālajā rūtiņā?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:FormingEquations
@@ -1133,6 +1157,7 @@ marsiešiem var būt $2014$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * topic:DoubleCounting
@@ -1175,6 +1200,7 @@ vai dilstoša!
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1215,6 +1241,7 @@ ir kopīgs tikai galapunkts, tie nekrustojas.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom,Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1246,6 +1273,7 @@ funkciju grafikiem ir kopīgs punkts!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1279,6 +1307,7 @@ aprēķināja to summu. Kāds lielākais skaits no šīm summām var būt pirmsk
 * topic:ModularArithmetic
 * topic:TreeTraversalBacktracking
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * statementConcept:TRM_SumConcept,TRM_PrimeNumbers
 * _questionType: QTY_FindOptimal
@@ -1362,6 +1391,7 @@ $\sphericalangle PAB=\sphericalangle PCB$. Pierādīt, ka $ABCD$ ir kvadrāts!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1435,6 +1465,7 @@ viena virsotne ir sarkana, vai to, kam visas virsotnes ir baltas?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -1466,6 +1497,7 @@ $a_{1}=1000$.
 
 * statementConcept:TRM_NumberSequence
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:2:MTH_InductionStepOne
 * _questionType: QTY_FindValue
@@ -1527,6 +1559,7 @@ ievilktās riņķa līnijas centrs ir punktā $O$. Pierādīt, ka $OK \| AC$ !
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1564,6 +1597,7 @@ skaitļa kvadrāts!
 
 * statementConcept:TRM_ProductConcept,TRM_PerfectSquares
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1596,6 +1630,7 @@ Pierādīt, ka izliektu $2014$-stūri nevar sadalīt $167$ izliektos $14$-stūro
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1622,6 +1657,7 @@ Atrisināt nevienādību $9^{x}-2 \cdot 3^{x}-3 \leq 0$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1662,6 +1698,7 @@ apvilkto riņķka līiju krustpunktu!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1700,6 +1737,7 @@ Atrast visus pirmskaiţuus $p$, kuriem $p^{4}-6$ arī ir pirmskaitlis!
 
 * statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1755,6 +1793,7 @@ drīkst pārklāties, kā arī iziet ārpus dotā kvadrāta malām.
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1791,6 +1830,7 @@ $$3f(a) \leq f(b)+f(c)+f(3a-b-c)?$$
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

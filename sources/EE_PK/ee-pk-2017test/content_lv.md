@@ -5,7 +5,8 @@ Cik ir tādu četrciparu nepāra skaitļu, kas sastāv no dažādiem cipariem 2,
 <small>
 
 * answer:8
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -21,7 +22,8 @@ Atrodi izteiksmes $20 : 17 : (20 : 17 : 20 : 17)$ vērtību.
 <small>
 
 * answer:340
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -37,7 +39,8 @@ Atrodi četrciparu naturālu skaitli, kura visi cipari ir dažādi, ja zināms, 
 <small>
 
 * answer:3461
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -53,7 +56,8 @@ Lai iegūtu dotā skaitļa kvadrātu, pašu skaitli jāreizina ar skaitli 4. Par
 <small>
 
 * answer:60
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -69,7 +73,8 @@ Atrodi mazāko iespējamo naturālo skaitli $n$, kuram skaitlis $n^2$ dalās ar 
 <small>
 
 * answer:20
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -84,8 +89,10 @@ Uz trijstūra $ABC$ malas $BC$ atrodas tāds punkts $D$, ka trijstūris $ABD$ ir
 
 <small>
 
-* answer:$30^\circ$
-* questionType:ShortAnswer
+* answer:30
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -106,8 +113,10 @@ Punkts $A$ ir abu kvadrātu virsotne, bet punkts $B$ – abu kvadrātu malas vid
 
 <small>
 
-* answer:$8\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:8
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -129,7 +138,8 @@ Nogriezni pagriež vispirms ap punktu $B$, tad ap punktu $C$ un visbeidzot ap pu
 <small>
 
 * answer:C
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerMultiSelect
 
 </small>
 
@@ -146,8 +156,10 @@ Dažādmalu trijstūra katras malas garums ir nepāra skaitlis centimetru. Atrod
 
 <small>
 
-* answer:$15\ \text{cm}$
-* questionType:ShortAnswer
+* answer:15
+* answerUnit:cm
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -175,7 +187,8 @@ Atrodi sestās skaldnes virsotnēs esošos burtus.
 <small>
 
 * answer:A, D, E, F
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -203,7 +216,8 @@ Cik ir tādu četrciparu pāra skaitļu, kas sastāv no dažādiem cipariem 2, 0
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -218,8 +232,9 @@ Atrodi izteiksmes $2017-(2016-(2015-(2014-(2013-2017))))$ vērtību.
 
 <small>
 
-* answer:$-2$
-* questionType:ShortAnswer
+* answer:-2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -245,7 +260,8 @@ Atrodi sešciparu naturālu skaitli, kura visi cipari ir dažādi, ja zināms, k
 <small>
 
 * answer:653718
-* questionType:ShortAnswer
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -261,7 +277,8 @@ No kartona izgriezts zināms skaits trijstūru un kvadrātu. Kvadrātu ir par 8 
 <small>
 
 * answer:24
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -286,7 +303,8 @@ Atrodi mazāko naturālo skaitli $n$, kuram skaitlis $n^2$ dalās ar skaitli 5 u
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -303,8 +321,10 @@ No taisnleņķa trijstūra $ABC$ taisnā leņķa virsotnes $C$ novilkts augstums
 
 <small>
 
-* answer:$40^\circ$
-* questionType:ShortAnswer
+* answer:40
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -323,8 +343,10 @@ Zīmējumā ir trīs kvadrāti, no tiem lielākā malas garums ir 3 cm un katra 
 
 <small>
 
-* answer:$2{,}5\ \mathrm{cm}^2$
-* questionType:ShortAnswer
+* answer:2.5
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -364,8 +386,10 @@ Uz nogriežņa atzīmēti trīs punkti $A$, $B$ un $C$ tā, ka $|AB|=|BC|=1$ cm.
 
 <small>
 
-* answer:$1{,}5\pi\ \mathrm{cm}$
-* questionType:ShortAnswer
+* answer:$1.5\pi$
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -384,8 +408,10 @@ Pirmās pagriešanas laikā ap punktu $B$ punkts $A$ veic ceturtdaļu no riņķa
 
 <small>
 
-* answer:$13\ \mathrm{cm}$
-* questionType:ShortAnswer
+* answer:13
+* answerUnit:cm
+* questionType:QTY_FindAll
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -415,7 +441,8 @@ Kurš cipars ir virsotnē, kas atrodas vistālāk no virsotnes ar ciparu 8?
 <small>
 
 * answer:4
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -441,7 +468,8 @@ Atrodi mazāko naturālo skaitli, kas lielāks par skaitli $2017$ un dalās ar s
 <small>
 
 * answer:2211
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -457,7 +485,8 @@ Atrodi izteiksmes $2017^2 + 2018^2 - 2017 \cdot 2018 - 2017 \cdot 2019$ vērtīb
 <small>
 
 * answer:-2016
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -482,8 +511,10 @@ Automašīna brauc ar vienmērīgu ātrumu $100\ \mathrm{km/h}$. Ar kādu ātrum
 
 <small>
 
-* answer:106 km/h
-* questionType:ShortAnswer
+* answer:106
+* answerUnit:km/h
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -498,8 +529,9 @@ Pozitīviem skaitļiem $a$, $b$ un $c$ ir spēkā vienādības $ab = 3$, $ac = 6
 
 <small>
 
-* answer:7,5
-* questionType:ShortAnswer
+* answer:7.5
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -515,7 +547,8 @@ Atrodi mazāko naturālo skaitli $n$, kuram skaitlis $n^2$ dalās ar skaitli $5$
 <small>
 
 * answer:10
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -530,8 +563,10 @@ No šaurleņķa trijstūra $ABC$ virsotnes $C$ novelk bisektrisi $CD$. Viens no 
 
 <small>
 
-* answer:80°
-* questionType:ShortAnswer
+* answer:80
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -550,8 +585,10 @@ Diviem kvadrātiem ar malu garumiem $3\ \mathrm{cm}$ un $1\ \mathrm{cm}$ ir kop�
 
 <small>
 
-* answer:3 cm²
-* questionType:ShortAnswer
+* answer:3
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -592,8 +629,10 @@ Taisnstūra $ABCD$ malu garumi ir $|AB| = |CD| = 2\ \mathrm{cm}$ un $|BC| = |DA|
 
 <small>
 
-* answer:6 cm
-* questionType:ShortAnswer
+* answer:6
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -611,7 +650,8 @@ Cik ir tādu vienādsānu trijstūru, kuru katras malas garums ir vesels centime
 <small>
 
 * answer:6
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -641,7 +681,8 @@ Atrodi lielāko skaitli, ko var iegūt, sareizinot skaitļus, kas atrodas kādas
 <small>
 
 * answer:32
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

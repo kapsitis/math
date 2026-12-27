@@ -6,6 +6,7 @@ reizinājums būtu $119$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_NumberPartitions,TRM_PrimeFactorization
 * _readingDifficulty: low
@@ -36,6 +37,7 @@ Cik rūtiņas liels ir trijstūra $ABC$ laukums?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_LatticeGrid,TRM_Polygon
 * _readingDifficulty: low
@@ -86,6 +88,7 @@ nevienā brīdī autobusā netika pārvadāts vairāk pasažieru kā autobusā i
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_LinearInequality
 * _readingDifficulty: medium
@@ -140,6 +143,7 @@ $3 \times 3$ rūtiņu kvadrātā, kas ir lielā kvadrāta daļa, ir iekrāsotas 
 
 * questionType:A: QTY_Decide
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -174,6 +178,7 @@ laiks, pēc kura visas raganas būs iemācījušās visas jaunās burvestības?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
@@ -212,6 +217,7 @@ skaitlis ir vienāds ar pārējo skaitļu summu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_EvenOddParity,TRM_SetPartition,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -245,6 +251,7 @@ $12345, 12354, 12435, \ldots$. Kurš pēc kārtas šajā virknē ir skaitlis $45
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_OrderedSelection,TRM_TotalOrder
 * _readingDifficulty: low
@@ -278,6 +285,7 @@ Vai var atrast tādus veselus skaitļus $x$ un $y$, ka
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_WholeIntegers,TRM_LinearDiophantine,TRM_GCD
 * _readingDifficulty: low
@@ -312,6 +320,7 @@ vienādās daļās tā, lai katrā no tām būtu pa vienam melnam un pa vienam b
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: low
@@ -344,6 +353,7 @@ visas rūtiņas ir neizkrāsotas.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
@@ -377,6 +387,7 @@ Atrodiet skaitļa $1^{2}+2^{2}+\cdots+99^{2}$ pēdējo ciparu.
 * topic:SequencePeriodicity
 * topic:CongruenceClasses
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Congruences
 * solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PerfectSquares
@@ -417,6 +428,7 @@ $(n+1)(n+2)(n+3)$ dalās ar $125$?
 * topic:MultiplesInInterval
 * topic:FactorizationAndDivisibility
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet
@@ -452,6 +464,7 @@ reizinājumus. Cik no tiem ir pozitīvi?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * topic:CountingUsingSymmetry
@@ -498,6 +511,7 @@ rūtiņām sauksim rūtiņas, kurām ir kopīgs vismaz viens punkts).
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * method:1:MTH_PigeonholeBasic
@@ -543,6 +557,7 @@ procenti pilsētas iedzīvotāju ir godīgie iedzīvotāji un cik blēži?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:FormingEquations
@@ -587,6 +602,7 @@ ciparus. Pierādīt, ka $B-A$ dalās ar $9$.
 * topic:DivisibilityRulesForRemainders
 * topic:DivisibilityRulesFor3And9
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:PolynomialTransformations
@@ -632,6 +648,7 @@ $p+q$?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * topic:QuadraticEquationRootConditions
 * solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_VariableExpression
@@ -663,6 +680,7 @@ ir malas $BC$ viduspunkts.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -702,6 +720,7 @@ ir vienādi taisnstūri.)
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_LatticeGrid
@@ -752,6 +771,7 @@ partiju?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_LinearEquation,TRM_ArithmeticMean
 * _readingDifficulty: medium
@@ -790,6 +810,7 @@ Pierādīt, ka visu šādu funkciju grafikiem ir divi kopīgi punkti.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_IrrationalAndReals,TRM_CoordinatePlane
 * _readingDifficulty: low
@@ -823,6 +844,7 @@ $\sphericalangle ADE=2 \sphericalangle ABE$. Aprēķināt $\sphericalangle ABE$ 
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Angle,TRM_QuadrilateralFamilies,TRM_CircleAndDisk,TRM_Triangle
 * _readingDifficulty: low
@@ -866,6 +888,7 @@ mazākā iespējamā $k$ vērtība?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_CircleAndDisk
 * _readingDifficulty: medium
@@ -903,6 +926,7 @@ $7^{a}=7^{x}+7^{y}+7^{z}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality
 * _readingDifficulty: low
@@ -941,6 +965,7 @@ t.i., iegūs $1.$ vietu?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_TotalOrder,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -983,6 +1008,7 @@ nevarētu būt ieguvusi augstākais $5.$ vietu.
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1014,6 +1040,7 @@ $DC-DB > AC-AB$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1047,6 +1074,7 @@ $$x \cdot \left\lfloor x \cdot \lfloor x \rfloor \right\rfloor = 41.$$
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1085,6 +1113,7 @@ vienādmalu. Aprēķināt trijstūru $CEF$ un $ABC$ laukumu attiecību!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1121,6 +1150,7 @@ atšķirīga. Kādu augstāko un kādu zemāko vietu kopvērtējumā varēja ieg
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1165,6 +1195,7 @@ $$x^{2}+y^{2}+4 \geq 2x+2y+xy$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1197,6 +1228,7 @@ starpā vienādi!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1236,6 +1268,7 @@ z+zx+x=11
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1296,6 +1329,7 @@ mazākā iespējamā summas $a+b$ vērtība?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1331,6 +1365,7 @@ visas iespējamās $n$ vērtības!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1366,6 +1401,7 @@ $$\left(\frac{1}{2}-\sqrt{1-a^{2}}\right)^{2}+\left(\frac{1}{2}-\sqrt{1-b^{2}}\r
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1406,6 +1442,7 @@ summu.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1440,6 +1477,7 @@ lielāki par $1$, nav *fantastiski*.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1489,6 +1527,7 @@ kopīga mala.)
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1532,6 +1571,7 @@ skaldnei ir nepāra skaits virsotņu.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

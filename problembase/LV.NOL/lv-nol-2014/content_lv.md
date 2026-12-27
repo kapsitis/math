@@ -10,6 +10,7 @@ citu!)
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -46,6 +47,7 @@ pamatot!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -89,6 +91,7 @@ $B$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_DigitRepresentation,TRM_LinearEquation,TRM_LinearInequality
 * _readingDifficulty: low
@@ -123,6 +126,7 @@ kārtas. Cik lappušu numuros ir sastopams cipars $7$?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation
 * solutionConcept:2:TRM_DigitRepresentation
@@ -186,6 +190,7 @@ tā, ka no katra punkta iziet nepāra skaits nogriežņu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -221,6 +226,7 @@ b. noapaļojot $2 \cdot a,\ 4 \cdot a,\ 6 \cdot a$ līdz veselam skaitlim,
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_LinearInequality,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -251,6 +257,7 @@ laukums var būt mazāks par $10$ rūtiņām?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet,TRM_SetPartition
@@ -289,6 +296,7 @@ dažādi cipari.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -320,6 +328,7 @@ kārtas. Cik lappušu numuros ir sastopams vismaz viens no cipariem $3$ vai $7$?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_SetDifference
 * solutionConcept:2:TRM_DigitRepresentation
@@ -394,6 +403,7 @@ jebkurus divus no tiem, nodzēš tos un rindas galā uzraksta šo skaitļu starp
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InvariantFixed
 * solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess,TRM_PositiveIntegers
@@ -453,6 +463,7 @@ tukšajā rūtiņā. Pierādīt, ka Ariadne var panākt jebkuru no trim situāci
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_LinearEquation,TRM_GamePosition,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
@@ -500,6 +511,7 @@ Pierādīt, ka $OX=OY$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_Angle,TRM_ParallelPerpendicular,TRM_TriangleSpecialLines
 * _readingDifficulty: low
@@ -549,6 +561,7 @@ skaitlis $x(x+1)(x+2)$ dalās ar $87$?
 * topic:DivisibilityRulesOther
 * topic:MultiplesInInterval
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_MultiplesSet
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_MultiplesSet
@@ -612,6 +625,7 @@ apmeklētājiem ir kļūdījies.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: medium
@@ -648,6 +662,7 @@ maršruts drīkst saturēt augstākais vienu pagriezienu.
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_ConnectedGraph
 * _readingDifficulty: medium
@@ -684,6 +699,7 @@ saknes (varbūt vienādas), un izteikt tās, neizmantojot kvadrātsaknes zīmi.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots
 * _readingDifficulty: low
@@ -719,6 +735,7 @@ uz $EF$. Malas $BC$ viduspunkts ir $G$. Pierādīt, ka $AG=EG$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay,TRM_TriangleSpecialLines
 * _readingDifficulty: low
@@ -762,6 +779,7 @@ Cik ir tādu piecciparu skaitļu, kuru pierakstā ir vismaz viens nepāra cipars
 * topic:RuleOfProduct
 * topic:CountingSetDifference
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
 * solutionConcept:2:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
@@ -820,6 +838,7 @@ uzrakstīti nepāra skaitļi, ja **(A)** $N=2014$, **(B)** $N=2401$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
@@ -856,6 +875,7 @@ rūtiņas centru.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_EvenOddParity,TRM_CoordinatePlane,TRM_LatticeGrid,TRM_Triangle
 * _readingDifficulty: medium
@@ -909,6 +929,7 @@ $b$ ir dažādi skaitļi?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:2:TRM_QuadraticEquation
 * _readingDifficulty: low
@@ -963,6 +984,7 @@ taisnstūra laukums. Atrast visus šādus taisnstūrus.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_WholeIntegers,TRM_DivisorsSet
 * _readingDifficulty: low
@@ -1004,6 +1026,7 @@ Atrisināt naturālos skaitļos vienādojumu $3abc+3a+3b=7bc+7$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_VariableExpression,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -1058,6 +1081,7 @@ sienāzi (katru savā rūtiņā) tā, lai tie viens otru neapdraudētu?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_LatticeGrid
 * _readingDifficulty: low
@@ -1104,6 +1128,7 @@ $AC$ un $BM$ krustojas punktā $S$. Aprēķināt trijstūra $ASM$ laukumu.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_PointLineSegmentRay,TRM_Triangle
 * _readingDifficulty: low
@@ -1151,6 +1176,7 @@ Dots, ka $x^{3}>2$. Pierādīt, ka
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1208,6 +1234,7 @@ skaitļiem var atrast divus skaitļus, kuru summa ir $302$.
 * topic:SeriesMembersSumsClosedFormulas
 * topic:NumTheoryPigeonhole
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * method:2:MTH_PigeonholeBasic
@@ -1254,6 +1281,7 @@ punktā $F$. Zināms, ka $BC=DF=DE$. Pierādīt, ka $AC=CE$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1294,6 +1322,7 @@ $a_{1}+a_{2}+\ldots+a_{10}$ vērtību.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1330,6 +1359,7 @@ grozu skaits?
 
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -1385,6 +1415,7 @@ pie kuras dotais polinoms pieņem vērtību $2014$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1416,6 +1447,7 @@ lielumu!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1454,6 +1486,7 @@ dalītāju, izņemot $1$ un $n$, kvadrātu summa ir vienāda ar pašu skaitli $n
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1495,6 +1528,7 @@ ka pirmais izseko otro, otrais - trešo, $\ldots$, $(n-1)$-ais izseko $n$-to.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -1545,6 +1579,7 @@ $$\frac{1}{x^{2}}+\frac{1}{y^{2}}+\frac{1}{z^{2}} \geq 1$$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1585,6 +1620,7 @@ vienādojuma $x^{3}-ax^{2}+bx-c=0$ sakne. Pierādīt, ka $x>-\frac{1}{2}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1613,6 +1649,7 @@ krustpunkts ir $G$. Pierādīt, ka $S_{EGFH}=S_{ADH}+S_{BCG}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1662,6 +1699,7 @@ katrs no cipariem $1$ līdz $9$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1701,6 +1739,7 @@ pagriežot pa apli (ap roku).
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1742,6 +1781,7 @@ $$\frac{1}{a_{1}}+\frac{1}{a_{2}}+\ldots+\frac{1}{a_{2014}}=1?$$
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_DecideExistence

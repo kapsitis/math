@@ -13,6 +13,7 @@ iegūtās daļas pēc formas atšķirtos no otrā sagriešanā iegūtajām daļ�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet
@@ -46,6 +47,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_Procedure
 * solutionConcept:1:TRM_DecisionTree
@@ -93,6 +95,7 @@ apli".)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
@@ -142,6 +145,7 @@ Kuri no rūķīšiem melo, kuri - runā patiesību?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ConsistencyCheck
 * _readingDifficulty: medium
@@ -174,6 +178,7 @@ Vai to var izdarīt ar skaitļiem no $1$ līdz $13$ ieskaitot?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_NumberPartitions
 * _readingDifficulty: low
@@ -207,6 +212,7 @@ izteiksme $2a+3b+c$ dalās ar $7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
@@ -237,6 +243,7 @@ svēršanām var noteikt katra atsvara masu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_EvenOddParity,TRM_DecisionTree
 * _readingDifficulty: medium
@@ -284,6 +291,7 @@ bumbieru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_ArithmeticMean
 * _readingDifficulty: medium
@@ -321,6 +329,7 @@ $2$ malas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: medium
@@ -360,6 +369,7 @@ $10$ dukāti.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantPeriodic
 * solutionConcept:1:TRM_ChessboardColoring,TRM_EvenOddParity,TRM_FiniteSet
@@ -400,6 +410,7 @@ dažādos vagonos, kas pie tam nav blakus viens otram. Cik vietu ir katrā vagon
 * topic:SequenceGaps
 * topic:ExhaustionMethod
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_SetPartition
 * _readingDifficulty: medium
@@ -443,6 +454,7 @@ var beigties šo skaitļu reizinājums?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: medium
@@ -481,6 +493,7 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -518,6 +531,7 @@ palikusi tikai viena dzīva būtne. Kas tā ir?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_ContradictionNonexistence,MTH_ModularParity
 * solutionConcept:1:TRM_EvenOddParity
@@ -569,6 +583,7 @@ tie abi ir tukši). Kādu lielāko konfekšu daudzumu var apēst?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InductionConstruction
 * solutionConcept:1:TRM_FiniteSequenceArrangement
@@ -611,6 +626,7 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression
 * _readingDifficulty: low
@@ -643,6 +659,7 @@ risināts, ja katri divi bērni kopā risināja vismaz vienu no tiem?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
@@ -686,6 +703,7 @@ naturāls skaitlis, kam vienlaicīgi izpildās īpašības $S(n)=10$ un $S(5n)=5
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_ExistenceVsUniversal
 * solutionConcept:2:TRM_DigitSum,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_ExistenceVsUniversal
@@ -735,6 +753,7 @@ punkts $M$, ka $\sphericalangle KMB=\sphericalangle BAC$. Pierādīt, ka $KM=AL$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_Angle
 * _readingDifficulty: medium
@@ -776,6 +795,7 @@ Vai tas var gadīties, ja sākotnēji melnas ir $33$ rūtiņas?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_InvariantMonovariant
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
@@ -818,6 +838,7 @@ dalās ar $8$?
 
 * statementConcept:TRM_DigitSum,TRM_DivisibilityRelation
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -864,6 +885,7 @@ rūķīšus.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
@@ -907,6 +929,7 @@ punktos $M$, $K$ un $N$. Pierādīt, ka $\sphericalangle BMN=\sphericalangle BMK
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_ParallelPerpendicular,TRM_Polygon,TRM_Angle
 * _readingDifficulty: medium
@@ -950,6 +973,7 @@ $f(x)+f(x+1)+f(x+2)=0$ arī ir divas saknes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_QuadraticFunction,TRM_PolynomialAndRoots,TRM_FunctionConcept
 * _readingDifficulty: medium
@@ -990,6 +1014,7 @@ lielāks par $1$?
 
 * statementConcept:TRM_DivisibilityRelation,TRM_GCD
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT,Comb
 * method:1:MTH_ProcedureLocalImprovement,MTH_PigeonholeBasic
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_GCD,TRM_EvenOddParity
@@ -1040,6 +1065,7 @@ $R$ ir kopīga mala.
 * questionType:A:
 * questionType:B:
 * questionType:C:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence
@@ -1071,6 +1097,7 @@ hordas $MN$ garuma, nevis no tās novietojuma.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1102,6 +1129,7 @@ Noskaidrojiet $x,\ y,\ z$ un $t$ vērtības.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1143,6 +1171,7 @@ nu $11$, vai $12$ uzvaras. Kāda var būt $n$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1192,6 +1221,7 @@ $\frac{1}{x}+\frac{1}{y}+\frac{1}{z} \leq 3$?
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1226,6 +1256,7 @@ sadalīt divās grupās tā, ka katras grupas skaitļu summa ir pirmskaitlis, ja
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1257,6 +1288,7 @@ $\sqrt{d}-\sqrt{a} \leq 1$. Pierādīt, ka $a$ ir vesela skaitļa kvadrāts.
 
 * statementConcept:TRM_PerfectSquares
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1293,6 +1325,7 @@ Punkts $P$ atrodas regulāra trijstūra $ABC$ iekšpusē. Pierādīt, ka:
 
 * questionType:A:
 * questionType:B:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -1349,6 +1382,7 @@ $x+a^{3}=\sqrt[3]{a-x}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1396,6 +1430,7 @@ trīs dažādas valodas.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
@@ -1437,6 +1472,7 @@ dalītāju, kas dod atlikumu $2$, dalot ar $3$?
 
 * statementConcept:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_DivisionWithRemainder
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1469,6 +1505,7 @@ $A,\ B,\ M,\ N,\ K$ - punkti, kas atrodas kvadrātiska režģa virsotnēs (skat.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1500,6 +1537,7 @@ $a^{2}+b^{2}+c^{2} \leq A^{2}+B^{2}+C^{2}$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1540,6 +1578,7 @@ ir mazākais iespējamais.)
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * seeAlso: LV.AMO.2016.12.5
 * topic: WeighingToFindAuthenticObject
@@ -1587,6 +1626,7 @@ $f\left(x_{1}\right) \neq f\left(x_{2}\right)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

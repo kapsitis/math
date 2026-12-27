@@ -9,6 +9,7 @@ Aritmētiskajā progresijā $a_p=q^2$, $a_q=p^2$, $p$, $q$ -- dotie naturālie s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -39,6 +40,7 @@ Krava iesaiņota vairākās kastēs. Tās svars kopā ar taru ir $13{,}5$ t. Kat
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -61,6 +63,7 @@ Trijstūrī $ABC$ dotas malas $AC=b$, $AB=c$ un zināms, ka $\angle A=2\angle B$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -83,6 +86,7 @@ Atrast un attēlot koordinātu plaknē visu to punktu kopu, kuru koordinātas ap
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -113,6 +117,7 @@ Pierādīt, ka punkti, kuros nogriežņu $AP$, $BP$, $CP$ pagarinājumi aiz punk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -142,6 +147,7 @@ Jānītim jārisina vienādojums, kuram labajā pusē ir sešu ciparu skaitlis. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -164,6 +170,7 @@ No daļas $\frac{a}{b}$ atļauts iegūt jebkuru no trim daļām $\frac{a+b}{b}$,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -199,6 +206,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -223,6 +231,7 @@ Izliekta četrstūra nogriežņu garumu summa, kuri savieno četrstūra pretējo
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -261,6 +270,7 @@ Plaknē doti pieci punkti, no kuriem nekādi trīs neatrodas uz vienas taisnes. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -287,6 +297,7 @@ Aprēķināt izteiksmes $2^{\sqrt{\log_2 3}}-3^{\sqrt{\log_3 2}}$ skaitlisko vē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -319,6 +330,7 @@ Dota kaste ar pūdercukuru, svari un $1\text{ g}$ atsvars. Kā ar vismazāko sv�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -343,6 +355,7 @@ No daļu pāra $\left(\frac{a}{b},\frac{c}{d}\right)$ ir iespējams iegūt jebku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -379,6 +392,7 @@ Vienādsānu trijstūra pamata leņķis ir $2\alpha$. Caur sānu malas viduspunk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -409,6 +423,7 @@ Vai kubu ar izmēriem $6\cdot6\cdot6$ var uzbūvēt no $27$ ķieģeļiem, kuriem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -441,6 +456,7 @@ Plaknē dotas divas vienādas riņķa līnijas ar rādiusu $R$, kas savstarpēji
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -467,6 +483,7 @@ Taisnstūra paralēlskaldnī $ABCDA_1B_1C_1D_1$ ir zināms, ka $AB=a$, $AD=b$, $
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -489,6 +506,7 @@ Atrast visus naturālos skaitļus $n$, kuriem skaitļa $2^n$ ciparu summa ir $5$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -519,6 +537,7 @@ ir lielāka par $-1$ visām $t$ vērtībām? Attēlot koordinātu plaknē atbils
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -541,6 +560,7 @@ Pierādīt nevienādību $2^{\sin x}+2^{\cos x}\ge 2^{1-\frac{1}{\sqrt{2}}}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

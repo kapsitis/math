@@ -7,6 +7,7 @@ Uzrakstiet sešus lielākos patīkamos skaitļus dilstošā kārtībā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -31,6 +32,7 @@ Istabā atrodas $5$ zēni. Katrs no tiem vai nu vienmēr runā patiesību, vai v
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -59,6 +61,7 @@ Pietiek uzrādīt vienu piemēru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -86,6 +89,7 @@ To var izdarīt, piemēram, tā, ka parādīts 45.3. zīmējumā.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -108,6 +112,7 @@ Kuba virsotnēs ierakstīti dažādi veseli pozitīvi skaitļi, kas nepārsniedz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -132,6 +137,7 @@ $$10 \cdot 11 \cdot 12 \cdot \ldots \cdot 28 \cdot 29 \cdot 30\ ?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -158,6 +164,7 @@ $2)$ noapaļojot $2a$, $4a$, $6a$ līdz veselam skaitlim, jānoapaļo uz augšu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -186,6 +193,7 @@ $$1, 2, 3, \ldots, 99, 100?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -219,6 +227,7 @@ Pietiek uzrādīt vienu piemēru.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -252,6 +261,7 @@ Vai Andris un Aivars, saskaņoti darbojoties, var noķert Jāni? (Nokāpt no cel
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -284,6 +294,7 @@ Noskaidrojiet
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -319,6 +330,7 @@ Pa apli izrakstīti $7$ skaitļi; neviens no tiem nav $0$. Pierādiet: var atras
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -367,6 +379,7 @@ Pierādiet, ka vismaz divas no šīm $10$ riņķa līnijām sakrīt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -399,6 +412,7 @@ Pierādīt: pietiek ar piecām dienām, lai katrs rūķītis būtu apciemojis ka
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -437,6 +451,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Vai var dažās rūtiņās iezīm�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -468,6 +483,7 @@ Dots, ka $a$, $b$, $c$ -- dažādi naturāli skaitļi. Kāds lielākais daudzums
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -490,6 +506,7 @@ Dots, ka $x^2+x-1=0$. Pierādīt, ka $x^4+x^3+x-1=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -542,6 +559,7 @@ Aprēķināt 45.2. zīm. atzīmēto leņķu lielumu summu.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -572,6 +590,7 @@ Konferencē piedalās $10$ cilvēki; katrs ir pazīstams ar vismaz $5$ citiem. P
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -594,6 +613,7 @@ Jānis uzzīmēja astoņstūri. Pierādiet: var atrast taisni, kura satur tieši
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -616,6 +636,7 @@ Dots, ka katram no vienādojumiem $x^2+px+q=0$ un $x^2+ax+b=0$ ir saknes. Pierā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -652,6 +673,7 @@ Trijstūra malu garumi ir $a$, $b$, $c$ ($a>b>c$); viens no trijstūra leņķiem
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -704,6 +726,7 @@ Kvadrāts sastāv no $6 \cdot 6$ rūtiņām. Kādu mazāko daudzumu tādu "stūr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -740,6 +763,7 @@ Par trisektoru sauc ierīci, kas jebkuru nogriezni ļauj sadalīt $3$ vienādās
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -774,6 +798,7 @@ $$n \cdot (13n+1) \cdot (19n+2)$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -831,6 +856,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -862,6 +888,7 @@ Daudzstūris ievilkts riņķī. Visi tā leņķi savā starpā vienādi, bet sta
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -893,6 +920,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -925,6 +953,7 @@ Rindā nostādīti $10$ zēni un $10$ meitenes. Divus bērnus var mainīt vietā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveExistence
@@ -953,6 +982,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -991,6 +1021,7 @@ Dots, ka $a$ un $b$ -- naturāli skaitļi un gan $3a+4b$, gan $2a+3b$ dalās ar 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1015,6 +1046,7 @@ Uz tāfeles uzrakstīja $2$ naturālus skaitļus (varbūt vienādus). Pēc tam r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1054,6 +1086,7 @@ Uzzīmēt kaut vienu $9$-stūri ar īpašību: katra no $9$ taisnēm, kas satur 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1080,6 +1113,7 @@ Divas riņķa līnijas krustojas punktos $M$ un $N$. Uz vienas no tām ārpus ot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1112,6 +1146,7 @@ Kādā valstī ir $n$ pilsētas ($n \ge 2$). Katras divas no tām savieno tieši
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1149,6 +1184,7 @@ $$\operatorname{ctg} x < \sin x < \cos x < \operatorname{tg} x \ ?$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1177,6 +1213,7 @@ dalās ar $45$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1203,6 +1240,7 @@ Divas riņķa līnijas krustojas punktos $M$ un $N$. Tām novilktas kopējas ār
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1231,6 +1269,7 @@ Kuba šķautnes garums ir $1$. Tā iekšpusē atrodas $9$ figūras, kuru tilpumu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1259,6 +1298,7 @@ Pierādīt: vismaz ar vienas kompānijas aviolīnijām (neizmantojot otras pakal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

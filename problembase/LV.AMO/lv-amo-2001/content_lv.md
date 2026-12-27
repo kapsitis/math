@@ -5,6 +5,7 @@ Andrim ir daži ozola klucīši, daži liepas klucīši, daži dzelzs klucīši 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -35,6 +36,7 @@ Pareizā vienādībā $4 \cdot 4=16$ var katru ciparu izmainīt tieši par $1$ u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -62,6 +64,7 @@ Trīsdesmit zēni nostājušies taisnstūrī piecās rindās un sešās kolonnā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -96,6 +99,7 @@ Ir $8$ kartiņas. Uz katras no tām uzrakstīts naturāls skaitlis no $1$ līdz 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -124,6 +128,7 @@ Kvadrāts sastāv no $6 \times 6$ vienādām kvadrātiskām rūtiņām. Dažās 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -150,6 +155,7 @@ Kuri piecciparu skaitļi apmierina īpašību: katrs cipars (izņemot pēdējo) 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -182,6 +188,7 @@ Sauksim naturālu skaitli par īpašu, ja tas dalās ar visu to savu ciparu reiz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -211,6 +218,7 @@ Kvadrāts sastāv no $5 \times 5$ vienādām kvadrātiskām rūtiņām. Tas sagr
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -241,6 +249,7 @@ Uz tāfeles uzrakstīts skaitlis $123$. Andris un Pēteris pēc kārtas izdara p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -263,6 +272,7 @@ Autobusā brauca $60$ skolēni. Lai kurus $10$ skolēnus no tiem izvēlētos, vi
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -289,6 +299,7 @@ Dots, ka $a$, $b$, $c$, $d$ - naturāli skaitļi, $ab=cd$. Pierādīt, ka skaitl
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -319,6 +330,7 @@ Naturālu skaitli sauc par simetrisku, ja tā pēdējais cipars nav $0$ un, uzra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -352,6 +364,7 @@ Trijstūrī $ABC$ zināms, ka $AB=2\text{ cm}$, $AC=3\text{ cm}$, $\angle BAC=60
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -378,6 +391,7 @@ Uz riņķa līnijas atzīmēti $6$ dažādi punkti $A$; $B$; $C$; $D$; $E$; $F$ 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -404,6 +418,7 @@ Uz pieņemšanu pie Šerloka Holmsa atnācis Puaro un vēl $99$ citi viesi; Holm
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -430,6 +445,7 @@ Dots, ka $a+b+c=0$ un $x+y+z=0$. Pierādīt, ka $x^2bc+y^2ac+z^2ab\leq 0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -454,6 +470,7 @@ $$\begin{aligned}x^2bc+y^2ac+z^2ab&=x^2b(-a-b)+y^2a(-a-b)+(-x-y)^2ab=\\&=-x^2ab-
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -478,6 +495,7 @@ Andrim vajadzēja sareizināt divus trīsciparu skaitļus. Izklaidības pēc vi�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -510,6 +528,7 @@ Riņķa līnija ar $2000$ punktiem sadalīta $2000$ vienādos lokos. Puse no dal
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -538,6 +557,7 @@ Ap apaļu galdu sēž $n$ cilvēki. Katram no viņiem starp klātesošajiem ir t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -573,6 +593,7 @@ $$\begin{cases} x^2+y=1, \\ x+y^2=1. \end{cases}$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -605,6 +626,7 @@ Pierādīt: katru izliektu četrstūri var sagriezt $5$ daļās, no kurām iesp�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -629,6 +651,7 @@ Vai eksistē četrstūris ar īpašību: **jebkuru** tā virsotni var pārvietot
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -651,6 +674,7 @@ Dots, ka $x$, $y$, $z$ - naturāli skaitļi un katrs no skaitļiem $xy-z$, $xz-y
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -677,6 +701,7 @@ Matemātikas pulciņā piedalās $8$ skolēni. Uz mājām tika uzdoti $8$ uzdevu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -699,6 +724,7 @@ Dots, ka $x^2+y^2=1$, $x>0$ un $y>0$. Kādas vērtības var pieņemt reizinājum
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -741,6 +767,7 @@ Piecstaru zvaigzne izveidota no $5$ taisnes nogriežņiem, kas krustojas (skat. 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -770,6 +797,7 @@ Kāds ir mazākais pirmskaitlis $p$, kuram nevar atrast tādus nenegatīvus vese
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -798,6 +826,7 @@ Doti $n$ kvadrāti ar izmēriem $2 \times 2$ un $n$ taisnstūri ar izmēriem $1 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -825,6 +854,7 @@ Pierādīt, ka starp izspēlētajām spēlēm var izvēlēties tādas sešas, ku
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -849,6 +879,7 @@ Apzīmēsim $f(x)=ax^2+bx+c$. Ir zināms, ka $f(1)<0$; $f(2)>2$; $f(3)<4$. Vai s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -877,6 +908,7 @@ Paralelograma $ABCD$ iekšpusē atrodas punkts $M$. Ir zināms, ka $\angle AMB+\
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -907,6 +939,7 @@ Kāds var būt virknes pirmais elements, ja neviens tās elements nav naturāla 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -939,6 +972,7 @@ Dots, ka nenegatīvu skaitļu $x_1$, $x_2$, $\ldots$, $x_n$ summa ir $1$. Atrast
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal
@@ -969,6 +1003,7 @@ Pierādīt, ka agri vai vēlu visas monētas vienlaicīgi atradīsies vienā tra
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -997,6 +1032,7 @@ Dots, ka $0 \leq x \leq \pi$. Pierādīt, ka $\cos(\sin x) \geq \cos x$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1019,6 +1055,7 @@ Atrisināt naturālos skaitļos vienādojumu $(2a+b)(2b+a)=2^c$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1051,6 +1088,7 @@ Aplūkojam skaitļus $\frac{1}{2};\ \frac{1}{3};\ \frac{1}{4};\ \ldots;\ \frac{1
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1085,6 +1123,7 @@ Izliektam daudzskaldnim ir $100$ šķautnes. Kādu lielāko šķautņu skaitu va
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1121,6 +1160,7 @@ Līdzīgā veidā no otrās rindas iegūst trešo, no trešās - ceturto, utt.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindOptimal

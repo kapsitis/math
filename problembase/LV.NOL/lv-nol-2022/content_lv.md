@@ -6,6 +6,7 @@ sadalīts ne vairāk kā $3$ daļās?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_RationalNumbers,TRM_ArithmeticMean,TRM_NumberPartitions
 * _readingDifficulty: low
@@ -43,6 +44,7 @@ trīs citi cipari?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -76,6 +78,7 @@ pretējās virsotnes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_LatticeGrid,TRM_QuadrilateralFamilies,TRM_GCD,TRM_CoprimeIntegers
 * _readingDifficulty: low
@@ -112,6 +115,7 @@ $x$ un $y$, ja zināms, ka skaitlis $4x7yx3y31x$ dalās ar $45$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_CoprimeIntegers
 * _readingDifficulty: low
@@ -161,6 +165,7 @@ klases biedri nav atsūtīujši vienādu skaitu jauno ziņu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -197,6 +202,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_TotalOrder,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -237,6 +243,7 @@ citi cipari?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DigitRepresentation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -269,6 +276,7 @@ $Piezīme.$ Taisnstūra diagonāle ir nogrieznis, kas savieno taisnstūra pretē
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_LatticeGrid,TRM_GCD,TRM_CoprimeIntegers,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -306,6 +314,7 @@ procentu atlaidi piešķīra, ja zināms, ka tā nepārsniedz $50 \%$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DivisorsSet,TRM_RationalNumbers
 * _readingDifficulty: medium
@@ -348,6 +357,7 @@ noskaidrot, kurā paraugā ir vīruss?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet,TRM_SetPartition
 * _readingDifficulty: medium
@@ -392,6 +402,7 @@ Aprēķināt laukumu četrstūrim, kuru ierobežo taisnes
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom,Alg
 * solutionConcept:1:TRM_CoordinatePlane,TRM_LinearFunction,TRM_PointLineSegmentRay,TRM_Triangle,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
@@ -429,6 +440,7 @@ Vai visi naturāli skaitļi, kuru ciparu summa dalās ar $27$ , arī paši dalā
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_Counterexample,TRM_DigitRepresentation
 * _readingDifficulty: low
@@ -459,6 +471,7 @@ $MA+MB+MC > \frac{1}{2} P_{ABC}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay
 * _readingDifficulty: low
@@ -507,6 +520,7 @@ var nokļūt jebkurā citā stāvā bez pārkāpšanas citā liftā?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_GraphConcept,TRM_ConnectedGraph,TRM_FiniteSet
 * _readingDifficulty: medium
@@ -542,6 +556,7 @@ pavisam tika izspēlētas? Kas uzvarēja un kas zaudēja septītajā spēlē?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * method:1:MTH_Counting
 * solutionConcept:1:TRM_StateSpaceProcess,TRM_FiniteSequenceArrangement
@@ -579,6 +594,7 @@ lielāks?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization
 * _readingDifficulty: low
@@ -617,6 +633,7 @@ Vai no taisnstūra ar izmēriem $6 \times 12$ rūtiņas var izgriezt astoņas
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * subdomain:DOM_GridCut
 * solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Polygon
@@ -649,6 +666,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādīt, ka $3AC>AB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
@@ -684,6 +702,7 @@ Vai piecu secīgu veselu skaitļu summa var būt **(A)** $2022$, **(B)** $2025$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: low
@@ -724,6 +743,7 @@ vienmēr var uzvarēt!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb,NT
 * solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_SetPartition,TRM_GamePosition
 * _readingDifficulty: medium
@@ -762,6 +782,7 @@ vismaz viena vesela sakne?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_WholeIntegers,TRM_PolynomialAndRoots,TRM_VariableExpression
 * _readingDifficulty: low
@@ -809,6 +830,7 @@ laukums ir $60$ ?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Polygon,TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -842,6 +864,7 @@ krustojas punktā $A$. Aprēķināt $\sphericalangle RAO$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Geom
 * solutionConcept:1:TRM_Angle,TRM_PointLineSegmentRay,TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: low
@@ -882,6 +905,7 @@ dalās ar $12^{4}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_EvenOddParity,TRM_MultiplesSet
 * _readingDifficulty: low
@@ -926,6 +950,7 @@ rūtiņās, kurām ir kopīga mala, ierakstīto skaitļu starpība nepārsniedz
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain: Comb
 * solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_PositiveIntegers
 * _readingDifficulty: low
@@ -970,6 +995,7 @@ taisnei, kas iet caur punktu $C$ paralēli taisnei $AB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1023,6 +1049,7 @@ Atrisināt reālos skaitļos vienādojumu $x^{3}-4 x^{2}+8=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1067,6 +1094,7 @@ ir paralelograms.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1109,6 +1137,7 @@ $m$, ka izpildās $k^{2}=24m+1$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1159,6 +1188,7 @@ skaits attiecīgajā izteiksmē?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence,QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1217,6 +1247,7 @@ $\overrightarrow{PA}+\overrightarrow{PC}=\overrightarrow{PB}+\overrightarrow{PD}
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1249,6 +1280,7 @@ Atrisināt reālos skaitļos vienādojumu $x^{4}-4=3\left(x^{3}+x^{2}+x\right)$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1305,6 +1337,7 @@ punktā $E$. Pierādīt, ka $S_{ABE} \cdot S_{ABCD}=S_{ABC}^{2}$ !
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1349,6 +1382,7 @@ $x^{5}+y^{5}$ dalās ar $25$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1386,6 +1420,7 @@ par $11$ .
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1430,6 +1465,7 @@ tests ir ieskaitīts. Kāda ir varbūtība, ka tests tiks ieskaitīts, atbildes 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1474,6 +1510,7 @@ Atrisināt reālos skaitļos vienādojumu $4x^{4}-11x^{2}+9x-2=0$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1526,6 +1563,7 @@ krustpunkts atrodas uz trijstūrim $ADE$ apvilktās riņķa līnijas.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1567,6 +1605,7 @@ Pierādīt, ka $p^{4}-1$ dalās ar $240$ katram pirmskaitlim $p \geq 7$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1647,6 +1686,7 @@ izdarīt gājienu. Kurš spēlētājs - Karlsons vai Brālītis - vienmēr var u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1

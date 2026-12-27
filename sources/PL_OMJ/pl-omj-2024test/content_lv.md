@@ -11,7 +11,8 @@ Kāda produkta sākotnējo cenu pazemināja par $50\%$, bet pēc tam jauno cenu 
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -33,7 +34,8 @@ Skaitlis $20^1\cdot20^2\cdot20^3$ ir vienāds ar
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -60,7 +62,8 @@ Katrs kāda $9$-ciparu skaitļa $n$ cipars ir $2$ vai $5$. No tā izriet, ka ska
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -86,7 +89,8 @@ Skaitlis $\sqrt{2}+\sqrt{3}$ ir
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -108,7 +112,8 @@ Eksistē piecstūris, ko pa diagonāli var sagriezt divos daudzstūros, kuri
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -148,7 +153,8 @@ Eksistē četri pēc kārtas sekojoši veseli skaitļi, kuru summa dalās ar
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -178,7 +184,8 @@ Eksistē reāli skaitļi $a$, $b$, $c$, kas apmierina nosacījumu $a<b<c$ un kur
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -205,7 +212,8 @@ Katru pozitīvu nepāra skaitli var izteikt kā
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -231,7 +239,8 @@ Reālie skaitļi $x$ un $y$ apmierina nosacījumu $x-y\geqslant x^2$. No tā izr
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -257,7 +266,8 @@ Eksistē taisnleņķa trijstūris, kurā visu malu garumi ir veseli skaitļi un 
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -283,7 +293,8 @@ Punkts $P$ atrodas taisnleņķa trijstūra $ABC$ iekšpusē, turklāt $\angle AC
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -324,7 +335,8 @@ Tabula ar izmēriem $4\times4$ sastāv no kvadrātveida rūtiņām ar malu $1$. 
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -362,7 +374,8 @@ No jebkuriem pieciem pozitīviem veseliem skaitļiem var izvēlēties
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -408,7 +421,8 @@ Katrs pozitīvs vesels skaitlis ir nokrāsots vai nu sarkanā, vai zilā krāsā
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -434,7 +448,8 @@ Punkti $D$ un $E$ atrodas attiecīgi uz trijstūra $ABC$ malām $BC$ un $AC$, tu
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

@@ -11,6 +11,7 @@ pirmais cipars par $1$ mazāks nekā visu citu ciparu summa.
 
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DecimalNotationDigits
@@ -50,6 +51,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 <small>
 
 * questionType:QTY_ConstructProcedure
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:1:MTH_ProcedureCaseSearch
@@ -101,6 +103,7 @@ mazākais iespējamais).
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridReorder
 * subdomain:DOM_GridCut
@@ -138,6 +141,7 @@ ne ar vienu citu naturālu skaitli kā $1$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:GraphColoringAndLabeling
 * subdomain:DOM_CombinatorialStructures
@@ -176,6 +180,7 @@ trešās krāsas lodīti. **(A)** Vai var panākt, lai kastē paliek tikai viena
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantPeriodic
 * subdomain:DOM_CombinatorialAlgorithms
@@ -216,6 +221,7 @@ pulkst. $12^{00}$ abi pulksteņi atkal rādīs pareizu laiku?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:GcdAndLcm
@@ -253,6 +259,7 @@ otrā. Vai to var izdarīt, ja **(A)** $n=5$, **(B)** $n=7$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
 * subdomain:DOM_GridCut
@@ -296,6 +303,7 @@ pēdējo, būtu vienāds ar savu abu kaimiņu summu vai starpību?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb,Alg
 * subdomain:DOM_CombinatorialStructures
 * method:1:MTH_ProcedureCaseSearch
@@ -332,6 +340,7 @@ un cik punktus viņi ieguva?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * topic:GraphVertexDegree
 * subdomain:DOM_Graphs
@@ -394,6 +403,7 @@ svēršanām var noteikt katra atsvara masu?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:1:MTH_ProcedureCaseSearch
@@ -440,6 +450,7 @@ Dots, ka $|x+y|+|x-y|=10$. Kāda ir lielākā iespējamā $x$ vērtība?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MultivariableEquations
 * topic:CaseAnalysis
@@ -478,6 +489,7 @@ kā minēts iepriekš?
 <small>
 
 * questionType:QTY_Decide,QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
 * topic:CuttingShapesSpecial
@@ -525,6 +537,7 @@ Parādiet, kā tas, kas izdara pirmo gājienu, var uzvarēt.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumericGamesAndAlgorithms
 * method:1:MTH_ProcedureGameStrategy
@@ -566,6 +579,7 @@ Pierādiet, ka $EE_{1} \perp BC$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Polygons
 * topic:TrianglesIsosceles
@@ -604,6 +618,7 @@ var būt $0$, ja **(A)** $n=8$, **(B)** $n=9$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_InvariantMonovariant,MTH_InvariantFixed
 * subdomain:DOM_CombinatorialAlgorithms
@@ -651,6 +666,7 @@ $x_{0},\ x_{1},\ x_{2}$ un $x_{3}$, nelietojot kvadrātsaknes zīmi.
 <small>
 
 * questionType:QTY_ConstructExample
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Equations
 * topic:VietaFormulas
@@ -691,6 +707,7 @@ vajadzēja iegūt. Kādu sešciparu skaitli Andris uzrakstīja?
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:NotationShift
@@ -729,6 +746,7 @@ dalītājs būtu $1$?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_NumberRepresentation
 * topic:GcdAndLcm
@@ -770,6 +788,7 @@ kopgarumu. (Tika novilktas **tikai** līnijas, kas dala kvadrātus taisnstūros.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_GridCut
 * topic:PolygonPerimeter
@@ -811,6 +830,7 @@ Vai tas iespējams, ja **(A)** $n=3$, **(B)** $n=4$, **(C)** $n=2003$?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:StandardIdentities
@@ -854,6 +874,7 @@ divas dažādas saknes.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * solutionConcept:1:TRM_QuadraticEquation,TRM_PositiveAndNegative,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
@@ -886,6 +907,7 @@ $8$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:DoubleCounting
@@ -929,6 +951,7 @@ $\left(p_{1}-1\right)\left(p_{2}-1\right) \ldots \left(p_{n}-1\right)$.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_PrimeFactors
 * topic:DivisibilityProperties
@@ -973,6 +996,7 @@ $\sphericalangle BAC=2 \sphericalangle CBA$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:BisectorDividingArcInTwo,TriangleCongruence
@@ -1019,6 +1043,7 @@ Kurš uzvar, pareizi spēlējot, ja **(A)** $k=8$, **(B)** $k=64$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * topic:GameInvariant
@@ -1064,6 +1089,7 @@ Vai noteikti $x+\frac{4}{x}>y+\frac{4}{y}$, ja
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_Inequalities
 * topic:InequalitiesEquivalentTransformations
@@ -1096,6 +1122,7 @@ līdzīgi savā starpā.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:CircleInscribedAngles
@@ -1139,6 +1166,7 @@ skaitļu kvadrāti.
 
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_PrimeFactors
 * method:1:MTH_ContradictionNonexistence
@@ -1175,6 +1203,7 @@ Cik dažādi skolēnu izvietojumi iespējami pēc pārkārtošanās?
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CountingObjects
 * topic:LinearRecurrencesVariable
@@ -1216,6 +1245,7 @@ $m+n \geq 3$).
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * _questionType: QTY_FindAll
@@ -1266,6 +1296,7 @@ Kāda ir lielākā iespējamā $z$ vērtība?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * subdomain:DOM_MultivariableEquations
 * topic:ModulusFunctionProperties
@@ -1296,6 +1327,7 @@ Pierādiet, ka taisne $AZ$ dala nogriezni $XB$ uz pusēm.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * subdomain:DOM_CirclesAndRelatedAngles
 * topic:CircleInscribedAngles
@@ -1329,6 +1361,7 @@ Vai eksistē tāds naturāls skaitlis $n$, ka $6^{n}-1$ dalās ar $4^{n}-1$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:
@@ -1361,6 +1394,7 @@ vienlaicīgi izpildītos divas prasības:
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_CombinatorialCounterexamples
 * method:1:MTH_InterpretationGeometric
@@ -1403,6 +1437,7 @@ pārējām zaudējusi vismaz vienai no izvēlētajām $n$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:1:MTH_ExtremalElement
@@ -1448,6 +1483,7 @@ ar veselu skaitu centimetru.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1484,6 +1520,7 @@ dalītāju, kas dod atlikumu $2$, dalot ar $3$?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1515,6 +1552,7 @@ viduspunkts. Pierādīt, ka $\sphericalangle MKN=90^{\circ}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1553,6 +1591,7 @@ $y+z=u^{2},\ z+u=v^{2},\ u+v=x^{2},\ v+x=y^{2}$ pozitīvos skaitļos.
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1590,6 +1629,7 @@ Kādu lielāko summu $S$ var sasniegt spēlētājs $A$?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1

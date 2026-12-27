@@ -6,6 +6,7 @@ vesels skaitlis?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindAll
@@ -40,6 +41,7 @@ vidējais aritmētiskais.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerConditions
 * subdomain: DOM_SystemsOfInequalities
@@ -103,6 +105,7 @@ staru $OB$ punktā $T$. Pierādīt, ka $QT$ ir $\sphericalangle RQA$ bisektrise!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -146,6 +149,7 @@ $a, b, c, d$, ka vienlaicīgi izpildās šādi nosacījumi:
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_DecideExistence
@@ -190,6 +194,7 @@ kuru izmēri ir $1 \times 1 \times 8$ ?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType: QTY_DecideExistence
@@ -223,6 +228,7 @@ pozitīvi dalītāji!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveExistence
@@ -260,6 +266,7 @@ Zināms, ka $x^{2}+y^{2}+xy=3$. Kāda var būt $x+y$ vērtība?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindAll
@@ -334,6 +341,7 @@ $\sphericalangle AEC+\sphericalangle FBG=180^{\circ}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -374,6 +382,7 @@ Pierādīt, ka neviens šīs virknes loceklis nedalās ar $17$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveUniversal
@@ -437,6 +446,7 @@ kopējo masu?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_CombinatorialAlgorithms
 * seeAlso: LV.AMO.2003.6.5
@@ -480,6 +490,7 @@ $m$ vērtībām funkcija ir augoša intervālā $(1; 2)$ ?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_RealFunctions
 * _questionType: QTY_FindAll
@@ -546,6 +557,7 @@ nepārsniedz $x$. Piemēram, $[3,1]=3,[17]=17$, $[6,99]=6$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ProveUniversal
@@ -604,6 +616,7 @@ $ABC, BCD, CDA, DAB$ ievilkto riņķa līniju centri ir taisnstūra virsotnes!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Locus
 * _questionType: QTY_ProveUniversal
@@ -660,6 +673,7 @@ saknes ir **a)** veseli skaitļi, **b)** racionāli skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerPolynomials
 * _questionType: QTY_DecideExistence
@@ -741,6 +755,7 @@ izvēlētajā rindā, vai izvēlētajā kolonnā (vai abās).
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_CombinatorialStructures
@@ -788,6 +803,7 @@ naturāls skaitlis?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_DecideUniversal
@@ -819,6 +835,7 @@ vislielāko un vismazāko vērtību, ja $1 \leq x, y, z \leq 2020$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Extremes
 * _questionType: QTY_FindOptimal
@@ -884,6 +901,7 @@ $AB^{2}=2CD^{2}$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Quadrilaterals
 * _questionType: QTY_ProveUniversal
@@ -930,6 +948,7 @@ ka visas šīs saknes ir **a)** veseli skaitļi, **b)** racionāli skaitļi?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_IntegerPolynomials
 * _questionType: QTY_DecideExistence
@@ -1020,6 +1039,7 @@ pilsētām, katrā iegriežoties tieši vienu reizi!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _subdomain: DOM_Graphs
 * _questionType: QTY_ProveExistence

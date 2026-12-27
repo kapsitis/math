@@ -5,6 +5,7 @@ Divu naturālu skaitļu summa ir $1001$. Vai to reizinājums var būt $8991$?
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -32,6 +33,7 @@ Zvaigznīšu vietā (skat. 1. zīm.) ierakstīt pa vienam burtam $a$, $b$, $c$ t
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -54,6 +56,7 @@ Cik no $1$ līdz $1998$ ieskaitot ir tādu naturālu skaitļu, kuru ciparu summa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -87,6 +90,7 @@ Kvadrāts sastāv no $4\cdot 4$ rūtiņām. Skudra rāpo pa kvadrātu, katrā r�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -121,6 +125,7 @@ ja rūtiņas malas garums ir $1$? Kāsīši drīkst krustoties, bet nedrīkst da
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -144,6 +149,7 @@ Ar cik nullēm beidzas visu nepāra skaitļu reizinājums no $1$ līdz $25$ iesk
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -173,6 +179,7 @@ Kuba katra skaldne sadalīta $4$ vienādās kvadrātiskās rūtiņās. Vai kuba 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -195,6 +202,7 @@ Rīmu ciemā dzīvo $7$ rīmas. Pirmais no tiem var apēst milzu torti $3$ dien�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -230,6 +238,7 @@ viņi 1 dienā apēstu tikai $19/20 = 0.95$ no tortes.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -253,6 +262,7 @@ Vai vairāk ir sešciparu pāra skaitļu ar ciparu summu $45$, vai sešciparu ne
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -275,6 +285,7 @@ Dots, ka $a$, $b$, $c$, $d$ - naturāli skaitļi. Vai skaitlis $(6 \cdot a+1)(6 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -309,6 +320,7 @@ kura kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi? Atrisināt uzdev
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -359,6 +371,7 @@ Ievietot izteiksmē $1:2:3:4:5:6:7:8:9:10$ iekavas tā, lai izteiksmes vērtība
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -381,6 +394,7 @@ Uzzīmētas divas lauztas līnijas; katra no tām sastāv no četriem posmiem. C
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -407,6 +421,7 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. Dažās rūtiņās jānovieto pa p
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -429,6 +444,7 @@ Dots, ka $a+b+c=0$ un $a \ne 0$. Pierādīt, ka vienādojumam $a \cdot x^2+b \cd
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -451,6 +467,7 @@ No cipariem $1,2,\ldots,9$ izveidot vairāku naturālu skaitļu decimālos piera
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -473,6 +490,7 @@ Trijstūra $ABC$ iekšpusē atrodas punkts $O$. Zināms, ka visi trijstūri $AOB
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -495,6 +513,7 @@ Pasaku meža rūķīši gada laikā sarīkoja $38$ sapulces. Katrā sapulcē pie
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -517,6 +536,7 @@ Taisnstūris ar izmēriem $6 \times 8$ sadalīts vienādās kvadrātiskās rūti
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -539,6 +559,7 @@ Vai var izvietot naturālos skaitļus no $1$ līdz $11$ (katru vienu reizi) pa r
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -561,6 +582,7 @@ Kvadrātvienādojuma $x^2+px+q=0$ saknes ir $D$ un $1-D$ ($D$ - šī vienādojum
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -583,6 +605,7 @@ Punkts $M$ ir paralelograma $ABCD$ malas $AD$ viduspunkts. Punkts $K$ ir tā per
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -605,6 +628,7 @@ Kvadrāts sastāv no $7 \times 7$ rūtiņām. Kādu mazāko rūtiņu daudzumu j�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -637,6 +661,7 @@ tā, lai izpildītos īpašība: ja $a$ atrodas pa kreisi no $b$, bet $b$ - pa k
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -665,6 +690,7 @@ Trīsciparu skaitlī ciparus pārlika citā kārtībā. Vai iegūtā un sākotn�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -688,6 +714,7 @@ Uz šaurleņķu trijstūra $ABC$ malām kā pamatiem ārpus $ABC$ konstruēti re
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -712,6 +739,7 @@ $$(x^2+x+1)^3+(x^2-2x-2)^3=(2x^2-x-1)^3.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -734,6 +762,7 @@ Taisnstūris sastāv no $5 \times 41$ rūtiņām. Katra rūtiņa nokrāsota meln
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -760,6 +789,7 @@ Vai $n$-stūra virsotnēs var ierakstīt naturālus skaitļus, kas nepārsniedz 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -783,6 +813,7 @@ Dots, ka $n$ - naturāls skaitlis un skaitļa $5^n$ ciparu summa ir $8$. Atrast 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -811,6 +842,7 @@ $$x^2-y=\sqrt{x-y}-\frac{1}{2};$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
@@ -836,6 +868,7 @@ Pierādīt, ka $\angle BAK=\angle ACB$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -860,6 +893,7 @@ ja skaitļi $x$ un $y$ pieder dažādām daļām, tad skaitlis $x+y+xy$ neatroda
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -888,6 +922,7 @@ Cik dažādos veidos var sarīkot paaugstināšanu dienesta pakāpē un ordeņa 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -913,6 +948,7 @@ $$x^2+y^2=z^2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -937,6 +973,7 @@ $$1<\frac{a}{d+a+b}+\frac{b}{a+b+c}+\frac{c}{b+c+d}+\frac{d}{c+d+a}<2.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -959,6 +996,7 @@ Izliekta četrstūra $ABCD$ diagonāles krustojas punktā $S$, pie tam $AS=DS$ u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -993,6 +1031,7 @@ Vai, izpildot šādus gājienus, var panākt, lai
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1018,6 +1057,7 @@ Atrodiet šo lielāko nepāra dalītāju summu!
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

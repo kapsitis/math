@@ -11,7 +11,8 @@ Katrā no trim gadiem — 2018., 2019. un 2020. — Antonija kunga alga būs par
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -44,7 +45,8 @@ Eksistē kvadrāts, kurā diagonāle ir garāka par malu tieši par
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -70,7 +72,8 @@ Reālie skaitļi $x$, $y$ ir atšķirīgi no $0$ un apmierina nosacījumu $2x=3y
 <small>
 
 * answer:N,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -96,7 +99,8 @@ Vismaz $5$ taisnstūra paralēlskaldņa $\mathcal{P}$ šķautņu garums ir $1$. 
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -120,7 +124,8 @@ Pozitīvo nepāra skaitļu, kas mazāki nekā $2^{2018}$, skaits ir
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -144,7 +149,8 @@ Eksistē trijstūris, kurā kādu divu iekšējo leņķu lielumu starpība ir
 <small>
 
 * answer:T,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -170,7 +176,8 @@ Naturāls skaitlis $a$ ir divciparu, bet naturāls skaitlis $b$ ir trīsciparu. 
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -194,7 +201,8 @@ Eksistē pirmskaitlis $p>13$ ar īpašību, ka katrs skaitļa $p$ cipars ir
 <small>
 
 * answer:N,T,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -220,7 +228,8 @@ Skaitļi $a$, $b$, $c$ ir kāda trijstūra malu garumi. No tā izriet, ka eksist
 <small>
 
 * answer:T,N,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -259,7 +268,8 @@ Katra no diviem kāda trijstūra augstumiem garums ir lielāks nekā $1$. No tā
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -311,7 +321,8 @@ Skaitlis $x$ ir racionāls, bet skaitlis $y$ ir iracionāls. No tā izriet, ka
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -337,7 +348,8 @@ Pozitīvs vesels skaitlis $n$ dalās ar katru no šiem deviņiem skaitļiem: $1,
 <small>
 
 * answer:T,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -361,7 +373,8 @@ Regulāru sešstūri sadalīja sešos vienādos izliektos daudzstūros. No tā i
 <small>
 
 * answer:N,N,N
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -403,7 +416,8 @@ Katru taisnes punktu nokrāsoja sarkanā vai zilā krāsā tā, ka katram šajā
 <small>
 
 * answer:N,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideUniversal
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 
@@ -433,7 +447,8 @@ Kubu ar šķautni $1$ var tā šķelt ar plakni, lai šķēlumā iegūtu taisnst
 <small>
 
 * answer:T,T,T
-* questionType:ShortAnswer
+* questionType:QTY_DecideExistence
+* responseFormat:RSP_AnswerYesNo,RSP_AnswerYesNo,RSP_AnswerYesNo
 
 </small>
 

@@ -9,7 +9,8 @@ $$
 <small>
 
 * answer:22
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -31,7 +32,8 @@ Pieņemsim, ka $a$, $b$, $c$, $d$ un $e$ ir tādi dažādi naturāli skaitļi, k
 <small>
 
 * answer:33
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -53,8 +55,10 @@ Komandā ir 4 spēlētāji, kuru vidējais vecums ir 25 gadi. Ja komandas jaunā
 
 <small>
 
-* answer:23 gadi
-* questionType:ShortAnswer
+* answer:23
+* answerUnit:gadi
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -70,7 +74,8 @@ Cik pavisam ir tādu ciparu pāru $(x, y)$, kuriem sešciparu skaitlis $\overlin
 <small>
 
 * answer:7
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -85,8 +90,10 @@ Uz kvadrāta $ABCD$ malas $CD$ izvēlas punktu $E$ tā, ka lauztās līnijas $AD
 
 <small>
 
-* answer:225 cm^2
-* questionType:ShortAnswer
+* answer:225
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -107,8 +114,10 @@ Zīmējumā ir trīs vienādsānu trijstūri. Katra trijstūra virsotnes leņķi
 
 <small>
 
-* answer:20°
-* questionType:ShortAnswer
+* answer:20
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -131,8 +140,10 @@ Uz papīra lapas, kas sadalīta vienādos taisnstūros, uzraksta ciparus 4, 6 un
 
 <small>
 
-* answer:9,5 cm
-* questionType:ShortAnswer
+* answer:9.5
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -152,7 +163,8 @@ $$
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -172,7 +184,8 @@ Cik ir dažādu iespēju skaitlī 2025 aizstāt vienu ciparu ar kādu citu cipar
 <small>
 
 * answer:26
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -187,8 +200,10 @@ Komandā ir trīs spēlētāji, kuru vecumi attiecas kā $4:5:6$. Šo spēlētā
 
 <small>
 
-* answer:24 gadi
-* questionType:ShortAnswer
+* answer:24
+* answerUnit:gadi
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -204,7 +219,8 @@ Mainīgo $a$, $b$ un $c$ vērtības ir tādi dažādi naturāli skaitļi, ka ir 
 <small>
 
 * answer:19
-* questionType:ShortAnswer
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -225,8 +241,10 @@ Taisnstūra $ABCD$ perimetrs ir 60 cm. Uz garākās malas $CD$ izvēlas tādu pu
 
 <small>
 
-* answer:$161\ \text{cm}^2$
-* questionType:ShortAnswer
+* answer:161
+* answerUnit:cm^2
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -245,8 +263,10 @@ Uz riņķa līnijas ar centru $K$ izvēlas punktus $A$, $B$ un $C$ šādā secī
 
 <small>
 
-* answer:$80^\circ$
-* questionType:ShortAnswer
+* answer:80
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -269,8 +289,10 @@ Uz papīra lapas, kas sadalīta vienādos taisnstūros, uzraksta skaitļus 27 un
 
 <small>
 
-* answer:40,5 cm
-* questionType:ShortAnswer
+* answer:40.5
+* answerUnit:cm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -289,7 +311,8 @@ $$
 <small>
 
 * answer:20
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -307,7 +330,8 @@ Reizinājumu $1\cdot2\cdot3\cdot4\cdot5\cdot6\cdot7\cdot8\cdot9\cdot10$ izdala a
 <small>
 
 * answer:2
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -328,8 +352,10 @@ Komandā ir pieci spēlētāji, kuru vecumi visi ir dažādi. Divu jaunāko spē
 
 <small>
 
-* answer:30 gadi
-* questionType:ShortAnswer
+* answer:30
+* answerUnit:gadi
+* questionType:QTY_FindOptimal
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -353,7 +379,8 @@ Skaitlī $2025$ ir tieši divi cipari $2$, pārējie cipari ir dažādi. Cik ir 
 <small>
 
 * answer:28
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -374,8 +401,10 @@ Vienādsānu trijstūrī $ABC$ ar pamatu $AB$ novilkta bisektrise $AD$. Zināms,
 
 <small>
 
-* answer:100°
-* questionType:ShortAnswer
+* answer:100
+* answerUnit:°
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 
@@ -399,7 +428,8 @@ Divas vienādas riņķa līnijas ar rādiusu $5$ cm krustojas punktos $A$ un $B$
 <small>
 
 * answer:54° jeb $\frac{3}{10}\pi$
-* questionType:ShortAnswer
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerOpen
 
 </small>
 
@@ -420,8 +450,10 @@ Uz papīra lapas, kas sadalīta vienādos taisnstūros, uzraksta skaitli $973$, 
 
 <small>
 
-* answer:417 mm
-* questionType:ShortAnswer
+* answer:417
+* answerUnit:mm
+* questionType:QTY_FindValue
+* responseFormat:RSP_AnswerNumeric
 
 </small>
 

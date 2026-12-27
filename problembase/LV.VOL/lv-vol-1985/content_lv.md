@@ -8,6 +8,7 @@ Atbildi centieties pierakstīt parastajā decimālajā pierakstā, neizmantojot 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -36,6 +37,7 @@ Atbilde: $x=1985$.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -66,6 +68,7 @@ Trijstūrī $\triangle ABC$ novilkti nogriežņi $AM$ un $CN$, kas krustojas pun
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindValue
@@ -114,6 +117,7 @@ Doti $1985$ dažādi akmeņi, kuru svars ir $1\ \mathrm{kg}$, $2\ \mathrm{kg}$, 
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -146,6 +150,7 @@ $$1\quad \frac{1}{2}\quad \frac{1}{3}\quad \frac{1}{4}\ldots\frac{1}{11}\quad \f
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindOptimal
@@ -189,6 +194,7 @@ Izliektā četrstūrī $ABCD$ malas $BC$ un $AD$ ir paralēlas. Ir zināms, ka u
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -215,6 +221,7 @@ Noteikt funkciju $f(x)$. (Mēģiniet atrast visas iespējas un pierādīt, ka ci
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -267,6 +274,7 @@ Kvadrāts sagriezts $5$ taisnstūros, kā parādīts 35.3. zīmējumā. Zināms,
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -289,6 +297,7 @@ Uz tāfeles uzrakstīja visus naturālos skaitļus no $1$ līdz $n$, katru vienu
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -349,6 +358,7 @@ Kādus skaitļus $Z$ iedomājies? (Visi sarunā izdarītie apgalvojumi ir paties
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -375,6 +385,7 @@ $$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -411,6 +422,7 @@ Kāds mazākais skaits kuba šķautņu jāpārgriež, lai pa atlikušajām šķa
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -441,6 +453,7 @@ Istabā atrodas $10$ cilvēki. Vai var gadīties, ka viņiem ir šāds paziņu s
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -470,6 +483,7 @@ Dota trijstūra piramīda un punkts $M$ tās iekšpusē. Pierādīt, ka uz piram
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveExistence,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -508,6 +522,7 @@ Aprēķināt
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_FindValue
 * _questionType:B: QTY_FindValue
@@ -548,6 +563,7 @@ Pierādīt, ka $\log_{10}11$ ir iracionāls skaitlis.
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -580,6 +596,7 @@ $$\cos\alpha+\cos\beta+\cos\gamma=1+\frac{r}{R}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -607,6 +624,7 @@ $$\cos\alpha+\cos\beta+\cos\gamma=1+\frac{r}{R}.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
@@ -634,6 +652,7 @@ $$0<\frac{x-y}{1+xy}<1.$$
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -668,6 +687,7 @@ Dots, ka $A$, $B$ un $C$ ir naturāli skaitļi, kas nepārsniedz $100$. Pierād�
 <small>
 
 * questionType:
+* responseFormat:RSP_SolutionFull
 * domain:
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

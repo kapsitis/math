@@ -6,6 +6,7 @@ $\frac{2015}{n^{4}-m^{4}}$ arī ir naturāls skaitlis!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll
@@ -69,6 +70,7 @@ pārklāties.
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType:A: QTY_ProveUniversal
@@ -120,6 +122,7 @@ atšķirīgi no $100$).
 <small>
 
 * questionType:QTY_FindValue
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_FindValue
@@ -191,6 +194,7 @@ Pierādīt, ka $AB>BC$ !
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Triangles
 * _questionType: QTY_ProveUniversal
@@ -230,6 +234,7 @@ ja $a$ ir reāls skaitlis?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_Extremes
 * _questionType: QTY_FindOptimal
@@ -280,6 +285,7 @@ $a^{4}b+ab^{4}+3a^{3}b^{2}+3a^{2}b^{3}$ vērtība ir vesels skaitlis!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_ProveUniversal
@@ -318,6 +324,7 @@ Pierādīt, ka katram naturālam $n$ izteiksme $3n^{5}+5n^{4}-8n$ dalās ar $10$
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * topic:DivisibilityProperties
 * topic:ModularParity
@@ -426,6 +433,7 @@ $(a+d)^{2}+(b+e)^{2} \leq(c+f)^{2}$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_ProvingInequalities
 * _questionType: QTY_ProveUniversal
@@ -475,6 +483,7 @@ rādiuss!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Polygons
 * _questionType: QTY_ProveUniversal
@@ -539,6 +548,7 @@ apmest otrādi. Taisnstūrī nedrīkst būt caurumi, un figūras nedrīkst pārk
 
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType:A: QTY_ProveUniversal
@@ -600,6 +610,7 @@ vesels skaitlis!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_ProveUniversal
@@ -640,6 +651,7 @@ un kura malas iet pa rūtiņu līnijām?
 <small>
 
 * questionType:QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_IntegerLattices
 * _questionType: QTY_DecideExistence
@@ -678,6 +690,7 @@ pietiek, lai panāktu, ka visi papagaiļi atrodas savos sākotnējos krātiņos?
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
@@ -734,6 +747,7 @@ iespējamo $b$ vērtību!
 <small>
 
 * questionType:QTY_FindOptimal
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_FindOptimal
@@ -766,6 +780,7 @@ līnijas rādiuss!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_Polygons
 * _questionType: QTY_ProveUniversal
@@ -836,6 +851,7 @@ $\frac{\sin 3x}{\sin x}$ vērtību!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Alg
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_FindValue
@@ -881,6 +897,7 @@ $\sphericalangle PBC=\sphericalangle PDC$!
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_AnglesParallelsSimilarity
 * _questionType: QTY_ProveUniversal
@@ -919,6 +936,7 @@ $2269^{n}+2151^{n}+1389^{n}-1779^{n}$ dalās ar $2015$.
 <small>
 
 * questionType:QTY_Prove
+* responseFormat:RSP_SolutionFull
 * domain:NT
 * _subdomain: DOM_Congruences
 * _questionType: QTY_ProveUniversal
@@ -992,6 +1010,7 @@ kādām naturālām $d$ vērtībām šāds krāsojums ir iespējams!
 <small>
 
 * questionType:QTY_FindAll
+* responseFormat:RSP_SolutionFull
 * domain:Geom
 * _subdomain: DOM_NumericSets
 * _questionType: QTY_FindAll
@@ -1033,6 +1052,7 @@ Vai votivapu valodā ir vārdi **(A)** $abbababab$; **(B)** $baabaabaa$?
 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
+* responseFormat:RSP_SolutionFull
 * domain:Comb
 * _subdomain: DOM_MakingMoves
 * _questionType:A: QTY_DecideExistence
