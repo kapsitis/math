@@ -328,7 +328,8 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_Monovariant,TRM_FiniteSet
+* method:1:MTH_ProcedureLowerBound
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -374,8 +375,8 @@ gājienus atkārto, līdz rindā paliek tikai viens skaitlis.
 * questionType:B: QTY_FindAll
 * domain:Alg
 * subdomain:DOM_RealSequences
-* method:MTH_FixedInvariant
-* solutionConcept:1:TRM_Invariant,TRM_FiniteSequenceArrangement
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: ParameterInvariantValue
 * _newReasoningMethodLabel: ConservationOfSumInvariant
@@ -411,7 +412,7 @@ Dots, ka $x^{3}=y^{4}$ un $x^{11}=y^{15}$. Atrast $x$ un $y$, ja tie ir pozitīv
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_EquationSystems
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * solutionConcept:1:TRM_EquationSystem,TRM_VariableExpression,TRM_PositiveAndNegative
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
@@ -486,7 +487,7 @@ rūtiņām nebūtu nokrāsotas visas malas?
 * questionType:QTY_FindOptimal
 * domain:Comb
 * subdomain:DOM_ObjectSystemsGeometry,IntegerLattices
-* method:MTH_MeanValuePrinciple
+* method:1:MTH_Pigeonhole
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: low
 * _hasReasoningMethod: CountingByDoubleCounting
@@ -526,7 +527,7 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 * questionType:
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
-* method:MTH_InductiveAlgorithms
+* method:1:MTH_InductionConstruction
 * solutionConcept:1:TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
@@ -572,7 +573,7 @@ $2$ un $3$.)
 * questionType:QTY_Decide,QTY_FindValue
 * domain:NT
 * subdomain:DOM_PrimeFactors
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * solutionConcept:1:TRM_PrimeFactorization,TRM_PrimeNumbers
 * solutionConcept:2:TRM_PrimeFactorization,TRM_PrimeNumbers
 * _readingDifficulty: low
@@ -665,7 +666,8 @@ starpība dalās ar $9$.
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_NumeralSystems
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
+* method:2:MTH_InvariantFixed
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitSum
 * _readingDifficulty: low
@@ -738,7 +740,7 @@ tādas $3$ lampas, kuras visas savā starpā savienotas ar vienas krāsas vītn�
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_ExtremeConstructions
+* method:1:MTH_ExtremalConstruction
 * solutionConcept:1:TRM_GraphConcept,TRM_Coloring,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, ExhaustiveEnumerationOfCases

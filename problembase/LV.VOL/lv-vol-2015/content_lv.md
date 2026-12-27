@@ -322,7 +322,7 @@ Pierādīt, ka katram naturālam $n$ izteiksme $3n^{5}+5n^{4}-8n$ dalās ar $10$
 * topic:DivisibilityProperties
 * topic:ModularParity
 * topic:ModularArithmetic
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

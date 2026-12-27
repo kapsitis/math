@@ -5,4 +5,4 @@ questionType: FindAll
 domain: NT
 subdomain: DOM_IntegerSequences
 topic: GcdAndLcmProperties
-method: MTH_FixedInvariant
+method: MTH_InvariantFixed

@@ -116,7 +116,8 @@ citiem punktiem?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb,Geom
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_CountingDouble,MTH_ModularParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -336,7 +337,8 @@ līnijām jāiet pa rūtiņu līnijām un stūrīši var būt pagriezti.
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Invariant
+* method:1:MTH_ContradictionNonexistence
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, SkippingCaseAnalysis
@@ -385,7 +387,8 @@ meiteņu." Cik zēnu sēž pie apaļā galda?
 
 * questionType:QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ProcedureCaseSearch
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -614,9 +617,9 @@ un $2017$ melnas bumbiņas; **(B)** $2016$ baltas un $2018$ melnas bumbiņas?
 * questionType:B: QTY_FindAll
 * domain:Comb
 * subdomain:DOM_MakingMoves
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:ModularParity
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ImplicitParityOrModularAssumption, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -861,7 +864,7 @@ kauss ir smagāks nekā otrs.
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * topic:ProblemsWithHiddenInformation
 * solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_DecisionTree
 * _readingDifficulty: medium
@@ -1150,7 +1153,7 @@ varētu izvietot saskaņā ar uzdevuma nosacījumiem?
 * questionType:B: QTY_FindOptimal
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * topic:TotalOrderRelations
 * solutionConcept:1:TRM_PositiveIntegers,TRM_LatticeGrid,TRM_DirectedGraph,TRM_WalkPathCycle
 * _readingDifficulty: high

@@ -582,7 +582,8 @@ Bezgalīgā naturālu skaitļu virknē katru locekli, sākot no otrā, iegūst, 
 
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_NumberSequence,TRM_EvenOddParity,TRM_Invariant,TRM_DigitRepresentation
+* method:1:MTH_ContinuityDiscrete
+* solutionConcept:1:TRM_NumberSequence,TRM_EvenOddParity,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

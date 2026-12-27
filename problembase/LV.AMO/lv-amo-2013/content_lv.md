@@ -7,7 +7,8 @@ un 24:00 ieskaitīt vienu reizi.) Atbildi pamatot!
 
 * questionType:QTY_FindValue
 * domain:Alg
-* solutionConcept:1:TRM_PeriodicSequence,TRM_Invariant
+* method:1:MTH_Counting
+* solutionConcept:1:TRM_PeriodicSequence
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, NumericalEstimation
 * _hasReasoningMistake: CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues, IncorrectTranslationOfWordProblem
@@ -46,7 +47,8 @@ zemāk par $1.$ stāvu.)
 
 * questionType:QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_LinearDiophantine,TRM_GCD,TRM_Invariant
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_LinearDiophantine,TRM_GCD
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -206,7 +208,8 @@ iegūts viens un tas pats skaitlis. Kāds tas ir?
 
 * questionType:QTY_Prove
 * domain:Alg
-* solutionConcept:1:TRM_PositiveIntegers,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap, CircularReasoningOrAssumingTheConclusion
@@ -542,7 +545,7 @@ figūru (tā var būt pagriezta vai apgāzta otrādi)?
 * questionType:B:
 * domain:Geom
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_Invariant,TRM_LatticeGrid
+* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, SkippingCaseAnalysis
@@ -821,7 +824,8 @@ sadalīt piecos vienlielos trijstūros.
 * domain:Geom
 * sameAs:LV.AMO.2012.9.5
 * subdomain:DOM_Quadrilaterals,DOM_CuttingCoversColoring
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_Invariant
+* method:1:MTH_ContradictionNonexistence
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance
@@ -939,7 +943,8 @@ $x_{n+1}=x_{n}+\frac{2}{x_{n}}$ visiem $n \geq 0$. Pierādīt, ka $x_{100}>20$.
 * questionType:QTY_Prove
 * domain:Alg
 * subdomain:DOM_RealSequences
-* solutionConcept:1:TRM_NumberSequence,TRM_RecurrentSequence,TRM_Invariant,TRM_PerfectSquares
+* method:1:MTH_AuxiliarySubstitution
+* solutionConcept:1:TRM_NumberSequence,TRM_RecurrentSequence,TRM_PerfectSquares
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, SubstitutionForSimplification, UseStandardIdentities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, UnjustifiedCancellationOrCombination
@@ -1123,7 +1128,8 @@ no tiem var izvēlēties divus, no kuriem viens dalās ar otru.
 <small>
 
 * topic:ArithmeticAndGeometricSeries
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
+* method:2:MTH_PigeonholeBasic
 * questionType:QTY_Prove
 * domain:NT
 * statementConcept:TRM_DivisibilityRelation

@@ -9,7 +9,7 @@ lielāks nekā visu šo skaitļu lielākais kopīgais dalītājs?
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Alg
-* method:MTH_ExtremeElements
+* method:1:MTH_ExtremalElement
 * _subdomain: DOM_Divisibility
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -87,7 +87,7 @@ var atrast divus datorus, kuri ir saņēmuši vienādu ziņojumu skaitu!
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionExistence
 * _subdomain: DOM_Graphs
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -325,7 +325,7 @@ z + \frac{1}{z} = 2x^2 \\
 
 * questionType:QTY_FindAll
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _subdomain: DOM_EquationSystems
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -613,7 +613,7 @@ Aprēķināt četrstūra $OECG$ laukumu!
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AlgebraicModel
+* method:1:MTH_InterpretationAlgebraic
 * _subdomain: DOM_Area
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -714,7 +714,7 @@ skaitļu summu?
 
 * questionType:QTY_FindAll
 * domain:NT
-* method:MTH_ExtremeElements
+* method:1:MTH_ExtremalElement
 * _subdomain: DOM_NumericSets
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

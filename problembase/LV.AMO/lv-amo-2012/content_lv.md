@@ -109,7 +109,8 @@ mājā. (Lifts nevar uzbraukt augstāk par 24. stāvu un zemāk par 1. stāvu.)
 * topic:NumTheoryMathInduction
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_LinearDiophantine,TRM_StateSpaceProcess,TRM_Invariant
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_LinearDiophantine,TRM_StateSpaceProcess
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier
@@ -188,7 +189,8 @@ viens un tas pats skaitlis. Kāds tas ir?
 
 * questionType:QTY_Prove
 * domain:Alg
-* solutionConcept:1:TRM_PositiveIntegers,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, NumericalEstimation
 * _hasReasoningMistake: ConcreteToGeneralLeap, CircularReasoningOrAssumingTheConclusion
@@ -300,7 +302,8 @@ pirmskaitļi būtu dažādi?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSequenceArrangement
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityArgument, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -384,7 +387,8 @@ $ab(3a+5b)=1234567$?
 * domain:NT
 * statementConcept:TRM_EquationConcept
 * subdomain:DOM_IntegerEquations
-* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -778,7 +782,8 @@ pret šo diagonāli ierakstīti vienādi skaitļi.)
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
-* solutionConcept:1:TRM_LatinSquareSudoku,TRM_AxialSymmetry,TRM_Invariant,TRM_EvenOddParity
+* method:1:MTH_ModularParity,MTH_SymmetryConfiguration
+* solutionConcept:1:TRM_LatinSquareSudoku,TRM_AxialSymmetry,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -969,7 +974,8 @@ piecos vienlielos trijstūros.
 * sameAs:LV.AMO.2013.9.1
 * subdomain:DOM_Quadrilaterals,DOM_CuttingCoversColoring
 * statementConcept:TRM_Trapezoid,TRM_Triangle
-* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Triangle,TRM_QuadrilateralFamilies,TRM_Invariant
+* method:1:MTH_ContradictionNonexistence
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Triangle,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting, ProofByContradiction
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance

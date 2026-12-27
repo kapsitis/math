@@ -59,7 +59,8 @@ pirmais vai otrais - vienmēr var uzvarēt?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_GamePosition,TRM_Invariant,TRM_WinningLosingPositions
+* method:1:MTH_SymmetryStrategy
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -267,7 +268,8 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_Invariant
+* method:1:MTH_SymmetryStrategy
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -469,7 +471,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:GamesSymmetry
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
@@ -515,7 +517,7 @@ mazāki nekā $180^{\circ}$.
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * topic:TrianglesIsosceles
 * topic:TriangleSideBisector
 * topic:TriangleAngleBisector
@@ -595,7 +597,7 @@ ciparu)?
 * domain:NT
 * statementConcept:TRM_ProductConcept
 * subdomain:DOM_NumeralSystems
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * topic:FactorizationAndDivisibility
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesLastDigits
@@ -739,7 +741,7 @@ uzvarēt?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:GamesSymmetry
 * solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
@@ -824,7 +826,7 @@ naturāla skaitļa kubs. Kādām $m$ vērtībām tas ir iespējams?
 * questionType:QTY_FindAll
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_InductiveAlgorithms
+* method:1:MTH_InductionConstruction
 * topic:HandshakingLemma
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_PerfectCubes,TRM_EvenOddParity
 * _readingDifficulty: high
@@ -880,7 +882,7 @@ nesakrīt ar kāda cita skaitļa pēdējo ciparu)?
 * domain:NT
 * statementConcept:TRM_ProductConcept
 * subdomain:DOM_NumeralSystems
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * topic:FactorizationAndProperties
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor5And25
@@ -998,9 +1000,9 @@ otrais - vienmēr var uzvarēt?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed,MTH_SymmetryStrategy
 * topic:GamesSymmetry
-* solutionConcept:1:TRM_Coloring,TRM_Invariant,TRM_GamePosition
+* solutionConcept:1:TRM_Coloring,TRM_GamePosition
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1045,7 +1047,7 @@ $QNBC$ ir rombs!
 * questionType:B: QTY_Prove
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * topic:Rhombus
 * topic:AlternateAngles
 * topic:TrianglesRight
@@ -1111,10 +1113,10 @@ būtu par $500290$ lielāks nekā sākotnējais. Atrast doto sešciparu skaitli!
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_DigitManipulation
-* method:MTH_FixedInvariant
-* method:MTH_PolynomialTransformations
+* method:1:MTH_InvariantFixed
+* topic:PolynomialTransformations
 * topic:NotationPolynomial
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_Invariant,TRM_LinearEquation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger, InvariantMethod
 * _hasReasoningMistake: 
@@ -1224,7 +1226,7 @@ $$6+24+60+\cdots+n(n+1)(n+2)=\frac{n(n+1)(n+2)(n+3)}{4}$$
 * questionType:QTY_Prove
 * domain:Alg
 * statementConcept:TRM_EquationConcept
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

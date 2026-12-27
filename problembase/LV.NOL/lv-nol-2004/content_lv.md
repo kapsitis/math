@@ -161,7 +161,8 @@ iegūt virkni $\mathbf{aaaaabbbbb}$?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_Invariant,TRM_Monovariant,TRM_FiniteSequenceArrangement
+* method:1:MTH_InvariantMonovariant,MTH_ProcedureLowerBound
+* solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -526,7 +527,8 @@ jāizgriež taisnstūrus ar izmēriem $1 \times 9$ rūtiņas. Kādu lielāko dau
 * questionType:
 * domain: Comb,Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_Tiling,TRM_Coloring
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -894,7 +896,8 @@ uzrakstīti $2004$ skaitļi, kas visi vienādi ar $1$?
 
 * questionType:QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_WholeIntegers
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_WholeIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveAlgorithm, EquivalentTransformationsOfEquationsAndInequalities
 * _newReasoningMethodLabel: ConstructiveAlgorithm
@@ -1541,7 +1544,7 @@ nevienā komisijā nevienam deputātam nav aizspriedumu ne pret vienu citu?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

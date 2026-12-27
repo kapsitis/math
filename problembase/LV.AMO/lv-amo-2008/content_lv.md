@@ -49,7 +49,8 @@ skaitļi būtu ierakstīti tabulā tā, kā parādīts 2.zīm.
 
 * questionType:
 * domain:Alg
-* solutionConcept:1:TRM_Invariant,TRM_StateSpaceProcess,TRM_WholeIntegers
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_WholeIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -150,7 +151,8 @@ divus spēlētājus ar vienādiem iegūto punktu daudzumiem.
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_Invariant
+* method:1:MTH_PigeonholeBasic
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleBasic, ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -447,7 +449,8 @@ $670 \leq n \leq 1339$.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_Tree,TRM_FiniteSet,TRM_Invariant,TRM_ExistenceVsUniversal
+* method:1:MTH_ExtremalElement
+* solutionConcept:1:TRM_Tree,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExtremalElementArgument, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -520,7 +523,8 @@ lai nevienam trijstūrim ar trim sarkanām virsotnēm visas malas nebūtu vienā
 
 * questionType:
 * domain: Geom,Comb
-* solutionConcept:1:TRM_Coloring,TRM_Triangle,TRM_FiniteSet,TRM_Invariant
+* method:1:MTH_ProcedureGreedy
+* solutionConcept:1:TRM_Coloring,TRM_Triangle,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, PigeonholePrincipleGeneralized
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, DoubleCountingTheSameObject
@@ -847,7 +851,8 @@ grupai. Kāds ir mazākais iespējamais grupu skaits?
 * statementConcept:TRM_SetPartition
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_SetPartition,TRM_Invariant
+* method:1:MTH_PigeonholeGeneralized
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_SetPartition
 * _readingDifficulty: high
 * _hasReasoningMethod: PigeonholeInNT, PrimeFactorization, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityDirection, ExampleInsteadOfProof
@@ -896,7 +901,8 @@ mala pieder
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_LatticeGrid,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching

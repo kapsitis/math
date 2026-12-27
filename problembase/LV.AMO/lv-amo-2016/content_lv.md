@@ -39,7 +39,8 @@ $14 \cdot a+2 \cdot b+1=2016$ ?
 
 * questionType:QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap
@@ -207,7 +208,8 @@ $14 \cdot a+15=2016-6 \cdot b$?
 
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument
 * _hasReasoningMistake: 
@@ -556,10 +558,10 @@ Pierādīt, ka varde ir apēdusi vismaz $21$ mušu!
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_PeriodicInvariant
+* method:1:MTH_InvariantPeriodic
 * subdomain:DOM_MakingMoves
 * topic:SubtractionRule
-* solutionConcept:1:TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSet
+* solutionConcept:1:TRM_ChessboardColoring,TRM_EvenOddParity,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -783,10 +785,10 @@ pareizi spēlējot, uzvar, ja **(A)** $N=7$, **(B)** $N=8$?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
-* method:MTH_InductiveAlgorithms
+* method:1:MTH_InductionConstruction,MTH_ProcedureGameStrategy
 * topic:GameModelAsGrid
 * topic:GameInvariant
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_LatticeGrid,TRM_Invariant
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -959,7 +961,7 @@ reizinājumu. Kāds ir šīs virknes $2016.$ loceklis?
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_IntegerSequences
-* method:MTH_PeriodicInvariant
+* method:1:MTH_InvariantPeriodic
 * topic:SequencePeriodicity
 * solutionConcept:1:TRM_NumberSequence,TRM_RecurrentSequence,TRM_DigitProduct,TRM_PeriodicSequence
 * _readingDifficulty: medium
@@ -1023,7 +1025,7 @@ pārbaudot ne vairāk kā četrus podus!
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_Logic
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * topic:SearchProblems
 * solutionConcept:1:TRM_ArithmeticProgression,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium

@@ -119,7 +119,8 @@ malas garums ir $1$.)
 * questionType:A:
 * questionType:B:
 * domain:Geom
-* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -267,7 +268,7 @@ reizinājumu var būt **(A)** $12$, **(B)** $18$?
 * questionType:A:
 * questionType:B:
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -355,7 +356,8 @@ Figūras var būt arī pagrieztas vai apgrieztas "uz mutes".
 * questionType:B:
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_Counterexample,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring,MTH_ModularParity
+* solutionConcept:1:TRM_Tiling,TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -575,7 +577,8 @@ pavisam ir rūķīšu? (Dālderis ir vienīgā rūķīšiem pieejamā naudas vie
 * subdomain:DOM_MakingMoves
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_Invariant
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation
 * _readingDifficulty: high
 * _hasReasoningMethod: InvariantMethod, PrimePropertiesAndUniqueness, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -897,7 +900,7 @@ paralēls $t$ arī tad, ja tas atrodas uz $t$)
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_Translation,TRM_Invariant,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_Translation,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim, ConcludingFromZeroOrEdgeCase
@@ -978,7 +981,8 @@ citādi), un mainīt krāsu uz pretējo visās šīs figūras rūtiņās. Vai, a
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_Coloring,TRM_ChessboardColoring,TRM_LatticeGrid,TRM_Invariant
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_Coloring,TRM_ChessboardColoring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition

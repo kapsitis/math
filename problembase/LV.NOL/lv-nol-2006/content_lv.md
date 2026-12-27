@@ -43,7 +43,8 @@ iegūt virkni $\mathbf{aaaaabbbbb}$?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_StateSpaceProcess,TRM_Invariant
+* method:1:MTH_InvariantMonovariant,MTH_ProcedureLowerBound
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, MonovariantStrictlyChangingQuantity
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -166,7 +167,8 @@ krāsas amēba. Vai var gadīties, ka traukā paliek tikai viena amēba?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_InvariantPeriodic
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -198,7 +200,8 @@ kārtībā) tā, ka $AB=1,\ BC=3,\ CD=5,\ DE=7,\ EA=9$?
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_PointLineSegmentRay
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_EvenOddParity,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: UnstatedDirectionAssumption, SkippingCaseAnalysis, RelyingOnDiagramAppearance
@@ -310,7 +313,8 @@ viena santīma monētās?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant
+* method:1:MTH_ContradictionNonexistence
+* solutionConcept:1:TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1474,7 +1478,7 @@ nevienā komisijā nevienam deputātam nav aizspriedumu ne pret vienu citu?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

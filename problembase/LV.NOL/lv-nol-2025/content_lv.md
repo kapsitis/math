@@ -332,7 +332,8 @@ drīkst iet arī vairāk nekā vienu reizi.
 * questionType:A:
 * questionType:B:
 * domain: Comb,Geom
-* solutionConcept:1:TRM_EvenOddParity,TRM_Coloring,TRM_LatticeGrid,TRM_WalkPathCycle,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring,MTH_InvariantPeriodic
+* solutionConcept:1:TRM_EvenOddParity,TRM_Coloring,TRM_LatticeGrid,TRM_WalkPathCycle
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption

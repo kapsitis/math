@@ -395,7 +395,8 @@ jebkurus divus no tiem, nodzēš tos un rindas galā uzraksta šo skaitļu starp
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_StateSpaceProcess,TRM_PositiveIntegers
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap, CircularReasoningOrAssumingTheConclusion, CaseAnalysisIncomplete
@@ -1208,7 +1209,8 @@ skaitļiem var atrast divus skaitļus, kuru summa ir $302$.
 * topic:NumTheoryPigeonhole
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
+* method:2:MTH_PigeonholeBasic
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1494,7 +1496,7 @@ ka pirmais izseko otro, otrais - trešo, $\ldots$, $(n-1)$-ais izseko $n$-to.
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1741,7 +1743,7 @@ $$\frac{1}{a_{1}}+\frac{1}{a_{2}}+\ldots+\frac{1}{a_{2014}}=1?$$
 
 * questionType:QTY_Decide
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

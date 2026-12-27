@@ -469,7 +469,7 @@ baltajās virsotnēs?
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
 * domain:Geom
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_CuttingCoversColoring
 * _questionType:A: QTY_FindOptimal
 * _questionType:B: QTY_FindOptimal

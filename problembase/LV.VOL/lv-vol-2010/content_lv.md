@@ -523,7 +523,7 @@ $$a_{1}^{3}+a_{2}^{3}+\ldots+a_{k}^{3}=\left(a_{1}+a_{2}+\ldots+a_{k}\right)^{2}
 
 * questionType:
 * domain:
-* method:MTH_StrongInduction
+* method:1:MTH_InductionStrong
 * _subdomain: DOM_RealSequences
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -780,7 +780,7 @@ Pierādīt, ka $p=q=1$.
 
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_StrongInduction
+* method:1:MTH_InductionStrong
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -966,7 +966,7 @@ noskaidrot, kurā no visām kredītkartēm ir lielākā naudas summa.
 * questionType:A: QTY_Prove
 * questionType:B:
 * domain:Comb
-* method:MTH_StrongInduction
+* method:1:MTH_InductionStrong
 * _subdomain: DOM_CombinatorialAlgorithms
 * _questionType:A: QTY_ProveExistence
 * _questionType:B: QTY_ProveExistence

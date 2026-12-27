@@ -655,9 +655,9 @@ ja sākumā kaudzē ir **(A)** $6$ konfektes;
 * questionType:B: QTY_ConstructProcedure
 * domain:NT
 * subdomain:DOM_Divisibility,FixedInvariant
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed,MTH_ProcedureGameStrategy
 * topic:GameInvariant
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_Invariant
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: GameInvariantsInNT, InvariantMethod
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -818,7 +818,7 @@ ja kopā viņš ieguva $13$ punktus?
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:NumTheoryInequalitySideComparison
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_LinearEquation,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, DiophantineEquations, ParityArgument, BoundingArgument
@@ -937,9 +937,9 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * topic:HamiltonCircuits
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant
+* solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1083,7 +1083,7 @@ Vai noteikti $x + \frac{9}{x} > y + \frac{9}{y}$, ja **(A)** $x > y > 0$, **(B)*
 * questionType:B: QTY_Decide
 * domain:Alg
 * subdomain:DOM_Inequalities
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * topic:AddingOrMultiplyingInequalities
 * solutionConcept:1:TRM_RationalNumbers,TRM_VariableExpression,TRM_Counterexample
 * _readingDifficulty: medium
@@ -1195,9 +1195,9 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 * questionType:B:
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * topic:HamiltonCircuits
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant
+* solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1265,10 +1265,10 @@ Vai muzeja vadītājs var izveidot šādu maršrutu?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence,MTH_AuxiliaryColoring
 * subdomain:DOM_Graphs
 * topic:GraphColoredVertices
-* solutionConcept:1:TRM_HamiltonianPath,TRM_ChessboardColoring,TRM_Invariant
+* solutionConcept:1:TRM_HamiltonianPath,TRM_ChessboardColoring
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -1376,7 +1376,7 @@ grupas skaitļu summa ir pirmskaitlis, ja **(A)** $n = 8$,
 * questionType:B: QTY_Decide
 * domain:NT
 * subdomain:DOM_NumberRepresentation
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:Divisibility
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
@@ -1415,7 +1415,8 @@ abām katetēm. Aprēķināt trijstūra $ACB$ laukumu, ja $OB = 5$.
 * statementConcept:TRM_SpecialTriangles,TRM_AreaConcept,TRM_CircleAndDisk,TRM_ChordTangentSecant
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AnglesParallelsSimilarity,AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
+* topic:TriangleSimilarity
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1462,7 +1463,7 @@ nav reālu sakņu!
 * statementConcept:TRM_EquationConcept,TRM_IrrationalAndReals,TRM_PolynomialAndRoots
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * subdomain:DOM_Equations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1508,7 +1509,7 @@ roku abiem saviem blakussēdētājiem!
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1599,7 +1600,7 @@ Vai skaitli 2022 var izteikt kā divu veselu skaitļu kubu summu?
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_Congruences
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1650,9 +1651,8 @@ Kādām reālām $p$ vērtībām vienādojuma $x^2 + x + p = 0$ sakņu kvadrātu
 * statementConcept:TRM_QuadraticEquation,TRM_PowerConcept,TRM_SumConcept
 * questionType:QTY_FindAll
 * domain:Alg
-* method:MTH_
+* topic:PolynomialTransformations
 * subdomain:DOM_Equations
-* method:MTH_PolynomialTransformations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1687,7 +1687,7 @@ garumu, ja trijstūra leņķa $B$ lielums ir $120^{\circ}$.
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_CirclesAndRelatedAngles
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1732,7 +1732,7 @@ $$x^2 + y^2 + z^2 - xy - yz - xz \leq 1.$$
 * statementConcept:TRM_InequalityRelation,TRM_PositiveIntegers,TRM_SumConcept
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1788,7 +1788,7 @@ Kādām $m$ un $n$ vērtībām muzeja vadītājs var izveidot šādu maršrutu?
 * questionType:QTY_FindAll
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1859,7 +1859,7 @@ Vai skaitli $2023^2$ var izteikt kā trīs veselu skaitļu kubu summu?
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_Congruences
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1915,7 +1915,7 @@ Kādām reālām $p$ vērtībām vienādojuma $x^2 + x + p$ sakņu kubu summa ir
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_Equations
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1954,7 +1954,7 @@ augstuma no virsotnes $B$ garums ir $\sqrt{3}$. Kāds var būt šī trijstūra l
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_Triangles
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -2021,7 +2021,7 @@ Atrisināt reālos skaitļos vienādojumu $3 \sin x + 4 \cos x = 6$.
 * statementConcept:TRM_EquationConcept,TRM_IrrationalAndReals,TRM_TrigonometricFunctions
 * questionType:QTY_FindAll
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * subdomain:DOM_Equations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

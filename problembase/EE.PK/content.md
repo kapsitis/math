@@ -982,7 +982,7 @@ dalās ar $10$.
 * topic:NumTheoryPigeonhole
 * domain:NT
 * questionType:FindOptimal
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 
 </small>
 

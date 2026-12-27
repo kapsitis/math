@@ -38,7 +38,8 @@ redzamo figūru un $28$ figūrām, kādas redzamas 2.att.? Figūras drīkst pagr
 
 * questionType:QTY_Decide
 * domain:Geom
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, SkippingCaseAnalysis
@@ -272,7 +273,8 @@ taisnstūriem, kuru izmēri ir $1 \times 2$ rūtiņas?
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -405,7 +407,8 @@ katram no pārējiem bērniem - samazinājās?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_Invariant,TRM_FiniteSequenceArrangement,TRM_ExistenceVsUniversal
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -484,9 +487,9 @@ apgrieztas spoguļattēlā.
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
 * topic:ColoringProblems
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -533,7 +536,7 @@ divi cipari ir $11$ un kurš dalās ar $11$?
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * statementConcept:TRM_DigitSum
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, ProofByContradiction, PositionalNotation, CoprimeFactorsDivisibility, ParityArgument, NumberConstruction
@@ -597,7 +600,7 @@ Atrodi visus gadījumus un pamato, ka citu nav!
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_Triangles
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * topic:TriangleAngles
 * topic:TriangleInequality
 * solutionConcept:1:TRM_Triangle
@@ -670,7 +673,7 @@ atsvariem, kur katrā kausā drīkst ielikt tieši divas bumbiņas, iespējams
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * topic:ProblemsWithHiddenInformation
 * solutionConcept:1:TRM_FiniteSet,TRM_DecisionTree
 * _readingDifficulty: medium
@@ -769,9 +772,9 @@ apgrieztas spoguļattēlā.
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
 * topic:ColoringProblems
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -858,7 +861,7 @@ paralēlskaldņa tilpums?
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_IntegerLattices
-* method:MTH_ExtremeElements
+* method:1:MTH_ExtremalElement
 * topic:FindingExtremesWithFunctionProperties
 * topic:ArithmeticOperations
 * solutionConcept:1:TRM_PositiveIntegers,TRM_BasicSolids,TRM_Counterexample,TRM_ExistenceVsUniversal
@@ -1010,9 +1013,9 @@ ar izmēriem $1 \times 1 \times 3$ ?
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridOther
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
 * topic:ColoringProblems
-* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_Coloring
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -1136,7 +1139,8 @@ skaitlis $1$ ir vidējais ($n$-tais), ja **(A)** $n=5$; **(B)** $n=1008$.
 * domain:Comb
 * subdomain:DOM_CombinatorialCounterexamples
 * topic:SequenceGaps
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_Invariant
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching

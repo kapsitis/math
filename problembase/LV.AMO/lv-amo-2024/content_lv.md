@@ -518,7 +518,7 @@ tādas balvas, kurām bija vienāds saturs.
 * domain:Comb
 * subdomain:DOM_CountingObjects
 * topic:CombinationsWithRepetition
-* method:MTH_InterpretationWithCoding
+* method:1:MTH_InterpretationCoding
 * solutionConcept:1:TRM_NumberPartitions,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, PigeonholePrincipleBasic
@@ -562,10 +562,10 @@ $2$ vai $3$ (ja tas dalās bez atlikuma). Vai šīs skaitļu virknes
 * questionType:QTY_Decide
 * domain:NT,Comb
 * subdomain:DOM_NumericGamesAndAlgorithms,DOM_MakingMoves
-* method:MTH_PeriodicInvariant
+* method:1:MTH_InvariantPeriodic
 * topic:GraphColoredVertices
 * topic:ModularParity
-* solutionConcept:1:TRM_NumberSequence,TRM_PrimeFactorization,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_NumberSequence,TRM_PrimeFactorization,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: PrimeFactorization, InvariantMethod, PeriodicSequence, ProofByContradiction
 * _hasReasoningMistake: 
@@ -818,7 +818,8 @@ Vai burvji rituālā no skaitliem $3,8,9,2,4$ var iegūt
 * subdomain:DOM_MakingMoves
 * topic:DirectedGraphs
 * topic:WorkingBackwards
-* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_EvenOddParity,TRM_DivisionWithRemainder
+* method:1:MTH_ContradictionNonexistence
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_EvenOddParity,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -958,10 +959,10 @@ Dotas piecas smagas kastes un tās izkārtotas, kā tas redzams 12. att. Šīs k
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_CuttingCoversColoring
-* method:MTH_PeriodicInvariant
+* method:1:MTH_InvariantPeriodic,MTH_AuxiliaryColoring
 * topic:SquareGrid
 * topic:RotationBy90
-* solutionConcept:1:TRM_ChessboardColoring,TRM_Invariant,TRM_Rotation
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Rotation
 * _readingDifficulty: high
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -1069,7 +1070,8 @@ vai arī vismaz $4$ skolēni ieguva atzīmi, kas ir augstāka nekā $7$.
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
-* method:MTH_PigeonholePrincipleGeneralized
+* method:1:MTH_PigeonholeGeneralized
+* method:2:MTH_PigeonholeGeneralized
 * topic:ProvingInequalities
 * solutionConcept:2:TRM_FiniteSet
 * _readingDifficulty: low
@@ -1131,9 +1133,9 @@ skaitļi $20, 24, 25$?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_MakingMoves
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:ModularParity
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching, ImplicitParityOrModularAssumption

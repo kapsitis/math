@@ -331,7 +331,8 @@ Aprēķināt iekšējā taisnstūra perimetru!
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Polygon,TRM_QuadrilateralFamilies,TRM_Invariant
+* method:1:MTH_AuxiliaryElement
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Polygon,TRM_QuadrilateralFamilies
 * _readingDifficulty: medium
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -404,7 +405,7 @@ garums, ja $ED=4~\mathrm{cm}$ un $DC=5~\mathrm{cm}$ ?
 * statementConcept:TRM_Triangle,TRM_TriangleSpecialLines
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * subdomain:DOM_Triangles
 * topic:TriangleSides
 * solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
@@ -459,7 +460,8 @@ $$a \cdot(3a+5b) \cdot 7b=7654321$$?
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_Divisibility
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
+* method:2:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity
 * solutionConcept:2:TRM_EvenOddParity
 * _readingDifficulty: low
@@ -625,7 +627,7 @@ līnijām.)
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* method:MTH_PigeonholePrincipleGeneralized
+* method:1:MTH_PigeonholeGeneralized
 * topic:CentralSymmetry
 * topic:SquareGridCutting
 * solutionConcept:1:TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet
@@ -775,7 +777,7 @@ ka, izvēloties jebkurus $5$ punktus, tie būs savienoti ar vismaz $3$ šķautn�
 * domain:Comb
 * subdomain:DOM_Graphs
 * topic:Subgraphs
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
@@ -825,7 +827,7 @@ $\sphericalangle ABC$ un $\sphericalangle CDE$ ir lielāks?
 * subdomain:DOM_AnglesParallelsSimilarity
 * topics:SimilarShapes
 * topics:RotationBy90
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_Triangle,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AuxiliaryLines, AngleChasing
@@ -1134,7 +1136,8 @@ marsiešiem var būt $2014$?
 * domain:Comb
 * subdomain:DOM_Graphs
 * topic:DoubleCounting
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_DivisibilityRelation,TRM_Invariant
+* method:1:MTH_CountingDouble
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_DivisibilityRelation
 * _readingDifficulty: high
 * _hasReasoningMethod: FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -1464,7 +1467,7 @@ $a_{1}=1000$.
 * statementConcept:TRM_NumberSequence
 * questionType:QTY_FindAll
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:2:MTH_InductionStepOne
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

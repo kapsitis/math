@@ -211,7 +211,8 @@ kaudzītē?
 * questionType:
 * domain:
 * _subdomain: DOM_MakingMoves
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_SetPartition
+* method:1:MTH_InductionConstruction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_SetPartition
 
 </small>
 
@@ -681,7 +682,8 @@ jau atrodas. Vai, veicot šādus gājienus, iespējams iztukšot **(A)** vienu m
 * questionType:
 * domain:
 * _subdomain: DOM_MakingMoves
-* solutionConcept:1:TRM_Invariant,TRM_DivisibilityRelation,TRM_PositiveIntegers
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PositiveIntegers
 
 </small>
 
@@ -824,7 +826,8 @@ dalās ar $6$.
 * domain:
 * subdomain:DOM_GridCut
 * _subdomain: DOM_GridCut
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_Tiling,TRM_Coloring,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_Tiling,TRM_Coloring
 
 </small>
 
@@ -870,7 +873,8 @@ Pierādīt, ka, veicot šādus gājienus, vienmēr iespējams iztukšot vienu no
 * questionType:
 * domain:
 * _subdomain: DOM_NumericGamesAndAlgorithms
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_StateSpaceProcess,TRM_Monovariant
+* method:1:MTH_InvariantMonovariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_StateSpaceProcess
 
 </small>
 

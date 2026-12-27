@@ -14,7 +14,7 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $10$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_Invariant
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -85,7 +85,8 @@ atkārtojot šādus gājienus?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -169,7 +170,8 @@ pilsētā $A$ un kura kopgarums ir tieši $863~\mathrm{km}$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_WalkPathCycle,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_GraphConcept,TRM_WalkPathCycle,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -487,7 +489,8 @@ veselu malu.
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* solutionConcept:1:TRM_Tiling,TRM_Triangle,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_CountingDouble,MTH_ModularParity
+* solutionConcept:1:TRM_Tiling,TRM_Triangle,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -1494,7 +1497,7 @@ atradīsies vieninieks.
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

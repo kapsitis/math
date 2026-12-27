@@ -340,7 +340,8 @@ Figūras var būt arī pagrieztas vai apgrieztas "uz mutes".
 * questionType:B:
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_DivisibilityRelation,TRM_DissectionIntoCongruent,TRM_Coloring,TRM_Counterexample,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring,MTH_ModularParity
+* solutionConcept:1:TRM_Tiling,TRM_DivisibilityRelation,TRM_DissectionIntoCongruent,TRM_Coloring,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, SkippingCaseAnalysis
@@ -386,7 +387,8 @@ Vai, vairākkārt veicot šādus gājienus, var iegūt tabulu, kāda attēlota 9
 
 * questionType:
 * domain:Alg
-* solutionConcept:1:TRM_WholeIntegers,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_WholeIntegers,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParameterizedInvariantValue
 * _hasReasoningMistake: 
@@ -424,7 +426,8 @@ Nosaki, kāda ir mazākā iespējamā $n$ vērtība, pie kuras iespējams to izd
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity,TRM_Invariant,TRM_Tuple
+* method:1:MTH_ProcedureCaseSearch
+* solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity,TRM_Tuple
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ExhaustiveEnumerationOfCases, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingOrderedVsUnorderedSelections, ConfusingNecessaryWithSufficientCondition
@@ -480,7 +483,8 @@ Atrodi visus šos skaitļus!
 * statementConcept:TRM_PrimeNumbers
 * subdomain:DOM_NumericSets
 * questionType:QTY_FindAll
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
+* method:2:MTH_ProcedureCaseSearch
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_EvenOddParity,TRM_DigitRepresentation,TRM_EquationSystem
 * solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation
@@ -636,8 +640,10 @@ izmestas.)
 * topic:InvariantRemainder
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_Invariant
-* solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_Invariant
+* method:1:MTH_InvariantFixed
+* method:2:MTH_InvariantFixed
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation
+* solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation
 * _readingDifficulty: high
 * _hasReasoningMethod: InvariantMethod, PrimePropertiesAndUniqueness, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -922,7 +928,8 @@ pieejami tikai:
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LinearEquation,TRM_Invariant
+* method:1:MTH_ProcedureCaseSearch
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -1032,7 +1039,8 @@ iespējams izdarīt, ja
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_SetPartition,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_CountingDouble
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_SetPartition,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration, NumberConstruction, SumOfArithmeticOrTriangularNumbers
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -1194,7 +1202,8 @@ Piemēram, skaitlis $19$ ierakstīts ceturtajā rindā, trešajā kolonnā.
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_NumberSequence,TRM_Invariant,TRM_OrderedPair
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_LatticeGrid,TRM_NumberSequence,TRM_OrderedPair
 * _readingDifficulty: high
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -1255,7 +1264,8 @@ nevar, izpildot tikai atļautos gājienus?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_Invariant
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption, ConcreteToGeneralLeapInCombinatorialClaim

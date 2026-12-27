@@ -387,7 +387,7 @@ $$\bigg|\ldots \Big| \big| |x-1|-10 \big|-10^{2} \Big|-\ldots-10^{2007}\bigg|=10
 
 * questionType:QTY_FindAll
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _subdomain: DOM_Equations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

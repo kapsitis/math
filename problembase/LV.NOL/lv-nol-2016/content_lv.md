@@ -759,7 +759,8 @@ pati sevi krustot vai pieskarties.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Coloring,TRM_Invariant,TRM_LatticeGrid,TRM_Polygon
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Polygon
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -1002,7 +1003,8 @@ Cik partijas izspēlēja Uzrocis?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_FiniteSequenceArrangement
+* method:1:MTH_Counting
+* solutionConcept:1:TRM_EvenOddParity,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1088,7 +1090,8 @@ $1 \cdot 4+2 \cdot 7+3 \cdot 10+\cdots+n \cdot(3n+1)=n(n+1)^{2}$.
 * topic:NumTheoryMathInduction
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
+* method:3:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1343,7 +1346,7 @@ divus tādus, ka to summa vai starpība dalās ar $13$.
 
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

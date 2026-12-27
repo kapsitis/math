@@ -48,7 +48,7 @@ cipari. Vai var gadīties, ka abu skaitļu pierakstā izmantoti tikai cipari
 * statementConcept:TRM_DigitRepresentation
 * topic:ModularArithmeticLastDigit
 * subdomain:DOM_NumeralSystems
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
@@ -130,8 +130,8 @@ rūtiņas var pārvietot uz kreiso augšējo rūtiņu, ja kvadrāta izmēri ir:
 * questionType:C:
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_FixedInvariant
-* solutionConcept:1:TRM_ChessboardColoring,TRM_Invariant,TRM_LatticeGrid
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_ChessboardColoring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -174,7 +174,8 @@ Kāds ir lielākais iespējamais viesu skaits, kas bija ieradušies uz Gunas dzi
 
 * topic:PigeonholePrincipleForExtremes
 * questionType:QTY_FindOptimal
-* method:MTH_ExtremeElements,ContradictionForExistence
+* method:1:MTH_ExtremalElement,MTH_ContradictionNonexistence
+* method:2:MTH_ExtremalElement,MTH_ContradictionNonexistence
 * domain:Comb
 * topic:LinearOptimization
 * _readingDifficulty: medium
@@ -358,7 +359,7 @@ Cik zaļo un cik sarkano bruņinieku sēž pie galda?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth
 * solutionConcept:2:TRM_TruthTellersAndLiars,TRM_StatementTruth
 * _readingDifficulty: medium
@@ -417,7 +418,7 @@ komplektu viennozīmīgi nav iespējams noteikt?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_ExtremeElements
+* method:2:MTH_ExtremalElement
 * solutionConcept:1:TRM_NumberPartitions
 * solutionConcept:2:TRM_NumberPartitions
 * _readingDifficulty: medium
@@ -490,7 +491,7 @@ skaitļiem nebūtu vienādu ciparu?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * topic:GraphIndependentSet
 * solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
@@ -645,7 +646,7 @@ komplektu viennozīmīgi nav iespējams noteikt?
 * questionType:QTY_FindOptimal
 * domain:Comb
 * subdomain:DOM_NumberPartitionsCompositions
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * topic:CountingUsingSymmetry
 * solutionConcept:1:TRM_NumberPartitions,TRM_FrobeniusType
 * _readingDifficulty: medium
@@ -713,7 +714,7 @@ Cik bizbizmārīšu sēž uz palodzes?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * subdomain:DOM_Logic
 * topic:Divisibility
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_DivisibilityRelation
@@ -922,7 +923,7 @@ Dorotejai un Almai iedotajām naudas summām?
 * questionType:B: QTY_FindOptimal
 * domain:Alg
 * subdomain:DOM_WordProblems
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * topic:SequencePeriodicity
 * solutionConcept:1:TRM_DivisionWithRemainder,TRM_LCM
 * _readingDifficulty: medium
@@ -988,7 +989,7 @@ Cik bizbizmārītes sēž uz palodzes?
 * questionType:QTY_FindValue
 * domain:Comb
 * subdomain:DOM_Logic
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * topic:Divisibility
 * solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ConsistencyCheck,TRM_DivisibilityRelation
 * _readingDifficulty: high
@@ -1053,9 +1054,9 @@ un saucēju. Vai, atkārtojot
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_MakingMoves
-* method:MTH_Monovariant
+* method:1:MTH_InvariantMonovariant
 * topic:ProvingInequalities
-* solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_Invariant,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, MonovariantStrictlyChangingQuantity
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -1191,7 +1192,7 @@ kartītēm uzrakstīto skaitļu summas ir vienādas?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * topic:DoubleCounting
 * solutionConcept:1:TRM_FiniteSet,TRM_SetPartition,TRM_Counterexample
 * _readingDifficulty: high
@@ -1249,9 +1250,9 @@ Vai var gadīties, ka: **(A)** $S = 100$; **(B)** $S = 123$?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed,MTH_ModularParity
 * topic:ModularParity
-* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -1310,7 +1311,7 @@ Cik zaļo un cik sarkano bruņinieku sēž pie galda?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1354,7 +1355,7 @@ Pierādīt, ka $9x^2 + 5y^2 − 8xy − 4x + 2 > 0$ visām reālām $x$ un $y$ v
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1392,7 +1393,8 @@ leņķa $ABC$ lielums četrstūra ārpusē ir $7\alpha$ (skat. 19. att.). Aprē�
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
+* method:2:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1491,7 +1493,7 @@ ka visās grupās uz kartītēm uzrakstīto skaitļu summas ir vienādas?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1617,7 +1619,8 @@ Māra dzimšanas dienas svinībām?
 * questionType:QTY_FindOptimal
 * domain:Comb
 * topic:LinearOptimization
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
+* method:2:MTH_ContradictionNonexistence
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1681,7 +1684,7 @@ visām pozitīvām reālām $a$, $b$ un $c$ vērtībām!
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1722,7 +1725,7 @@ Aprēķināt riņķa, ko ierobežo dotā riņķa līnija, laukumu!
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1785,7 +1788,7 @@ ka visās grupās uz kartītēm uzrakstīto skaitļu summas ir vienādas?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * subdomain:DOM_CombinatorialStructures
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -1857,7 +1860,7 @@ Atrisināt veselos skaitļos vienādojumu $17a^2 - 7b^2 + c^2 = 2023$.
 
 * questionType:QTY_FindAll
 * domain:NT
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1925,7 +1928,7 @@ skaitļi?
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1960,7 +1963,7 @@ Pierādīt, ka $S_{ABD} \leq S_{CEF}$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -2013,7 +2016,7 @@ $2 \times 5$ rūtiņas nav patiess!
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionExistence
 * subdomain:DOM_GridColoring
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveExistence

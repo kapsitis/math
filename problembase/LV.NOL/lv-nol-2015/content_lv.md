@@ -46,7 +46,8 @@ palīgiem?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -261,7 +262,8 @@ darbības, var panākt, ka kādā brīdī visās lādēs būs vienāds skaits mo
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -474,7 +476,8 @@ tieši $2015$ mājlopus?
 * topic:InvariantParity
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: InvariantMethod, ParityArgument
 * _hasReasoningMistake: 
@@ -719,8 +722,10 @@ iespējams, ka "Šrotiņā" kāda mēneša $21.$ datumā būs tieši $2015$ maš
 * topic:InvariantRemainder
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_Invariant,TRM_DigitSum
-* solutionConcept:2:TRM_DivisibilityRelation,TRM_Invariant
+* method:1:MTH_InvariantFixed
+* method:2:MTH_InvariantFixed
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum
+* solutionConcept:2:TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: InvariantMethod, DivisibilityRules, ModularArithmetic
 * _hasReasoningMistake: CarelessModularComputation, WrongDivisibilityRule, ExampleInsteadOfProof
@@ -968,7 +973,8 @@ ierakstīts skaitlis $2014$?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_Polygon
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_Polygon
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -1383,7 +1389,8 @@ ir veselu skaitļu pakāpes ar naturālu kāpinātāju, kas lielāks nekā $1$
 * topic:CountingObjects
 * topic:PrimeFactorizationAndPowers
 * topic:ModularParity
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
+* method:2:MTH_ContradictionNonexistence
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
@@ -1712,7 +1719,7 @@ $4 \times 4$ rūtiņas?
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
 * _questionType:C: QTY_DecideExistence

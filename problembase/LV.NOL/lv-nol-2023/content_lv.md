@@ -182,7 +182,8 @@ sarkanās un zilās monētas, ja sākumā ir dota viena sarkana monēta?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_StateSpaceProcess
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -386,7 +387,8 @@ Vai, vairākkārt izpildot šādus gājienus, no skaitļa $17$ var iegūt:
 * questionType:B: QTY_Decide
 * domain:NT
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_Invariant,TRM_DigitRepresentation,TRM_DivisibilityRelation
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: InvariantMethod, DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -514,7 +516,7 @@ un $AD=3$. Pierādīt, ka $CD>2$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, AuxiliaryLines
@@ -605,7 +607,8 @@ ja sākumā kastē atrodas:
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_InvariantPeriodic
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption, ConfusingExistenceVsUniversalityQuantifier
@@ -766,7 +769,7 @@ ka $AM = AK = AC$. Zināms, ka $AK \perp MC$. Aprēḳināt trijstūra $ABC$ le�
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum, AuxiliaryLines
@@ -1006,7 +1009,7 @@ Zināms, ka $CD \| BX$. Aprēķināt $AD$ garumu, ja $BX=3, BC=7$ un $CD=6$.
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
 * solutionConcept:2:TRM_ParallelPerpendicular
 * _readingDifficulty: low
@@ -1053,7 +1056,7 @@ $$\left(x^{4}+1\right)\left(y^{4}+1\right)=4 x^{2} y^{2}$$
 
 * questionType:QTY_FindAll
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * solutionConcept:1:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_NecessarySufficient
 * solutionConcept:2:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_NecessarySufficient
 * _readingDifficulty: low
@@ -1263,7 +1266,8 @@ Aprēḳināt četrstūra $ABHC$ laukumu, ja $AH = BC = 8$.
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
+* method:2:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1416,7 +1420,7 @@ Pierādīt, ka $x^{2}+y^{2}+\frac{1}{2} \geq x+y$ visiem reāliem $x$ un $y$.
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1467,8 +1471,7 @@ trīs rūḳus, kas visi savā starpā draudzējas, ja šajā zemē ir
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* method:MTH_ContradictionForExistence
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_ContradictionNonexistence,MTH_PigeonholeBasic
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1526,7 +1529,7 @@ ja $\frac{AE}{EB}=\frac{2}{5}$.
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:2:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1580,7 +1583,8 @@ nav izsakāms formā $36n+8$, kur $n$ ir naturāls skaitlis!
 
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
+* method:2:MTH_ContradictionNonexistence
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1716,7 +1720,7 @@ $$x^{2}+y^{2}+z^{2}+a \geq x + 2y + 3z$$
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1762,7 +1766,7 @@ visas $3$ partijas, vai nevienu partiju, ja turnīrā piedalās
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1860,7 +1864,7 @@ formā $27n+11$, kur $n$ ir naturāls skaitlis.
 
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1943,7 +1947,7 @@ ka visas kastes ir tukšas?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

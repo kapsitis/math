@@ -309,7 +309,7 @@ tieši vienu reizi.
 
 * questionType:
 * domain: Comb,Geom
-* solutionConcept:1:TRM_HamiltonianPath,TRM_LatticeGrid,TRM_GraphConcept,TRM_Coloring,TRM_Invariant
+* solutionConcept:1:TRM_HamiltonianPath,TRM_LatticeGrid,TRM_GraphConcept,TRM_Coloring
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -588,7 +588,7 @@ izmestas, vismaz viena iekrāsotā rūtiņa paliktu neizmesta?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, PigeonholePrincipleBasic, RuleOfSumDisjointCases

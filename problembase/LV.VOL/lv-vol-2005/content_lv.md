@@ -729,7 +729,7 @@ Par skaitļu virkni $x_{1}, x_{2}, x_{3}, \ldots$ zināms, ka
 * questionType:A: QTY_Prove
 * questionType:B: QTY_FindAll
 * domain:Alg
-* method:MTH_StrongInduction
+* method:1:MTH_InductionStrong
 * _subdomain: DOM_SequenceProperties
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_FindAll

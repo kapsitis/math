@@ -41,7 +41,7 @@ Kāds mazākais skaits punktu jānodzēš, lai nekādi trīs no atlikušajiem pu
 
 * questionType:QTY_FindOptimal
 * domain:Geom
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_PointLineSegmentRay,TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
@@ -159,7 +159,8 @@ Vai iespējams, ka pēc atkārtotas automāta izmantošanas viṇai palika:
 * questionType:B:
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_StateSpaceProcess
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -236,7 +237,8 @@ ja jābūt izgrieztām arī tieši divām 6.att. figūrām?
 
 * questionType:QTY_FindOptimal
 * domain:Geom
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -554,8 +556,8 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 * questionType:QTY_Prove
 * domain:Comb
 * topic:LinearOptimization
-* method:MTH_ExtremeElements
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_ExtremalElement
+* method:2:MTH_ExtremalElement,MTH_PigeonholeBasic
 * _readingDifficulty: low
 * _hasReasoningMethod: ExtremalElementArgument, ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -675,7 +677,7 @@ kolonnā vai diagonālē, bet arī, piemēram, punkti $A, B, C$ (skat. 20. att.)
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
@@ -712,8 +714,8 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_ExtremeElements
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_ExtremalElement
+* method:2:MTH_ExtremalElement,MTH_PigeonholeBasic
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleBasic, ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, MisusingPigeonholeWithWrongCounts
@@ -762,7 +764,7 @@ viens skaitlis un katrā rindā un katrā kolonnā skaitli pieaugtu bultiņas no
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * solutionConcept:1:TRM_TotalOrder,TRM_DirectedGraph,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
@@ -843,7 +845,7 @@ Pierādīt, ka $\sqrt{17-12 \sqrt{2}}+\sqrt{3-2 \sqrt{2}}+\sqrt{3+2 \sqrt{2}}=3$
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * solutionConcept:1:TRM_PositiveAndNegative,TRM_IrrationalAndReals
 * solutionConcept:2:TRM_PositiveAndNegative,TRM_IrrationalAndReals
 * _readingDifficulty: low
@@ -910,7 +912,7 @@ Uz kvadrāta $ABCD$ diagonāles $BD$ atlikts punkts $E$. Pierādīt, ka $ED \cdo
 
 * questionType:QTY_Prove
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_ParallelPerpendicular,TRM_AxialSymmetry
 * _readingDifficulty: low
 * _hasReasoningMethod: PythagoreanTheorem, ParallelogramProperties
@@ -960,7 +962,8 @@ Vai var gadīties, ka tagad visi kaķi atrodas tieši: **(A)** $8$ rūtiņās; *
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_Invariant,TRM_GraphConcept
+* method:1:MTH_Counting
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1075,7 +1078,7 @@ Doti reāli skaiții $x$ un $y$, kuriem $xy^{3}+1=x+y^{3}$. Pierādīt, ka $y x^
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1116,7 +1119,7 @@ iekšējus punktus $P$ un $Q$, ka nogriežnu $AP, AQ, BP$ un $BQ$ garumi ir izsa
 
 * questionType:QTY_Prove
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1166,7 +1169,7 @@ Atrast visus tādus veselu skaitlu pārus $(a ; b)$, kuriem izpildās vienādīb
 
 * questionType:QTY_FindAll
 * domain:NT
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1296,7 +1299,7 @@ Pierādīt, ka $\frac{x^{2}+y^{2}}{x^{2}-y^{2}}+\frac{x^{2}-y^{2}}{x^{2}+y^{2}}<
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1347,7 +1350,7 @@ Aprēķināt $EC$ garumu!
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:2:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1455,7 +1458,7 @@ Vai iespējams, ka: **(A)** $n=2024$; **(B)** $n=2025$?
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Comb
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1550,7 +1553,7 @@ Pierādīt, ka $\frac{x^{2}+y^{2}}{x^{2}-y^{2}}+\frac{x^{2}-y^{2}}{x^{2}+y^{2}}>
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1599,7 +1602,7 @@ $BD=1, DE=3$. Aprēķināt $EC$ garumu!
 
 * questionType:QTY_FindAll
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1682,7 +1685,7 @@ Atrast visus pirmskaitlu pārus $(p;q)$, kuriem izpildās vienādība $p^{q}=q^{
 
 * questionType:QTY_FindAll
 * domain:NT
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

@@ -136,7 +136,7 @@ iespējams panākt, ka pret savu plāksnīti atradīsies vairāk par vienu diplo
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_MakingMoves
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveExistence
@@ -876,7 +876,7 @@ spēkā sakarība $n+f(1)+f(2)+\ldots+f(n-1)=nf(n)$.
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _subdomain: DOM_RealSequences
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1000,8 +1000,7 @@ iespējamais kopējais šaha partiju skaits, kas ir izspēlētas šajā festivā
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
-* method:MTH_StrongInduction
+* method:1:MTH_PigeonholeBasic,MTH_InductionStrong
 * _subdomain: DOM_Graphs
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

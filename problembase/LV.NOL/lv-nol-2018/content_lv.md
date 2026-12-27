@@ -56,7 +56,7 @@ gadu skaits?
 * questionType:C: QTY_Decide
 * questionType:D: QTY_Decide
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_Counterexample,TRM_ExistenceVsUniversal,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, PigeonholePrincipleGeneralized, ContradictionForImpossibility
@@ -181,7 +181,8 @@ var uzvarēt (neatkarīgi no pretinieka gājieniem), ja sākumā konfekšu kaudz
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_DivisibilityRelation,TRM_Invariant
+* method:1:MTH_ProcedureGameStrategy
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -315,7 +316,8 @@ doto figūru un $22$ figūrām, kādas dotas 4.att.? Figūras drīkst pagriezt.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Invariant,TRM_Rotation
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Rotation
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, SkippingCaseAnalysis
@@ -419,7 +421,8 @@ var uzvarēt (neatkarīgi no pretinieka gājieniem), ja sākumā konfekšu kaudz
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_WinningLosingPositions,TRM_GamePosition,TRM_DivisionWithRemainder,TRM_Invariant
+* method:1:MTH_ProcedureGameStrategy
+* solutionConcept:1:TRM_WinningLosingPositions,TRM_GamePosition,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1339,7 +1342,8 @@ trīs izveidoto skaitļu summa?
 * topic:DivisibilityRulesFor3And9
 * topic:DigitsInOperationResult
 * topic:CountingFromEncoding
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
+* method:2:MTH_ContradictionNonexistence
 * questionType:QTY_FindOptimal
 * domain:NT
 * subdomain:DOM_IntegerConditions

@@ -784,8 +784,7 @@ virkne satur vismaz $55$ ciparus.
 
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_PigeonholePrincipleBasic
-* method:MTH_InductionWithStepOne
+* method:1:MTH_PigeonholeBasic,MTH_InductionStepOne
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

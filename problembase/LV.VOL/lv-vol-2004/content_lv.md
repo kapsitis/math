@@ -519,7 +519,7 @@ Vai noteikti var panākt, ka visas konfektes atrodas uz viena šķīvja?
 
 * questionType:QTY_Decide
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

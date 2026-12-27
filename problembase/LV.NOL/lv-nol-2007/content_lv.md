@@ -757,7 +757,8 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 * questionType:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral

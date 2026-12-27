@@ -151,7 +151,8 @@ attēlā redzama figūra, kas sastāv no četrām 5-rūtiņu figūrām.
 * questionType:
 * responseFormat:RSP_Answer
 * domain:Geom
-* solutionConcept:1:TRM_Polygon,TRM_LatticeGrid,TRM_Invariant
+* method:1:MTH_CountingRecurrence
+* solutionConcept:1:TRM_Polygon,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _newReasoningMethodLabel: PerimeterIncrement
@@ -621,7 +622,7 @@ Kura no figūrām ir visvieglākā?
 * questionType:
 * responseFormat:RSP_Answer
 * domain:Alg
-* solutionConcept:1:TRM_TotalOrder,TRM_Invariant,TRM_QuadrilateralFamilies,TRM_Triangle,TRM_CircleAndDisk
+* solutionConcept:1:TRM_TotalOrder,TRM_QuadrilateralFamilies,TRM_Triangle,TRM_CircleAndDisk
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -1686,7 +1687,7 @@ lai skaitļi pa apli būtu uzrakstīti pretējā secībā?
 * questionType:
 * responseFormat:RSP_Answer
 * domain:Comb
-* solutionConcept:1:TRM_Permutation,TRM_Invariant
+* solutionConcept:1:TRM_Permutation
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1912,7 +1913,8 @@ kur redzamas pirmās trīs figūras). No cik divu posmu leņķīšiem
 * questionType:
 * responseFormat:RSP_Answer
 * domain:Geom
-* solutionConcept:1:TRM_LatticeGrid,TRM_Tiling,TRM_Invariant
+* method:1:MTH_CountingRecurrence
+* solutionConcept:1:TRM_LatticeGrid,TRM_Tiling
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountingByDoubleCounting
 * _newReasoningMethodLabel: RecursiveChangeCounting
@@ -2528,7 +2530,8 @@ bija Mārim trešajā naudas skaitīšanas reizē?
 * questionType:
 * responseFormat:RSP_Answer
 * domain: Alg
-* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_FiniteSequenceArrangement
+* method:1:MTH_CountingRecurrence
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -3462,7 +3465,8 @@ ja ceļš $CD$ ir slēgts (tas ir, pa ceļu $CD$ nedrīkst braukt)?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_WalkPathCycle,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_GraphConcept,TRM_WalkPathCycle,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -3601,7 +3605,7 @@ lai no tām noteikti varētu izveidot divciparu skaitli, kurš dalās ar $7$
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholeInNT, CompleteEnumeration, NumberConstruction

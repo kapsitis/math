@@ -446,7 +446,8 @@ skaitļu summu. Šādus gājienus atkārto, līdz rindā paliek tikai viens skai
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_Invariant,TRM_FiniteSequenceArrangement
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: FixedInvariantNumeric, MonovariantStrictlyChangingQuantity
 * _hasReasoningMistake: 
@@ -661,7 +662,8 @@ ierakstīto skaitļu summa būs $64$.
 * questionType:QTY_Prove
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
-* solutionConcept:1:TRM_Invariant,TRM_LatticeGrid,TRM_Permutation
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_LatticeGrid,TRM_Permutation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete

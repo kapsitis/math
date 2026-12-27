@@ -484,7 +484,7 @@ ka ir tāda pilsēta, kurā ir vismaz $9$ biroji!
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_Graphs
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -993,7 +993,7 @@ ir iracionāli!
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_NumberRepresentation
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

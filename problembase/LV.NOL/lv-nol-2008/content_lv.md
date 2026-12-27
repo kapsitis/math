@@ -529,7 +529,8 @@ no otra tieši par $1$. Kāda ir lielākā iespējamā $n$ vērtība?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring,MTH_ModularParity
+* solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -610,7 +611,8 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 * questionType:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -1436,7 +1438,7 @@ izpildās šādas prasības:
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

@@ -84,7 +84,7 @@ piemēram, $[3]=3,[4,6]=4,[0,2]=0$ u.tml.)
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* method:MTH_InductionWithCombinedStep
+* method:1:MTH_InductionCombinedStep
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -696,7 +696,7 @@ skaitlis.
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain:Comb
-* method:MTH_StrongInduction
+* method:1:MTH_InductionStrong
 * _subdomain: DOM_Graphs
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_ProveUniversal
@@ -861,7 +861,7 @@ Atrast visas šādas funkcijas $f$ un pierādīt, ka citu nav.
 
 * questionType:QTY_FindAll
 * domain:NT
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _subdomain: DOM_IntegerFunctionalEquations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1

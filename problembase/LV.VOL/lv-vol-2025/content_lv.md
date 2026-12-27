@@ -735,7 +735,7 @@ Pierādīt, ka visām naturālām $n$ vērtībām $2^{2n-1} 3^{n-1}+5^{n}$ dalā
 
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_InductionWithStepOne
+* method:2:MTH_InductionStepOne
 * _subdomain: DOM_Divisibility
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

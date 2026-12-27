@@ -99,7 +99,8 @@ dzīvoja blakus rūtiņās, arī kvadrātā dzīvotu blakus rūtiņās?
 * questionType:A:
 * questionType:B:
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_Invariant
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier
@@ -135,7 +136,8 @@ tādās daļās, kādas attēlotas 2.zīm.? Jābūt vismaz vienai katra veida da
 * questionType:
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_Invariant
+* method:1:MTH_ExtremalElement
+* solutionConcept:1:TRM_Tiling
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -306,7 +308,8 @@ Kas uzvar, pareizi spēlējot - pirmais vai otrais spēlētājs?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_Invariant,TRM_LatticeGrid
+* method:1:MTH_ProcedureGameStrategy
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -343,7 +346,8 @@ vienlaicīgi atrodas skaitļi $21;\ 27;\ 64;\ 180;\ 225$?
 
 * questionType:
 * domain:Alg
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
+* method:1:MTH_InvariantMonovariant
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradictionInAlgebra, ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain
@@ -693,7 +697,8 @@ garumu.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Invariant
+* method:1:MTH_CountingDouble
+* solutionConcept:1:TRM_DissectionIntoCongruent
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountingByDoubleCounting, AreaCounting
 * _hasReasoningMistake: 
@@ -733,8 +738,8 @@ rīkojamies tāpat, utt., kamēr paliek neizsvītrots viens skaitlis. Kurš tas 
 * subdomain:DOM_MakingMoves
 * questionType:QTY_FindAll
 * domain:NT,Comb
-* method:MTH_InductiveAlgorithms
-* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_RecurrentSequence,TRM_Invariant
+* method:1:MTH_InductionConstruction,MTH_CountingRecurrence
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_RecurrentSequence
 * _readingDifficulty: high
 * _hasReasoningMethod: InvariantMethod, ParityArgument, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof

@@ -742,7 +742,7 @@ izvēlētajā rindā, vai izvēlētajā kolonnā (vai abās).
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_CombinatorialStructures
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

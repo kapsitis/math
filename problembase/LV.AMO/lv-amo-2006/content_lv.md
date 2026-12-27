@@ -47,7 +47,8 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_Invariant
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -360,7 +361,8 @@ $10$ dukāti.
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSet
+* method:1:MTH_InvariantPeriodic
+* solutionConcept:1:TRM_ChessboardColoring,TRM_EvenOddParity,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -517,7 +519,8 @@ palikusi tikai viena dzīva būtne. Kas tā ir?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ContradictionNonexistence,MTH_ModularParity
+* solutionConcept:1:TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
@@ -567,7 +570,8 @@ tie abi ir tukši). Kādu lielāko konfekšu daudzumu var apēst?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant
+* method:1:MTH_InductionConstruction
+* solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -773,7 +777,8 @@ Vai tas var gadīties, ja sākotnēji melnas ir $33$ rūtiņas?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Invariant
+* method:1:MTH_InvariantMonovariant
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -986,7 +991,8 @@ lielāks par $1$?
 * statementConcept:TRM_DivisibilityRelation,TRM_GCD
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_GCD,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ProcedureLocalImprovement,MTH_PigeonholeBasic
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_GCD,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundingArgument, PigeonholeInNT, NumberConstruction, ProofByContradiction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -1391,7 +1397,7 @@ trīs dažādas valodas.
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

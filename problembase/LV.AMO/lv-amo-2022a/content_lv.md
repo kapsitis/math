@@ -46,7 +46,8 @@ atkārtoti izpildot šādas darbības, Karlsons var iegūt tieši $2022$ tortes 
 
 * questionType:QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -271,7 +272,8 @@ iespējams, ka kādā brīdī visos četros plauktos būs vienāds skaits eklēr
 
 * questionType:QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_PositiveIntegers
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap, IncorrectTranslationOfWordProblem
@@ -507,9 +509,9 @@ Karlsons var iegūt tieši $2000$ tortes gabalus?
 * questionType:QTY_Decide
 * domain:Alg,Comb
 * subdomain:DOM_MakingMoves
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:DivisibilityProperties
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_Invariant,TRM_DigitSum
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -562,9 +564,9 @@ figūras nedrīkst pārklāties vai iziet ārpus taisnstūra.
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* method:MTH_InductiveAlgorithms
+* method:1:MTH_InductionConstruction
 * topic:SquareGridShapes
-* solutionConcept:1:TRM_Tiling,TRM_DivisionWithRemainder,TRM_PositiveIntegers,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_DivisionWithRemainder,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -600,7 +602,7 @@ ar $7$.
 
 * questionType:QTY_FindValue
 * domain:NT
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * subdomain:DOM_Divisibility
 * topic:ArithmeticSeriesDivisibility
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisionWithRemainder,TRM_FiniteSet
@@ -655,9 +657,9 @@ monētas vērtība? Atrodi visus iespējamos variantus un pamato, ka citu nav!
 * questionType:QTY_FindAll
 * domain:Comb
 * subdomain:DOM_NumberPartitionsCompositions
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * topic:DivisibilityProperties
-* solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -755,9 +757,9 @@ $2$ kūciņas. Vai iespējams, ka kādā brīdī uz galda bija tieši $2022$ kū
 * questionType:QTY_Decide
 * domain:Alg
 * subdomain:DOM_AlgebraicOperations
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:DivisibilityProperties
-* solutionConcept:1:TRM_Invariant,TRM_DivisibilityRelation
+* solutionConcept:1:TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -994,10 +996,10 @@ Vai, atkārtojot vairākus šādus gājienus, ir iespējams iegūt skaitli $212$
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_DigitManipulation
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed
 * topic:DivisibilityRulesFor3And9
 * topic:DivisibilityProperties
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_Invariant
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: InvariantMethod, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -1043,7 +1045,7 @@ $CD=AF$.
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Polygons
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * topic:Parallelograms
 * topic:TriangleCongruenceASA
 * solutionConcept:1:TRM_ParallelPerpendicular,TRM_Polygon
@@ -1139,7 +1141,7 @@ rūtiņas ir neaizkrāsotas?
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridColoring
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * topic:SquareGridShapes
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
@@ -1820,7 +1822,7 @@ $$\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}=1$$
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:2:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

@@ -140,7 +140,8 @@ skaitlis?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ContradictionNonexistence
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -536,7 +537,7 @@ locekļu summu!
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_SequenceProperties
-* method:MTH_PeriodicInvariant
+* method:1:MTH_InvariantPeriodic
 * topic:SequencePeriodicity
 * solutionConcept:1:TRM_NumberSequence,TRM_PeriodicSequence,TRM_RationalNumbers
 * _readingDifficulty: low
@@ -669,9 +670,9 @@ spoguļattēlā.
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* method:MTH_InductionConstructions
+* method:1:MTH_InductionConstruction
 * topic:SquareGridCutting
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_DivisionWithRemainder,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -752,7 +753,7 @@ Kāds ir šīs virknes $2018.$ loceklis?
 * domain:NT
 * statementConcept:TRM_NumberSequence,TRM_DigitProduct
 * subdomain:DOM_SequenceProperties
-* method:MTH_PeriodicInvariant
+* method:1:MTH_InvariantPeriodic
 * topic:SequencePeriodicity
 * solutionConcept:1:TRM_NumberSequence,TRM_RecurrentSequence,TRM_PeriodicSequence,TRM_DigitProduct
 * _readingDifficulty: medium
@@ -906,8 +907,7 @@ neiekrāsotas?
 * questionType:B: QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridColoring
-* method:MTH_PigeonholePrincipleBasic
-* method:MTH_ContradictionForExistence
+* method:1:MTH_PigeonholeBasic,MTH_ContradictionNonexistence
 * topic:SquareGrid
 * subdomain:DOM_GridColoring
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_FiniteSet
@@ -1022,7 +1022,7 @@ trīs dažādos veidos: $4=1+1+1+1=1+3=3+1$.
 * questionType:QTY_FindValue
 * domain:Comb
 * subdomain:DOM_NumberPartitionsCompositions
-* method:MTH_InductiveAlgorithms
+* method:1:MTH_InductionConstruction
 * topic:DefiningRecurrentSequences
 * solutionConcept:1:TRM_RecurrentSequence,TRM_FiniteSequenceArrangement,TRM_NumberPartitions
 * _readingDifficulty: medium
@@ -1181,7 +1181,8 @@ $5 \times 8$ rūtiņas, lai katrā šī taisnstūra $2 \times 3$ rūtiņu taisns
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridColoring
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
+* method:2:MTH_PigeonholeBasic
 * topic:SquareGrid
 * solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * solutionConcept:2:TRM_Coloring,TRM_LatticeGrid
@@ -1591,7 +1592,7 @@ $1^{3}+2^{3}+3^{3}+\cdots+n^{3}=(1+2+3+\cdots+n)^{2}$.
   
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -2068,7 +2069,7 @@ Trijstūri sauc par vienkrāsas, ja tam visas malas ir nokrāsotas vienā krās�
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
 * domain:Geom
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _questionType:A: QTY_ProveUniversal
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

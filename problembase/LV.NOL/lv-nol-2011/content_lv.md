@@ -500,7 +500,7 @@ rūtiņām sauksim rūtiņas, kurām ir kopīgs vismaz viens punkts).
 * questionType:B: QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridColoring
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * topic:SquareGridShapes
 * solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: low
@@ -589,7 +589,7 @@ ciparus. Pierādīt, ka $B-A$ dalās ar $9$.
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_Divisibility
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitSum
 * _readingDifficulty: low

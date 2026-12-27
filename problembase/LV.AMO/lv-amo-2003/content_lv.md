@@ -52,7 +52,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 * questionType:QTY_ConstructProcedure
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
@@ -177,9 +177,9 @@ trešās krāsas lodīti. **(A)** Vai var panākt, lai kastē paliek tikai viena
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* method:MTH_PeriodicInvariant
+* method:1:MTH_InvariantPeriodic
 * subdomain:DOM_CombinatorialAlgorithms
-* solutionConcept:1:TRM_FiniteSet,TRM_StateSpaceProcess,TRM_Invariant,TRM_EvenOddParity
+* solutionConcept:1:TRM_FiniteSet,TRM_StateSpaceProcess,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -254,10 +254,10 @@ otrā. Vai to var izdarīt, ja **(A)** $n=5$, **(B)** $n=7$?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Geom
-* method:MTH_FixedInvariant
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
 * subdomain:DOM_GridCut
 * topic:RemaindersInCombinatorics
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: ColoringInvariant, ProofByContradiction, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -298,7 +298,7 @@ pēdējo, būtu vienāds ar savu abu kaimiņu summu vai starpību?
 * questionType:QTY_Decide
 * domain:Comb,Alg
 * subdomain:DOM_CombinatorialStructures
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_FiniteSet,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
@@ -396,7 +396,7 @@ svēršanām var noteikt katra atsvara masu?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_EvenOddParity,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases, FixedInvariantNumeric
@@ -481,7 +481,8 @@ kā minēts iepriekš?
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
 * topic:CuttingShapesSpecial
-* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Polygon,TRM_Invariant
+* method:1:MTH_CountingDouble
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Polygon
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountingByDoubleCounting, ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, ConcludingFromZeroOrEdgeCase
@@ -526,7 +527,7 @@ Parādiet, kā tas, kas izdara pirmo gājienu, var uzvarēt.
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_NumericGamesAndAlgorithms
-* method:MTH_ContradictionForNonExistence
+* method:1:MTH_ProcedureGameStrategy
 * topic:GamesSymmetry
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
@@ -604,9 +605,9 @@ var būt $0$, ja **(A)** $n=8$, **(B)** $n=9$?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* method:MTH_Monovariant
+* method:1:MTH_InvariantMonovariant,MTH_InvariantFixed
 * subdomain:DOM_CombinatorialAlgorithms
-* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -772,7 +773,8 @@ kopgarumu. (Tika novilktas **tikai** līnijas, kas dala kvadrātus taisnstūros.
 * domain:Geom
 * subdomain:DOM_GridCut
 * topic:PolygonPerimeter
-* solutionConcept:1:TRM_Tiling,TRM_Invariant
+* method:1:MTH_CountingDouble
+* solutionConcept:1:TRM_Tiling
 * _readingDifficulty: high
 * _hasReasoningMethod: CountingByDoubleCounting
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -812,7 +814,8 @@ Vai tas iespējams, ja **(A)** $n=3$, **(B)** $n=4$, **(C)** $n=2003$?
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:StandardIdentities
-* solutionConcept:1:TRM_PositiveIntegers,TRM_SetPartition,TRM_PerfectSquares,TRM_Invariant
+* method:1:MTH_InductionConstruction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_SetPartition,TRM_PerfectSquares
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, AlgebraicManipulationForInteger
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -886,7 +889,8 @@ $8$?
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:DoubleCounting
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_FiniteSequenceArrangement,TRM_Invariant
+* method:1:MTH_CountingDouble
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -1018,7 +1022,8 @@ Kurš uzvar, pareizi spēlējot, ja **(A)** $k=8$, **(B)** $k=64$?
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * topic:GameInvariant
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_Invariant,TRM_PerfectSquares
+* method:1:MTH_ProcedureGameStrategy
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_PerfectSquares
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -1136,7 +1141,7 @@ skaitļu kvadrāti.
 * questionType:B: QTY_Decide
 * domain:NT
 * subdomain:DOM_PrimeFactors
-* method:MTH_ContradictionForExistence
+* method:1:MTH_ContradictionNonexistence
 * topic:AlgebraicTransformations
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_DecideExistence
@@ -1358,7 +1363,7 @@ vienlaicīgi izpildītos divas prasības:
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialCounterexamples
-* method:MTH_GeometricInterpretation
+* method:1:MTH_InterpretationGeometric
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1400,7 +1405,7 @@ pārējām zaudējusi vismaz vienai no izvēlētajām $n$.
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_Graphs
-* method:MTH_ExtremeElements
+* method:1:MTH_ExtremalElement
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

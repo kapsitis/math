@@ -304,7 +304,8 @@ jebkuru divu blakus stāvošu skaitļu summa būtu pirmskaitlis?
 
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_EvenOddParity,TRM_PrimeNumbers,TRM_Polygon,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_EvenOddParity,TRM_PrimeNumbers,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof

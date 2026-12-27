@@ -10,7 +10,7 @@ nav $0$. Atrodi visus iespējamos atrisinājumus!
 <small>
 
 * topic:IntegerFactorization
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_NumeralSystems
@@ -233,7 +233,8 @@ $$a \cdot b \cdot(a+b)=20102011?$$
 * questionType:QTY_Decide
 * domain:NT
 * statementConcept:TRM_EquationConcept
-* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument
 * _hasReasoningMistake: 
@@ -350,7 +351,8 @@ Vai, vairākkārt veicot šādus gājienus, var iegūt tabulu, kāda attēlota 4
 * topic:InvariantRemainder
 * questionType:QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -612,7 +614,7 @@ vienas krāsas punktus, starp kuriem attālums centimetros ir vesels skaitlis.
 
 * statementConcept:TRM_PointLineSegmentRay,TRM_LengthDistance,TRM_WholeIntegers
 * questionType:QTY_Prove
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
 * solutionConcept:1:TRM_Coloring,TRM_FiniteSet,TRM_PointLineSegmentRay
@@ -836,7 +838,8 @@ spēlētājiem, pareizi spēlējot, uzvarēs? Apraksti, kā uzvarētājam jārī
 * questionType:QTY_Decide,QTY_ConstructProcedure
 * domain:NT
 * subdomain:DOM_NumericGamesAndAlgorithms
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit,TRM_GamePosition,TRM_Invariant
+* method:1:MTH_ProcedureGameStrategy
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit,TRM_GamePosition
 * _readingDifficulty: medium
 * _hasReasoningMethod: GameInvariantsInNT, LastDigitAnalysis
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -1051,7 +1054,8 @@ nevar, izpildot tikai atļautos gājienus?
 * questionType:QTY_FindAll
 * domain:Geom,Comb
 * subdomain:DOM_MakingMoves
-* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_Invariant
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: high
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -1591,7 +1595,7 @@ Atrodi izteiksmes $\sin ^{38} x+\cos ^{38} x$ vislielāko un vismazāko vērtīb
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

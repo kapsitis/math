@@ -129,7 +129,8 @@ sviras svariem bez atsvariem atrast šo lodīti?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_Invariant
+* method:1:MTH_Procedure
+* solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -296,7 +297,8 @@ būtu vienādi, ja sākotnējais izvietojums ir tāds, kāds parādīts 1.zīm. 
 * questionType:B:
 * questionType:C:
 * domain:Alg
-* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_ChessboardColoring,TRM_LatticeGrid
+* method:1:MTH_InvariantFixed,MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring,TRM_LatticeGrid
 * _readingDifficulty: high
 * _hasReasoningMethod: ParityOrModularArgumentForEquations,InvariantByColoring
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete, CircularReasoningOrAssumingTheConclusion
@@ -348,7 +350,8 @@ stūris ar kādu atzīmēto?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet,TRM_Invariant
+* method:1:MTH_Counting
+* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -532,7 +535,8 @@ spēlēts pietiekoši ilgi).
 * subdomain:DOM_NumericGamesAndAlgorithms
 * questionType:QTY_Prove
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_Invariant,TRM_GamePosition
+* method:1:MTH_ProcedureGameStrategy,MTH_ContinuityDiscrete
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_GamePosition
 * _readingDifficulty: high
 * _hasReasoningMethod: GameInvariantsInNT, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -819,7 +823,8 @@ figūriņas sākuma pozīciju.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_ChessboardColoring,TRM_LatticeGrid,TRM_Invariant
+* method:1:MTH_ProcedureLowerBound
+* solutionConcept:1:TRM_ChessboardColoring,TRM_LatticeGrid
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -991,7 +996,8 @@ ja **(A)** $n=8$, **(B)** $n=9$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_Invariant,TRM_WalkPathCycle
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_WalkPathCycle
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1036,7 +1042,8 @@ monētu daudzums var vienlaicīgi atrasties ar ģerboni uz augšu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -1641,7 +1648,7 @@ vietās.
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_InductionWithCombinedStep
+* method:1:MTH_InductionCombinedStep
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

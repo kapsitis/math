@@ -131,7 +131,8 @@ tukšo rūtiņu skaits?
 * questionType:
 * domain:
 * _subdomain: DOM_CombinatorialStructures
-* solutionConcept:1:TRM_LatticeGrid,TRM_ChessboardColoring,TRM_Invariant
+* method:1:MTH_AuxiliaryColoring,MTH_PigeonholeBasic
+* solutionConcept:1:TRM_LatticeGrid,TRM_ChessboardColoring
 
 </small>
 
@@ -170,7 +171,8 @@ $x_{1}^{2}+x_{2}^{2}+\ldots+x_{16}^{2}=y_{1}^{2}+y_{2}^{2}+\ldots+y_{16}^{2}$
 * questionType:
 * domain:
 * _subdomain: DOM_CombinatorialStructures
-* solutionConcept:1:TRM_GraphConcept,TRM_VariableExpression,TRM_Invariant
+* method:1:MTH_InterpretationAlgebraic
+* solutionConcept:1:TRM_GraphConcept,TRM_VariableExpression
 
 </small>
 
@@ -433,7 +435,7 @@ ka ir tāda pilsēta, kurā ir vismaz $9$ biroji!
 
 * questionType:Prove
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_Graphs
 * solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 
@@ -904,7 +906,7 @@ ir iracionāli!
 
 * questionType:Prove
 * domain:Alg
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_NumberRepresentation
 * solutionConcept:1:TRM_IrrationalAndReals,TRM_GraphConcept
 

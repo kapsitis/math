@@ -3,4 +3,4 @@ source: BBK2012
 year: 2012
 questionType: Prove
 domain: NT
-method: MTH_StrongInduction
+method: MTH_InductionStrong

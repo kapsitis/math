@@ -3021,7 +3021,7 @@ $n$ izpildās nevienādība $p_{n}<2^{2^{n}}$.
 
 * questionType:QTY_Prove
 * domain:NT
-* method:MTH_StrongInduction
+* method:1:MTH_InductionStrong
 
 </small>
 
@@ -4646,8 +4646,7 @@ lielāko kopīgo dalītāju.
 * domain:NT
 * subdomain:DOM_IntegerSequences
 * topic:GcdAndLcmProperties
-* method:MTH_InductionWithStepOne
-* method:MTH_FixedInvariant
+* method:1:MTH_InductionStepOne,MTH_InvariantFixed
 
 </small>
 

@@ -215,7 +215,8 @@ jebkurus divus no tiem, nodzēš tos un rindas galā uzraksta šo skaitļu starp
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_StateSpaceProcess,TRM_PositiveIntegers
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_EvenOddParity,TRM_StateSpaceProcess,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain
@@ -262,7 +263,8 @@ un riņķa līniju, kas krusto uzzīmētā daudzstūra katru malu tieši vienā 
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Geom
-* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_ModularParity
+* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, SkippingCaseAnalysis
@@ -853,7 +855,8 @@ ka vispirms stāv $10$ zēni un pēc tam $10$ meitenes.
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_Counterexample
+* method:1:MTH_ProcedureLocalImprovement,MTH_ProcedureLowerBound
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1044,7 +1047,7 @@ risinājumi netika iesniegti.
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_PigeonholePrincipleBasic
+* method:1:MTH_PigeonholeBasic
 * solutionConcept:1:TRM_SubsetConcept,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, RuleOfProductIndependentChoices
@@ -1564,7 +1567,7 @@ trijstūra laukums nepārsniedz $\frac{\sqrt{3}}{16}$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* method:MTH_ContinuousPigeonholePrinciple
+* method:1:MTH_PigeonholeContinuous
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1616,7 +1619,7 @@ komisijas locekļiem nebūtu domstarpību savā starpā.
 
 * questionType:QTY_Prove
 * domain:Comb
-* method:MTH_InductionWithStepOne
+* method:1:MTH_InductionStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

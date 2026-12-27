@@ -166,7 +166,8 @@ Valentīns uzlīmes nesaņem un netērē.)
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_LinearEquation
+* method:1:MTH_CountingRecurrence
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -344,7 +345,8 @@ pagrieztas vai apgrieztas spoguļattēlā.
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_EvenOddParity,TRM_Invariant,TRM_Rotation,TRM_AxialSymmetry
+* method:1:MTH_AuxiliaryColoring,MTH_ModularParity
+* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_EvenOddParity,TRM_Rotation,TRM_AxialSymmetry
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, SkippingCaseAnalysis
@@ -866,7 +868,8 @@ $\frac{4}{3},\ \frac{4}{5},\ \frac{5}{2}$?
 * subdomain:DOM_MakingMoves
 * questionType:QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_Invariant,TRM_RationalNumbers,TRM_StateSpaceProcess
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_RationalNumbers,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParameterizedInvariantValue, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -1165,7 +1168,8 @@ no visu šajā kolonnā ierakstīto skaitļu reizinājuma. Vai tas ir iespējams
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_Invariant,TRM_PerfectSquares,TRM_EvenOddParity,TRM_LatticeGrid
+* method:1:MTH_CountingDouble
+* solutionConcept:1:TRM_PerfectSquares,TRM_EvenOddParity,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition

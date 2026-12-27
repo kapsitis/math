@@ -97,7 +97,8 @@ rindiņā - nepāra skaits zvaigznīšu?
 * questionType:A:
 * questionType:B:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_EvenOddParity,TRM_Invariant
+* method:1:MTH_CountingDouble,MTH_ModularParity
+* solutionConcept:1:TRM_FiniteSet,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -135,7 +136,8 @@ kopējais zelta daudzums tajā.)
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_FiniteSequenceArrangement,TRM_SetPartition,TRM_Invariant
+* method:1:MTH_ContinuityIntermediateValue
+* solutionConcept:1:TRM_FiniteSet,TRM_FiniteSequenceArrangement,TRM_SetPartition
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier
@@ -311,7 +313,8 @@ visas vienādas savā starpā.
 
 * questionType:
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_FiniteSet,TRM_SetPartition,TRM_Invariant
+* method:1:MTH_ModularSelection
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_FiniteSet,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: CoprimeFactorsDivisibility, NumberConstruction
 * _hasReasoningMistake: 
@@ -559,7 +562,8 @@ kaimiņiem.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_ExistenceVsUniversal
+* method:1:MTH_ContradictionExistence
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -641,7 +645,8 @@ skaitļi?
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_FibonacciLikeSequence,TRM_RecurrentSequence,TRM_Invariant
+* method:1:MTH_ExtremalElement
+* solutionConcept:1:TRM_FibonacciLikeSequence,TRM_RecurrentSequence
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain
@@ -675,7 +680,7 @@ reizinājumu?
 * subdomain:DOM_NumericSets
 * questionType:QTY_ConstructExample
 * domain:Alg
-* method:MTH_ExhaustiveAlgorithms
+* method:1:MTH_ProcedureCaseSearch
 * solutionConcept:1:TRM_PositiveIntegers,TRM_SetPartition
 * solutionConcept:2:TRM_PositiveIntegers,TRM_EquationSystem,TRM_SetPartition
 * _readingDifficulty: medium

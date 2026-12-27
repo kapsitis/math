@@ -86,7 +86,7 @@ vienādi, ja: **(A)** $n=72$; **(B)** $n=73$; **(C)** $n=74$?
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
 * domain:Comb
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _subdomain: DOM_MakingMoves
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
@@ -221,7 +221,7 @@ būt uzrakstīts uz tāfeles?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* method:MTH_ExtremeElements
+* method:1:MTH_ExtremalElement
 * _subdomain: DOM_NumericConstructions
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -268,7 +268,7 @@ $$3\left(x^{2}+y^{2}+z^{2}+4\right) - 2(xy + yz + zx) - 4(x+y+z)=0$$
 
 * questionType:QTY_FindAll
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _subdomain: DOM_MultivariableEquations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -474,7 +474,7 @@ apli uzrakstītie skaitļi kļūst vienādi?
 
 * questionType:QTY_FindAll
 * domain:Comb
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _subdomain: DOM_MakingMoves
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -544,7 +544,7 @@ un atrast šo vērtību!
 
 * questionType:QTY_Prove,QTY_FindAll
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -696,7 +696,7 @@ atrodas uz vienas riṇka līnijas!
 
 * questionType:QTY_Prove
 * domain:Geom
-* method:MTH_AugmentationWithNewElements
+* method:1:MTH_AuxiliaryElement
 * _subdomain: DOM_CirclesAndRelatedAngles
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -874,7 +874,7 @@ un atrast šo vērtību!
 
 * questionType:QTY_Prove
 * domain:Alg
-* method:MTH_PolynomialTransformations
+* topic:PolynomialTransformations
 * _subdomain: DOM_AlgebraicOperations
 * _questionType: QTY_FindValue,QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
