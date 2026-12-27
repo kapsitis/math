@@ -9,6 +9,8 @@ Pierādīt, ka katrai no šīm kvadrātfunkcijām minimālā vērtība ir nulle!
 * questionType:
 * domain:
 * _subdomain: DOM_Extremes
+* solutionConcept:1:TRM_QuadraticFunction,TRM_QuadraticEquation,TRM_PolynomialAndRoots
+* solutionConcept:2:TRM_QuadraticFunction
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -74,6 +76,7 @@ vismaz divi dod vienādus atlikumus!
 * questionType:QTY_Prove
 * domain:NT
 * _subdomain: DOM_Congruences
+* solutionConcept:1:TRM_DivisionWithRemainder
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -122,6 +125,8 @@ būs kaimiņi arī jaunajā izvietojumā?
 * questionType:
 * domain:
 * _subdomain: DOM_GridReorder
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept
+* solutionConcept:2:TRM_LatticeGrid,TRM_GraphConcept
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -171,6 +176,8 @@ $BMC$ laukumu!
 * questionType:
 * domain:
 * _subdomain: DOM_Area
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
+* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -228,6 +235,8 @@ kaudzītē?
 * questionType:
 * domain:
 * _subdomain: DOM_MakingMoves
+* method:1:MTH_InductionConstruction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_SetPartition
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -263,6 +272,7 @@ x+2y<\frac{15}{2}
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerConditions
+* solutionConcept:1:TRM_WholeIntegers,TRM_EquationSystem,TRM_LinearInequality,TRM_QuadraticFunction
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -306,6 +316,7 @@ Aprēķināt $AD$ garumu, ja $AK=6,\ AM=3$ un $\sphericalangle KAM=60^{\circ}$.
 * questionType:
 * domain:
 * _subdomain: DOM_MetricRelations
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -372,6 +383,8 @@ lielāks nekā $10$.
 * topic:NotationInsert
 * statementConcept:TRM_DigitSum
 * _subdomain: DOM_NumeralSystems
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -438,6 +451,7 @@ vismaz viens *karaliskais neizšķirts*, **(B)** vismaz divi
 * questionType:B:
 * domain:
 * _subdomain: DOM_Graphs
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_ExistenceVsUniversal,TRM_Counterexample
 * _questionType:A: QTY_DecideUniversal
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -480,6 +494,7 @@ mazākais).
 * questionType:
 * domain:
 * _subdomain: DOM_NumericSets
+* solutionConcept:1:TRM_PositiveIntegers,TRM_UnorderedSelection,TRM_FiniteSet
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -560,6 +575,8 @@ Atrisināt nevienādību $|||x-2|-3|-7|<5$.
 * questionType:
 * domain:
 * _subdomain: DOM_Inequalities
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_LinearInequality
+* solutionConcept:2:TRM_FunctionConcept
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -615,6 +632,7 @@ ka $AO \perp BE$ !
 * questionType:
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_TriangleSpecialLines
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -659,6 +677,7 @@ lielāks nekā $10$.
 * questionType:B: QTY_Prove
 * domain:NT
 * _subdomain: DOM_NumericConstructions
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_ArithmeticProgression
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -719,6 +738,7 @@ z^{3}+4z=5x
 * questionType:
 * domain:
 * _subdomain: DOM_EquationSystems
+* solutionConcept:1:TRM_EquationSystem,TRM_PolynomialAndRoots,TRM_FunctionConcept
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -759,6 +779,8 @@ jau atrodas. Vai, veicot šādus gājienus, iespējams iztukšot **(A)** vienu m
 * questionType:B:
 * domain:
 * _subdomain: DOM_MakingMoves
+* method:1:MTH_InvariantFixed
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -811,6 +833,7 @@ $\frac{a-b}{c}+\frac{b-c}{a}+\frac{c-a}{b}$ vērtību!
 * questionType:
 * domain:
 * _subdomain: DOM_AlgebraicOperations
+* solutionConcept:1:TRM_VariableExpression
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -842,6 +865,7 @@ punktos $P$ un $R$. Pierādīt, ka $DP=PR=RF$.
 * questionType:
 * domain:
 * _subdomain: DOM_MetricRelations
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -881,6 +905,7 @@ Atrisināt veselos skaitļos vienādojumu $x^{6}+3x^{3}+1=y^{4}$.
 * questionType:QTY_FindAll
 * domain:NT
 * _subdomain: DOM_IntegerEquations
+* solutionConcept:1:TRM_WholeIntegers,TRM_PerfectCubes,TRM_PerfectSquares
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -922,6 +947,8 @@ dalās ar $6$.
 * questionType:
 * domain:
 * subdomain:DOM_GridCut
+* method:1:MTH_AuxiliaryColoring
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_Tiling,TRM_Coloring
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -973,6 +1000,8 @@ Pierādīt, ka, veicot šādus gājienus, vienmēr iespējams iztukšot vienu no
 * questionType:
 * domain:
 * _subdomain: DOM_NumericGamesAndAlgorithms
+* method:1:MTH_InvariantMonovariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_StateSpaceProcess
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra

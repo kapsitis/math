@@ -8,6 +8,7 @@ var būt $\frac{4a^{2}+7b^{2}}{ab}$ vērtība?
 * questionType:
 * domain:
 * _subdomain: DOM_AlgebraicOperations
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_VariableExpression,TRM_QuadraticEquation
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -58,6 +59,7 @@ ja $S(AMP)=S(BNP)=8$ un $S(NMP)=4$.
 * questionType:
 * domain:
 * _subdomain: DOM_Area, DOM_Triangles
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -111,6 +113,7 @@ Vai naturāla skaitļa kvadrāta ciparu summa var būt **(A)** $19$, **(B)** $20
 * questionType:B:
 * domain:NT
 * _subdomain: DOM_NumeralSystems
+* solutionConcept:1:TRM_PerfectSquares,TRM_DigitSum,TRM_DivisibilityRelation
 * _questionType:A: QTY_DecideExistence
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -148,6 +151,8 @@ tukšo rūtiņu skaits?
 * questionType:
 * domain:
 * _subdomain: DOM_CombinatorialStructures
+* method:1:MTH_AuxiliaryColoring,MTH_PigeonholeBasic
+* solutionConcept:1:TRM_LatticeGrid,TRM_ChessboardColoring
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -192,6 +197,8 @@ $x_{1}^{2}+x_{2}^{2}+\ldots+x_{16}^{2}=y_{1}^{2}+y_{2}^{2}+\ldots+y_{16}^{2}$
 * questionType:
 * domain:
 * _subdomain: DOM_CombinatorialStructures
+* method:1:MTH_InterpretationAlgebraic
+* solutionConcept:1:TRM_GraphConcept,TRM_VariableExpression
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -235,6 +242,8 @@ pirmskaitļa un salikta skaitļa summu!
 * topic:ModularParity
 * statementConcept:TRM_PrimeNumbers
 * _subdomain: DOM_NumberRepresentation
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_NumberPartitions,TRM_PositiveIntegers
+* solutionConcept:2:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_NumberPartitions
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -283,6 +292,7 @@ Pierādīt, ka taisne $BH$ sadala nogriezni $CD$ uz pusēm!
 * questionType:
 * domain:
 * _subdomain: DOM_Quadrilaterals
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -341,6 +351,7 @@ vērtība nav naturāla skaitļa kvadrāts!
 * topic:DivisibilityRulesOther
 * statementConcept:TRM_PerfectSquares
 * _subdomain: DOM_SpecialNumbers
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_ModularArithmetic,TRM_PerfectSquares
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -382,6 +393,7 @@ locekļiem varētu atrast divus, kas savā starpā sarokojušies?
 * questionType:
 * domain:
 * _subdomain: DOM_Graphs
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -437,6 +449,7 @@ $\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \leq \frac{1}{1000}$
 * questionType:
 * domain:
 * _subdomain: DOM_ProvingInequalities
+* solutionConcept:1:TRM_NumberSequence,TRM_RationalNumbers,TRM_ArithmeticMean,TRM_TotalOrder
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -486,6 +499,7 @@ ka ir tāda pilsēta, kurā ir vismaz $9$ biroji!
 * domain:Comb
 * method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_Graphs
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -520,6 +534,7 @@ kas apvilktas ap trijstūriem $AMD$ un $DNC$, pieskaras viena otrai!
 * questionType:
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_InscribedCentralAngle,TRM_ParallelPerpendicular,TRM_Triangle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -563,6 +578,7 @@ $13^{n}+10^{n}+7^{n}+3^{n}$ vērtība nav naturāla skaitļa kvadrāts!
 * questionType:QTY_Prove
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
+* solutionConcept:1:TRM_PerfectSquares,TRM_DivisionWithRemainder
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -616,6 +632,7 @@ var būt vienāds ar $100a_{1}$?
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerSequences
+* solutionConcept:1:TRM_PositiveIntegers,TRM_NumberSequence,TRM_FibonacciLikeSequence,TRM_LinearDiophantine
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -666,6 +683,7 @@ virsotnēm šajos punktos mediānu krustpunkta koordinātas arī ir veseli skait
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerLattices
+* solutionConcept:1:TRM_WholeIntegers,TRM_Triangle,TRM_TriangleSpecialLines,TRM_DivisibilityRelation,TRM_ModularArithmetic
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -766,6 +784,8 @@ $x_{1}^{3}+x_{2}^{3}+x_{3}^{3}$ vērtība?
 * questionType:
 * domain:
 * _subdomain: DOM_ParametrizedEquations
+* solutionConcept:1:TRM_PolynomialAndRoots
+* solutionConcept:2:TRM_PolynomialAndRoots
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -845,6 +865,8 @@ $OE^{2}=OB^{2}+2 \cdot OB \cdot BE$.
 * questionType:
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_Triangle
+* solutionConcept:2:TRM_CircleAndDisk,TRM_Triangle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -929,6 +951,7 @@ vērtība nav naturāla skaitļa kvadrāts!
 * questionType:QTY_Prove
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PerfectSquares,TRM_ModularArithmetic,TRM_PeriodicSequence
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -995,6 +1018,7 @@ ir iracionāli!
 * domain:Alg
 * method:1:MTH_PigeonholeBasic
 * _subdomain: DOM_NumberRepresentation
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_GraphConcept
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1045,6 +1069,7 @@ nenegatīvi veseli skaitļi, ir $2019$.
 * questionType:B: QTY_ConstructExample
 * domain:NT
 * _subdomain: DOM_NumericConstructions
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_FrobeniusType
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
