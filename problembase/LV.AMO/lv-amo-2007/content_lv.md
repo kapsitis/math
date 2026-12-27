@@ -8,7 +8,7 @@ kļūst skaidrs, kurās kastēs ir āboli?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -47,7 +47,7 @@ apli".)
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_GraphConcept,TRM_FunctionConcept,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet,TRM_GraphConcept,TRM_FunctionConcept
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -91,7 +91,7 @@ virzienā, piemēram, no latviešu valodas uz lietuviešu valodu, bet ne otrādi
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -129,7 +129,7 @@ sviras svariem bez atsvariem atrast šo lodīti?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_Invariant,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DecisionTree,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -179,7 +179,7 @@ dažādiem, ja tos nevar novietot tā, lai tie pilnīgi sakristu viens ar otru.
 * questionType:
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_FiniteSet,TRM_ExhaustiveCheck,TRM_OptimumProofStructure,TRM_DissectionIntoCongruent
+* solutionConcept:1:TRM_FiniteSet,TRM_DissectionIntoCongruent
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, ProofByContradiction
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -219,7 +219,7 @@ izteiksme $2a+3b+c$ dalās ar $7$.
 
 * questionType:
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DivisibilityRules
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -348,7 +348,7 @@ stūris ar kādu atzīmēto?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet,TRM_OptimumProofStructure,TRM_Invariant
+* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -388,7 +388,7 @@ rūķītis varētu apciemot katru citu?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet,TRM_CountingProductRule,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -489,7 +489,7 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_Angle
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -569,7 +569,7 @@ citu.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: high
 * _hasReasoningMethod: PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts
@@ -602,7 +602,7 @@ starpība?
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_LinearInequality,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_LinearInequality
 * _readingDifficulty: high
 * _hasReasoningMethod: NumericalEstimation, IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, ConcreteToGeneralLeap
@@ -648,7 +648,7 @@ Pierādīt, ka $x_{1}+x_{2}=x_{3}+x_{4}$.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, VietasFormulas
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CircularReasoningOrAssumingTheConclusion
@@ -680,7 +680,7 @@ Aprēķināt **(A)** $\sphericalangle MCB$, **(B)** $\sphericalangle MBC$.
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, CongruentTriangles, AuxiliaryLines, PerpendicularBisector, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence
@@ -775,7 +775,7 @@ Dzintars savā starpā nesazinās un nespiego, ko dara skatītājs.)
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_PigeonholePrinciple,TRM_FiniteSet
+* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -819,7 +819,7 @@ figūriņas sākuma pozīciju.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_ChessboardColoring,TRM_LatticeGrid,TRM_Invariant,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_ChessboardColoring,TRM_LatticeGrid,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -867,7 +867,7 @@ gadīties, ka tieši $19$ no šiem skaitļiem (ne vairāk un ne mazāk) dalās a
 * statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DigitSum,TRM_DivisibilityRules,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, ProofByContradiction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -954,7 +954,7 @@ $$(f(x))^{2}+(g(x))^{2}=\left(x^{2}+1\right)\left(x^{2}+4\right)\left(x^{2}+2x+2
 * questionType:A: QTY_Prove
 * questionType:B: QTY_ConstructExample
 * domain:NT,Alg
-* solutionConcept:1:TRM_PerfectSquares,TRM_PolynomialAndRoots,TRM_SquareOfSumIdentity,TRM_VariableExpression
+* solutionConcept:1:TRM_PerfectSquares,TRM_PolynomialAndRoots,TRM_VariableExpression
 * _readingDifficulty: medium
 * _hasReasoningMethod: FactoringAlgebraicExpressions, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -1036,7 +1036,7 @@ monētu daudzums var vienlaicīgi atrasties ar ģerboni uz augšu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition

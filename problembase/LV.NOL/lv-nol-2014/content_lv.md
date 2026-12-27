@@ -11,7 +11,7 @@ citu!)
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_LatticeGrid,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -47,7 +47,7 @@ pamatot!
 
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_FiniteSet
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -124,8 +124,8 @@ kārtas. Cik lappušu numuros ir sastopams cipars $7$?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_CountingProductRule,TRM_CountingSumRule
-* solutionConcept:2:TRM_DigitRepresentation,TRM_CountingSumRule
+* solutionConcept:1:TRM_DigitRepresentation
+* solutionConcept:2:TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices, RuleOfSumDisjointCases
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching
@@ -187,7 +187,7 @@ tā, ka no katra punkta iziet nepāra skaits nogriežņu?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, HandshakingLemmaSumOfDegreesEven
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -253,7 +253,7 @@ laukums var būt mazāks par $10$ rūtiņām?
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet,TRM_SetPartition,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -290,7 +290,7 @@ dažādi cipari.
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_ExistenceVsUniversal,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -321,7 +321,7 @@ kārtas. Cik lappušu numuros ir sastopams vismaz viens no cipariem $3$ vai $7$?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_CountingProductRule,TRM_SetDifference
+* solutionConcept:1:TRM_DigitRepresentation,TRM_SetDifference
 * solutionConcept:2:TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices, RuleOfSumDisjointCases
@@ -453,7 +453,7 @@ tukšajā rūtiņā. Pierādīt, ka Ariadne var panākt jebkuru no trim situāci
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
 * domain:Alg
-* solutionConcept:1:TRM_LinearEquation,TRM_GamePosition,TRM_CaseAnalysis,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_LinearEquation,TRM_GamePosition,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap
@@ -500,7 +500,7 @@ Pierādīt, ka $OX=OY$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* solutionConcept:1:TRM_Angle,TRM_ParallelPerpendicular,TRM_TriangleCongruence,TRM_TriangleSpecialLines
+* solutionConcept:1:TRM_Angle,TRM_ParallelPerpendicular,TRM_TriangleSpecialLines
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, AuxiliaryLines
 * _hasReasoningMistake: WrongAngleDecomposition, WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance
@@ -549,7 +549,7 @@ skaitlis $x(x+1)(x+2)$ dalās ar $87$?
 * topic:MultiplesInInterval
 * questionType:QTY_FindValue
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_MultiplesSet,TRM_CountingSumRule
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_MultiplesSet
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: CoprimeFactorsDivisibility, DivisibilityByConsecutive, PrimePropertiesAndUniqueness
@@ -612,7 +612,7 @@ apmeklētājiem ir kļūdījies.
 
 * questionType:QTY_Prove
 * domain:Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -648,7 +648,7 @@ maršruts drīkst saturēt augstākais vienu pagriezienu.
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_ConnectedGraph,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_ConnectedGraph
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, PigeonholePrincipleBasic
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -684,7 +684,7 @@ saknes (varbūt vienādas), un izteikt tās, neizmantojot kvadrātsaknes zīmi.
 
 * questionType:QTY_Prove
 * domain:Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_PolynomialAndRoots
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots
 * _readingDifficulty: low
 * _hasReasoningMethod: VietasFormulas
 * _hasReasoningMistake: 
@@ -762,8 +762,8 @@ Cik ir tādu piecciparu skaitļu, kuru pierakstā ir vismaz viens nepāra cipars
 * topic:CountingSetDifference
 * questionType:QTY_FindValue
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_CountingProductRule,TRM_SetDifference
-* solutionConcept:2:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_CountingProductRule,TRM_SetDifference
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
+* solutionConcept:2:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices, SetComplement
 * _newReasoningMethodLabel: SetComplement
@@ -820,7 +820,7 @@ uzrakstīti nepāra skaitļi, ja **(A)** $N=2014$, **(B)** $N=2401$?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -856,7 +856,7 @@ rūtiņas centru.
 
 * questionType:QTY_Prove
 * domain:Geom
-* solutionConcept:1:TRM_EvenOddParity,TRM_CoordinatePlane,TRM_LatticeGrid,TRM_Triangle,TRM_CaseAnalysis
+* solutionConcept:1:TRM_EvenOddParity,TRM_CoordinatePlane,TRM_LatticeGrid,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityInvariant, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -909,8 +909,7 @@ $b$ ir dažādi skaitļi?
 
 * questionType:QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_SquareOfSumIdentity,TRM_ProofByContradiction
-* solutionConcept:2:TRM_QuadraticEquation,TRM_SquareOfSumIdentity
+* solutionConcept:2:TRM_QuadraticEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CompleteTheSquareForNonNegativity, UseStandardIdentities
 * _hasReasoningMistake: CircularReasoningOrAssumingTheConclusion, UnjustifiedCancellationOrCombination
@@ -964,7 +963,7 @@ taisnstūra laukums. Atrast visus šādus taisnstūrus.
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_WholeIntegers,TRM_DivisorsSet,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_WholeIntegers,TRM_DivisorsSet
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _newReasoningMethodLabel: FactoringAlgebraicExpressions
@@ -1005,7 +1004,7 @@ Atrisināt naturālos skaitļos vienādojumu $3abc+3a+3b=7bc+7$.
 
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_VariableExpression,TRM_DivisibilityRelation,TRM_CaseAnalysis
+* solutionConcept:1:TRM_PositiveIntegers,TRM_VariableExpression,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: DiophantineEquations, BoundingArgument, AlgebraicManipulationForInteger, CompleteEnumeration
 * _hasReasoningMistake: UnstatedNumberSetAssumption, FactoringWithoutIntegerCondition
@@ -1059,7 +1058,7 @@ sienāzi (katru savā rūtiņā) tā, lai tie viens otru neapdraudētu?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_CountingSumRule,TRM_ExhaustiveCheck,TRM_LatticeGrid
+* solutionConcept:1:TRM_FiniteSet,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfSumDisjointCases, RuleOfProductIndependentChoices
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections
@@ -1105,7 +1104,7 @@ $AC$ un $BM$ krustojas punktā $S$. Aprēķināt trijstūra $ASM$ laukumu.
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_TriangleSimilarity,TRM_QuadrilateralFamilies,TRM_PointLineSegmentRay,TRM_Triangle
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_PointLineSegmentRay,TRM_Triangle
 * _readingDifficulty: low
 * _hasReasoningMethod: SimilarTriangles, AreaInvarianceAndDecomposition, ScalingByLinearRatio, ParallelLinesAngleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAreaProportionality, AreaWithoutPosition

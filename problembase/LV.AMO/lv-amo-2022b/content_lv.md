@@ -13,7 +13,7 @@ cipari $0$ un $2$ un kurš dalās ar $15$?
 * topic:DivisibilityRulesLastDigits
 * topic:DivisibilityRulesFor3And9
 * topic:DecimalNotationDigits
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, BoundingArgument
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample
@@ -183,7 +183,7 @@ Kāda krāsa patīk katrai meitenei? Atbildi pamatot!
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:PartitioningInPairsBijections
-* solutionConcept:1:TRM_StatementTruth,TRM_CaseAnalysis,TRM_ConsistencyCheck
+* solutionConcept:1:TRM_StatementTruth,TRM_ConsistencyCheck
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -230,7 +230,7 @@ Cik ir tādu skaitļu, kas ir apvilkti ar vismaz divām dažādām krāsām?
 * subdomain:DOM_Divisibility
 * topic:OtherCountingSetOperations
 * topic:MutualPrimes
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_InclusionExclusion
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: CoprimeFactorsDivisibility,InclusionExclusionCounting
 * _hasReasoningMistake: ConfusingDivisorAndMultiple
@@ -518,7 +518,7 @@ Cik dažādos veidos to var izdarīt?
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesLastDigits
 * topic:DivisibilityRulesFor3And9
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange
@@ -657,7 +657,7 @@ ja sākumā kaudzē ir **(A)** $6$ konfektes;
 * subdomain:DOM_Divisibility,FixedInvariant
 * method:MTH_FixedInvariant
 * topic:GameInvariant
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_SymmetryStrategy,TRM_Invariant
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: GameInvariantsInNT, InvariantMethod
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -762,7 +762,7 @@ Cik dažādos veidos to var izdarīt?
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor3And9
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, WrongDigitSumRange
@@ -819,7 +819,7 @@ ja kopā viņš ieguva $13$ punktus?
 * subdomain:DOM_IntegerEquations
 * topic:NumTheoryInequalitySideComparison
 * method:MTH_ExhaustiveAlgorithms
-* solutionConcept:1:TRM_LinearEquation,TRM_EvenOddParity,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_LinearEquation,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, DiophantineEquations, ParityArgument, BoundingArgument
 * _hasReasoningMistake: UnstatedNumberSetAssumption
@@ -876,7 +876,7 @@ ka $AD = BD$ un $AB = DC = AC$. Aprēķināt trijstūra $ABC$ leņķus!
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:TriangleAngles,TrianglesIsosceles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -939,7 +939,7 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 * subdomain:DOM_Graphs
 * method:MTH_ContradictionForExistence
 * topic:HamiltonCircuits
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -993,7 +993,7 @@ Cik draugu saka taisnību?
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:TrueAndFalseStatements
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_StatementTruth,TRM_ConsistencyCheck
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ConsistencyCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1035,7 +1035,7 @@ var atbilst arī vienādi cipari.)
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRuleFor11
 * topic:DivisibilityRulesFor3And9
-* solutionConcept:1:TRM_PalindromeNumbers,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation
+* solutionConcept:1:TRM_PalindromeNumbers,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
@@ -1085,7 +1085,7 @@ Vai noteikti $x + \frac{9}{x} > y + \frac{9}{y}$, ja **(A)** $x > y > 0$, **(B)*
 * subdomain:DOM_Inequalities
 * method:MTH_PolynomialTransformations
 * topic:AddingOrMultiplyingInequalities
-* solutionConcept:1:TRM_RationalNumbers,TRM_VariableExpression,TRM_Counterexample,TRM_CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_VariableExpression,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, FactorAndUseZeroProductRule, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -1139,7 +1139,7 @@ Pierādīt, ka taisne $CH$ dala nogriezni $BK$ divās vienādās daļās!
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:TrianglesIsosceles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleAngleSum,TRM_TriangleSpecialLines,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -1197,7 +1197,7 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 * subdomain:DOM_Graphs
 * method:MTH_ContradictionForExistence
 * topic:HamiltonCircuits
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1268,7 +1268,7 @@ Vai muzeja vadītājs var izveidot šādu maršrutu?
 * method:MTH_ContradictionForExistence
 * subdomain:DOM_Graphs
 * topic:GraphColoredVertices
-* solutionConcept:1:TRM_HamiltonianPath,TRM_ChessboardColoring,TRM_ProofByContradiction,TRM_Invariant
+* solutionConcept:1:TRM_HamiltonianPath,TRM_ChessboardColoring,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption

@@ -87,7 +87,7 @@ nevienā brīdī autobusā netika pārvadāts vairāk pasažieru kā autobusā i
 
 * questionType:QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_ExhaustiveCheck,TRM_FiniteSequenceArrangement,TRM_CaseAnalysis,TRM_LinearInequality
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_LinearInequality
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -175,7 +175,7 @@ laiks, pēc kura visas raganas būs iemācījušās visas jaunās burvestības?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -213,7 +213,7 @@ skaitlis ir vienāds ar pārējo skaitļu summu?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_SetPartition,TRM_PositiveIntegers,TRM_ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_SetPartition,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -246,7 +246,7 @@ $12345, 12354, 12435, \ldots$. Kurš pēc kārtas šajā virknē ir skaitlis $45
 
 * questionType:QTY_FindValue
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_OrderedSelection,TRM_CountingProductRule,TRM_TotalOrder
+* solutionConcept:1:TRM_DigitRepresentation,TRM_OrderedSelection,TRM_TotalOrder
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices, RuleOfSumDisjointCases
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections, IncompleteCaseAnalysisInCombinatorialBranching
@@ -346,7 +346,7 @@ visas rūtiņas ir neizkrāsotas.
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -379,7 +379,7 @@ Atrodiet skaitļa $1^{2}+2^{2}+\cdots+99^{2}$ pēdējo ciparu.
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_Congruences
-* solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PerfectSquares,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PerfectSquares
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases, ExampleInsteadOfProof
@@ -419,7 +419,7 @@ $(n+1)(n+2)(n+3)$ dalās ar $125$?
 * questionType:QTY_FindValue
 * domain:NT
 * subdomain:DOM_Divisibility
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet,TRM_CountingProductRule
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, BoundingArgument
 * _hasReasoningMistake: IncompleteResidueCases, NonCoprimeFactorDivisibility
@@ -455,7 +455,7 @@ reizinājumus. Cik no tiem ir pozitīvi?
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * topic:CountingUsingSymmetry
-* solutionConcept:1:TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_ProofByContradiction,TRM_CaseAnalysis
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -502,7 +502,7 @@ rūtiņām sauksim rūtiņas, kurām ir kopīgs vismaz viens punkts).
 * subdomain:DOM_GridColoring
 * method:MTH_PigeonholePrincipleBasic
 * topic:SquareGridShapes
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_LatticeGrid,TRM_Coloring
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrinciple, PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -591,7 +591,7 @@ ciparus. Pierādīt, ka $B-A$ dalās ar $9$.
 * subdomain:DOM_Divisibility
 * method:MTH_PolynomialTransformations
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
-* solutionConcept:2:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitSum
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules, TelescopingAndIdentity
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
@@ -664,7 +664,7 @@ ir malas $BC$ viduspunkts.
 
 * questionType:QTY_Prove
 * domain:Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -704,7 +704,7 @@ ir vienādi taisnstūri.)
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_ProofByContradiction,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradiction, AreaCounting
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -824,7 +824,7 @@ $\sphericalangle ADE=2 \sphericalangle ABE$. Aprēķināt $\sphericalangle ABE$ 
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_Angle,TRM_QuadrilateralFamilies,TRM_CircleAndDisk,TRM_Triangle,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Angle,TRM_QuadrilateralFamilies,TRM_CircleAndDisk,TRM_Triangle
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition
@@ -867,7 +867,7 @@ mazākā iespējamā $k$ vērtība?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_CircleAndDisk,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_CircleAndDisk
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching
@@ -904,7 +904,7 @@ $7^{a}=7^{x}+7^{y}+7^{z}$.
 
 * questionType:QTY_Prove
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: 
@@ -942,7 +942,7 @@ t.i., iegūs $1.$ vietu?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_TotalOrder,TRM_FiniteSet,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_TotalOrder,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching

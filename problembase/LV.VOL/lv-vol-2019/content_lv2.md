@@ -8,7 +8,7 @@ var būt $\frac{4a^{2}+7b^{2}}{ab}$ vērtība?
 * questionType:
 * domain:
 * _subdomain: DOM_AlgebraicOperations
-* solutionConcept:1:TRM_IrrationalAndReals,TRM_VariableExpression,TRM_QuadraticEquation,TRM_SquareOfSumIdentity,TRM_CaseAnalysis
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_VariableExpression,TRM_QuadraticEquation
 
 </small>
 
@@ -53,7 +53,7 @@ ja $S(AMP)=S(BNP)=8$ un $S(NMP)=4$.
 * questionType:
 * domain:
 * _subdomain: DOM_Area, DOM_Triangles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSimilarity,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
 
 </small>
 
@@ -100,7 +100,7 @@ Vai naturāla skaitļa kvadrāta ciparu summa var būt **(A)** $19$, **(B)** $20
 * questionType:ProveDisprove
 * domain:NT
 * _subdomain: DOM_NumeralSystems
-* solutionConcept:1:TRM_PerfectSquares,TRM_DigitSum,TRM_DivisibilityRules,TRM_DivisibilityRelation
+* solutionConcept:1:TRM_PerfectSquares,TRM_DigitSum,TRM_DivisibilityRelation
 
 </small>
 
@@ -131,7 +131,7 @@ tukšo rūtiņu skaits?
 * questionType:
 * domain:
 * _subdomain: DOM_CombinatorialStructures
-* solutionConcept:1:TRM_LatticeGrid,TRM_ChessboardColoring,TRM_Invariant,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_ChessboardColoring,TRM_Invariant
 
 </small>
 
@@ -252,7 +252,7 @@ Pierādīt, ka taisne $BH$ sadala nogriezni $CD$ uz pusēm!
 * questionType:
 * domain:
 * _subdomain: DOM_Quadrilaterals
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines
 
 </small>
 
@@ -341,7 +341,7 @@ locekļiem varētu atrast divus, kas savā starpā sarokojušies?
 * questionType:
 * domain:
 * _subdomain: DOM_Graphs
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_OptimumProofStructure,TRM_ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 
 </small>
 
@@ -435,7 +435,7 @@ ka ir tāda pilsēta, kurā ir vismaz $9$ biroji!
 * domain:Comb
 * method:MTH_PigeonholePrincipleBasic
 * _subdomain: DOM_Graphs
-* solutionConcept:1:TRM_GraphConcept,TRM_PigeonholePrinciple,TRM_FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 
 </small>
 
@@ -502,7 +502,7 @@ $13^{n}+10^{n}+7^{n}+3^{n}$ vērtība nav naturāla skaitļa kvadrāts!
 * questionType:Prove
 * domain:NT
 * _subdomain: DOM_SpecialNumbers
-* solutionConcept:1:TRM_PerfectSquares,TRM_DivisionWithRemainder,TRM_CaseAnalysis,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PerfectSquares,TRM_DivisionWithRemainder
 
 </small>
 
@@ -595,7 +595,7 @@ virsotnēm šajos punktos mediānu krustpunkta koordinātas arī ir veseli skait
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerLattices
-* solutionConcept:1:TRM_WholeIntegers,TRM_Triangle,TRM_TriangleSpecialLines,TRM_DivisibilityRelation,TRM_ModularArithmetic,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_WholeIntegers,TRM_Triangle,TRM_TriangleSpecialLines,TRM_DivisibilityRelation,TRM_ModularArithmetic
 
 </small>
 
@@ -690,8 +690,8 @@ $x_{1}^{3}+x_{2}^{3}+x_{3}^{3}$ vērtība?
 * questionType:
 * domain:
 * _subdomain: DOM_ParametrizedEquations
-* solutionConcept:1:TRM_PolynomialAndRoots,TRM_VietasFormulas
-* solutionConcept:2:TRM_PolynomialAndRoots,TRM_VietasFormulas
+* solutionConcept:1:TRM_PolynomialAndRoots
+* solutionConcept:2:TRM_PolynomialAndRoots
 
 </small>
 
@@ -766,7 +766,7 @@ $OE^{2}=OB^{2}+2 \cdot OB \cdot BE$.
 * domain:
 * _subdomain: DOM_CirclesAndRelatedAngles
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_Triangle
-* solutionConcept:2:TRM_CircleAndDisk,TRM_Triangle,TRM_PythagoreanTheorem
+* solutionConcept:2:TRM_CircleAndDisk,TRM_Triangle
 
 </small>
 
@@ -906,7 +906,7 @@ ir iracionāli!
 * domain:Alg
 * method:MTH_PigeonholePrincipleBasic
 * _subdomain: DOM_NumberRepresentation
-* solutionConcept:1:TRM_IrrationalAndReals,TRM_GraphConcept,TRM_PigeonholePrinciple,TRM_ProofByContradiction
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_GraphConcept
 
 </small>
 

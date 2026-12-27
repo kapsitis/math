@@ -68,7 +68,7 @@ taciņas var krustoties. Vai iespējams, ka no mājiņām iziet attiecīgi:
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -263,7 +263,7 @@ krustoties. Vai iespējams, ka no mājiņām iziet attiecīgi:
 * questionType:B:
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -386,7 +386,7 @@ Vai, vairākkārt izpildot šādus gājienus, no skaitļa $17$ var iegūt:
 * questionType:B: QTY_Decide
 * domain:NT
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_Invariant,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DivisibilityRelation
+* solutionConcept:1:TRM_Invariant,TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: InvariantMethod, DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -470,7 +470,7 @@ $5$ citām lampiņām?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity,TRM_SetPartition
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, HandshakingLemmaSumOfDegreesEven
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -515,7 +515,7 @@ un $AD=3$. Pierādīt, ka $CD>2$.
 * questionType:QTY_Prove
 * domain:Geom
 * method:MTH_AugmentationWithNewElements
-* solutionConcept:1:TRM_TriangleInequality,TRM_Triangle,TRM_Angle,TRM_Polygon
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, AuxiliaryLines
 * _newReasoningMethodLabel: LongerSideOppositeLargerAngle
@@ -553,7 +553,7 @@ ir tikpat ciparu, cik skaitlim $n^{3}$?
 
 * questionType:QTY_FindValue
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_PerfectSquares,TRM_PerfectCubes,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_PerfectSquares,TRM_PerfectCubes
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -653,7 +653,7 @@ Pietiek parādīt vienu veidu, kā to var izdarīt.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_PeriodicSequence,TRM_LinearEquation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PeriodicSequence,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, PrimePropertiesAndUniqueness, AlgebraicManipulationForInteger, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -713,7 +713,7 @@ nedraudzējas. Vai var gadīties, ka **(A)** $m=11$, **(B)** $m=10$?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_BipartiteGraph,TRM_ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_BipartiteGraph
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, HandshakingLemmaSumOfDegreesEven, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -767,7 +767,7 @@ ka $AM = AK = AC$. Zināms, ka $AK \perp MC$. Aprēḳināt trijstūra $ABC$ le�
 * questionType:QTY_FindAll
 * domain:Geom
 * method:MTH_AugmentationWithNewElements
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum, AuxiliaryLines
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -920,7 +920,7 @@ $x$; $x+2$; $x+4$; $x+6$; $x+8$ vienlaicīgi var būt pirmskaitḷi?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_DivisibilityRules,TRM_LastDigit,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_LastDigit
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, ParityArgument, LastDigitAnalysis, DivisibilityRules
 * _hasReasoningMistake: MissingBoundOrExample, PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -973,7 +973,7 @@ katram rūķim ir tieši $9$ draugi?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: HandshakingLemmaSumOfDegreesEven, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -1007,8 +1007,8 @@ Zināms, ka $CD \| BX$. Aprēķināt $AD$ garumu, ja $BX=3, BC=7$ un $CD=6$.
 * questionType:QTY_FindAll
 * domain:Geom
 * method:MTH_AugmentationWithNewElements
-* solutionConcept:1:TRM_ParallelogramProperties,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
-* solutionConcept:2:TRM_TriangleSimilarity,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
+* solutionConcept:2:TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: ParallelogramProperties, AuxiliaryLines, SimilarTriangles, ParallelLinesAngleProperties
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance
@@ -1054,8 +1054,8 @@ $$\left(x^{4}+1\right)\left(y^{4}+1\right)=4 x^{2} y^{2}$$
 * questionType:QTY_FindAll
 * domain:Alg
 * method:MTH_PolynomialTransformations
-* solutionConcept:1:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_NecessarySufficient
-* solutionConcept:2:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_NecessarySufficient
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_NecessarySufficient
+* solutionConcept:2:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_NecessarySufficient
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CompleteTheSquareForNonNegativity, UseStandardIdentities, UseTrivialInequalitiesAndAddThem
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -1127,7 +1127,7 @@ negaisa?
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers,TRM_LinearEquation,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete

@@ -59,7 +59,7 @@ pirmais vai otrais - vienmēr var uzvarēt?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_Invariant,TRM_WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_Invariant,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -127,7 +127,7 @@ Pamato, ka tas ir mazākais iespējamais skaits!
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -166,7 +166,7 @@ visi tādi skaitļi un citu vairs nav!
 
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, PositionalNotation, CompleteEnumeration
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -267,7 +267,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions,TRM_Invariant
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -390,7 +390,7 @@ naturālie skaitļi no $1$ līdz $99$) dalās ar $9$?
 
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CountingWithDigitalConstraints
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -471,7 +471,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 * subdomain:DOM_CombinatorialGames
 * method:MTH_FixedInvariant
 * topic:GamesSymmetry
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_SymmetryStrategy
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -519,7 +519,7 @@ mazāki nekā $180^{\circ}$.
 * topic:TrianglesIsosceles
 * topic:TriangleSideBisector
 * topic:TriangleAngleBisector
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: PointOnSegmentConstruction, IsoscelesTriangleProperties, PerpendicularBisector, AuxiliaryLines
 * _hasReasoningMistake: UnjustifiedAuxiliaryLineExists, ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
@@ -599,7 +599,7 @@ ciparu)?
 * topic:FactorizationAndDivisibility
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesLastDigits
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit,TRM_DivisibilityRelation,TRM_PrimeFactorization
 * _readingDifficulty: high
 * _hasReasoningMethod: PrimeFactorization, LastDigitAnalysis, DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof, CarelessModularComputation
@@ -741,7 +741,7 @@ uzvarēt?
 * subdomain:DOM_CombinatorialGames
 * method:MTH_FixedInvariant
 * topic:GamesSymmetry
-* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -782,7 +782,7 @@ $DE$ ir perpendikulārs $AF$.
 * topic:AlternateAngles
 * topic:TrianglesIsosceles
 * topic:Parallelograms
-* solutionConcept:1:TRM_ParallelogramProperties,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_TriangleCongruence
+* solutionConcept:1:TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParallelLinesAngleProperties, IsoscelesTriangleProperties, ParallelogramProperties
 * _hasReasoningMistake: UnstatedDirectionAssumption, RelyingOnDiagramAppearance, WrongAngleDecomposition
@@ -826,7 +826,7 @@ naturāla skaitļa kubs. Kādām $m$ vērtībām tas ir iespējams?
 * subdomain:DOM_Graphs
 * method:MTH_InductiveAlgorithms
 * topic:HandshakingLemma
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_PerfectCubes,TRM_EvenOddParity,TRM_HandshakeLemma
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_PerfectCubes,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, HandshakingLemmaSumOfDegreesEven, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -884,7 +884,7 @@ nesakrīt ar kāda cita skaitļa pēdējo ciparu)?
 * topic:FactorizationAndProperties
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor5And25
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_LastDigit,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_LastDigit
 * _readingDifficulty: high
 * _hasReasoningMethod: PrimeFactorization, LastDigitAnalysis, DivisibilityRules, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -947,7 +947,7 @@ slīpas taisnes. Cik paralelogramu izveido šīs taisnes?
 * topic:StandardCombinatorialNumbers
 * topic:RuleOfProduct
 * topic:RuleOfSum
-* solutionConcept:1:TRM_ParallelogramProperties,TRM_ParallelPerpendicular,TRM_UnorderedSelection,TRM_CountingProductRule
+* solutionConcept:1:TRM_ParallelPerpendicular,TRM_UnorderedSelection
 * _readingDifficulty: medium
 * _hasReasoningMethod: RuleOfSumDisjointCases, RuleOfProductIndependentChoices
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections, IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
@@ -1000,7 +1000,7 @@ otrais - vienmēr var uzvarēt?
 * subdomain:DOM_CombinatorialGames
 * method:MTH_FixedInvariant
 * topic:GamesSymmetry
-* solutionConcept:1:TRM_Coloring,TRM_SymmetryStrategy,TRM_Invariant,TRM_GamePosition
+* solutionConcept:1:TRM_Coloring,TRM_Invariant,TRM_GamePosition
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1049,7 +1049,7 @@ $QNBC$ ir rombs!
 * topic:Rhombus
 * topic:AlternateAngles
 * topic:TrianglesRight
-* solutionConcept:1:TRM_Triangle,TRM_QuadrilateralFamilies,TRM_TriangleCongruence,TRM_ParallelogramProperties,TRM_TriangleSpecialLines
+* solutionConcept:1:TRM_Triangle,TRM_QuadrilateralFamilies,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, ParallelLinesAngleProperties, ParallelogramProperties, AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, MisuseOfMidpointOrParallel
@@ -1176,7 +1176,7 @@ $$(\sqrt{2020}-2 \sqrt{2019}+\sqrt{2018})(\sqrt{2020}+\sqrt{2019})(\sqrt{2019}+\
 * subdomain:DOM_AlgebraicOperations
 * topic:StandardIdentities
 * topic:VietaFormulas
-* solutionConcept:1:TRM_QuadraticEquation,TRM_IrrationalAndReals,TRM_DiffOfSquaresFactoring,TRM_SquareOfSumIdentity,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_QuadraticEquation,TRM_IrrationalAndReals,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, UncheckedConsistencyOfFoundValues

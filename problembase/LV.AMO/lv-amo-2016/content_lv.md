@@ -75,7 +75,7 @@ iekavas tā, lai iegūtu patiesu vienādību!
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
 * domain:Comb
-* solutionConcept:1:TRM_RationalNumbers,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: 
@@ -139,7 +139,7 @@ viens otram!
 
 * questionType:QTY_Prove
 * domain:Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_GraphConcept,TRM_FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingOrderedVsUnorderedSelections
@@ -245,7 +245,7 @@ tantītes piedalījās sacensībās?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, WrongDirectionOfInequalityChain, UncheckedConsistencyOfFoundValues
@@ -295,7 +295,7 @@ taisnstūrī būtu vismaz viena iekrāsota rūtiņa?
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_Coloring
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -461,7 +461,7 @@ Pierādīt, ka $\sphericalangle ANC=90^{\circ}$.
 * topic:TriangleCongruence
 * topic:AlternateAngles
 * topic:TrianglesIsosceles
-* solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_Angle,TRM_TriangleCongruence,TRM_ParallelogramProperties
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, ParallelLinesAngleProperties, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, MisuseOfMidpointOrParallel, RelyingOnDiagramAppearance
@@ -596,8 +596,8 @@ $$\frac{2000016 \cdot 1999984}{5^{12} \cdot 2^{13}-128}$$
 * domain:Alg
 * statementConcept:TRM_VariableExpression
 * subdomain:DOM_AlgebraicOperations
-* solutionConcept:1:TRM_DiffOfSquaresFactoring,TRM_RationalNumbers
-* solutionConcept:2:TRM_DiffOfSquaresFactoring,TRM_RationalNumbers
+* solutionConcept:1:TRM_RationalNumbers
+* solutionConcept:2:TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -635,7 +635,7 @@ Vai var atrast tādus veselus skaitļus $a$ un $b$, ka $ab(a+43b)=434343$?
 * subdomain:DOM_IntegerEquations
 * topic:ModularParity
 * topic:ModularArithmeticContradiction
-* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity,TRM_CaseAnalysis
+* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity
 * solutionConcept:2:TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, DiophantineEquations
@@ -682,8 +682,8 @@ lielākais ciparu skaits, kas var būt šajā skaitlī?
 * domain:NT
 * statementConcept:TRM_DivisibilityRelation
 * subdomain:DOM_NumeralSystems
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_OptimumProofStructure
-* solutionConcept:2:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DigitRepresentation,TRM_DigitSum
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules, PrimeFactorization, BoundingArgument, SumOfArithmeticOrTriangularNumbers
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityRule, ExampleInsteadOfProof
@@ -736,7 +736,7 @@ Pierādīt, ka $\triangle MNB=\triangle CKM$.
 * subdomain:DOM_Quadrilaterals
 * topic:TriangleCongruenceSSS
 * topic:TriangleSideBisector
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, PerpendicularBisector
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence
@@ -864,7 +864,7 @@ $x, y$ un $z$, ka $x^{3}-2016xyz=10$ ?
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:ModularArithmeticContradiction
-* solutionConcept:1:TRM_WholeIntegers,TRM_ModularArithmetic,TRM_ProofByContradiction
+* solutionConcept:1:TRM_WholeIntegers,TRM_ModularArithmetic
 * _readingDifficulty: medium
 * _hasReasoningMethod: ModularArithmetic, CompleteEnumeration
 * _hasReasoningMistake: IncompleteResidueCases, CarelessModularComputation
@@ -910,7 +910,7 @@ $CDM$ ir vienādmalu!
 * topic:SimilarTriangleSideRatio
 * topic:TrianglesRight
 * topic:TrianglesRightRatioCosine
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleSimilarity,TRM_Angle,TRM_PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: SimilarTriangles, CongruentTriangles, AngleAtCenterAndCircumference, ParallelogramProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, WrongAngleDecomposition
@@ -1025,7 +1025,7 @@ pārbaudot ne vairāk kā četrus podus!
 * subdomain:DOM_Logic
 * method:MTH_ExhaustiveAlgorithms
 * topic:SearchProblems
-* solutionConcept:1:TRM_ArithmeticProgression,TRM_FiniteSequenceArrangement,TRM_CaseAnalysis
+* solutionConcept:1:TRM_ArithmeticProgression,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition

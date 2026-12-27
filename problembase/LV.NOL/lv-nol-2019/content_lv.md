@@ -199,7 +199,7 @@ cipariem), bet vienādus - vienādi, turklāt izveidotais skaitlis ir pirmskaitl
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitSum,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_FiniteSet
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitSum,TRM_DigitRepresentation,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, SumOfArithmeticOrTriangularNumbers, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: WrongDivisibilityRule, PrimeOnePointConfusion
@@ -237,7 +237,7 @@ cik jautājumiem Olafs nesniedza atbildi?
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_WholeIntegers,TRM_CountingSumRule
+* solutionConcept:1:TRM_WholeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -270,8 +270,8 @@ Kā ar $3$ svēršanām uz sviras svariem bez atsvariem atrast viltoto monētu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis
-* solutionConcept:2:TRM_DecisionTree,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DecisionTree
+* solutionConcept:2:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -389,7 +389,7 @@ parādīt vienu veidu, kā to izdarīt.)
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ExhaustiveCheck,TRM_CaseAnalysis
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ImplicitAssumptionAboutObjectsBeingDistinct
@@ -435,7 +435,7 @@ atšķirīgi).
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EquationSystem,TRM_EvenOddParity,TRM_CaseAnalysis,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EquationSystem,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, ParityArgument
 * _hasReasoningMistake: 
@@ -517,8 +517,8 @@ vai smagāka nekā pārējās? (Pašu monētu atrast nav nepieciešams.)
 * domain:Comb
 * seeAlso:LV.SOL.2020.9.3
 * seeAlso:LV.NOL.2016.7.4
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis
-* solutionConcept:2:TRM_DecisionTree,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DecisionTree
+* solutionConcept:2:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: RuleOfSumDisjointCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -635,7 +635,7 @@ Vai var atrast tādus veselus skaitļus $a$ un $b$, ka $ab(a+5b)=150015$ ?
 * questionType:QTY_Decide
 * subdomain:DOM_IntegerEquations
 * domain:NT
-* solutionConcept:1:TRM_EvenOddParity,TRM_WholeIntegers,TRM_CaseAnalysis
+* solutionConcept:1:TRM_EvenOddParity,TRM_WholeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: UnstatedNumberSetAssumption
@@ -724,7 +724,7 @@ malas garumu kvadrātam, kura laukums ir tikpat liels kā dotajam taisnstūrim
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_DiffOfSquaresFactoring,TRM_RationalNumbers,TRM_IrrationalAndReals
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_RationalNumbers,TRM_IrrationalAndReals
 * _readingDifficulty: low
 * _hasReasoningMethod: ParallelogramProperties
 * _newReasoningMethodLabel: ArithmeticSimplification
@@ -765,7 +765,7 @@ atsvariem atrast viltoto monētu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet
+* solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -820,7 +820,7 @@ $EM=BC$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_TriangleCongruence,TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay,TRM_Polygon
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay,TRM_Polygon
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -906,7 +906,7 @@ izveidotais trīsciparu skaitlis $\overline{yxy}$ ?
 * questionType:QTY_FindAll
 * domain:NT
 * statementConcept:TRM_DivisibilityRelation
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CompleteEnumeration, CoprimeFactorsDivisibility, PositionalNotation, AlgebraicManipulationForInteger, BoundingArgument
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange, ExampleInsteadOfProof
@@ -998,8 +998,8 @@ lodīti?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_CaseAnalysis,TRM_DecisionTree
-* solutionConcept:2:TRM_CaseAnalysis,TRM_DecisionTree
+* solutionConcept:1:TRM_DecisionTree
+* solutionConcept:2:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1088,7 +1088,7 @@ punkts $O$. Pierādīt, ka $S_{AEOH}+S_{FCGO}=S_{BFOE}+S_{DHOG}$.
 * questionType:
 * domain: Geom
 * solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_ParallelPerpendicular
-* solutionConcept:2:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleCongruence
+* solutionConcept:2:TRM_QuadrilateralFamilies,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AuxiliaryLines, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence
@@ -1165,7 +1165,7 @@ no visu šajā kolonnā ierakstīto skaitļu reizinājuma. Vai tas ir iespējams
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_Invariant,TRM_ProofByContradiction,TRM_PerfectSquares,TRM_EvenOddParity,TRM_LatticeGrid
+* solutionConcept:1:TRM_Invariant,TRM_PerfectSquares,TRM_EvenOddParity,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -1213,8 +1213,8 @@ iegūtu skaitli, kas dalās ar $2019$?
 * statementConcept:TRM_DivisibilityRelation
 * subdomain:DOM_DigitManipulation
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_OptimumProofStructure
-* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DivisionWithRemainder,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DivisionWithRemainder
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, PositionalNotation, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, CarelessModularComputation, ExampleInsteadOfProof

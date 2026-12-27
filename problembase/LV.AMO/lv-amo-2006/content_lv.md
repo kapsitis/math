@@ -15,7 +15,7 @@ iegūtās daļas pēc formas atšķirtos no otrā sagriešanā iegūtajām daļ�
 * questionType:
 * domain:Geom
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -47,7 +47,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_Invariant,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DecisionTree,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -93,7 +93,7 @@ apli".)
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet,TRM_CaseAnalysis,TRM_ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -142,7 +142,7 @@ Kuri no rūķīšiem melo, kuri - runā patiesību?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_CaseAnalysis,TRM_ConsistencyCheck
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ConsistencyCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -207,7 +207,7 @@ izteiksme $2a+3b+c$ dalās ar $7$.
 
 * questionType:
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DivisibilityRules
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDivisibilityDirection
@@ -237,7 +237,7 @@ svēršanām var noteikt katra atsvara masu?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_CaseAnalysis,TRM_DecisionTree
+* solutionConcept:1:TRM_EvenOddParity,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -284,7 +284,7 @@ bumbieru.
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_CaseAnalysis,TRM_ArithmeticMean
+* solutionConcept:1:TRM_FiniteSet,TRM_ArithmeticMean
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExtremalElementArgument
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -321,7 +321,7 @@ $2$ malas?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, DoubleCountingTheSameObject
@@ -399,7 +399,7 @@ dažādos vagonos, kas pie tam nav blakus viens otram. Cik vietu ir katrā vagon
 * topic:ExhaustionMethod
 * questionType:QTY_FindAll
 * domain:Alg
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_SetPartition,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -442,7 +442,7 @@ var beigties šo skaitļu reizinājums?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -480,7 +480,7 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -517,7 +517,7 @@ palikusi tikai viena dzīva būtne. Kas tā ir?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
@@ -567,7 +567,7 @@ tie abi ir tukši). Kādu lielāko konfekšu daudzumu var apēst?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_OptimumProofStructure,TRM_CaseAnalysis
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -608,7 +608,7 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: VietasFormulas, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -640,7 +640,7 @@ risināts, ja katri divi bērni kopā risināja vismaz vienu no tiem?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, DoubleCountingTheSameObject
@@ -683,8 +683,8 @@ naturāls skaitlis, kam vienlaicīgi izpildās īpašības $S(n)=10$ un $S(5n)=5
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_EvenOddParity,TRM_ExistenceVsUniversal
-* solutionConcept:2:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_EvenOddParity,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_ExistenceVsUniversal
+* solutionConcept:2:TRM_DigitSum,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, LastDigitAnalysis, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, WrongDigitSumRange
@@ -732,7 +732,7 @@ punkts $M$, ka $\sphericalangle KMB=\sphericalangle BAC$. Pierādīt, ka $KM=AL$
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_TriangleCongruence,TRM_Angle
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, AuxiliaryLines, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnjustifiedAuxiliaryLineExists, RelyingOnDiagramAppearance
@@ -814,7 +814,7 @@ dalās ar $8$?
 * statementConcept:TRM_DigitSum,TRM_DivisibilityRelation
 * questionType:QTY_FindOptimal
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CompleteEnumeration, PositionalNotation, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample, WrongDigitSumRange
@@ -860,7 +860,7 @@ rūķīšus.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection,TRM_ExistenceVsUniversal,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
 * _hasReasoningMethod: ExtremalElementArgument, PigeonholePrincipleBasic, ContradictionForImpossibility
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -986,7 +986,7 @@ lielāks par $1$?
 * statementConcept:TRM_DivisibilityRelation,TRM_GCD
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_GCD,TRM_EvenOddParity,TRM_Invariant,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_GCD,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundingArgument, PigeonholeInNT, NumberConstruction, ProofByContradiction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof

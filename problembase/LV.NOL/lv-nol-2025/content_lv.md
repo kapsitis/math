@@ -18,7 +18,7 @@ ka iegūtā summa ir vismazākā iespējamā.
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_DivisibilityRelation,TRM_GraphConcept,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_DivisibilityRelation,TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ConfusingDivisorAndMultiple
@@ -122,7 +122,7 @@ vienmēr var uzvarēt, neatkarīgi no Kates nosauktajiem skaitļiem!
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_PositiveIntegers
+* solutionConcept:1:TRM_GamePosition,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -166,7 +166,7 @@ priekšmets ir smagāks, tad atbilstošais kauss nosveras uz leju.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -224,7 +224,7 @@ ka iegūtā summa ir mazākā iespējamā.
 
 * questionType:
 * domain: Comb,NT
-* solutionConcept:1:TRM_CoprimeIntegers,TRM_GCD,TRM_DivisibilityRelation,TRM_GraphConcept,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_CoprimeIntegers,TRM_GCD,TRM_DivisibilityRelation,TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -295,7 +295,7 @@ kam visas rūtiņas ir neiekrāsotas!
 * questionType:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -382,7 +382,7 @@ kauss nosveras uz leju.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_LinearInequality,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DecisionTree,TRM_LinearInequality
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -432,7 +432,7 @@ redzamo figūru, kurai visas rūtiṇas ir neiekrāsotas?
 * questionType:B:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, UpperBoundWithoutExample
@@ -464,7 +464,7 @@ Atrodi visus iespējamos variantus un pamato, ka citu nav!
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_ExhaustiveCheck,TRM_PositiveIntegers
+* solutionConcept:1:TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, CompleteEnumeration, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: UnstatedNumberSetAssumption, ExampleInsteadOfProof
@@ -514,7 +514,7 @@ Pierādīt, ka trijstūra $ABC$ divi leņk̦i ir vienādi!
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleAngleSum, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, UnstatedDirectionAssumption
@@ -549,7 +549,7 @@ otrklasnieku. Cik varēja būt otrklasnieku?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_WalkPathCycle,TRM_HandshakeLemma,TRM_CountingSumRule
+* solutionConcept:1:TRM_FiniteSet,TRM_WalkPathCycle
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -662,7 +662,7 @@ ka skaitlis $x(x+1)$ dalās ar $74$?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_EvenOddParity,TRM_MultiplesSet,TRM_CountingSumRule
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_EvenOddParity,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: CoprimeFactorsDivisibility, PrimePropertiesAndUniqueness, DivisibilityByConsecutive
 * _hasReasoningMistake: WrongDivisibilityDirection, IncompleteResidueCases
@@ -704,7 +704,7 @@ Aprēḳināt $\sphericalangle ACB$, ja $AB=CM$!
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, TriangleAngleSum, IsoscelesTriangleProperties, AuxiliaryLines
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -755,7 +755,7 @@ spēlētājas gājieniem?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_SymmetryStrategy,TRM_PositiveIntegers
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -826,7 +826,7 @@ Aprēḳināt izteiksmes $\frac{20252024^{2}}{20252023^{2}+20252025^{2}-2}$ vēr
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_SquareOfSumIdentity,TRM_VariableExpression,TRM_RationalNumbers
+* solutionConcept:1:TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, SubstitutionForSimplification, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -859,7 +859,7 @@ Atrast vismazāko naturālo skaitli $N$, kam reizinājums $1 \cdot 2 \cdot 3 \cd
 * questionType:A:
 * questionType:B:
 * domain: NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_PrimeNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: MissingBoundOrExample, NonCoprimeFactorDivisibility, ConfusingDivisorAndMultiple
@@ -907,7 +907,7 @@ Zināms, ka $BK=KL$. Pierādīt, ka trijstūris $ABC$ ir vienādsānu!
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
@@ -986,7 +986,7 @@ bumbiṇa krāsā $A$, kas atrodas pa kreisi no kādas bumbiṇas krāsā $B$
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Coloring,TRM_OptimumProofStructure,TRM_ExistenceVsUniversal,TRM_FiniteSet
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Coloring,TRM_ExistenceVsUniversal,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching

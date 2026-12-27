@@ -12,7 +12,7 @@ $30~\mathrm{km}$?
 * questionType:A: QTY_FindAll
 * questionType:B:
 * domain:Alg
-* solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion,TRM_CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -116,7 +116,7 @@ citiem punktiem?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb,Geom
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -153,7 +153,7 @@ variantus un pamato, ka citu nav!
 
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_ExhaustiveCheck,TRM_DivisionWithRemainder
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, LastDigitAnalysis, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -193,7 +193,7 @@ Ja mēneša $13.$ datums ir piektdiena, tad saka, ka tā ir melnā piektdiena.
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_PeriodicSequence,TRM_ExhaustiveCheck,TRM_OptimumProofStructure,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_PeriodicSequence,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -336,7 +336,7 @@ līnijām jāiet pa rūtiņu līnijām un stūrīši var būt pagriezti.
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, SkippingCaseAnalysis
@@ -385,7 +385,7 @@ meiteņu." Cik zēnu sēž pie apaļā galda?
 
 * questionType:QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_EvenOddParity,TRM_Invariant
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -433,7 +433,7 @@ dalās ar visiem skaitļiem no $1$ līdz $10$ bez atlikuma!
 
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_LCM,TRM_DigitRepresentation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LCM,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: ConfusingDivisorAndMultiple, WrongDivisibilityRule, NonCoprimeFactorDivisibility
@@ -566,7 +566,7 @@ vienādmalu!
 * topic:TrianglesIsosceles
 * topic:TrianglesEquilateral
 * topic:AlternateAngles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, UnstatedDirectionAssumption
@@ -758,7 +758,7 @@ skaitļu summa uz katras trijstūra malas būtu **(A)** $22$; **(B)** $23$?
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * topic:ExpressionRegrouping
-* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ProofByContradiction
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -812,7 +812,7 @@ malu garumi?
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TriangleCongruence
-* solutionConcept:1:TRM_Rectangle,TRM_Triangle,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Rectangle,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ParallelogramProperties, AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, UnstatedDirectionAssumption, WrongTriangleSimilarityOrCongruence
@@ -1152,7 +1152,7 @@ varētu izvietot saskaņā ar uzdevuma nosacījumiem?
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_ContradictionForExistence
 * topic:TotalOrderRelations
-* solutionConcept:1:TRM_PositiveIntegers,TRM_LatticeGrid,TRM_DirectedGraph,TRM_WalkPathCycle,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LatticeGrid,TRM_DirectedGraph,TRM_WalkPathCycle
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1205,8 +1205,8 @@ Atrisināt naturālos skaitļos vienādojumu $x^{3}+(x+1)^{3}=(x+3)^{3}+1$.
 * subdomain:DOM_IntegerEquations
 * topic:EquationFactorization
 * topic:NumTheoryEqualityToConstant
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
-* solutionConcept:2:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation
+* solutionConcept:2:TRM_PositiveIntegers,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, AlgebraicManipulationForInteger, DiophantineEquations
 * _hasReasoningMistake: UnstatedNumberSetAssumption, FactoringWithoutIntegerCondition

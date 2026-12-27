@@ -14,7 +14,7 @@ ir jautājuma zīme?
 
 * questionType:
 * domain:Alg
-* solutionConcept:1:TRM_MagicConfiguration,TRM_FiniteSequenceArrangement,TRM_CaseAnalysis
+* solutionConcept:1:TRM_MagicConfiguration,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
@@ -49,7 +49,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -97,7 +97,7 @@ rindiņā - nepāra skaits zvaigznīšu?
 * questionType:A:
 * questionType:B:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -234,7 +234,6 @@ divas kaudzītes, kurās kopā ir tieši $15$ sērkociņu.
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, RuleOfSumDisjointCases
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, MisusingPigeonholeWithWrongCounts, IncompleteCaseAnalysisInCombinatorialBranching
@@ -266,7 +265,7 @@ svēršanām var noteikt katra atsvara masu?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_EvenOddParity,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DecisionTree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -349,7 +348,7 @@ garums ir $1$?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_OptimumProofStructure,TRM_ChessboardColoring,TRM_CaseAnalysis
+* solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_ChessboardColoring
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ColoringArgumentForCoverageOrUnreachability, RuleOfSumDisjointCases
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -398,7 +397,7 @@ Pierādīt, ka $AB=BK$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_Angle
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, PointOnSegmentConstruction, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnjustifiedAuxiliaryLineExists, WrongAngleDecomposition
@@ -433,7 +432,7 @@ ir nesaīsināmas?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_RationalNumbers,TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_RationalNumbers,TRM_DivisibilityRelation,TRM_CoprimeIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, ConfusingDivisorAndMultiple
@@ -468,7 +467,7 @@ Pankūku nomaiņai laiks nav jāparedz.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_OptimumProofStructure,TRM_FiniteSet,TRM_LatinSquareSudoku
+* solutionConcept:1:TRM_FiniteSet,TRM_LatinSquareSudoku
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -508,8 +507,8 @@ var beigties šo skaitļu reizinājums?
 * questionType:QTY_FindOptimal
 * domain:NT
 * seeAlso:LT.VILNIUS.2008.12.1
-* solutionConcept:1:TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_OptimumProofStructure
-* solutionConcept:2:TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PrimeFactorization,TRM_DivisibilityRelation
+* solutionConcept:2:TRM_PrimeFactorization,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, BoundingArgument, NumberConstruction, LastDigitAnalysis, DivisibilityRules
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -560,7 +559,7 @@ kaimiņiem.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_ProofByContradiction,TRM_Invariant,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -608,7 +607,7 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: VietasFormulas, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -677,7 +676,7 @@ reizinājumu?
 * questionType:QTY_ConstructExample
 * domain:Alg
 * method:MTH_ExhaustiveAlgorithms
-* solutionConcept:1:TRM_PositiveIntegers,TRM_CaseAnalysis,TRM_SetPartition
+* solutionConcept:1:TRM_PositiveIntegers,TRM_SetPartition
 * solutionConcept:2:TRM_PositiveIntegers,TRM_EquationSystem,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, EquivalentTransformationsOfEquationsAndInequalities, IntroduceVariablesAndFormEquation, CaseAnalysisBySignOrInterval
@@ -751,7 +750,7 @@ Aprēķināt
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleAngleSum,TRM_TriangleSpecialLines,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, CongruentTriangles, AuxiliaryLines, PerpendicularBisector, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence
@@ -803,7 +802,7 @@ Kāda ir lielākā iespējamā $n$ vērtība?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_PigeonholePrinciple,TRM_OptimumProofStructure,TRM_ProofByContradiction
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, PigeonholePrincipleBasic, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -844,7 +843,7 @@ neizmanto nevienu no cipariem $3;\ 4;\ 5;\ 6;\ 7;\ 8;\ 9$.
 * statementConcept:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * questionType:QTY_FindOptimal
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, BoundingArgument
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample
@@ -875,7 +874,7 @@ $\sphericalangle BAC=2 \sphericalangle CBA$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_Angle
+* solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: high
 * _hasReasoningMethod: PointOnSegmentConstruction, CongruentTriangles, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: UnjustifiedAuxiliaryLineExists, WrongAngleDecomposition, WrongTriangleSimilarityOrCongruence
@@ -919,7 +918,7 @@ rūķīšus.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection,TRM_PigeonholePrinciple,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection
 * _readingDifficulty: high
 * _hasReasoningMethod: ExtremalElementArgument, ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -957,7 +956,7 @@ izteiksmes $x+y+z$ lielāko un mazāko iespējamo vērtību.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_VariableExpression,TRM_EquationSystem,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_VariableExpression,TRM_EquationSystem
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation, UseTrivialInequalitiesAndAddThem, UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -1024,7 +1023,7 @@ $C$ tādā pašā kārtībā, kādā tie sākotnēji atradās uz stienīša $A$?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_RecurrentSequence,TRM_FiniteSequenceArrangement,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_RecurrentSequence,TRM_FiniteSequenceArrangement
 * _readingDifficulty: high
 * _hasReasoningMethod: RecursiveSequenceForCounting, BoundPlusMatchingConstructionForOptimum
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching

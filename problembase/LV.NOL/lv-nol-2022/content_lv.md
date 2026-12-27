@@ -44,7 +44,7 @@ trīs citi cipari?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck,TRM_DigitRepresentation
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
@@ -113,7 +113,7 @@ $x$ un $y$, ja zināms, ka skaitlis $4x7yx3y31x$ dalās ar $45$.
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_CaseAnalysis,TRM_CoprimeIntegers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange, NonCoprimeFactorDivisibility
@@ -162,7 +162,7 @@ klases biedri nav atsūtīujši vienādu skaitu jauno ziņu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_PositiveIntegers,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -460,7 +460,7 @@ $MA+MB+MC > \frac{1}{2} P_{ABC}$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_TriangleInequality,TRM_Triangle,TRM_PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: 
@@ -649,7 +649,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādīt, ka $3AC>AB$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleInequality,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis, TriangleInequality, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -724,7 +724,7 @@ vienmēr var uzvarēt!
 
 * questionType:
 * domain: Comb,NT
-* solutionConcept:1:TRM_SymmetryStrategy,TRM_GCD,TRM_CoprimeIntegers,TRM_SetPartition,TRM_GamePosition
+* solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_SetPartition,TRM_GamePosition
 * _readingDifficulty: medium
 * _hasReasoningMethod: GameInvariantsInNT, InvariantMethod
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -926,7 +926,7 @@ rūtiņās, kurām ir kopīga mala, ierakstīto skaitļu starpība nepārsniedz
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_PositiveIntegers,TRM_ProofByContradiction
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition

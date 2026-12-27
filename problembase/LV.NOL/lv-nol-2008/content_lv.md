@@ -11,7 +11,7 @@ $$\mathbf{123456789=19}$$
 
 * questionType:
 * domain: Comb,NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_ExhaustiveCheck,TRM_CountingSumRule
+* solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections, ConcreteToGeneralLeapInCombinatorialClaim
@@ -44,7 +44,7 @@ reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -173,7 +173,7 @@ virsotnes, kura malas vērstas bultiņu virzienos?
 
 * questionType:
 * domain: Geom,Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_QuadrilateralFamilies,TRM_FiniteSet,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_QuadrilateralFamilies,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -242,7 +242,7 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 * questionType:A:
 * questionType:B:
 * domain: Geom,Comb
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_CountingProductRule
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -346,7 +346,7 @@ Kāda ir mazākā iespējamā $n$ vērtība?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_Coloring,TRM_GraphConcept,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -424,7 +424,7 @@ ka Maija noteikti ēd torti sev visizdevīgākajā veidā.
 
 * questionType:
 * domain: Comb,Alg
-* solutionConcept:1:TRM_GamePosition,TRM_DecisionTree,TRM_CaseAnalysis,TRM_Counterexample
+* solutionConcept:1:TRM_GamePosition,TRM_DecisionTree,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
@@ -529,7 +529,7 @@ no otra tieši par $1$. Kāda ir lielākā iespējamā $n$ vērtība?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring,TRM_Invariant,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -574,7 +574,7 @@ laimīgi. Pierādīt, ka viens no tiem dalās ar $10$.
 * topic:InvariantParity
 * questionType:QTY_Prove
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_EvenOddParity,TRM_DivisibilityRules,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, LastDigitAnalysis
 * _hasReasoningMistake: 
@@ -642,7 +642,7 @@ $a^{2}+b^{2}+c^{2} \neq ab+ac+bc$.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_LinearInequality
+* solutionConcept:1:TRM_VariableExpression,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: UseTrivialInequalitiesAndAddThem, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -711,7 +711,7 @@ $K$. Pierādīt, ka $K$ atrodas uz $\sphericalangle ABC$ bisektrises.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_TriangleCongruence,TRM_Angle
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, IsoscelesTriangleProperties, ParallelLinesAngleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -746,7 +746,7 @@ $3^{32}-2^{32}$.
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_DiffOfSquaresFactoring,TRM_PrimeFactorization
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_PrimeFactorization
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions, PrimeFactorization, CompleteEnumeration
 * _hasReasoningMistake: 
@@ -783,7 +783,7 @@ Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaCounting, PythagoreanTheorem
 * _newReasoningMethodLabel: PerpendicularShortestDistance
@@ -863,7 +863,7 @@ sakņu kvadrātu summa vienāda ar otrā kvadrāttrinoma sakņu kvadrātu summu.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_VietasFormulas,TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_LinearEquation,TRM_VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_LinearEquation,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: VietasFormulas, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -902,7 +902,7 @@ ceļš, kura garums nav mazāks par $125 ~\mathrm{km}$.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_ArithmeticMean,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_ArithmeticMean,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: AveragingArgumentForExistenceOfElement, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: DoubleCountingTheSameObject, ConfusingNecessaryWithSufficientCondition

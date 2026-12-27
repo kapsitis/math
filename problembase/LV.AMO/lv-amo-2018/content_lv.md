@@ -140,7 +140,7 @@ skaitlis?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -191,7 +191,7 @@ naudaszīmju komplektu!
 
 * questionType:QTY_ConstructExample
 * domain:Comb
-* solutionConcept:1:TRM_FrobeniusType,TRM_FiniteSet,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_FrobeniusType,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -348,7 +348,7 @@ nevarētu izgriezt $2 \times 3$ rūtiņu taisnstūri, kam visas rūtiņas ir bal
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_Tiling
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradiction,PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -420,7 +420,7 @@ iegūt tieši tikpat dažādos veidos, kā metot divus parastus metamos kauliņu
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_ConstructExample
 * domain:Comb
-* solutionConcept:1:TRM_CountingProductRule,TRM_FiniteSet,TRM_Tuple,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSet,TRM_Tuple
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections, ImplicitAssumptionAboutObjectsBeingDistinct, IncompleteCaseAnalysisInCombinatorialBranching
@@ -491,7 +491,7 @@ cipariem $2,\ 0,\ 1,\ 8$ ?
 * subdomain:DOM_CountingStrings
 * topic:RuleOfProduct
 * topic:RuleOfSum
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_CountingProductRule,TRM_OrderedSelection
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_OrderedSelection
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ImplicitAssumptionAboutObjectsBeingDistinct, ConfusingOrderedVsUnorderedSelections
@@ -592,7 +592,7 @@ ka $CD>\frac{1}{2}(CA+CB-AB)$.
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TriangleInequality
-* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality
+* solutionConcept:1:TRM_Triangle
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: 
@@ -632,7 +632,7 @@ $(n-2021)(n-2018)(n-2017)(n-2016)=2016$ būtu patiesa!
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:NumTheoryEqualityToConstant
-* solutionConcept:1:TRM_WholeIntegers,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_WholeIntegers,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption, FactoringWithoutIntegerCondition
@@ -716,7 +716,7 @@ $\left(x^{2}-2 x+1\right)\left(x^{4}+1\right)^{2}\left(x^{2}+2x+1\right)\left(x^
 * domain:Alg
 * subdomain:DOM_AlgebraicOperations
 * topic:StandardIdentities
-* solutionConcept:1:TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_DiffOfSquaresFactoring
+* solutionConcept:1:TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -797,7 +797,7 @@ zināms, ka $ABCD$ laukums ir $100$.
 * subdomain:DOM_Quadrilaterals
 * topic:ParallelogramArea
 * topic:CentralSymmetry
-* solutionConcept:1:TRM_ParallelogramProperties,TRM_QuadrilateralFamilies,TRM_PointLineSegmentRay
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, ParallelogramProperties, AuxiliaryLines
 * _hasReasoningMistake: FromSpecialToGeneral, AreaWithoutPosition, RelyingOnDiagramAppearance
@@ -910,7 +910,7 @@ neiekrāsotas?
 * method:MTH_ContradictionForExistence
 * topic:SquareGrid
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_FiniteSet
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction,PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -1096,7 +1096,7 @@ ir līdzīgi!
 * topic:FourPointsOnCircle
 * topic:ComplementaryLinearPairs
 * topic:TriangleSimilarityAAA
-* solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, CyclicQuadrilateral, IsoscelesTriangleProperties, SimilarTriangles
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, UnstatedDirectionAssumption
@@ -1137,7 +1137,7 @@ un kuram neviens cipars nav $0$.
 * subdomain:DOM_NumeralSystems
 * topic:NotationFragments
 * topic:TotalOrderRelations
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityRule, ExampleInsteadOfProof
@@ -1183,8 +1183,8 @@ $5 \times 8$ rūtiņas, lai katrā šī taisnstūra $2 \times 3$ rūtiņu taisns
 * subdomain:DOM_GridColoring
 * method:MTH_PigeonholePrincipleBasic
 * topic:SquareGrid
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
-* solutionConcept:2:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
+* solutionConcept:2:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance

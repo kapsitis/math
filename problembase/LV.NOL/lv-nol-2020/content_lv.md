@@ -9,7 +9,7 @@ $\overline{xzy}<\overline{yaz}<\overline{yax}<\overline{zxa}$?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction
 * _newReasoningMethodLabel: LexicographicNumberComparison
@@ -146,7 +146,7 @@ $11$, **(B)** $12$?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_ProofByContradiction,TRM_Counterexample
+* solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_Counterexample
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -341,7 +341,7 @@ $14$, **(B)** $15$?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_ProofByContradiction,TRM_Counterexample
+* solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_Counterexample
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -382,7 +382,7 @@ dalās ar $8$?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, DivisibilityRules, ParityArgument
 * _hasReasoningMistake: WrongDivisibilityRule, IncompleteResidueCases, ExampleInsteadOfProof
@@ -571,7 +571,7 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_OptimumProofStructure,TRM_LatticeGrid,TRM_FiniteSequenceArrangement,TRM_ProofByContradiction
+* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -611,7 +611,7 @@ reizes mazāka nekā skaitļa $n$ ciparu summa!
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_EvenOddParity
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -699,7 +699,7 @@ lielākais naturālais skaitlis, kuru nevar iegūt uz kalkulatora ekrāna?
 
 * questionType:
 * domain: Comb,NT
-* solutionConcept:1:TRM_FrobeniusType,TRM_ExhaustiveCheck,TRM_OptimumProofStructure,TRM_PositiveIntegers
+* solutionConcept:1:TRM_FrobeniusType,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -746,7 +746,7 @@ Aprēķini trijstūra $ABC$ leņķus!
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -794,7 +794,7 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_OptimumProofStructure,TRM_ProofByContradiction,TRM_LatticeGrid,TRM_GraphConcept,TRM_PositiveIntegers
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -836,7 +836,7 @@ no iespējām pastāv īstenībā?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_CaseAnalysis,TRM_DecisionTree,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -884,7 +884,7 @@ mazāks nekā $30~\mathrm{cm}$. Kāds var būt trijstūra sānu malas garums?
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality,TRM_LinearInequality
+* solutionConcept:1:TRM_Triangle,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase
@@ -972,7 +972,7 @@ $\omega_{2}$ diametru garumu attiecību $\frac{AB}{AC}$.
 * questionType:
 * domain: Geom
 * solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_AxialSymmetry
-* solutionConcept:2:TRM_CircleAndDisk,TRM_PythagoreanTheorem,TRM_AxialSymmetry
+* solutionConcept:2:TRM_CircleAndDisk,TRM_AxialSymmetry
 * _readingDifficulty: medium
 * _hasReasoningMethod: PythagoreanTheorem, SymmetryStrategy
 * _newReasoningMethodLabel: IntersectingChordsTheorem
@@ -1042,7 +1042,7 @@ atrastos tieši $k$ citas kartītes. Vai kartītes var salikt prasītajā veidā
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSequenceArrangement,TRM_ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption

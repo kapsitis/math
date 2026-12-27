@@ -68,7 +68,7 @@ $1, 2, 3, 4, 5, 8$ izmantots tieši vienu reizi.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule
@@ -145,7 +145,7 @@ tā, ka no katra punkta iziet tieši $3$ vai $5$ nogriežņi?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, HandshakingLemmaSumOfDegreesEven
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -320,7 +320,7 @@ $y$ *simti,* $z$ *desmiti un* $t$ *vieni.*)
 * questionType:B: QTY_ConstructExample
 * questionType:C: QTY_ConstructExample
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DivisibilityRules
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityDirection, ConfusingDivisorAndMultiple, WrongDivisibilityRule
@@ -406,8 +406,8 @@ skaitļu summa ir naturāla skaitļa kvadrāts. Ar ko pārī apvienots skaitlis 
 * topic:BipartiteGraphs
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_PerfectSquares,TRM_ExhaustiveCheck,TRM_SetPartition
-* solutionConcept:2:TRM_PerfectSquares,TRM_ExhaustiveCheck,TRM_SetPartition
+* solutionConcept:1:TRM_PerfectSquares,TRM_SetPartition
+* solutionConcept:2:TRM_PerfectSquares,TRM_SetPartition
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration
 * _hasReasoningMistake: 
@@ -481,7 +481,7 @@ skaitlis $x(x+1)(x+2)$ dalās ar $111$?
 * seeAlso:LV.NOL.2014.7.3
 * questionType:QTY_FindValue
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet,TRM_PositiveIntegers,TRM_CountingSumRule
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet,TRM_PositiveIntegers
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: CoprimeFactorsDivisibility, DivisibilityByConsecutive
@@ -528,7 +528,7 @@ atrodas uz vienas taisnes?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Geom
-* solutionConcept:1:TRM_Polygon,TRM_PointLineSegmentRay,TRM_PigeonholePrinciple,TRM_ProofByContradiction,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_Polygon,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrinciple, ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -567,8 +567,8 @@ skaitļu starpība būtu $6, 10, 14$ vai $18$?
 * topic:InvariantRemainder
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_EvenOddParity,TRM_ProofByContradiction
-* solutionConcept:2:TRM_ModularArithmetic,TRM_ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity
+* solutionConcept:2:TRM_ModularArithmetic
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -616,7 +616,7 @@ malas garumu $2$ un kuros ierakstīto skaitļu summa ir vismaz $18$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_Triangle,TRM_DissectionIntoCongruent,TRM_ArithmeticMean
+* solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_ArithmeticMean
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrinciple
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -651,8 +651,6 @@ reizinātājiem ir lielāks nekā $1$.
 * topic:StandardIdentities
 * questionType:QTY_ConstructExample
 * domain:NT
-* solutionConcept:1:TRM_DiffOfSquaresFactoring
-* solutionConcept:2:TRM_DiffOfSquaresFactoring
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions
 * _hasReasoningMistake: 
@@ -692,7 +690,7 @@ leņķu lielumus!
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -737,8 +735,8 @@ Cik ir tādu četrciparu skaitļu, kuru pierakstā ir vismaz viens pāra cipars?
 * topic:CountingSetDifference
 * questionType:QTY_FindValue
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_CountingProductRule,TRM_SetDifference
-* solutionConcept:2:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_CountingProductRule,TRM_SetDifference
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
+* solutionConcept:2:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_SetDifference
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching
@@ -855,7 +853,7 @@ ka vispirms stāv $10$ zēni un pēc tam $10$ meitenes.
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_PigeonholePrinciple,TRM_Counterexample
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -969,7 +967,7 @@ ar vienu un to pašu skaitli. Atrast visus šādus taisnstūrus.
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_WholeIntegers,TRM_VariableExpression,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _newReasoningMethodLabel: FactoringAlgebraicExpressions
@@ -1007,7 +1005,7 @@ $a_{1}+a_{2}+\ldots+a_{2013}$ vērtību.
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, ConcreteToGeneralLeap
@@ -1047,7 +1045,7 @@ risinājumi netika iesniegti.
 * questionType:QTY_Prove
 * domain:Comb
 * method:MTH_PigeonholePrincipleBasic
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_SubsetConcept,TRM_FiniteSet
+* solutionConcept:1:TRM_SubsetConcept,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, RuleOfProductIndependentChoices
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition

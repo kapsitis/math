@@ -9,7 +9,7 @@ virzienā, piemēram, no latviešu valodas uz lietuviešu valodu, bet ne otrādi
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph,TRM_WalkPathCycle,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph,TRM_WalkPathCycle
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -113,7 +113,7 @@ reizinājuma $k \times k$ ciparu summa ir $24$?
 
 * questionType:
 * domain:NT
-* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_PerfectSquares,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_PerfectSquares,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -150,7 +150,7 @@ divus spēlētājus ar vienādiem iegūto punktu daudzumiem.
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_PigeonholePrinciple,TRM_Invariant
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleBasic, ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -259,7 +259,7 @@ vai trīsciparu), kurā nav vienādu ciparu un kas dalās ar $3$.
 
 * questionType:
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, IncompleteResidueCases, ExampleInsteadOfProof
@@ -292,7 +292,7 @@ no šiem reizinājumiem ar $A$. Kāda ir mazākā iespējamā $A$ vērtība?
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* solutionConcept:1:TRM_DigitProduct,TRM_FiniteSet,TRM_OptimumProofStructure,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DigitProduct,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradictionInAlgebra, NumericalEstimation
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain
@@ -375,7 +375,7 @@ pierakstu?
 * statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_CaseAnalysis
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, LastDigitAnalysis, CompleteEnumeration
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof, MissingBoundOrExample
@@ -483,7 +483,7 @@ trijstūrī $ACE$ visas malas vienādas savā starpā.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_Angle,TRM_Polygon
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_Polygon
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnstatedDirectionAssumption, WrongAngleDecomposition
@@ -558,7 +558,7 @@ Pierādīt, ka $x_{1}+x_{2}=x_{3}+x_{4}$.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_ProofByContradiction
+* solutionConcept:1:TRM_QuadraticEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, VietasFormulas
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete
@@ -663,7 +663,7 @@ Pierādīt, ka $AD=BD$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_TriangleCongruence,TRM_Triangle
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, IsoscelesTriangleProperties, AuxiliaryLines
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -701,7 +701,7 @@ turnīra noslēgumā ir visvairāk punktu.)
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_RationalNumbers
+* solutionConcept:1:TRM_GraphConcept,TRM_RationalNumbers
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, AveragingArgumentForExistenceOfElement
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -738,7 +738,7 @@ gadīties, ka tieši $23$ no šiem skaitļiem (ne vairāk un ne mazāk) dalās a
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRelation
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -847,7 +847,7 @@ grupai. Kāds ir mazākais iespējamais grupu skaits?
 * statementConcept:TRM_SetPartition
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_SetPartition,TRM_PigeonholePrinciple,TRM_Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_SetPartition,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: PigeonholeInNT, PrimeFactorization, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityDirection, ExampleInsteadOfProof
@@ -896,7 +896,7 @@ mala pieder
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_LatticeGrid,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_LatticeGrid,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching

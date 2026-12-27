@@ -15,7 +15,7 @@ nav $0$. Atrodi visus iespējamos atrisinājumus!
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * subdomain:DOM_Cryptarithm
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_CaseAnalysis,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityDirection, ExampleInsteadOfProof
@@ -151,7 +151,7 @@ starpība ir
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_EvenOddParity,TRM_CaseAnalysis
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -199,7 +199,7 @@ Parādi, kā to var izdarīt, ja
 * questionType:A: QTY_ConstructExample
 * questionType:B:
 * domain:Geom
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Rotation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: medium
 * _hasReasoningMethod:
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -303,7 +303,7 @@ atrast nevienu pilnībā baltu taisnstūri ar izmēriem $1 \times 3$ rūtiņas
 * topic:ExhaustionMethod
 * questionType:QTY_FindOptimal
 * domain:Geom
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -438,7 +438,7 @@ Atrodi visus šos skaitļus!
 * domain:NT
 * subdomain:DOM_Cryptarithm
 * statementConcept:TRM_PrimeNumbers
-* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_LastDigit,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_LastDigit,TRM_FiniteSequenceArrangement
 * solutionConcept:2:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, LastDigitAnalysis, PrimePropertiesAndUniqueness
@@ -504,7 +504,7 @@ pilsētā $B$ ierasties vienlaicīgi ar to, ja sarkanās automašīnas ātrums b
 * questionType:B:
 * domain:Alg
 * subdomain:DOM_WordProblems
-* solutionConcept:1:TRM_DirectProportion,TRM_LinearEquation,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DirectProportion,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -615,7 +615,7 @@ vienas krāsas punktus, starp kuriem attālums centimetros ir vesels skaitlis.
 * method:MTH_PigeonholePrincipleBasic
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_Coloring,TRM_FiniteSet,TRM_PointLineSegmentRay
+* solutionConcept:1:TRM_Coloring,TRM_FiniteSet,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrinciple
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -655,7 +655,7 @@ nemainot to secību, ievieto aritmētisko darbību zīmes ("+", "-", " $\cdot$ "
 * domain:Alg
 * seeAlso:LV.AMO.2010.8.1
 * subdomain:DOM_ExpressionBuilding
-* solutionConcept:1:TRM_WholeIntegers,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_WholeIntegers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -933,7 +933,7 @@ $\sphericalangle BAC=\sphericalangle BMN$.
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_Angle,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, AngleAtCenterAndCircumference, ParallelLinesAngleProperties
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance
@@ -1010,7 +1010,7 @@ ka katrs no tiem ir izsakāms kā divu naturālu skaitļu kvadrātu starpība?
 * questionType:QTY_FindOptimal
 * domain:NT
 * subdomain:DOM_IntegerEquations
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DiffOfSquaresFactoring,TRM_EvenOddParity,TRM_DivisibilityRelation
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: FactoringAlgebraicExpressions, ParityArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof, UnstatedNumberSetAssumption

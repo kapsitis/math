@@ -16,7 +16,7 @@ Kāds varēja būt **(A)** mazākais iegūtais skaitlis;
 * questionType:A:
 * questionType:B:
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_OptimumProofStructure,TRM_FiniteSequenceArrangement
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: MissingBoundOrExample, WrongDigitSumRange
@@ -153,7 +153,7 @@ komplektā ir tieši viens kauliņš.)
 * questionType:A:
 * questionType:B:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Tiling,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Tiling
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -224,7 +224,7 @@ tieši $6$ balti kaimiņi?
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_Coloring,TRM_FiniteSet,TRM_LatticeGrid,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Coloring,TRM_FiniteSet,TRM_LatticeGrid
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -301,7 +301,7 @@ cipariem!
 
 * questionType:
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -424,7 +424,7 @@ Nosaki, kāda ir mazākā iespējamā $n$ vērtība, pie kuras iespējams to izd
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity,TRM_Invariant,TRM_OptimumProofStructure,TRM_Tuple
+* solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity,TRM_Invariant,TRM_Tuple
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ExhaustiveEnumerationOfCases, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingOrderedVsUnorderedSelections, ConfusingNecessaryWithSufficientCondition
@@ -537,10 +537,9 @@ Vai var gadīties, ka $AB>AC$?
 
 <small>
 
-* statementConcept:TRM_TriangleCongruence
 * questionType:QTY_Decide
 * domain:Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleInequality,TRM_ProofByContradiction
+* solutionConcept:1:TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ProofByContradiction, CaseAnalysis, IsoscelesTriangleProperties, TriangleInequality
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -686,7 +685,7 @@ rūķīšiem?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_FiniteSequenceArrangement,TRM_OptimumProofStructure,TRM_CaseAnalysis
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_FiniteSequenceArrangement
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -738,7 +737,7 @@ Vai to var izdarīt?
 * questionType:A:
 * questionType:B:
 * domain: Alg
-* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -773,8 +772,8 @@ vismaz astoņi būs savā starpā atšķirīgi!
 * topic:ExhaustionMethod
 * questionType:QTY_Prove
 * domain:Comb
-* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSet,TRM_CartesianProduct,TRM_ExhaustiveCheck
-* solutionConcept:2:TRM_PositiveIntegers,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSet,TRM_CartesianProduct
+* solutionConcept:2:TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -846,7 +845,7 @@ kvadrāts. Pierādi, ka $BDFH$ arī ir kvadrāts!
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_TriangleCongruence,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, TriangleAngleSum, ParallelogramProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -923,7 +922,7 @@ pieejami tikai:
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LinearEquation,TRM_CaseAnalysis,TRM_Invariant
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LinearEquation,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -992,7 +991,7 @@ turnīra noslēgumā ir visvairāk punktu.)
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet,TRM_RationalNumbers,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, AveragingArgumentForExistenceOfElement
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1075,7 +1074,7 @@ vienlaicīgi gan $AB$, gan $CD$ viduspunkts!
 
 * questionType:
 * domain: Geom,Alg
-* solutionConcept:1:TRM_PointLineSegmentRay,TRM_QuadraticFunction,TRM_CoordinatePlane,TRM_ParallelogramProperties,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_QuadraticFunction,TRM_CoordinatePlane
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, ParallelogramProperties, SlopesOnCoordinatePlane
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, ConflatingPropertyAndCriterion, FromSpecialToGeneral

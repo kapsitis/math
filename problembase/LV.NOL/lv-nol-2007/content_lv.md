@@ -47,7 +47,7 @@ Pierādiet, ka mazākā iespējamā $n$ vērtība ir $13$.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_PositiveIntegers,TRM_OptimumProofStructure,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_FiniteSet,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -174,7 +174,7 @@ dalās ar $61$.
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_OptimumProofStructure,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample
@@ -210,7 +210,7 @@ meļu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ProofByContradiction,TRM_CaseAnalysis
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -253,7 +253,7 @@ $n=11$, **(B)** $n=13$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_PerfectSquares,TRM_Permutation,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PerfectSquares,TRM_Permutation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -294,7 +294,7 @@ starpā nedrīkst pārklāties.
 * questionType:A:
 * questionType:B:
 * domain: Geom,Comb
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: ProofByExampleForUniversalClaim
@@ -328,7 +328,7 @@ septītniekus?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitSum,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DigitRepresentation
+* solutionConcept:1:TRM_DigitSum,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, PrimeFactorization, ProofByContradiction
 * _hasReasoningMistake: WrongDivisibilityRule, PrimeOnePointConfusion
@@ -359,7 +359,7 @@ vismaz divi no bērniem nopirka vienu un to pašu nosaukumu sieriņus.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection,TRM_PigeonholePrinciple,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -560,7 +560,7 @@ noskaidrot vismaz vienu viltoto monētu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -607,7 +607,7 @@ skolēni pareizi izpildīja sev doto uzdevumu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_CountingSumRule,TRM_SetPartition
+* solutionConcept:1:TRM_FiniteSet,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -639,7 +639,7 @@ $$x^{3}\left(x^{2}-7\right)^{2}-36x=0$$
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_VariableExpression,TRM_PolynomialAndRoots,TRM_DiffOfSquaresFactoring
+* solutionConcept:1:TRM_VariableExpression,TRM_PolynomialAndRoots
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, FactorAndUseZeroProductRule, UseStandardIdentities
 * _hasReasoningMistake: RootLossByDivisionByExpression, UnjustifiedCancellationOrCombination, UncheckedConsistencyOfFoundValues
@@ -671,7 +671,7 @@ un $\sphericalangle OCA=\sphericalangle OAC$?
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_ProofByContradiction
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction, IsoscelesTriangleProperties
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -708,8 +708,8 @@ kārtas ņemtiem naturāliem skaitļiem.
 * topic:GcdAndLcm
 * questionType:QTY_FindOptimal
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_PositiveIntegers,TRM_OptimumProofStructure
-* solutionConcept:2:TRM_LCM,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_PositiveIntegers
+* solutionConcept:2:TRM_LCM,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: CoprimeFactorsDivisibility, BoundingArgument
 * _hasReasoningMistake: NonCoprimeFactorDivisibility, ConfusingDivisorAndMultiple, MissingBoundOrExample
@@ -852,7 +852,7 @@ $\triangle ABC$ leņķu lielumus.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_CircleAndDisk,TRM_ParallelPerpendicular,TRM_TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_CircleAndDisk,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: SimilarTriangles, AngleAtCenterAndCircumference, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
@@ -930,7 +930,7 @@ stūris, tad tajās ierakstīto skaitļu lielākais kopīgais dalītājs ir $1$.
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain: Comb,NT
-* solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_EvenOddParity,TRM_PigeonholePrinciple,TRM_FiniteSet
+* solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_EvenOddParity,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholeInNT, ParityArgument, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof

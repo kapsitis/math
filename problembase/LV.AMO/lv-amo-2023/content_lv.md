@@ -14,7 +14,7 @@ lai blakus trijstūros ierakstītie skaitļi neatšķiras vairāk kā par $3$.
 * seeAlso:LV.AMO.2023.6.1
 * questionType:QTY_ConstructExample
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -177,8 +177,6 @@ Kāds ir lielākais iespējamais viesu skaits, kas bija ieradušies uz Gunas dzi
 * method:MTH_ExtremeElements,ContradictionForExistence
 * domain:Comb
 * topic:LinearOptimization
-* solutionConcept:1:TRM_OptimumProofStructure
-* solutionConcept:2:TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -243,7 +241,7 @@ lai blakus trijstūros ierakstīties skaitļi neatšķiras vairāk kā par $4$.
 
 * questionType:QTY_ConstructExample
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -277,7 +275,7 @@ iegūst, otro skaitli pareizinot pašu ar sevi. Vai var gadīties, ka abu skait�
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_PerfectSquares,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_PerfectSquares
 * _readingDifficulty: medium
 * _hasReasoningMethod: LastDigitAnalysis, NumberConstruction
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases, ExampleInsteadOfProof
@@ -361,7 +359,7 @@ Cik zaļo un cik sarkano bruņinieku sēž pie galda?
 * questionType:QTY_FindValue
 * domain:Comb
 * method:MTH_ContradictionForExistence
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ProofByContradiction
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth
 * solutionConcept:2:TRM_TruthTellersAndLiars,TRM_StatementTruth
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
@@ -420,8 +418,8 @@ komplektu viennozīmīgi nav iespējams noteikt?
 * questionType:QTY_FindOptimal
 * domain:Comb
 * method:MTH_ExtremeElements
-* solutionConcept:1:TRM_NumberPartitions,TRM_ExhaustiveCheck,TRM_OptimumProofStructure
-* solutionConcept:2:TRM_NumberPartitions,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_NumberPartitions
+* solutionConcept:2:TRM_NumberPartitions
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -494,7 +492,7 @@ skaitļiem nebūtu vienādu ciparu?
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_PigeonholePrincipleBasic
 * topic:GraphIndependentSet
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -549,7 +547,7 @@ kuram vienlaicīgi izpildās šādi nosacījumi:
 * subdomain:DOM_SpecialNumbers
 * topic:DivisibilityRulesFor2And4
 * topic:NumTheoryInequalityMethod
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_DigitSum,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample, NonCoprimeFactorDivisibility
@@ -649,7 +647,7 @@ komplektu viennozīmīgi nav iespējams noteikt?
 * subdomain:DOM_NumberPartitionsCompositions
 * method:MTH_ExhaustiveAlgorithms
 * topic:CountingUsingSymmetry
-* solutionConcept:1:TRM_NumberPartitions,TRM_ExhaustiveCheck,TRM_FrobeniusType
+* solutionConcept:1:TRM_NumberPartitions,TRM_FrobeniusType
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -718,7 +716,7 @@ Cik bizbizmārīšu sēž uz palodzes?
 * method:MTH_ContradictionForExistence
 * subdomain:DOM_Logic
 * topic:Divisibility
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_DivisibilityRelation,TRM_CaseAnalysis
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_DivisibilityRelation
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -816,7 +814,7 @@ ciparus pretējā secībā. Kāds var būt skaitlis $x$?
 * subdomain:DOM_DigitManipulation
 * topic:NotationPolynomial
 * topic:DivisibilityRulesFor3And9
-* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_LinearEquation
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules, BoundingArgument, AlgebraicManipulationForInteger
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange
@@ -870,7 +868,7 @@ Izsaki leņķi $CGF$ ar $\alpha$ un $\beta$.
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:VerticalAngles
 * topic:TriangleInternalAngles
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -926,7 +924,7 @@ Dorotejai un Almai iedotajām naudas summām?
 * subdomain:DOM_WordProblems
 * method:MTH_ExhaustiveAlgorithms
 * topic:SequencePeriodicity
-* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LCM,TRM_ExhaustiveCheck,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LCM
 * _readingDifficulty: medium
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, ConcreteToGeneralLeap
@@ -1141,7 +1139,7 @@ virsotnes, ir divas reizes garāka nekā augstums no tās pašas virsotnes!
 * subdomain:DOM_Triangles
 * topic:TrianglesRight
 * topic:TriangleInternalAngles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum, AuxiliaryLines, AngleAtCenterAndCircumference
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -1195,7 +1193,7 @@ kartītēm uzrakstīto skaitļu summas ir vienādas?
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_PigeonholePrincipleBasic
 * topic:DoubleCounting
-* solutionConcept:1:TRM_FiniteSet,TRM_SetPartition,TRM_PigeonholePrinciple,TRM_ProofByContradiction,TRM_Counterexample
+* solutionConcept:1:TRM_FiniteSet,TRM_SetPartition,TRM_Counterexample
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition

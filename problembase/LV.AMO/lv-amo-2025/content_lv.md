@@ -546,7 +546,7 @@ Uz vienādsānu trijstūra $ABC$ sānu malām $AB$ un $BC$ izvēlēti attiecīgi
 
 * questionType:QTY_FindAll
 * domain:Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_ParallelPerpendicular,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -605,7 +605,7 @@ Ilmārs grib uznest augšā uz dzīvokli $150$ kg ķirbju. Zināms, ka katrs ķi
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_OptimumProofStructure,TRM_PositiveIntegers,TRM_LinearInequality,TRM_CaseAnalysis
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality
 * _readingDifficulty: medium
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -634,7 +634,7 @@ LAPSA un SPALS ir divi piecciparu skaitļi, kuros cipari aizstāti ar burtiem, v
 
 * questionType:QTY_Prove,QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_DivisibilityRelation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _questionType: QTY_ProveUniversal,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

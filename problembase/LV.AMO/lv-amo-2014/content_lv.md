@@ -144,7 +144,7 @@ būt pagrieztas jebkurā stāvoklī)?
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -179,7 +179,7 @@ trīs, gan kā divu dažādu divciparu naturālu skaitļu reizinājumu?
 * questionType:B: QTY_FindOptimal
 * domain:NT
 * statementConcept:TRM_ProductConcept
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_ExhaustiveCheck,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, UnstatedNumberSetAssumption
@@ -370,7 +370,7 @@ iespējamais!
 
 * questionType:QTY_FindOptimal
 * domain:Geom
-* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -407,7 +407,7 @@ garums, ja $ED=4~\mathrm{cm}$ un $DC=5~\mathrm{cm}$ ?
 * method:MTH_ExhaustiveAlgorithms
 * subdomain:DOM_Triangles
 * topic:TriangleSides
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, ProofByContradiction
 * _hasReasoningMistake: SkippingCaseAnalysis, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -460,8 +460,8 @@ $$a \cdot(3a+5b) \cdot 7b=7654321$$?
 * domain:NT
 * subdomain:DOM_Divisibility
 * method:MTH_ContradictionForExistence
-* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity,TRM_ProofByContradiction
-* solutionConcept:2:TRM_EvenOddParity,TRM_ProofByContradiction
+* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity
+* solutionConcept:2:TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, ProofByContradiction
 * _hasReasoningMistake: 
@@ -516,7 +516,7 @@ Visām skrūvēm svars ir vienāds, visām naglām arī.
 * subdomain:DOM_Inequalities
 * topic:InequalitiesEquivalentTransformations
 * topic:InequalityProvingStronger
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_RationalNumbers
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem
@@ -628,7 +628,7 @@ līnijām.)
 * method:MTH_PigeonholePrincipleGeneralized
 * topic:CentralSymmetry
 * topic:SquareGridCutting
-* solutionConcept:1:TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -776,7 +776,7 @@ ka, izvēloties jebkurus $5$ punktus, tie būs savienoti ar vismaz $3$ šķautn�
 * subdomain:DOM_Graphs
 * topic:Subgraphs
 * method:MTH_ExhaustiveAlgorithms
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_CaseAnalysis
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier
@@ -826,7 +826,7 @@ $\sphericalangle ABC$ un $\sphericalangle CDE$ ir lielāks?
 * topics:SimilarShapes
 * topics:RotationBy90
 * method:MTH_AugmentationWithNewElements
-* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_Triangle,TRM_TriangleCongruence,TRM_LatticeGrid
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_Triangle,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AuxiliaryLines, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition
@@ -877,8 +877,8 @@ ierakstīts skaitlis **(A)** $7$, **(B)** $17$?
 * questionType:B:
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
-* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem,TRM_ProofByContradiction
-* solutionConcept:2:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ProofByContradiction
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem
+* solutionConcept:2:TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, ProofByContradictionInAlgebra
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, ConcreteToGeneralLeap
@@ -939,7 +939,7 @@ kvadrāts (skat. 10.zīm.). Aprēķināt iekrāsoto daļu laukumu summu!
 * topic:RotationByAnyAngle
 * topic:RegroupingAreas
 * topic:CircleArea
-* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_PythagoreanTheorem
+* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, PythagoreanTheorem
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition
@@ -985,7 +985,7 @@ var izveidot no šiem cipariem, summa ir $1276$. Atrast dotos četrus ciparus!
 * topic:StandardCombinatorialNumbers
 * topic:NotationPolynomial
 * topic:FormingEquations
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_CountingProductRule,TRM_LinearEquation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_LinearEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, CompleteEnumeration
 * _hasReasoningMistake: 
@@ -1076,7 +1076,7 @@ mazākais skaitlis, kas var būt ierakstīts tabulas centrālajā rūtiņā?
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:FormingEquations
-* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem

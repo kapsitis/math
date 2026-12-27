@@ -249,7 +249,7 @@ kuriem dalās ar $3$ un kuru
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitProduct,TRM_DigitRepresentation,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitProduct,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -354,7 +354,7 @@ panākt savu uzvaru?
 
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -393,8 +393,8 @@ skaitli ar tā ciparu reizinājumu, dalījums ir vismaz $\frac{11}{9}$.
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_NumeralSystems
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitProduct,TRM_OptimumProofStructure,TRM_RationalNumbers
-* solutionConcept:2:TRM_DigitRepresentation,TRM_DigitProduct,TRM_OptimumProofStructure,TRM_RationalNumbers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitProduct,TRM_RationalNumbers
+* solutionConcept:2:TRM_DigitRepresentation,TRM_DigitProduct,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, MissingBoundOrExample
@@ -440,7 +440,7 @@ izveidot trijstūri (katra trijstūra mala ir viens vesels nogrieznis)?
 * questionType:QTY_FindValue
 * domain:Geom
 * subdomain:DOM_Triangles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality,TRM_UnorderedSelection,TRM_FiniteSet
+* solutionConcept:1:TRM_Triangle,TRM_UnorderedSelection,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase, SkippingCaseAnalysis
@@ -481,8 +481,8 @@ kvadrāts ir skaitļa reizinājums pašam ar sevi.)
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_DigitManipulation
-* solutionConcept:1:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_DigitRepresentation
-* solutionConcept:2:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DigitSum,TRM_DivisibilityRelation
+* solutionConcept:1:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation
+* solutionConcept:2:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DigitSum,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, DivisibilityRules, SumOfArithmeticOrTriangularNumbers, PositionalNotation
 * _hasReasoningMistake: WrongDivisibilityRule, CarelessModularComputation
@@ -579,7 +579,7 @@ panākt savu uzvaru?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
-* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -668,7 +668,7 @@ perimetra.
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality
+* solutionConcept:1:TRM_Triangle
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -776,7 +776,7 @@ $x_{1} \geq x_{2} \geq x_{3} \geq x_{4}$ ).
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_Logic
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_CaseAnalysis,TRM_DecisionTree
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DecisionTree
 * _readingDifficulty: high
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -857,7 +857,7 @@ vienā krāsā un atrodas vienādsānu taisnleņķa trijstūra virsotnēs.
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_GridColoring
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Triangle,TRM_PigeonholePrinciple,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, PigeonholePrinciple
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -900,7 +900,7 @@ ciparus.
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_NumeralSystems
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_CountingProductRule
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, CountTheSameQuantityInTwoWays, EquivalentTransformationsOfEquationsAndInequalities, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, ConcreteToGeneralLeap

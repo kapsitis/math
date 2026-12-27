@@ -12,7 +12,7 @@ pirmais cipars par $2$ mazāks nekā visu citu ciparu summa.
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, WrongDigitSumRange
@@ -53,7 +53,7 @@ ir jautājuma zīme?
 
 * questionType:
 * domain:Alg
-* solutionConcept:1:TRM_PositiveIntegers,TRM_MagicConfiguration,TRM_FiniteSequenceArrangement,TRM_CaseAnalysis
+* solutionConcept:1:TRM_PositiveIntegers,TRM_MagicConfiguration,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
@@ -135,7 +135,7 @@ tādās daļās, kādas attēlotas 2.zīm.? Jābūt vismaz vienai katra veida da
 * questionType:
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_ProofByContradiction,TRM_Invariant
+* solutionConcept:1:TRM_Tiling,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -237,7 +237,7 @@ izgriezt no 3.zīm. attēlotās figūras?
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_FiniteSet,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -271,7 +271,7 @@ divas kaudzītes, kurās kopā ir tieši $13$ sērkociņu.
 
 * questionType:
 * domain:Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_FiniteSet,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, RuleOfSumDisjointCases
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, MisusingPigeonholeWithWrongCounts
@@ -378,7 +378,7 @@ Pierādīt, ka $(x-y)(z-t)>0$.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_ProofByContradiction,TRM_CaseAnalysis,TRM_BinaryRelation
+* solutionConcept:1:TRM_BinaryRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, ProofByContradictionInAlgebra
 * _hasReasoningMistake: CaseAnalysisIncomplete, CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
@@ -415,7 +415,7 @@ ir $180^{\circ}$.)
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleAngleSum,TRM_TriangleCongruence,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, CongruentTriangles, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -508,7 +508,7 @@ un $FF_{1} \perp BC$. Pierādīt, ka $GG_{1} \perp CD$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: high
 * _hasReasoningMethod: IsoscelesTriangleProperties
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
@@ -584,7 +584,7 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_PolynomialAndRoots
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots
 * _readingDifficulty: low
 * _hasReasoningMethod: VietasFormulas, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -792,7 +792,7 @@ $x^{2}+p_{1}x+q_{1}=0$ un $x^{2}+p_{2}x+q_{2}=0$ arī eksistē atrisinājums.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_ProofByContradiction,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_QuadraticEquation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradictionInAlgebra
 * _hasReasoningMistake: CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
@@ -825,7 +825,7 @@ vienas cilts rūķīši, attālums starp kuriem ir vai nu $a$, vai $b$.
 
 * questionType:
 * domain: Comb,Geom
-* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_ProofByContradiction,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption
@@ -901,7 +901,7 @@ rūķīšus.
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_FiniteSet,TRM_ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -944,7 +944,7 @@ Vai to var izdarīt, ja **(A)** $n=4$; **(B)** $n=5$?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveAndNegative,TRM_EvenOddParity,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveAndNegative,TRM_EvenOddParity
 * _readingDifficulty: high
 * _hasReasoningMethod: CompleteEnumeration, ParityArgument, ProofByContradiction, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof

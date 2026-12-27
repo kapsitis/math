@@ -114,7 +114,7 @@ Atrodi visus tādus skaitļus un pamato, ka citu nav!
 
 * questionType:QTY_FindAll
 * domain:NT
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DigitRepresentation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration, PositionalNotation
 * _hasReasoningMistake: WrongDigitSumRange, ExampleInsteadOfProof
@@ -166,7 +166,7 @@ atsvariem atrast abas viltotās monētas?
 
 * questionType:QTY_ConstructProcedure
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet
+* solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -233,7 +233,7 @@ bet pārējās - veseli skaitļi?
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
 * domain:Alg
-* solutionConcept:1:TRM_RationalNumbers,TRM_WholeIntegers,TRM_VariableExpression,TRM_CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -272,7 +272,7 @@ taisnstūriem, kuru izmēri ir $1 \times 2$ rūtiņas?
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -534,7 +534,7 @@ divi cipari ir $11$ un kurš dalās ar $11$?
 * subdomain:DOM_NumeralSystems
 * statementConcept:TRM_DigitSum
 * method:MTH_ContradictionForExistence
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, ProofByContradiction, PositionalNotation, CoprimeFactorsDivisibility, ParityArgument, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, ExampleInsteadOfProof
@@ -600,7 +600,7 @@ Atrodi visus gadījumus un pamato, ka citu nav!
 * method:MTH_ExhaustiveAlgorithms
 * topic:TriangleAngles
 * topic:TriangleInequality
-* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleAngleSum,TRM_TriangleInequality,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum, TriangleInequality, SymmetryStrategy
 * _hasReasoningMistake: SkippingCaseAnalysis, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -672,7 +672,7 @@ atsvariem, kur katrā kausā drīkst ielikt tieši divas bumbiņas, iespējams
 * subdomain:DOM_CombinatorialAlgorithms
 * method:MTH_ExhaustiveAlgorithms
 * topic:ProblemsWithHiddenInformation
-* solutionConcept:1:TRM_ExhaustiveCheck,TRM_FiniteSet,TRM_DecisionTree
+* solutionConcept:1:TRM_FiniteSet,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -728,7 +728,7 @@ racionāls skaitlis!
 * domain:Alg
 * subdomain:DOM_NumberRepresentation
 * statementConcept:TRM_RationalNumbers
-* solutionConcept:1:TRM_RationalNumbers,TRM_IrrationalAndReals,TRM_SquareOfSumIdentity,TRM_PositiveAndNegative
+* solutionConcept:1:TRM_RationalNumbers,TRM_IrrationalAndReals,TRM_PositiveAndNegative
 * _readingDifficulty: low
 * _hasReasoningMethod: UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, MissedSolutionsWhenSquareRootOfSquare
@@ -813,7 +813,7 @@ naturāla skaitļa kvadrāta un pirmskaitļa summu.
 * domain:NT
 * subdomain:DOM_SpecialNumbers
 * statementConcept:TRM_PrimeNumbers,TRM_SumConcept,TRM_PerfectSquares
-* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_PerfectSquares,TRM_DiffOfSquaresFactoring,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_PerfectSquares
 * _readingDifficulty: medium
 * _hasReasoningMethod: FactoringAlgebraicExpressions, PrimePropertiesAndUniqueness, ProofByContradiction, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, UnstatedNumberSetAssumption
@@ -908,8 +908,8 @@ $ABC$ ir vienādmalu!
 * subdomain:DOM_Triangles
 * topic:TriangleCongruence
 * topic:TrianglesIsosceles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
-* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
+* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AreaCounting, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, ConflatingPropertyAndCriterion
@@ -970,7 +970,7 @@ reizinājums ir vismazākais!
 * domain:Alg
 * subdomain:DOM_Extremes
 * topic:FindingExtremesWithFunctionProperties
-* solutionConcept:1:TRM_WholeIntegers,TRM_QuadraticFunction,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_WholeIntegers,TRM_QuadraticFunction
 * _readingDifficulty: low
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother, UseFunctionGraphForRootsAndComparisons, IntroduceVariablesAndFormEquation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues

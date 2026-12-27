@@ -165,7 +165,7 @@ $2$: $11,\ 12,\ 22,\ 21$.)
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck,TRM_WalkPathCycle,TRM_EulerPath
+* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_WalkPathCycle,TRM_EulerPath
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -226,7 +226,7 @@ skaitlis $53421$?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder,TRM_CountingProductRule,TRM_FiniteSequenceArrangement
+* solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections
@@ -263,7 +263,7 @@ un riņķa līniju, kas krusto uzzīmētā daudzstūra katru malu tieši vienā 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Geom
-* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_EvenOddParity,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -342,7 +342,7 @@ var uzdot tieši vienu jautājumu, uz kuru viņš var atbildēt tikai ar "jā" v
 
 * questionType:QTY_ConstructProcedure
 * domain:Comb
-* solutionConcept:1:TRM_DecisionTree,TRM_ExhaustiveCheck,TRM_TotalOrder
+* solutionConcept:1:TRM_DecisionTree,TRM_TotalOrder
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -399,7 +399,7 @@ vairākas reizes jebkādā secībā?
 * topic:GraphAlgorithms
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_StateSpaceProcess,TRM_GraphConcept,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_StateSpaceProcess,TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -464,7 +464,7 @@ skaitļu reizinājumus. Cik no šiem septiņiem reizinājumiem ir pozitīvi?
 
 * questionType:QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_CircleAndDisk,TRM_ProofByContradiction,TRM_CaseAnalysis
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_CircleAndDisk
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -508,7 +508,7 @@ Pierādīt, ka $1004041$ nav pirmskaitlis.
 * questionType:QTY_Prove
 * domain:NT
 * solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation
-* solutionConcept:2:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, PrimeOnePointConfusion
@@ -553,7 +553,7 @@ ar malas garumu $2$ un kuros ierakstīto skaitļu summa ir vismaz $18$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_FiniteSet,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrinciple, PackingDisjointShapes
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -587,7 +587,7 @@ reizinātājiem ir lielāks nekā $1$.
 * topic:StandardIdentities
 * questionType:QTY_ConstructExample
 * domain:NT
-* solutionConcept:1:TRM_DiffOfSquaresFactoring,TRM_WholeIntegers
+* solutionConcept:1:TRM_WholeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions
 * _hasReasoningMistake: 
@@ -619,7 +619,7 @@ Pierādīt, ka punkts $F$ ir malas $BC$ viduspunkts.
 
 * questionType:QTY_Prove
 * domain:Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum,TRM_PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -653,7 +653,7 @@ vieni.)
 * topic:EuclideanLemma
 * questionType:QTY_Decide
 * domain:NT
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitProduct,TRM_DigitRepresentation
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitProduct,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDivisibilityDirection
@@ -816,7 +816,7 @@ katrā grupā būtu tieši $5$, $6$ vai $7$ cilvēki?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* solutionConcept:1:TRM_NumberPartitions,TRM_DivisionWithRemainder,TRM_ExhaustiveCheck,TRM_PositiveIntegers
+* solutionConcept:1:TRM_NumberPartitions,TRM_DivisionWithRemainder,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues

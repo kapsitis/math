@@ -70,7 +70,7 @@ vismaz divi dod vienādus atlikumus!
 * questionType:Prove
 * domain:NT
 * _subdomain: DOM_Congruences
-* solutionConcept:1:TRM_DivisionWithRemainder,TRM_PigeonholePrinciple,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DivisionWithRemainder
 
 </small>
 
@@ -113,7 +113,7 @@ būs kaimiņi arī jaunajā izvietojumā?
 * questionType:
 * domain:
 * _subdomain: DOM_GridReorder
-* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_ProofByContradiction
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept
 * solutionConcept:2:TRM_LatticeGrid,TRM_GraphConcept
 
 </small>
@@ -158,8 +158,8 @@ $BMC$ laukumu!
 * questionType:
 * domain:
 * _subdomain: DOM_Area
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PythagoreanTheorem
-* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PythagoreanTheorem,TRM_TriangleCongruence,TRM_TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
+* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines
 
 </small>
 
@@ -241,7 +241,7 @@ x+2y<\frac{15}{2}
 * questionType:
 * domain:
 * _subdomain: DOM_IntegerConditions
-* solutionConcept:1:TRM_WholeIntegers,TRM_EquationSystem,TRM_LinearInequality,TRM_QuadraticFunction,TRM_CaseAnalysis,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_WholeIntegers,TRM_EquationSystem,TRM_LinearInequality,TRM_QuadraticFunction
 
 </small>
 
@@ -279,7 +279,7 @@ Aprēķināt $AD$ garumu, ja $AK=6,\ AM=3$ un $\sphericalangle KAM=60^{\circ}$.
 * questionType:
 * domain:
 * _subdomain: DOM_MetricRelations
-* solutionConcept:1:TRM_ParallelogramProperties,TRM_Triangle,TRM_TriangleSimilarity,TRM_PythagoreanTheorem,TRM_TriangleSpecialLines
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines
 
 </small>
 
@@ -393,7 +393,7 @@ vismaz viens *karaliskais neizšķirts*, **(B)** vismaz divi
 * questionType:
 * domain:
 * _subdomain: DOM_Graphs
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_ExistenceVsUniversal,TRM_Counterexample
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_ExistenceVsUniversal,TRM_Counterexample
 
 </small>
 
@@ -429,7 +429,7 @@ mazākais).
 * questionType:
 * domain:
 * _subdomain: DOM_NumericSets
-* solutionConcept:1:TRM_PositiveIntegers,TRM_UnorderedSelection,TRM_FiniteSet,TRM_PigeonholePrinciple,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_UnorderedSelection,TRM_FiniteSet
 
 </small>
 
@@ -504,7 +504,7 @@ Atrisināt nevienādību $|||x-2|-3|-7|<5$.
 * questionType:
 * domain:
 * _subdomain: DOM_Inequalities
-* solutionConcept:1:TRM_PositiveAndNegative,TRM_LinearInequality,TRM_CaseAnalysis
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_LinearInequality
 * solutionConcept:2:TRM_FunctionConcept
 
 </small>
@@ -555,7 +555,7 @@ ka $AO \perp BE$ !
 * questionType:
 * domain:
 * _subdomain: DOM_AnglesParallelsSimilarity
-* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_TriangleSpecialLines,TRM_TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_TriangleSpecialLines
 
 </small>
 
@@ -593,7 +593,7 @@ lielāks nekā $10$.
 * questionType:FindExample,Prove
 * domain:NT
 * _subdomain: DOM_NumericConstructions
-* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_ArithmeticProgression
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_ArithmeticProgression
 
 </small>
 
@@ -753,7 +753,7 @@ punktos $P$ un $R$. Pierādīt, ka $DP=PR=RF$.
 * questionType:
 * domain:
 * _subdomain: DOM_MetricRelations
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleSimilarity,TRM_ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 
 </small>
 
@@ -787,7 +787,7 @@ Atrisināt veselos skaitļos vienādojumu $x^{6}+3x^{3}+1=y^{4}$.
 * questionType:FindAll
 * domain:NT
 * _subdomain: DOM_IntegerEquations
-* solutionConcept:1:TRM_WholeIntegers,TRM_PerfectCubes,TRM_PerfectSquares,TRM_CaseAnalysis,TRM_ProofByContradiction
+* solutionConcept:1:TRM_WholeIntegers,TRM_PerfectCubes,TRM_PerfectSquares
 
 </small>
 

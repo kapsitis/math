@@ -55,7 +55,7 @@ lai garantētu, ka viņam:
 * questionType:B:
 * questionType:C:
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_CountingSumRule,TRM_PigeonholePrinciple,TRM_OptimumProofStructure,TRM_CaseAnalysis
+* solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier, MissingConstructionPartInOptimalProblems
@@ -102,7 +102,7 @@ $7 \cdot(9-5)-3=25$.
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -185,7 +185,7 @@ Cik patiesībā bija pulkstenis? Atbildi pamato!
 
 * questionType:QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_ExhaustiveCheck,TRM_CaseAnalysis,TRM_FiniteSequenceArrangement
+* solutionConcept:1:TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -268,7 +268,7 @@ lai varētu apgalvot, ka kopumā Annai vismaz sešas no bumbiņām ir vienā kr�
 * questionType:B: QTY_Decide
 * questionType:C: QTY_FindOptimal
 * domain:Comb
-* solutionConcept:1:TRM_FiniteSet,TRM_PigeonholePrinciple,TRM_ExistenceVsUniversal,TRM_Counterexample,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_FiniteSet,TRM_ExistenceVsUniversal,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, PigeonholePrincipleBasic, PigeonholePrincipleGeneralized
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -395,7 +395,7 @@ viens - par trīs, viens - par pieci un viens - par deviņi.
 
 * questionType:QTY_FindAll
 * domain:Comb
-* solutionConcept:1:TRM_ExhaustiveCheck,TRM_FiniteSet,TRM_PositiveIntegers,TRM_AbsoluteValue
+* solutionConcept:1:TRM_FiniteSet,TRM_PositiveIntegers,TRM_AbsoluteValue
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -519,7 +519,7 @@ tādas balvas, kurām bija vienāds saturs.
 * subdomain:DOM_CountingObjects
 * topic:CombinationsWithRepetition
 * method:MTH_InterpretationWithCoding
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_NumberPartitions,TRM_FiniteSet
+* solutionConcept:1:TRM_NumberPartitions,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, IncompleteCaseAnalysisInCombinatorialBranching, ImplicitAssumptionAboutObjectsBeingDistinct
@@ -619,7 +619,7 @@ rūtiņu līnijām? Figūras drīkst būt pagrieztas.
 * subdomain:DOM_GridCut
 * topic:SquareGridCutting
 * topic:RotationBy90
-* solutionConcept:1:TRM_Tiling,TRM_DivisionWithRemainder,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -768,7 +768,7 @@ secīgus skaitļus, kuru summa būs vismaz $17$.
 * subdomain:DOM_CombinatorialStructures
 * topic:AddingOrMultiplyingInequalities
 * topic:DoubleCounting
-* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_PigeonholePrinciple,TRM_ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -904,7 +904,7 @@ $\sphericalangle BCO$ ar $\alpha$ un $\beta$!
 * subdomain:DOM_CirclesAndRelatedAngles
 * topic:TrianglesIsosceles
 * topic:TriangleAngles
-* solutionConcept:1:TRM_CircleAndDisk,TRM_Triangle,TRM_TriangleAngleSum,TRM_TriangleCongruence,TRM_Angle
+* solutionConcept:1:TRM_CircleAndDisk,TRM_Triangle,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -1019,7 +1019,7 @@ Kāda var būt izteiksmes $a^{4}+b^{4}$ vērtība, ja papildus zināms, ka $a+b 
 * subdomain:DOM_MultivariableEquations
 * topic:VietaFormulas
 * topic:SystemsVariableElimination
-* solutionConcept:1:TRM_IrrationalAndReals,TRM_EquationSystem,TRM_QuadraticEquation,TRM_VietasFormulas
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_EquationSystem,TRM_QuadraticEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities, VietasFormulas, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: RootLossByDivisionByExpression, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete
@@ -1071,8 +1071,7 @@ vai arī vismaz $4$ skolēni ieguva atzīmi, kas ir augstāka nekā $7$.
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_PigeonholePrincipleGeneralized
 * topic:ProvingInequalities
-* solutionConcept:1:TRM_PigeonholePrinciple
-* solutionConcept:2:TRM_PigeonholePrinciple,TRM_FiniteSet
+* solutionConcept:2:TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, RuleOfSumDisjointCases
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -1134,7 +1133,7 @@ skaitļi $20, 24, 25$?
 * subdomain:DOM_MakingMoves
 * method:MTH_FixedInvariant
 * topic:ModularParity
-* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching, ImplicitParityOrModularAssumption
@@ -1187,7 +1186,7 @@ krustpunkts ir $H$. Pamatot, ka $S_{AGHI} = S_{BEG}+S_{CEHF}+S_{DFI}$.
 * subdomain:DOM_Quadrilaterals
 * topic:TriangleAreaFromBaseAltitude
 * topic:ParallelogramArea
-* solutionConcept:1:TRM_ParallelogramProperties,TRM_Polygon,TRM_Triangle,TRM_FiniteSet
+* solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting, ParallelogramProperties
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -1248,7 +1247,7 @@ Cik ir tādu deviņciparu tālruņa numuru, kas varētu būt Zanes tālruņa num
 * topic:RuleOfProduct
 * topic:DivisibilityRulesLastDigits
 * topic:DivisibilityRulesFor3And9
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_FiniteSequenceArrangement,TRM_CountingProductRule,TRM_QuadrilateralFamilies
+* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_QuadrilateralFamilies
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, FixedInvariantNumeric, RuleOfProductIndependentChoices
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections, ConfusingNecessaryWithSufficientCondition

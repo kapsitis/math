@@ -11,7 +11,7 @@ reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -89,7 +89,7 @@ vienai reizei ciparus $0;\ 1;\ 2;\ 3;\ 4;\ 5$?
 * questionType:A:
 * questionType:B:
 * domain: NT
-* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_LastDigit,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
@@ -158,7 +158,7 @@ sistēmā?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_ExhaustiveCheck,TRM_CountingSumRule
+* solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
@@ -192,7 +192,7 @@ $3 \times 3$ rūtiņām sastāvošā kvadrātā būtu tieši viena melna rūtiņ
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, UpperBoundWithoutExample, FromSpecialToGeneral
@@ -265,7 +265,7 @@ Vai tas varētu notikt, ja kastu nešanā piedalītos tieši četri rūķīši?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -303,7 +303,7 @@ nepāra?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_CaseAnalysis,TRM_ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction, ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: 
@@ -344,7 +344,7 @@ mazākais iespējamais.)
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_ProofByContradiction,TRM_DivisibilityRelation,TRM_WholeIntegers,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_WholeIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -488,7 +488,7 @@ skaitļa dalītājiem pieskaita gan viņu pašu, gan vieninieku.)
 * questionType:B: QTY_Decide
 * domain:NT
 * solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation
-* solutionConcept:2:TRM_DivisorsSet,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_CaseAnalysis
+* solutionConcept:2:TRM_DivisorsSet,TRM_PrimeFactorization,TRM_PrimeNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberOfDivisors, PrimeFactorization, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, ConfusingDivisorAndMultiple
@@ -549,7 +549,7 @@ virzieniem, nebūtu perpendikulāri viens otram?
 
 * questionType:
 * domain: Comb,Geom
-* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_ParallelPerpendicular,TRM_OptimumProofStructure,TRM_CaseAnalysis
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, ProofByContradiction, PigeonholePrinciple
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -609,7 +609,7 @@ Jūsu atrastajiem plāniem.)
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_DecisionTree
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_DecisionTree
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -661,7 +661,7 @@ ierakstīto skaitļu summa būs $64$.
 * questionType:QTY_Prove
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
-* solutionConcept:1:TRM_Invariant,TRM_LatticeGrid,TRM_Permutation,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_Invariant,TRM_LatticeGrid,TRM_Permutation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -728,7 +728,7 @@ $a^{2}+b^{2}+c^{2} \neq ab+ac+bc$.
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_LinearInequality
+* solutionConcept:1:TRM_VariableExpression,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseTrivialInequalitiesAndAddThem, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -840,7 +840,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādiet, ka $3 \cdot AC>AB$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleInequality,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis, TriangleInequality, EquilateralTriangleConstruction, IsoscelesTriangleProperties
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, UnjustifiedAuxiliaryLineExists
@@ -890,7 +890,7 @@ Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaCounting
 * _newReasoningMethodLabel: PerpendicularShortestDistance
@@ -928,7 +928,7 @@ naturālā skaitļa kvadrātu?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_DivisibilityRelation,TRM_GCD,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_DivisibilityRelation,TRM_GCD
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, CompleteEnumeration, DivisibilityRules, CoprimeFactorsDivisibility
 * _hasReasoningMistake: UnstatedNumberSetAssumption, WrongDivisibilityDirection
@@ -964,7 +964,7 @@ un tikai tad, ja $R^{2}+r^{2}=d^{2}$.
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_ParallelPerpendicular,TRM_PythagoreanTheorem,TRM_NecessarySufficient
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_ParallelPerpendicular,TRM_NecessarySufficient
 * _readingDifficulty: low
 * _hasReasoningMethod: PythagoreanTheorem, AuxiliaryLines
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -1060,7 +1060,7 @@ pazīst $Y$, tad arī $Y$ pazīst $X$.
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_PigeonholePrinciple,TRM_EvenOddParity,TRM_Counterexample
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_Counterexample
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition

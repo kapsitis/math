@@ -41,7 +41,7 @@ Cik ir tādu naturālu skaitļu, kas ir vairāk nekā viena datuma pieraksti And
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_DigitRepresentation,TRM_CaseAnalysis,TRM_ExhaustiveCheck,TRM_CountingSumRule
+* solutionConcept:1:TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
@@ -76,7 +76,7 @@ diviem iekrāsotiem trijstūrīšiem nebūtu ne kopīga mala, ne kopīgs stūris
 
 * questionType:
 * domain: Geom,Comb
-* solutionConcept:1:TRM_Triangle,TRM_Coloring,TRM_OptimumProofStructure,TRM_SetPartition
+* solutionConcept:1:TRM_Triangle,TRM_Coloring,TRM_SetPartition
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -144,7 +144,7 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_OptimumProofStructure,TRM_GraphConcept,TRM_FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -181,7 +181,7 @@ Vai tas varētu notikt, ja kastu nešanā piedalītos tieši četri rūķīši?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -285,7 +285,7 @@ Kāds lielākais skolēnu skaits šajā turnīrā var iegūt lielmeistara nosauk
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_OptimumProofStructure,TRM_ProofByContradiction,TRM_ArithmeticMean,TRM_GraphConcept
+* solutionConcept:1:TRM_ArithmeticMean,TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -328,7 +328,7 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_Monovariant,TRM_FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_Monovariant,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -445,7 +445,7 @@ $(x+1)(x+2)(x+3)$ dalās ar $343$?
 * questionType:QTY_FindValue
 * domain:NT
 * subdomain:DOM_PrimeFactors,Divisibility
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet,TRM_CountingProductRule
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet
 * solutionConcept:2:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, PrimeFactorization
@@ -487,7 +487,7 @@ rūtiņām nebūtu nokrāsotas visas malas?
 * domain:Comb
 * subdomain:DOM_ObjectSystemsGeometry,IntegerLattices
 * method:MTH_MeanValuePrinciple
-* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_OptimumProofStructure,TRM_CountingSumRule
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: low
 * _hasReasoningMethod: CountingByDoubleCounting
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -527,7 +527,7 @@ Kāds ir mazākais stundu skaits, kuru laikā visi rūķīši var uzzināt visus
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:MTH_InductiveAlgorithms
-* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -573,8 +573,8 @@ $2$ un $3$.)
 * domain:NT
 * subdomain:DOM_PrimeFactors
 * method:MTH_PolynomialTransformations
-* solutionConcept:1:TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DiffOfSquaresFactoring
-* solutionConcept:2:TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DiffOfSquaresFactoring
+* solutionConcept:1:TRM_PrimeFactorization,TRM_PrimeNumbers
+* solutionConcept:2:TRM_PrimeFactorization,TRM_PrimeNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions, PrimeFactorization
 * _hasReasoningMistake: PrimeOnePointConfusion
@@ -612,7 +612,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādiet, ka $3 \cdot AC > AB$.
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleInequality,TRM_CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis, TriangleInequality, EquilateralTriangleConstruction, IsoscelesTriangleProperties
 * _hasReasoningMistake: SkippingCaseAnalysis, UnjustifiedAuxiliaryLineExists, RelyingOnDiagramAppearance
@@ -667,7 +667,7 @@ starpība dalās ar $9$.
 * subdomain:DOM_NumeralSystems
 * method:MTH_FixedInvariant
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
-* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DivisibilityRules
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation, TelescopingAndIdentity
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
@@ -739,7 +739,7 @@ tādas $3$ lampas, kuras visas savā starpā savienotas ar vienas krāsas vītn�
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:MTH_ExtremeConstructions
-* solutionConcept:1:TRM_GraphConcept,TRM_Coloring,TRM_Triangle,TRM_PigeonholePrinciple
+* solutionConcept:1:TRM_GraphConcept,TRM_Coloring,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -774,7 +774,7 @@ Atrodiet kaut vienu kvadrātvienādojumu ar veseliem koeficientiem, kam viena no
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
 * domain:Alg
-* solutionConcept:1:TRM_QuadraticEquation,TRM_WholeIntegers,TRM_SquareOfSumIdentity,TRM_IrrationalAndReals,TRM_PolynomialAndRoots
+* solutionConcept:1:TRM_QuadraticEquation,TRM_WholeIntegers,TRM_IrrationalAndReals,TRM_PolynomialAndRoots
 * _readingDifficulty: low
 * _hasReasoningMethod: UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, MissedSolutionsWhenSquareRootOfSquare, ExtraneousRootsAfterSquaring
@@ -809,7 +809,7 @@ $R^{2}+r^{2}=d^{2}$
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_ParallelPerpendicular,TRM_PythagoreanTheorem,TRM_NecessarySufficient
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_ParallelPerpendicular,TRM_NecessarySufficient
 * _readingDifficulty: low
 * _hasReasoningMethod: PythagoreanTheorem, AuxiliaryLines
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -895,7 +895,7 @@ iespējamais bērnu skaits?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_CircleAndDisk,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_CircleAndDisk,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition

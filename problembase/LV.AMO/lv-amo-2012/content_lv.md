@@ -75,7 +75,7 @@ $2$ baltas, vai $3$ zaļas, vai $4$ sarkanas pogas.
 * topic:NumTheoryPigeonholeNewSets
 * questionType:QTY_Decide
 * domain:Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_FiniteSet,TRM_CaseAnalysis,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts
@@ -225,7 +225,7 @@ Sadali kvadrātu divos vienādos **(A)** sešstūros, **(B)** septiņstūros.
 * questionType:A: QTY_ConstructExample
 * questionType:B:
 * domain:Geom
-* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Polygon,TRM_SquareOfSumIdentity
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -259,7 +259,7 @@ būtu vismaz viena zaļa rūtiņa?
 
 * questionType:QTY_FindOptimal
 * domain:Geom
-* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -420,7 +420,7 @@ ir viens vesels nogrieznis)?
 * questionType:QTY_FindValue
 * domain:Geom
 * subdomain:DOM_Triangles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality,TRM_FiniteSet,TRM_UnorderedSelection
+* solutionConcept:1:TRM_Triangle,TRM_FiniteSet,TRM_UnorderedSelection
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase, SkippingCaseAnalysis
@@ -462,7 +462,7 @@ vienlaicīgi ar to, ja sarkanās automašīnas ātrums bija
 * questionType:B: QTY_Decide
 * domain:Alg
 * subdomain:DOM_WordProblems
-* solutionConcept:1:TRM_DirectProportion,TRM_LinearEquation,TRM_CaseAnalysis
+* solutionConcept:1:TRM_DirectProportion,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -585,7 +585,7 @@ būtu **(A)** $13$, **(B)** $14$.
 * questionType:B:
 * domain:Alg
 * subdomain:DOM_ExpressionBuilding
-* solutionConcept:1:TRM_WholeIntegers,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_WholeIntegers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -618,7 +618,7 @@ $P$ līdz dotā trijstūra virsotnēm ir lielāka nekā puse no trijstūra perim
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
-* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality
+* solutionConcept:1:TRM_Triangle
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: 
@@ -849,7 +849,7 @@ $\sphericalangle BAC=\sphericalangle BMN$
 * domain:Geom
 * subdomain:DOM_Triangles
 * statementConcept:TRM_Triangle
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ParallelLinesAngleProperties, AngleAtCenterAndCircumference
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance
@@ -889,7 +889,7 @@ pirmskaitļi. Aprēķini $a$ skaitlisko vērtību.
 * domain:NT,Alg
 * subdomain:DOM_ParametrizedEquations
 * statementConcept:TRM_QuadraticEquation,TRM_PrimeNumbers
-* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_PrimeNumbers,TRM_EvenOddParity
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PrimeNumbers,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: PrimeOnePointConfusion
@@ -926,7 +926,7 @@ ar $37$. Vai Pēteris vienmēr var uzvarēt?
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_NumericGamesAndAlgorithms
-* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_SymmetryStrategy
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: high
 * _hasReasoningMethod: GameInvariantsInNT, PositionalNotation
 * _hasReasoningMistake: ExampleInsteadOfProof, WrongDivisibilityRule

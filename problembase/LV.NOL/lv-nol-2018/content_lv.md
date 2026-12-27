@@ -57,7 +57,7 @@ gadu skaits?
 * questionType:D: QTY_Decide
 * domain:Comb
 * method:MTH_PigeonholePrincipleBasic
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_Counterexample,TRM_ExistenceVsUniversal,TRM_FiniteSet
+* solutionConcept:1:TRM_Counterexample,TRM_ExistenceVsUniversal,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, PigeonholePrincipleGeneralized, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts
@@ -271,7 +271,7 @@ dalībnieki?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_Counterexample,TRM_ProofByContradiction,TRM_ExistenceVsUniversal
+* solutionConcept:1:TRM_Counterexample,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -357,7 +357,7 @@ pamato, ka citu nav!
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit
 * solutionConcept:2:TRM_DigitRepresentation,TRM_LastDigit,TRM_LinearEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, LastDigitAnalysis, CompleteEnumeration, BoundingArgument
@@ -419,7 +419,7 @@ var uzvarēt (neatkarīgi no pretinieka gājieniem), ja sākumā konfekšu kaudz
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_WinningLosingPositions,TRM_GamePosition,TRM_DivisionWithRemainder,TRM_Invariant,TRM_SymmetryStrategy
+* solutionConcept:1:TRM_WinningLosingPositions,TRM_GamePosition,TRM_DivisionWithRemainder,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -467,7 +467,7 @@ stāvu zemāk. Kāds mazākais logu skaits var būt šīs mājas ceturtajā stā
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_EvenOddParity,TRM_VariableExpression,TRM_LinearInequality,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_EvenOddParity,TRM_VariableExpression,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, ParityOrModularArgumentForEquations
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -513,7 +513,7 @@ ka vismaz četras no tām ir vienā krāsā?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_Counterexample,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_Counterexample
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, MissingConstructionPartInOptimalProblems
@@ -599,7 +599,7 @@ ciparus!
 * questionType:
 * domain: NT
 * solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_Permutation
-* solutionConcept:2:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_Permutation
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_Permutation
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation, AlgebraicManipulationForInteger
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange, ExampleInsteadOfProof
@@ -724,7 +724,7 @@ $a^{2}+\frac{1}{a^{2}}+2$; **(B)** $a^{4}+\frac{1}{a^{4}}$
 
 * questionType:
 * domain: Alg
-* solutionConcept:1:TRM_SquareOfSumIdentity,TRM_VariableExpression,TRM_IrrationalAndReals
+* solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals
 * _readingDifficulty: low
 * _hasReasoningMethod: UseStandardIdentities, SubstitutionForSimplification
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -767,7 +767,7 @@ būtu trīs meitenes, kas izvēlējās vienu un to pašu lenšu krāsu komplektu
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_ExhaustiveCheck,TRM_FiniteSet,TRM_Counterexample,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_FiniteSet,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier, MissingConstructionPartInOptimalProblems
@@ -824,7 +824,7 @@ nekā $PQ$?
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum,TRM_TriangleSpecialLines
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, PointOnSegmentConstruction, TriangleAngleSum
 * _hasReasoningMistake: UnjustifiedAuxiliaryLineExists, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -874,7 +874,7 @@ trīs skaitļu summa?
 
 * questionType:
 * domain: NT
-* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules, BoundingArgument, CompleteEnumeration, ProofByContradiction
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityRule, ExampleInsteadOfProof
@@ -1017,7 +1017,7 @@ vispār neko. Vai noteikti ir divi skolēni, kas pasūtīja vienu un to pašu?
 
 * questionType:
 * domain: Comb
-* solutionConcept:1:TRM_PigeonholePrinciple,TRM_CountingProductRule,TRM_FiniteSet
+* solutionConcept:1:TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleBasic, RuleOfProductIndependentChoices
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier
@@ -1059,7 +1059,7 @@ Pierādīt, ka punkts $F$ ir $BC$ viduspunkts!
 
 * questionType:
 * domain: Geom
-* solutionConcept:1:TRM_TriangleCongruence,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay,TRM_QuadrilateralFamilies
+* solutionConcept:1:TRM_TriangleSpecialLines,TRM_PointLineSegmentRay,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, PointOnSegmentConstruction, PerpendicularBisector
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnjustifiedAuxiliaryLineExists, RelyingOnDiagramAppearance
@@ -1097,7 +1097,7 @@ Vai var atrast tādus veselus skaitļus $x$ un $y$, ka $20x^{3}-17y^{2}+1=2018$?
 * questionType:
 * domain: NT
 * solutionConcept:1:TRM_WholeIntegers,TRM_DivisibilityRelation,TRM_EvenOddParity
-* solutionConcept:2:TRM_WholeIntegers,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
+* solutionConcept:2:TRM_WholeIntegers,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: AlgebraicManipulationForInteger, DivisibilityRules, ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: IncompleteResidueCases, CarelessModularComputation
@@ -1175,7 +1175,7 @@ pieņemot, ka rūtiņas malas garums ir viena vienība!
 * questionType:
 * domain: Geom
 * subdomain:DOM_GridCut
-* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_ExhaustiveCheck,TRM_OptimumProofStructure
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, CountingByDoubleCounting
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
