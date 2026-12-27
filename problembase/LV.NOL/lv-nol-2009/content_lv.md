@@ -759,8 +759,8 @@ Atrodiet skaitļa $113^{113}-19^{19}$ pēdējo ciparu.
 
 * topic:PeriodicRemainders
 * topic:CongruenceClasses
-* questionType: NT
-* domain:
+* questionType:QTY_FindValue
+* domain:NT
 * solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PeriodicSequence
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis
