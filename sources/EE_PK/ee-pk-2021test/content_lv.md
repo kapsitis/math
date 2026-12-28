@@ -183,7 +183,7 @@ Zīmējumā dots kuba virsmas izklājums, kura viena virsotne ir $A$, bet pārē
 
 <small>
 
-* answer:2 un 4
+* answer:2;4
 * questionType:QTY_FindAll
 * responseFormat:RSP_AnswerMultiSelect
 

@@ -40,7 +40,7 @@ $$\frac{2}{312} < \frac{2}{315} \qquad \frac{11}{175} < \frac{19}{175} \qquad 5 
 
 <small>
 
-* answer:otro un piekto
+* answer:2;5
 * questionType:QTY_FindAll
 * responseFormat:RSP_AnswerMultiSelect
 
@@ -253,7 +253,7 @@ apvelc visus tos, kas ir sastopami iepriekš dotajā virknē.
 
 <small>
 
-* answer:otro, ceturto un piekto
+* answer:2;4;5
 * questionType:QTY_FindAll
 * responseFormat:RSP_AnswerMultiSelect
 

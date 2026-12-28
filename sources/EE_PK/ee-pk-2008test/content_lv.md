@@ -170,7 +170,7 @@ $1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6 \quad 7 \quad 8 \quad 9 \quad 10 \qua
 
 <small>
 
-* answer:1, 2, 3 un 4
+* answer:1;2;3;4
 * questionType:QTY_FindAll
 * responseFormat:RSP_AnswerMultiSelect
 
@@ -351,7 +351,7 @@ $1$    $2$    $3$    $4$    $5$    $6$    $7$    $8$    $9$    $10$    $11$    $
 
 <small>
 
-* answer:$1$, $2$ un $3$
+* answer:1;2;3
 * questionType:QTY_FindAll
 * responseFormat:RSP_AnswerMultiSelect
 
@@ -536,7 +536,7 @@ $1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6 \quad 7 \quad 8 \quad 9 \quad 10 \qua
 
 <small>
 
-* answer:1, 2, 3, 4 un 5
+* answer:1;2;3;4;5
 * questionType:QTY_FindAll
 * responseFormat:RSP_AnswerMultiSelect
 
