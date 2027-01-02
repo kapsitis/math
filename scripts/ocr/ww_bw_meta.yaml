@@ -1,0 +1,478 @@
+# Types and answers of the Baltic Way shortlist problems (WW.BW.<year>.<label>).
+# type: questionType or, for problems with parts, {A: ..., B: ...}; answer: one line, for everything but proofs.
+
+# ---------- 2009
+WW.BW.2009.A1: {type: QTY_FindAll, answer: 'All values in $[0,2^n]$'}
+WW.BW.2009.A2: {type: QTY_ProveUniversal}
+WW.BW.2009.A3: {type: QTY_ProveUniversal}
+WW.BW.2009.A4: {type: QTY_FindAll, answer: 'All positive integers $n$'}
+WW.BW.2009.A5: {type: QTY_ProveUniversal}
+WW.BW.2009.A6: {type: QTY_ConstructExample, answer: '$a=355$, $b=298$, $c=193$'}
+WW.BW.2009.A7: {type: QTY_FindAll, answer: '$f(x)=1$'}
+WW.BW.2009.A8: {type: QTY_FindAll, answer: '$x=0$ and $x=1$'}
+WW.BW.2009.A9: {type: QTY_FindAll, answer: '$b\geq 0$ and $a\geq b^4$'}
+WW.BW.2009.A10: {type: QTY_FindAll, answer: '$n=2,3,4,5$'}
+WW.BW.2009.A11: {type: QTY_FindAll, answer: '$x=\frac{1\pm\sqrt5}{2}$'}
+WW.BW.2009.A12: {type: QTY_ProveUniversal}
+WW.BW.2009.A13: {type: QTY_ProveUniversal}
+WW.BW.2009.A14: {type: QTY_ConstructExample, answer: 'Calculate $x=(a+b)(c+d)$, $y=ac$, $z=bd$; then $ac-bd=y-z$ and $ad+bc=x-y-z$'}
+WW.BW.2009.N1: {type: QTY_FindAll, answer: '$(x,y)=(-1,1)$, $(-1,2)$, $(5,2)$, $(5,13)$'}
+WW.BW.2009.N2: {type: QTY_FindOptimal, answer: '$11$'}
+WW.BW.2009.N3: {type: QTY_ProveUniversal}
+WW.BW.2009.N4: {type: QTY_ProveUniversal}
+WW.BW.2009.N5: {type: QTY_FindAll, answer: '$n=1$ and $x=y+2010$ ($y$ is any positive integer)'}
+WW.BW.2009.N6: {type: QTY_ProveUniversal}
+WW.BW.2009.N7: {type: QTY_ProveUniversal}
+WW.BW.2009.N8: {type: QTY_FindAll, answer: 'There are no such $n$'}
+WW.BW.2009.N9: {type: QTY_FindAll, answer: '$(m,n)=(3,1)$ and $(5,3)$'}
+WW.BW.2009.N10: {type: QTY_FindAll, answer: '$n=1$ and $n=3$'}
+WW.BW.2009.N11: {type: QTY_Prove}
+WW.BW.2009.G1: {type: QTY_ProveUniversal}
+WW.BW.2009.G2: {type: QTY_Prove}
+WW.BW.2009.G3: {type: QTY_ProveUniversal}
+WW.BW.2009.G4: {type: QTY_ProveUniversal}
+WW.BW.2009.G5: {type: QTY_ProveUniversal}
+WW.BW.2009.G6: {type: QTY_ProveUniversal}
+WW.BW.2009.G7: {type: QTY_ProveUniversal}
+WW.BW.2009.G8: {type: QTY_FindAll, answer: 'For all $n\geq 2$'}
+WW.BW.2009.G9: {type: QTY_ProveUniversal}
+WW.BW.2009.C1: {type: QTY_FindValue, answer: '$\frac{1005}{4018}$'}
+WW.BW.2009.C2: {type: QTY_FindValue, answer: '$(2n-1)!!=1\cdot 3\cdot 5\cdots(2n-1)$'}
+WW.BW.2009.C3: {type: QTY_ProveUniversal}
+WW.BW.2009.C4: {type: QTY_FindOptimal, answer: '$n=8$'}
+WW.BW.2009.C5: {type: QTY_ProveUniversal}
+WW.BW.2009.C6: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2009.C7: {type: QTY_FindOptimal, answer: '$m=3$'}
+WW.BW.2009.C8: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2009.C9: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2009.C10: {type: QTY_ProveUniversal}
+WW.BW.2009.C11: {type: QTY_FindOptimal, answer: '$2009$ days'}
+WW.BW.2009.C12: {type: QTY_FindAll, answer: 'For all positive integers $n$'}
+
+# ---------- 2010
+WW.BW.2010.A1: {type: QTY_FindAll, answer: '$(0,0,0,0)$ and $\left(\frac13,\frac13,\frac13,\frac13\right)$'}
+WW.BW.2010.A2: {type: QTY_FindAll, answer: '$(x,y,z,t)=(1,1,1,3)$, $(3,3,2,4)$, $(5,5,5,6)$'}
+WW.BW.2010.A3: {type: QTY_ProveUniversal}
+WW.BW.2010.A4: {type: QTY_FindAll, answer: '$244$, $245$, $246$'}
+WW.BW.2010.A5: {type: QTY_ProveUniversal}
+WW.BW.2010.A6: {type: QTY_ProveUniversal}
+WW.BW.2010.A7: {type: QTY_ProveUniversal}
+WW.BW.2010.A8: {type: QTY_ProveUniversal}
+WW.BW.2010.A9: {type: QTY_FindAll, answer: '$n=1,2,3$'}
+WW.BW.2010.A10: {type: QTY_FindAll, answer: 'Equality holds if and only if $a+d=b+c$ and either $a=d$ or $b=c$'}
+WW.BW.2010.A11: {type: QTY_FindAll, answer: '$P(x)=c(x-67)(x-2\cdot 67)\ldots(x-30\cdot 67)$, where $c$ is any real number'}
+WW.BW.2010.A12: {type: QTY_FindAll, answer: '$f(x)=0$, $f(x)=x^2$, $f(x)=-x^2$'}
+WW.BW.2010.A13: {type: QTY_FindAll, answer: '$f(x)=0$, $f(x)=-x$, $f(x)=2-x$'}
+WW.BW.2010.A14: {type: QTY_ProveUniversal}
+WW.BW.2010.A15: {type: QTY_FindValue, answer: '$\frac{x_2+(1-p)x_1}{2-p}$'}
+WW.BW.2010.C1: {type: QTY_ProveUniversal}
+WW.BW.2010.C2: {type: QTY_ProveUniversal}
+WW.BW.2010.C3: {type: QTY_Prove}
+WW.BW.2010.C4: {type: QTY_DecideExistence, answer: 'No, such sets do not exist'}
+WW.BW.2010.C5: {type: QTY_FindValue, answer: 'Carla is right'}
+WW.BW.2010.C6: {type: QTY_Prove}
+WW.BW.2010.C7: {type: QTY_Prove}
+WW.BW.2010.C8: {type: QTY_FindAll, answer: 'Only for $N=4$'}
+WW.BW.2010.C9: {type: QTY_DecideWinner, answer: 'The second player wins'}
+WW.BW.2010.C10: {type: QTY_FindOptimal, answer: '$\left\lfloor\frac{n-1}{3}\right\rfloor$'}
+WW.BW.2010.C11: {type: QTY_DecideWinner, answer: 'Breaker has a winning strategy'}
+WW.BW.2010.C12: {type: QTY_ProveUniversal}
+WW.BW.2010.G1: {type: QTY_FindValue, answer: '$FC=25+15\sqrt5$'}
+WW.BW.2010.G2: {type: {A: QTY_ProveUniversal, B: QTY_ProveExistence}}
+WW.BW.2010.G3: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2010.G4: {type: QTY_ProveUniversal}
+WW.BW.2010.G5: {type: QTY_ProveUniversal}
+WW.BW.2010.G6: {type: QTY_ProveUniversal}
+WW.BW.2010.G7: {type: QTY_ProveUniversal}
+WW.BW.2010.G8: {type: QTY_ProveUniversal}
+WW.BW.2010.G9: {type: QTY_ProveUniversal}
+WW.BW.2010.G10: {type: QTY_ProveUniversal}
+WW.BW.2010.G11: {type: QTY_FindAll, answer: '$\angle CAB=60^\circ$'}
+WW.BW.2010.G12: {type: QTY_FindAll, answer: 'Six points (not necessarily distinct), one for each permutation of the vertices; one of them is the circumcentre'}
+WW.BW.2010.G13: {type: QTY_FindValue, answer: '$46^\circ$'}
+WW.BW.2010.G14: {type: QTY_ProveUniversal}
+WW.BW.2010.G15: {type: QTY_ProveUniversal}
+WW.BW.2010.G16: {type: QTY_ProveUniversal}
+WW.BW.2010.G17: {type: QTY_ProveUniversal}
+WW.BW.2010.N1: {type: QTY_FindAll, answer: '$n=1$ and $n=3$'}
+WW.BW.2010.N2: {type: QTY_ProveUniversal}
+WW.BW.2010.N3: {type: QTY_ProveUniversal}
+WW.BW.2010.N4: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2010.N5: {type: QTY_ProveExistence}
+WW.BW.2010.N6: {type: {A: QTY_ProveUniversal, B: QTY_ProveExistence, C: QTY_DecideExistence}, answer: '**(C)** No'}
+WW.BW.2010.N7: {type: QTY_FindAll, answer: 'Only for $k=7$'}
+WW.BW.2010.N8: {type: QTY_FindValue, answer: '$528$'}
+WW.BW.2010.N9: {type: QTY_Prove}
+WW.BW.2010.N10: {type: QTY_DecideExistence, answer: 'Yes for all $n\geq 2$; no for $n=1$'}
+WW.BW.2010.N11: {type: QTY_ProveUniversal}
+WW.BW.2010.N12: {type: QTY_FindOptimal, answer: '$9$'}
+
+# ---------- 2011
+WW.BW.2011.A1: {type: QTY_ProveUniversal}
+WW.BW.2011.A2: {type: QTY_FindAll, answer: '$f(x)=0$ and $f(x)=x^3+c$, where $c$ is any real number'}
+WW.BW.2011.A3: {type: QTY_ProveUniversal}
+WW.BW.2011.A4: {type: QTY_ProveUniversal}
+WW.BW.2011.A5: {type: QTY_ProveUniversal}
+WW.BW.2011.A6: {type: QTY_FindAll, answer: '$f(x)=0$ and $f(x)=x$'}
+WW.BW.2011.A7: {type: QTY_FindOptimal, answer: '$\frac14$'}
+WW.BW.2011.A8: {type: QTY_FindValue, answer: '$3^{2011}$'}
+WW.BW.2011.A9: {type: QTY_Prove}
+WW.BW.2011.A10: {type: QTY_DecideUniversal, answer: 'Yes'}
+WW.BW.2011.A11: {type: QTY_ProveUniversal}
+WW.BW.2011.A12: {type: QTY_ProveUniversal}
+WW.BW.2011.A13: {type: QTY_FindValue, answer: '$f(0)=1$'}
+WW.BW.2011.A14: {type: QTY_FindValue, answer: '$\frac{1}{89}$'}
+WW.BW.2011.C1: {type: QTY_FindValue, answer: '$55$'}
+WW.BW.2011.C2: {type: QTY_FindOptimal, answer: '$k$'}
+WW.BW.2011.C3: {type: QTY_FindValue, answer: '$35268108572$'}
+WW.BW.2011.C4: {type: QTY_Prove}
+WW.BW.2011.C5: {type: QTY_Prove}
+WW.BW.2011.C6: {type: QTY_FindOptimal, answer: '$n=9$'}
+WW.BW.2011.C7: {type: QTY_Prove}
+WW.BW.2011.C8: {type: QTY_FindAll, answer: 'If and only if at least one of $m$, $n$ is odd'}
+WW.BW.2011.C9: {type: QTY_FindOptimal, answer: '$18$'}
+WW.BW.2011.C10: {type: QTY_ProveUniversal}
+WW.BW.2011.C11: {type: QTY_Prove}
+WW.BW.2011.C12: {type: QTY_DecideWinner, answer: 'The second player wins'}
+WW.BW.2011.C13: {type: QTY_ProveUniversal}
+WW.BW.2011.C14: {type: QTY_Prove}
+WW.BW.2011.G1: {type: QTY_ProveUniversal}
+WW.BW.2011.G2: {type: QTY_FindValue, answer: '$135^\circ$'}
+WW.BW.2011.G3: {type: QTY_ProveUniversal}
+WW.BW.2011.G4: {type: QTY_ProveUniversal}
+WW.BW.2011.G5: {type: QTY_ConstructExample, answer: '$X$ is the intersection of $\ell$ and $MN$, where $C$, $D$ are the projections of the centres $A$, $B$ of the circles onto $\ell$; $M$ on $CA$ and $N$ on $DB$ lie on different sides of $\ell$; $CM$ and $DN$ equal the tangent lengths from $C$ to $\mathcal A$ and from $D$ to $\mathcal B$'}
+WW.BW.2011.G6: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2011.G7: {type: QTY_ProveUniversal}
+WW.BW.2011.G8: {type: QTY_ProveUniversal}
+WW.BW.2011.G9: {type: QTY_ProveUniversal}
+WW.BW.2011.G10: {type: QTY_FindAll, answer: 'The circle equal to $\Gamma$ with centre $O''$, where $O$ is the centre of $\Gamma$ and $AOO''$ is the equilateral triangle (clockwise)'}
+WW.BW.2011.G11: {type: QTY_FindValue, answer: '$100^\circ$'}
+WW.BW.2011.G12: {type: QTY_FindAll, answer: 'All values in $(0,3]$'}
+WW.BW.2011.G13: {type: QTY_FindOptimal, answer: '$\pi\left(\frac92-3\sqrt2\right)$; yes, it is possible to cover more with an overlap'}
+WW.BW.2011.G14: {type: QTY_FindOptimal, answer: '$15$'}
+WW.BW.2011.N1: {type: QTY_FindOptimal, answer: '$k=2011$'}
+WW.BW.2011.N2: {type: QTY_FindAll, answer: '$d=1$, $d=3$, $d=9$'}
+WW.BW.2011.N3: {type: QTY_FindAll, answer: '$f(n)=an$, where $a$ is any positive integer'}
+WW.BW.2011.N4: {type: QTY_FindAll, answer: '$0$, $1$, $9$'}
+WW.BW.2011.N5: {type: QTY_FindAll, answer: '$(1,1,1)$ and all permutations of $(1,2,3)$'}
+WW.BW.2011.N6: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2011.N7: {type: QTY_FindAll, answer: '$(p,q)=(3,3)$'}
+WW.BW.2011.N8: {type: QTY_Prove}
+WW.BW.2011.N9: {type: QTY_Prove}
+WW.BW.2011.N10: {type: QTY_FindOptimal, answer: '$k=3$'}
+WW.BW.2011.N11: {type: QTY_FindValue, answer: '$1024$'}
+WW.BW.2011.N12: {type: QTY_ProveUniversal}
+WW.BW.2011.N13: {type: QTY_FindValue, answer: '$2$'}
+WW.BW.2011.N14: {type: QTY_FindAll, answer: 'There are no integer solutions'}
+
+# ---------- 2012
+WW.BW.2012.A1: {type: QTY_ProveUniversal}
+WW.BW.2012.A2: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2012.A3: {type: QTY_ConstructExample, answer: 'First $\cos$, then $2011$ times $\sin$'}
+WW.BW.2012.A4: {type: QTY_ProveUniversal}
+WW.BW.2012.A5: {type: {A: QTY_ProveUniversal, B: QTY_ProveUniversal}}
+WW.BW.2012.A6: {type: QTY_ProveUniversal}
+WW.BW.2012.A7: {type: QTY_Prove}
+WW.BW.2012.A8: {type: QTY_ProveUniversal}
+WW.BW.2012.A9: {type: QTY_ProveUniversal}
+WW.BW.2012.A10: {type: QTY_FindAll, answer: '$(a,b,c)=(5,5,1)$'}
+WW.BW.2012.A11: {type: QTY_FindAll, answer: '$f(x,y)=1$ and $f(x,y)=-1$'}
+WW.BW.2012.A12: {type: QTY_FindAll, answer: '$f(x)=0$'}
+WW.BW.2012.A13: {type: QTY_ProveUniversal}
+WW.BW.2012.C1: {type: QTY_DecideWinner, answer: 'The first player has a winning strategy'}
+WW.BW.2012.C2: {type: QTY_ProveUniversal}
+WW.BW.2012.C3: {type: QTY_ProveUniversal}
+WW.BW.2012.C4: {type: QTY_Prove}
+WW.BW.2012.C5: {type: QTY_Prove}
+WW.BW.2012.C6: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2012.C7: {type: QTY_DecideWinner, answer: 'Player $A$ has a winning strategy'}
+WW.BW.2012.C8: {type: QTY_FindAll, answer: 'Only for $n=2$'}
+WW.BW.2012.C9: {type: QTY_ProveUniversal}
+WW.BW.2012.C10: {type: QTY_ProveUniversal}
+WW.BW.2012.C11: {type: QTY_FindAll, answer: 'For all $n\geq 4$'}
+WW.BW.2012.C12: {type: QTY_FindOptimal, answer: '$2^k-1$'}
+WW.BW.2012.G1: {type: QTY_ProveUniversal}
+WW.BW.2012.G2: {type: QTY_ProveUniversal}
+WW.BW.2012.G3: {type: QTY_ProveUniversal}
+WW.BW.2012.G4: {type: QTY_ProveUniversal}
+WW.BW.2012.G5: {type: QTY_ProveUniversal}
+WW.BW.2012.G6: {type: QTY_ProveUniversal}
+WW.BW.2012.G7: {type: QTY_ProveUniversal}
+WW.BW.2012.G8: {type: QTY_ProveUniversal}
+WW.BW.2012.G9: {type: QTY_ProveUniversal}
+WW.BW.2012.G10: {type: QTY_ProveUniversal}
+WW.BW.2012.G11: {type: QTY_ProveUniversal}
+WW.BW.2012.G12: {type: QTY_FindAll, answer: 'All values in $\left(2\sqrt3,\,2(\sqrt2+\sqrt6)+\sqrt3\right]$'}
+WW.BW.2012.G13: {type: QTY_ProveUniversal}
+WW.BW.2012.N1: {type: QTY_Prove}
+WW.BW.2012.N2: {type: QTY_ProveUniversal}
+WW.BW.2012.N3: {type: QTY_FindAll, answer: '$f(n)=1$ for all $n$; $f(m)=2$ for some $m>1$ and $f(n)=1$ for all $n\neq m$; $f(2)=2$, $f(3)=3$ and $f(n)=1$ for all other $n$'}
+WW.BW.2012.N4: {type: QTY_FindAll, answer: '$(n,k,p)=(2,1,3)$ and $(3,3,2)$'}
+WW.BW.2012.N5: {type: QTY_ProveUniversal}
+WW.BW.2012.N6: {type: QTY_FindAll, answer: 'There are no such triples'}
+WW.BW.2012.N7: {type: QTY_Prove}
+WW.BW.2012.N8: {type: QTY_ProveUniversal}
+WW.BW.2012.N9: {type: QTY_FindAll, answer: 'There are no integer solutions'}
+WW.BW.2012.N10: {type: QTY_FindAll, answer: '$n=1$ with any $p$ and $k$; $p=3$, $n=2$ with any $k\geq 2$'}
+WW.BW.2012.N11: {type: QTY_ProveUniversal}
+
+# ---------- 2013
+WW.BW.2013.A1: {type: QTY_FindAll, answer: '$a_n=c^n$, where $c$ is any positive real number'}
+WW.BW.2013.A2: {type: QTY_FindOptimal, answer: '$(n-1)^n\,n!$'}
+WW.BW.2013.A3: {type: QTY_FindAll, answer: '$y=-8$'}
+WW.BW.2013.A4: {type: QTY_FindAll, answer: '$P(t)=t^m$ and $P(t)=q^m$, where $m$ is a positive integer and $q$ is a prime'}
+WW.BW.2013.A5: {type: QTY_ProveUniversal}
+WW.BW.2013.A6: {type: QTY_FindOptimal, answer: '$17$'}
+WW.BW.2013.A7: {type: QTY_FindOptimal, answer: '$6$'}
+WW.BW.2013.A8: {type: QTY_FindAll, answer: '$f(x)=x+1$'}
+WW.BW.2013.A9: {type: QTY_ProveUniversal}
+WW.BW.2013.A10: {type: QTY_ProveUniversal}
+WW.BW.2013.A11: {type: QTY_ProveUniversal}
+WW.BW.2013.A12: {type: QTY_ProveUniversal}
+WW.BW.2013.A13: {type: QTY_ProveUniversal}
+WW.BW.2013.C1: {type: QTY_FindAll, answer: '$n=1,2,3,6$'}
+WW.BW.2013.C2: {type: QTY_FindAll, answer: 'For all $k\geq 2$'}
+WW.BW.2013.C3: {type: QTY_DecideUniversal, answer: 'Yes'}
+WW.BW.2013.C4: {type: QTY_Prove}
+WW.BW.2013.C5: {type: QTY_Prove}
+WW.BW.2013.C6: {type: QTY_FindAll, answer: 'All odd $n$ and $n=2\cdot 4^k$, where $k$ is a non-negative integer'}
+WW.BW.2013.C7: {type: QTY_FindOptimal, answer: '$k=n-1$'}
+WW.BW.2013.C8: {type: QTY_ProveUniversal}
+WW.BW.2013.C9: {type: QTY_ProveUniversal}
+WW.BW.2013.C10: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2013.C11: {type: QTY_ProveUniversal}
+WW.BW.2013.C12: {type: QTY_ProveUniversal}
+WW.BW.2013.C13: {type: QTY_FindValue, answer: '$\lfloor\log_2(n+1)\rfloor$'}
+WW.BW.2013.C14: {type: QTY_Prove}
+WW.BW.2013.C15: {type: QTY_FindOptimal, answer: '$\frac{2\cdot 2013}{5}$ in the three vertices adjacent to $0$, $\frac{3\cdot 2013}{5}$ in the three vertices adjacent to $2013$'}
+WW.BW.2013.C16: {type: QTY_FindOptimal, answer: 'The smallest number is $n$, the largest number is $3n-2$'}
+WW.BW.2013.G1: {type: QTY_ProveUniversal}
+WW.BW.2013.G2: {type: QTY_FindOptimal, answer: '$\frac{3\sqrt3}{4}$'}
+WW.BW.2013.G3: {type: QTY_ProveUniversal}
+WW.BW.2013.G4: {type: QTY_ProveUniversal}
+WW.BW.2013.G5: {type: QTY_ProveUniversal}
+WW.BW.2013.G6: {type: QTY_Prove}
+WW.BW.2013.G7: {type: QTY_ProveUniversal}
+WW.BW.2013.G8: {type: QTY_ProveUniversal}
+WW.BW.2013.G9: {type: QTY_FindValue, answer: '$\frac{s^3}{6}$'}
+WW.BW.2013.G10: {type: QTY_ProveUniversal}
+WW.BW.2013.G11: {type: QTY_ProveUniversal}
+WW.BW.2013.G12: {type: QTY_ProveUniversal}
+WW.BW.2013.G13: {type: QTY_Prove}
+WW.BW.2013.G14: {type: QTY_ProveUniversal}
+WW.BW.2013.N1: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2013.N2: {type: QTY_FindAll, answer: 'There are no such $n$'}
+WW.BW.2013.N3: {type: QTY_DecideUniversal, answer: 'Yes'}
+WW.BW.2013.N4: {type: QTY_FindAll, answer: 'For $p>2$: $(p,1,1)$, $(-p,1,-1)$ and their cyclic permutations; for $p=2$: $(2,1,1)$, $(2,1,-1)$, $(2,2,-1)$, $(-2,2,-1)$ and their cyclic permutations'}
+WW.BW.2013.N5: {type: QTY_ProveUniversal}
+WW.BW.2013.N6: {type: QTY_FindAll, answer: '$(x,y)=(0,1)$'}
+WW.BW.2013.N7: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2013.N8: {type: QTY_ProveUniversal}
+WW.BW.2013.N9: {type: QTY_FindAll, answer: '$(x,y)=(1,1)$ and $(2,2)$'}
+WW.BW.2013.N10: {type: QTY_ProveUniversal}
+WW.BW.2013.N11: {type: QTY_FindAll, answer: '$(p,q)=(2012,2011)$, $(4022,1341)$, $(12066,1097)$, $(34187,1036)$, $(62341,1022)$, $(185012,1011)$, $(675696,1007)$, $(2025077,1006)$'}
+
+# ---------- 2014
+WW.BW.2014.A1: {type: QTY_ProveUniversal}
+WW.BW.2014.A2: {type: QTY_ProveUniversal}
+WW.BW.2014.A3: {type: QTY_ProveUniversal}
+WW.BW.2014.A4: {type: QTY_ProveUniversal}
+WW.BW.2014.A5: {type: QTY_ProveUniversal}
+WW.BW.2014.A6: {type: QTY_ProveUniversal}
+WW.BW.2014.A7: {type: QTY_Prove}
+WW.BW.2014.A8: {type: QTY_FindAll, answer: 'There are no such functions'}
+WW.BW.2014.A9: {type: QTY_FindAll, answer: '$f(x)=0$'}
+WW.BW.2014.A10: {type: QTY_ProveUniversal}
+WW.BW.2014.A11: {type: QTY_DecideUniversal, answer: 'Yes'}
+WW.BW.2014.A12: {type: QTY_FindAll, answer: '$\frac{\sqrt3}{2}$'}
+WW.BW.2014.A13: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2014.A14: {type: QTY_ProveUniversal}
+WW.BW.2014.C1: {type: QTY_FindValue, answer: '$2f_n$, where $f_n$ is the $n$-th Fibonacci number'}
+WW.BW.2014.C2: {type: QTY_ProveUniversal}
+WW.BW.2014.C3: {type: QTY_FindValue, answer: '$(15!)^2$'}
+WW.BW.2014.C4: {type: QTY_FindValue, answer: '$\frac{m(m+1)(m+2)n(n+1)(n+2)}{36}$'}
+WW.BW.2014.C5: {type: QTY_FindValue, answer: '$\frac{(n-2)(2n^2-5n)}{24}$'}
+WW.BW.2014.C6: {type: QTY_Prove}
+WW.BW.2014.C7: {type: QTY_FindAll, answer: 'For all odd $N$'}
+WW.BW.2014.C8: {type: QTY_DecideWinner, answer: 'Betty has a winning strategy'}
+WW.BW.2014.C9: {type: QTY_FindOptimal, answer: '$n$'}
+WW.BW.2014.C10: {type: QTY_DecideUniversal, answer: 'No'}
+WW.BW.2014.C11: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2014.C12: {type: QTY_ProveUniversal}
+WW.BW.2014.G1: {type: QTY_ProveUniversal}
+WW.BW.2014.G2: {type: QTY_ProveUniversal}
+WW.BW.2014.G3: {type: QTY_ProveUniversal}
+WW.BW.2014.G4: {type: QTY_ProveUniversal}
+WW.BW.2014.G5: {type: QTY_ProveUniversal}
+WW.BW.2014.G6: {type: QTY_ProveUniversal}
+WW.BW.2014.G7: {type: QTY_ProveUniversal}
+WW.BW.2014.G8: {type: QTY_ProveUniversal}
+WW.BW.2014.G9: {type: QTY_ProveUniversal}
+WW.BW.2014.G10: {type: QTY_ProveUniversal}
+WW.BW.2014.G11: {type: QTY_ProveUniversal}
+WW.BW.2014.N1: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2014.N2: {type: QTY_FindValue, answer: '$-3$'}
+WW.BW.2014.N3: {type: QTY_DecideUniversal, answer: 'No, it is composite (divisible by $719$)'}
+WW.BW.2014.N4: {type: QTY_FindAll, answer: '$(3,4,5,6)$'}
+WW.BW.2014.N5: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2014.N6: {type: QTY_ProveUniversal}
+WW.BW.2014.N7: {type: {A: QTY_DecideExistence, B: QTY_DecideExistence}, answer: '**(A)** Yes; **(B)** No'}
+WW.BW.2014.N8: {type: QTY_ProveExistence}
+WW.BW.2014.N9: {type: QTY_FindAll, answer: 'All positive integers $R$'}
+WW.BW.2014.N10: {type: QTY_FindValue, answer: '$p^{3n}-p^{3n-2}$'}
+WW.BW.2014.N11: {type: QTY_FindAll, answer: '$1$ and $7$'}
+WW.BW.2014.N12: {type: QTY_ProveUniversal}
+WW.BW.2014.N13: {type: QTY_ProveUniversal}
+WW.BW.2014.N14: {type: QTY_ProveUniversal}
+WW.BW.2014.N15: {type: QTY_Prove}
+WW.BW.2014.N16: {type: QTY_Prove}
+WW.BW.2014.N17: {type: {A: QTY_ProveExistence, B: QTY_DecideUniversal}, answer: '**(B)** No'}
+WW.BW.2014.N18: {type: QTY_ConstructExample, answer: 'For example, $2,4,12,420$'}
+WW.BW.2014.N19: {type: QTY_FindAll, answer: '$(a,b)=\left(\frac{n(n+1)}{2},2\right)$, where $n$ is any positive integer'}
+
+# ---------- 2015
+WW.BW.2015.A1: {type: QTY_FindAll, answer: 'For $n=2$: any numbers with $a_1+a_2+a_3=0$; for $n=3$: $a_1=a_5$, $a_2=a_6$, $a_3=a_4$ and $a_1+a_2+a_3=0$; for $n=4$: rows $0$; $x,-x$; $-x,0,x$; $0,x,-x,0$ for any real $x$; for $n>4$: only zeros'}
+WW.BW.2015.A2: {type: QTY_FindValue, answer: '$\frac23$'}
+WW.BW.2015.A3: {type: QTY_ProveUniversal}
+WW.BW.2015.A4: {type: QTY_ProveUniversal}
+WW.BW.2015.A5: {type: QTY_ProveUniversal}
+WW.BW.2015.A6: {type: QTY_FindAll, answer: 'All values in $(0,1)$'}
+WW.BW.2015.A7: {type: QTY_FindAll, answer: '$P(x)=x^n$ if $n$ is even; $P(x)=\pm x^n$ if $n$ is odd'}
+WW.BW.2015.A8: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2015.A9: {type: QTY_FindOptimal, answer: '$\frac52K$'}
+WW.BW.2015.A10: {type: QTY_ProveUniversal}
+WW.BW.2015.A11: {type: QTY_FindValue, answer: '$\sin 1-\cos 1$ is greater'}
+WW.BW.2015.A12: {type: QTY_FindAll, answer: '$f(x)=c(|x|-x)$, where $c$ is any real number'}
+WW.BW.2015.A13: {type: QTY_FindAll, answer: '$f(x)=0$ and $f(x)=2^x$'}
+WW.BW.2015.A14: {type: QTY_FindAll, answer: '$f(x)=0$ and $f(x)=x^2$'}
+WW.BW.2015.A15: {type: QTY_FindAll, answer: '$f(z)=g(z)=\delta_{z,0}$ (equal to $1$ for $z=0$ and $0$ otherwise); $f(z)=bz$ and $g(z)=az^2$'}
+WW.BW.2015.A16: {type: QTY_ProveUniversal}
+WW.BW.2015.A17: {type: QTY_FindOptimal, answer: '$\frac{1}{15}$'}
+WW.BW.2015.C1: {type: QTY_ProveUniversal}
+WW.BW.2015.C2: {type: QTY_DecideWinner, answer: 'The first player has a winning strategy'}
+WW.BW.2015.C3: {type: QTY_Prove}
+WW.BW.2015.C4: {type: QTY_FindAll, answer: 'Always $n-1$'}
+WW.BW.2015.C5: {type: QTY_FindOptimal, answer: '$9$'}
+WW.BW.2015.C6: {type: QTY_FindAll, answer: 'For all odd $n$'}
+WW.BW.2015.C7: {type: {A: QTY_ProveUniversal, B: QTY_ProveExistence}}
+WW.BW.2015.C8: {type: {A: QTY_ProveUniversal, B: QTY_DecideExistence}, answer: '**(B)** No'}
+WW.BW.2015.C9: {type: QTY_ProveUniversal}
+WW.BW.2015.C10: {type: QTY_DecideUniversal, answer: 'Yes'}
+WW.BW.2015.G1: {type: QTY_FindValue, answer: '$AB:AD=\sqrt3$'}
+WW.BW.2015.G2: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2015.G3: {type: QTY_FindValue, answer: '$75^\circ$'}
+WW.BW.2015.G4: {type: QTY_FindAll, answer: '$180^\circ-2\alpha$ and $90^\circ$'}
+WW.BW.2015.G5: {type: QTY_FindAll, answer: 'For $m=n$'}
+WW.BW.2015.G6: {type: QTY_FindValue, answer: '$AC=BC=\sqrt{\frac52}\,c$'}
+WW.BW.2015.G7: {type: QTY_ProveUniversal}
+WW.BW.2015.G8: {type: QTY_ProveUniversal}
+WW.BW.2015.G9: {type: QTY_ProveUniversal}
+WW.BW.2015.G10: {type: QTY_ProveUniversal}
+WW.BW.2015.G11: {type: QTY_ProveUniversal}
+WW.BW.2015.G12: {type: QTY_ProveUniversal}
+WW.BW.2015.G13: {type: QTY_ProveUniversal}
+WW.BW.2015.N1: {type: QTY_FindOptimal, answer: '$13$'}
+WW.BW.2015.N2: {type: QTY_Prove}
+WW.BW.2015.N3: {type: QTY_FindAll, answer: '$n=3$'}
+WW.BW.2015.N4: {type: QTY_FindAll, answer: '$a=2^{2014}v-1$, where $v$ is any odd positive integer'}
+WW.BW.2015.N5: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2015.N6: {type: QTY_FindAll, answer: '$n=1,2,3,4$'}
+WW.BW.2015.N7: {type: QTY_FindAll, answer: '$(0,0,0)$, $(2,1,1)$, $(-2,-1,-1)$'}
+WW.BW.2015.N8: {type: QTY_ProveUniversal}
+WW.BW.2015.N9: {type: QTY_FindValue, answer: 'Infinitely many'}
+WW.BW.2015.N10: {type: QTY_FindAll, answer: '$(a,b)=(2^i,2^i)$, where $i\geq 0$'}
+WW.BW.2015.N11: {type: QTY_FindAll, answer: 'All even perfect squares'}
+WW.BW.2015.N12: {type: QTY_DecideExistence}
+WW.BW.2015.N13: {type: QTY_FindAll, answer: 'All positive divisors of $2^4\cdot 3^2\cdot 5^2\cdot 7\cdot 11\cdot 13\cdot 31\cdot 61=6814407600$'}
+
+# ---------- 2016
+WW.BW.2016.A1: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2016.A2: {type: QTY_FindAll, answer: 'Equality holds only for $x=1$'}
+WW.BW.2016.A3: {type: QTY_FindAll, answer: '$(0,1,0,0)$, $(0,0,1,0)$, $(0,0,0,1)$, $(1,0,-1,-1)$, $(1,-1,0,-1)$, $(1,-1,-1,0)$'}
+WW.BW.2016.A4: {type: QTY_FindAll, answer: 'For all even $n$'}
+WW.BW.2016.A5: {type: {A: QTY_DecideUniversal, B: QTY_DecideUniversal}, answer: '**(A)** No; **(B)** Yes'}
+WW.BW.2016.A6: {type: QTY_FindAll, answer: '$a=0$ and $a=1$'}
+WW.BW.2016.A7: {type: QTY_FindAll, answer: '$x=y=\frac{\pi}{4}+n\pi$, where $n$ is any integer'}
+WW.BW.2016.A8: {type: QTY_FindAll, answer: 'There are no such quadruples'}
+WW.BW.2016.A9: {type: QTY_ProveUniversal}
+WW.BW.2016.C1: {type: QTY_Prove}
+WW.BW.2016.C2: {type: {A: QTY_DecideExistence, B: QTY_DecideExistence}, answer: '**(A)** Yes; **(B)** No'}
+WW.BW.2016.C3: {type: QTY_ProveUniversal}
+WW.BW.2016.C4: {type: QTY_FindOptimal, answer: '$71$'}
+WW.BW.2016.C5: {type: QTY_DecideUniversal, answer: 'No'}
+WW.BW.2016.C6: {type: QTY_Prove}
+WW.BW.2016.C7: {type: QTY_FindOptimal, answer: '$k=2n-1$'}
+WW.BW.2016.C8: {type: QTY_FindOptimal, answer: '$\frac{n(n^2-1)}{24}$ if $n$ is odd; $\frac{n(n^2-4)}{24}$ if $n$ is even'}
+WW.BW.2016.C9: {type: QTY_ProveUniversal}
+WW.BW.2016.C10: {type: QTY_ProveUniversal}
+WW.BW.2016.C11: {type: QTY_Prove}
+WW.BW.2016.G1: {type: QTY_ProveUniversal}
+WW.BW.2016.G2: {type: QTY_ProveUniversal}
+WW.BW.2016.G3: {type: QTY_FindValue, answer: '$75^\circ$'}
+WW.BW.2016.G4: {type: QTY_ProveUniversal}
+WW.BW.2016.G5: {type: QTY_ProveUniversal}
+WW.BW.2016.G6: {type: QTY_ProveUniversal}
+WW.BW.2016.G7: {type: QTY_ProveUniversal}
+WW.BW.2016.G8: {type: QTY_ProveUniversal}
+WW.BW.2016.G9: {type: QTY_DecideUniversal, answer: 'Yes'}
+WW.BW.2016.G10: {type: QTY_ProveUniversal}
+WW.BW.2016.N1: {type: QTY_ProveUniversal}
+WW.BW.2016.N2: {type: QTY_DecideExistence, answer: 'No'}
+WW.BW.2016.N3: {type: QTY_FindAll, answer: '$a=5$, $p=3$'}
+WW.BW.2016.N4: {type: QTY_FindAll, answer: '$(p,q)=(7,3)$'}
+WW.BW.2016.N5: {type: QTY_ProveUniversal}
+WW.BW.2016.N6: {type: QTY_DecideUniversal, answer: 'Both hypotheses are false'}
+WW.BW.2016.N7: {type: QTY_FindAll, answer: '$n=1,2,3$'}
+WW.BW.2016.N8: {type: QTY_ProveUniversal}
+WW.BW.2016.N9: {type: QTY_FindAll, answer: '$f(x)=x$, where $D\subseteq\{-1,0,1\}$ if $p$ and $q$ are odd, $D\subseteq\{0,1\}$ if one of $p$, $q$ is even'}
+WW.BW.2016.N10: {type: QTY_Prove}
+WW.BW.2016.N11: {type: QTY_Prove}
+
+# ---------- 2018
+WW.BW.2018.A1: {type: QTY_FindAll, answer: 'All $m\geq 3$ except $m=4$'}
+WW.BW.2018.A2: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2018.A3: {type: QTY_Prove}
+WW.BW.2018.A4: {type: QTY_FindAll, answer: 'Equality holds only for $a=b=c=3$'}
+WW.BW.2018.A5: {type: QTY_ProveUniversal}
+WW.BW.2018.A6: {type: QTY_FindAll, answer: '$f(x)=0$ and $f(x)=x$'}
+WW.BW.2018.A7: {type: QTY_FindAll, answer: '$f(x)=0$'}
+WW.BW.2018.A8: {type: QTY_FindAll, answer: '$(x,y)=(a,-a)$, where $a$ is any real number'}
+WW.BW.2018.A9: {type: QTY_FindValue, answer: '$\frac{2}{8073^2+1}$'}
+WW.BW.2018.A10: {type: QTY_FindAll, answer: 'All polynomials of odd degree'}
+WW.BW.2018.A11: {type: QTY_DecideUniversal, answer: 'True'}
+WW.BW.2018.A12: {type: QTY_FindAll, answer: '$n=1,2,3,4$'}
+WW.BW.2018.C1: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2018.C2: {type: QTY_ProveUniversal}
+WW.BW.2018.C3: {type: QTY_FindAll, answer: 'There are no such $n$'}
+WW.BW.2018.C4: {type: QTY_ProveUniversal}
+WW.BW.2018.C5: {type: QTY_FindValue, answer: '$4$'}
+WW.BW.2018.C6: {type: QTY_FindOptimal, answer: '$160$'}
+WW.BW.2018.C7: {type: QTY_Prove}
+WW.BW.2018.C8: {type: QTY_DecideWinner, answer: 'Olga has a winning strategy'}
+WW.BW.2018.C9: {type: QTY_DecideExistence, answer: 'Yes'}
+WW.BW.2018.C10: {type: QTY_FindOptimal, answer: '$n=14$'}
+WW.BW.2018.C11: {type: QTY_DecideUniversal, answer: 'No'}
+WW.BW.2018.G1: {type: QTY_ProveUniversal}
+WW.BW.2018.G2: {type: QTY_ProveUniversal}
+WW.BW.2018.G3: {type: QTY_FindOptimal, answer: '$\frac18(1+\sqrt2)$'}
+WW.BW.2018.G4: {type: QTY_ProveUniversal}
+WW.BW.2018.G5: {type: QTY_ProveUniversal}
+WW.BW.2018.G6: {type: QTY_ProveUniversal}
+WW.BW.2018.G7: {type: QTY_ProveUniversal}
+WW.BW.2018.G8: {type: QTY_ProveUniversal}
+WW.BW.2018.G9: {type: QTY_ProveUniversal}
+WW.BW.2018.G10: {type: QTY_ProveUniversal}
+WW.BW.2018.G11: {type: QTY_ProveUniversal}
+WW.BW.2018.G12: {type: QTY_Prove}
+WW.BW.2018.N1: {type: QTY_Prove}
+WW.BW.2018.N2: {type: QTY_FindAll, answer: 'Only $0$'}
+WW.BW.2018.N3: {type: QTY_FindAll, answer: '$n=\left(\frac{p+1}{2}\right)^2$'}
+WW.BW.2018.N4: {type: QTY_ProveUniversal}
+WW.BW.2018.N5: {type: QTY_ProveUniversal}
+WW.BW.2018.N6: {type: QTY_ProveUniversal}
+WW.BW.2018.N7: {type: QTY_ProveUniversal}
+WW.BW.2018.N8: {type: QTY_ProveUniversal}
+WW.BW.2018.N9: {type: QTY_ProveUniversal}
+WW.BW.2018.N10: {type: QTY_FindAll, answer: '$(0,1,0)$ and $(-1,0,0)$'}
+WW.BW.2018.N11: {type: QTY_FindAll, answer: '$(1,1,1)$, $(1,2,2)$, $(2,3,6)$ and their permutations'}
+WW.BW.2018.N12: {type: QTY_FindAll, answer: '$t=3$ and $(x,y,z)$ is any permutation of $(1,2,3)$'}

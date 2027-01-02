@@ -1,0 +1,202 @@
+# Baltic Way shortlists (sources/WW.BW/BalticWay/bw<YYYY>-shortlist.pdf). Used by ww_bw_ocr.py.
+problem_id_prefix: 'WW.BW.{year}'           # IDs: WW.BW.2009.A1
+output_dir: '{math}/problembase/WW.BW/bw-shl-{year}'
+
+# problems, solutions: pages of the PDF in reading order (41-39 runs backwards)
+# scan: pages are pictures without a text layer; rotate: degrees to turn them upright
+# label, problems_hint, solutions_hint: additions to the prompt
+years:
+  2009:
+    problems: 3-14
+    solutions: 15-40
+    solutions_hint: |
+      Statements are not repeated here. A solution begins with a bold run-in label such as "A-3." or "NT-5.":
+      write "# A3", then "## Solution" on its own line, then the text. If "Solution 1." follows the label, write
+      that heading instead of "## Solution".
+  2010:
+    scan: true
+    rotate: 180
+    problems: 1-8
+    solutions: 9-34
+    sections: {A: '1-2', C: '3-4', G: '5-6', N: '7-8'}
+    label: |
+      Problems are labelled by country and number only ("POL1.", "FIN5.", "ICE1."): write "# POL1" on its own line.
+    solutions_hint: |
+      Statements are not repeated here. A solution begins with a bold run-in label such as "POL1.": write "# POL1",
+      then "## Solution" on its own line, then the text. If "(Solution 1)" or "Solution 1:" follows the label, write
+      that heading ("## Solution 1") instead of "## Solution".
+  2011: {scan: true, problems: 1-11, solutions: 12-76}
+  2012: {problems: 5-14, solutions: 15-52}
+  2013:
+    problems: 2-11
+    solutions: 12-71
+    proposed:                               # table on the last page
+      Denmark: A1 A2 A3 A4 C1 G1 N1 N2
+      Estonia: A5 C2 G2 N3 N4 N5
+      Finland: A6 A7 C3 N6 N7
+      Germany: C4 C5
+      Lithuania: A8 N8
+      Latvia: C14 C15 C16 G12 G13 G14 N11
+      Poland: A9 A10 C6 C7 G3 G4 N9
+      Saint Petersburg: A11 A12 C8 C9 C10 C11 C12 G5 G6 G7 N10
+      Sweden: A13 C13 G8 G9 G10 G11
+  2014:
+    scan: true
+    problems: 2-13
+    solutions: 14-81
+    proposed:                               # table on the last page
+      Denmark: A1 C7 C8 C9 G8 N9 N10 N14
+      Estonia: A8 A9 A12 C6 N5 N17
+      Finland: A10 A13 C5 G1 N4 N13 N16
+      Germany: A6 G2 G6 G7
+      Latvia: C2 N1 N6 N7
+      Lithuania: A11 A14 N19
+      Norway: A2 A7
+      Poland: A3 C1 C4 G3 G4 G5 N2 N3 N18
+      Saint Petersburg: A4 A5 C3 C10 C12 G9 G11 N12
+      Sweden: C11 G10 N8 N11 N15
+  2015:                                     # scanned from both ends of the book
+    scan: true
+    problems: 2-5, 55-53, 41-39, 21-19
+    solutions: 6-11, 62-56, 52-42, 38-22, 18-12
+  2016:
+    scan: true
+    problems: 2-8
+    solutions: 9-44
+    problems_hint: Leave out the page references "(p. 8)" after the labels.
+  2018: {scan: true, solutions: 2-32}       # there is no separate list of problems
+
+countries:
+  DEN: Denmark
+  DAN: Denmark
+  EST: Estonia
+  FIN: Finland
+  GER: Germany
+  ICE: Iceland
+  ICEL: Iceland
+  IRE: Ireland
+  LAT: Latvia
+  LVA: Latvia
+  LIT: Lithuania
+  LTU: Lithuania
+  NOR: Norway
+  POL: Poland
+  RUS: Russia
+  SPB: Saint Petersburg
+  SAF: South Africa
+  SWE: Sweden
+  THE NETHERLANDS: Netherlands
+
+render:
+  dpi: 200
+  trim_padding: 12
+
+geometry:                                   # PDF points; running titles are left out by the prompt
+  margins: {left: 20, right: 20, top: 14, bottom: 14}
+
+figures:                                    # PDFs with a text layer: see extract_figures.py
+  padding: 4
+  max_page_fraction: 0.75
+  min_image_only_height: 20
+  grow_gap: 5
+  grow_max: 14
+  cluster:
+    gap: 10
+    min_size: 16
+    min_items: 5
+    min_long: 60
+    min_image_side: 16
+    label_margin: 8
+    label_max_width: 45
+    ignore_text_regex: '^[\s.…]+$'
+  caption_regex: '^\s*(?:Figure|Fig\.)\s*(\d+)\b.*$'
+  marker:
+    regex: '^$'
+
+scan_figures:                               # scans: see scan_pages.py; PDF points
+  join: 1.2                                 # strokes closer than this belong together
+  min_side: 22                              # a drawing is at least min_side x min_long
+  min_long: 34
+  merge: 12                                 # drawings closer than this are one figure
+  word_gap: 5
+  label_width: 26
+  label_height: 15
+  label_gap: 9
+
+llm:
+  api_key_env: OPENAI_API_KEY
+  model_env: OPENAI_MODEL
+  model: gpt-5.5
+  reasoning_effort: low
+  image_detail: high
+  max_completion_tokens: 16000
+  workers: 16
+
+prompts:
+  ocr_system: |
+    You transcribe pages of the Baltic Way mathematical team contest shortlists into Markdown with
+    LaTeX formulas. Answer with the Markdown only, no code fences, no comments.
+  ocr_page: |
+    The image shows page {page} of {file}.{boxed_note} Transcribe the WHOLE page faithfully and completely,
+    in reading order, without running headers, page numbers, boxed labels in the margins or header and titles of
+    chapters (Problems, Solutions, Algebra, Combinatorics, Geometry, Number Theory).
+    Do not correct, shorten or add any mathematics; keep mistakes of the original.
+    {scan_note}
+
+    {part}
+    {hints}
+
+    Structure:
+    * {label}
+    * The author, country or code of the problem ("(DAN)", "DEN-3", "Saint Petersburg" printed next to the label): write
+      [[SOURCE DEN-3]] on its own line after the "# ..." line.
+    * "Answer." / "Answer:" at the start of a paragraph: "**Answer:** ..." as a paragraph of its own.
+    * "Remark.", "Comment.", "Note." that start a paragraph: "### Remark" on its own line, then the text as a new
+      paragraph.
+    * Other run-in headings (Lemma, Claim, Step, Case, Proof, ...) stay in the text: **Lemma 1.**; *Proof.* in
+      italics. Keep other italics as *...*.
+    * If the page begins in the middle of a paragraph, just start with that text; if it ends in the middle
+      of a sentence, stop there.
+    * Join the lines of a paragraph into one line; no hyphens from line breaks. Paragraphs are separated
+      by empty lines. Omit the end-of-proof signs. Footnotes: put the text in parentheses where the footnote
+      mark stands.
+    * Lists: "* " bullets, or (a), (b), (i), (ii) as printed.
+
+    Formulas:
+    * Every formula and every single variable or number used mathematically in $...$; displayed formulas as a
+      separate paragraph $$...$$. Several aligned lines: one $$\begin{aligned} ... \end{aligned}$$.
+    * Equation numbers such as (1) become \tag{1} at the end of the display; after \end{aligned} there
+      can be only one \tag; if several lines are numbered, write separate displays.
+    * No macros that MathJax does not know. Use \geqslant / \leqslant when slanted signs are printed, \mathbb,
+      \mathcal, \operatorname, \frac, \binom, \lfloor, \angle, \triangle, \overline.
+    * Real tables become Markdown tables; number grids may be \begin{array}.
+
+    Figures: where a drawing stands, write on its own line {fig_rule}
+    Do not transcribe the labels inside drawings; keep a caption ("Figure 1") as a separate line.
+  label: |
+    A new problem starts with its bold label ("Problem A-1", "A-01", "Problem A.1", "A1.", "NT-3"): write "# A1" on its
+    own line: the letter A, C, G or N (N also for NT) and the number without leading zeros.
+  part_problems: |
+    This page is from the list of problems (statements only, no solutions).
+  part_solutions: |
+    This page is from the part with solutions. After its label a problem usually has its statement, then
+    its solution(s). Headings of solutions ("Solution.", "Solution 1.", "First Solution.", "Solution 2 of part (a).",
+    "Alternative solution"): write "## Solution 1" etc. on its own line, as printed, then the text that follows it as a
+    new paragraph. If the solution follows the statement without any heading (often after a horizontal line), write
+    "## Solution" before it yourself. Never do this on a page that only continues the previous page.
+  scan_note: |
+    The page is a scan or a photo. Ignore handwritten marks, circles and notes, shadows and text shining through;
+    but if a misprint is corrected by hand in the text or a formula, use the corrected version. Read indices, exponents,
+    primes, signs and similar letters very carefully. If the edge of the page is cut off, complete the missing
+    letters from the context. Write [[?]] right after every word or formula of which you are not certain (outside the $...$).
+  boxed_note: |
+    The second image is the same page with numbered red boxes around candidate figures (the boxes are not
+    part of the page).
+  fig_rule_boxed: |
+    [[FIG n]] with the number n of its red box, or [[FIG n+m]] if one drawing is split into several
+    boxes. Ignore boxes that are not drawings (tables, formulas, text, shadows). If a drawing has no box, or its box
+    covers it only partly or includes paragraphs of text, write [[FIG x0,y0,x1,y1]] instead: its bounding box in
+    coordinates 0..1000 of the image width and height.
+  fig_rule_plain: |
+    [[FIG x0,y0,x1,y1]], its bounding box in coordinates 0..1000 of the image width and height
+    (most pages have no drawings).
