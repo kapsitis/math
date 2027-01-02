@@ -1,0 +1,96 @@
+# Domain, question type (a label of skos-questionTypes.csv) and answer of every EGMO problem; read by ww_egmo_ocr.py.
+# Problems with parts **(A)**, **(B)** have a type for each part. Problems with QTY_Prove* only have no answer.
+# source: replaces the printed author or country (country codes written out, one order of name and country).
+
+WW.EGMO.2012.1: {domain: Geom, type: QTY_ProveUniversal, source: 'Merlijn Staps, Netherlands'}
+WW.EGMO.2012.2: {domain: Comb, type: QTY_FindOptimal, answer: '$2^n$', source: 'Tomasz Kobos, Poland'}
+WW.EGMO.2012.3: {domain: Alg, type: QTY_FindAll, answer: '$f(x)=2x$', source: 'Birgit van Dalen, Netherlands'}
+WW.EGMO.2012.4: {domain: NT, type: QTY_DecideExistence, answer: 'Yes.', source: 'Dan Schwarz, Romania'}
+WW.EGMO.2012.5: {domain: NT, type: QTY_FindAll, answer: '$2$, $3$ and $5$', source: 'Pierre Haas, Luxembourg'}
+WW.EGMO.2012.6: {domain: Comb, type: {A: QTY_ProveUniversal, B: QTY_ProveExistence}, source: 'Dan Schwarz, Romania'}
+WW.EGMO.2012.7: {domain: Geom, type: QTY_ProveUniversal, source: 'Pierre Haas, Luxembourg'}
+WW.EGMO.2012.8: {domain: Comb, type: QTY_ProveUniversal, source: 'Dan Schwarz, Romania'}
+WW.EGMO.2013.1: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2013.2: {domain: Comb, type: QTY_FindAll, answer: '$m=11$ and $m=13$'}
+WW.EGMO.2013.3: {domain: NT, type: {A: QTY_ProveUniversal, B: QTY_ProveUniversal}}
+WW.EGMO.2013.4: {domain: NT, type: QTY_FindAll, answer: 'All pairs $(a,b)$ with $b=1$ and arbitrary $a$, or $b=11$ and $a\equiv\pm1\pmod{11}$.'}
+WW.EGMO.2013.5: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2013.6: {domain: Comb, type: QTY_Prove}
+WW.EGMO.2014.1: {domain: Alg, type: QTY_FindAll, answer: '$t\in\left[\frac23,2\right]$', source: 'S. Khan, United Kingdom'}
+WW.EGMO.2014.2: {domain: Geom, type: QTY_ProveUniversal, source: 'Danylo Khilko, Ukraine'}
+WW.EGMO.2014.3: {domain: NT, type: QTY_Prove, source: 'Japan'}
+WW.EGMO.2014.4: {domain: NT, type: QTY_FindAll, answer: '$n=2^k$ with $k\geqslant 1$ and $n=3\cdot 2^k$ with $k\geqslant 0$.', source: 'Merlijn Staps, Netherlands'}
+WW.EGMO.2014.5: {domain: Comb, type: QTY_FindAll, answer: 'All configurations with $2n-2$ pebbles in total and an even number of pebbles in each box.', source: 'Dan Schwarz, Romania'}
+WW.EGMO.2014.6: {domain: Alg, type: QTY_FindAll, answer: '$f(x)=x$, $f(x)=-x$ and $f(x)=\frac12-x$.', source: 'Daniël Kroes, Netherlands'}
+WW.EGMO.2015.1: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2015.2: {domain: Comb, type: QTY_FindValue, answer: '$\binom{2n}{n}^2$'}
+WW.EGMO.2015.3: {domain: NT, type: QTY_Prove}
+WW.EGMO.2015.4: {domain: NT, type: QTY_DecideExistence, answer: 'No.'}
+WW.EGMO.2015.5: {domain: Comb, type: QTY_Prove}
+WW.EGMO.2015.6: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2016.1: {domain: Alg, type: QTY_ProveUniversal}
+WW.EGMO.2016.2: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2016.3: {domain: Comb, type: QTY_FindOptimal, answer: '$6m$'}
+WW.EGMO.2016.4: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2016.5: {domain: Comb, type: QTY_FindOptimal, answer: '$n$ if $n=k$, and $\min(n,2n-2k+2)$ if $k<n<2k$.'}
+WW.EGMO.2016.6: {domain: NT, type: QTY_Prove}
+WW.EGMO.2017.1: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2017.2: {domain: Alg, type: QTY_FindOptimal, answer: '$k=3$', source: 'Merlijn Staps, Netherlands'}
+WW.EGMO.2017.3: {domain: Comb, type: QTY_DecideExistence, answer: 'No.'}
+WW.EGMO.2017.4: {domain: Comb, type: QTY_Prove}
+WW.EGMO.2017.5: {domain: NT, type: {A: QTY_FindAll, B: QTY_ProveUniversal}, answer: '**(A)** All odd integers $n\geqslant 3$.'}
+WW.EGMO.2017.6: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2018.1: {domain: Geom, type: QTY_Prove}
+WW.EGMO.2018.2: {domain: NT, type: {A: QTY_ProveUniversal, B: QTY_Prove}}
+WW.EGMO.2018.3: {domain: Comb, type: {A: QTY_ProveUniversal, B: QTY_FindOptimal}, answer: '**(B)** $2^n-n-1$'}
+WW.EGMO.2018.4: {domain: Comb, type: QTY_FindOptimal, answer: '$\frac{2n}{3}$ if $n$ is a multiple of $3$, and $2n$ otherwise.', source: 'Merlijn Staps, Netherlands'}
+WW.EGMO.2018.5: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2018.6: {domain: NT, type: {A: QTY_Prove, B: QTY_DecideUniversal}, answer: '**(B)** Yes, such a set exists for every $t$.', source: 'Merlijn Staps, Netherlands'}
+WW.EGMO.2019.1: {domain: Alg, type: QTY_FindAll, answer: '$(0,1,1)$, $(0,-1,-1)$, $(1,0,1)$, $(-1,0,-1)$, $(1,1,0)$, $(-1,-1,0)$, $\left(\frac{1}{\sqrt{3}},\frac{1}{\sqrt{3}},\frac{1}{\sqrt{3}}\right)$ and $\left(-\frac{1}{\sqrt{3}},-\frac{1}{\sqrt{3}},-\frac{1}{\sqrt{3}}\right)$.'}
+WW.EGMO.2019.2: {domain: Comb, type: QTY_FindOptimal, answer: '$\frac{n(n+1)}{2}$'}
+WW.EGMO.2019.3: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2019.4: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2019.5: {domain: NT, type: QTY_Prove}
+WW.EGMO.2019.6: {domain: Comb, type: QTY_Prove}
+WW.EGMO.2020.1: {domain: NT, type: QTY_Prove}
+WW.EGMO.2020.2: {domain: Alg, type: QTY_FindAll, answer: '$(\underbrace{0,0,\ldots,0}_{1010},\underbrace{1,1,\ldots,1}_{1010})$ and $(\underbrace{1,1,\ldots,1}_{1010},\underbrace{2,2,\ldots,2}_{1010})$.'}
+WW.EGMO.2020.3: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2020.4: {domain: Comb, type: QTY_ProveUniversal}
+WW.EGMO.2020.5: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2020.6: {domain: NT, type: QTY_FindAll, answer: '$m=2$ and $m=10$'}
+WW.EGMO.2021.1: {domain: NT, type: QTY_DecideUniversal, answer: 'Yes.', source: 'Angelo Di Pasquale, Australia'}
+WW.EGMO.2021.2: {domain: Alg, type: QTY_FindAll, answer: '$f(x)=x$ and $f(x)=-x$.', source: 'Patrik Bak, Slovakia'}
+WW.EGMO.2021.3: {domain: Geom, type: QTY_ProveUniversal, source: 'Anton Trygub, Ukraine'}
+WW.EGMO.2021.4: {domain: Geom, type: QTY_ProveUniversal, source: 'Sampson Wong, Australia'}
+WW.EGMO.2021.5: {domain: Comb, type: QTY_FindOptimal, answer: '$2021\cdot 505\cdot 337$', source: 'Veronika Schreitter, Austria'}
+WW.EGMO.2021.6: {domain: NT, type: QTY_DecideExistence, answer: 'Yes.', source: 'Veronika Schreitter, Austria'}
+WW.EGMO.2022.1: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2022.2: {domain: NT, type: QTY_FindAll, answer: '$f(n)=a^{v_p(n)}$, where $a\in\mathbb{N}$, $p$ is a prime and $v_p(n)$ is the largest exponent of $p$ dividing $n$.'}
+WW.EGMO.2022.3: {domain: NT, type: QTY_Prove}
+WW.EGMO.2022.4: {domain: Alg, type: QTY_FindOptimal, answer: '$N=n$'}
+WW.EGMO.2022.5: {domain: Comb, type: QTY_FindAll, answer: 'All integers of the form $n=2^k-1$, $k\geqslant 1$.', source: 'USA'}
+WW.EGMO.2022.6: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2023.1: {domain: Alg, type: QTY_ProveUniversal}
+WW.EGMO.2023.2: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2023.3: {domain: Comb, type: QTY_FindOptimal, answer: '$2^{k-1}$'}
+WW.EGMO.2023.4: {domain: Comb, type: QTY_FindOptimal, answer: '$C=\frac12$'}
+WW.EGMO.2023.5: {domain: NT, type: QTY_ProveUniversal}
+WW.EGMO.2023.6: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2024.1: {domain: NT, type: QTY_FindAll, answer: 'All pairs $(u,v)$ of different integers such that $u\neq 0$, $v\neq 0$, $\{u,v\}\neq\{-1,1\}$ and at least one of $u$, $v$ is positive.', source: 'Slovakia'}
+WW.EGMO.2024.2: {domain: Geom, type: QTY_ProveUniversal, source: 'United Kingdom'}
+WW.EGMO.2024.3: {domain: NT, type: QTY_ProveUniversal, source: 'Netherlands'}
+WW.EGMO.2024.4: {domain: Comb, type: QTY_FindOptimal, answer: '$\frac{1}{2}(n-1)(n-2)+1$', source: 'Ukraine'}
+WW.EGMO.2024.5: {domain: NT, type: QTY_FindAll, answer: '$f(n)=q^{d(n)-1}$, where $q$ is any prime number and $d(n)$ is the number of positive divisors of $n$.', source: 'Croatia'}
+WW.EGMO.2024.6: {domain: Alg, type: QTY_FindAll, answer: '$d=1$, $d=2$ and $d=3$', source: 'Luxembourg, Belgium'}
+WW.EGMO.2025.1: {domain: NT, type: QTY_FindAll, answer: 'All even integers $N\geqslant 4$ and all powers of $3$.'}
+WW.EGMO.2025.2: {domain: NT, type: QTY_ProveExistence}
+WW.EGMO.2025.3: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2025.4: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2025.5: {domain: Comb, type: QTY_FindOptimal, answer: '$\frac{n^2}{4}$ if $n$ is even, and $0$ if $n$ is odd.'}
+WW.EGMO.2025.6: {domain: Comb, type: QTY_FindOptimal, answer: '$\frac{2025}{89}$'}
+WW.EGMO.2026.1: {domain: Comb, type: QTY_FindOptimal, answer: '$1013^2$'}
+WW.EGMO.2026.2: {domain: NT, type: {A: QTY_Prove, B: QTY_Prove}}
+WW.EGMO.2026.3: {domain: Alg, type: QTY_FindAll, answer: '$f(x)=x$, $f(x)=-x$ and $f(x)=0$.'}
+WW.EGMO.2026.4: {domain: Alg, type: QTY_ProveUniversal}
+WW.EGMO.2026.5: {domain: Geom, type: QTY_ProveUniversal}
+WW.EGMO.2026.6: {domain: NT, type: QTY_ProveUniversal}

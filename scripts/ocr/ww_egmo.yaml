@@ -1,0 +1,123 @@
+# European Girls' Mathematical Olympiad (sources/WW.EGMO/egmo.<YYYY>-*.pdf). Used by ww_egmo_ocr.py.
+#   egmo.<Y>-day<1|2>-<English|Latvian|Lithuanian>.pdf   problem papers, one page each
+#   egmo.<Y>-solutions.pdf, or egmo.<Y>-solutions-day<1|2>.pdf   English solutions
+problem_id_prefix: 'WW.EGMO.{year}'         # IDs: WW.EGMO.2012.1
+output_dir: '{math}/problembase/WW.EGMO/ww-egmo-{year}'
+years: [2012, 2026]
+problems_per_year: {2012: 8}                # 6 in the other years
+languages: {en: English, lv: Latvian, lt: Lithuanian}
+
+# Solution pages that are not transcribed: title pages and lists of bare statements.
+# Keys: file name without "egmo." and ".pdf".
+skip_pages:
+  2013-solutions: [1]
+  2014-solutions-day1: [1, 2]
+  2014-solutions-day2: [1, 2]
+  2015-solutions: [1, 2]
+  2020-solutions: [1]
+  2022-solutions: [1, 2]
+  2023-solutions: [1, 2]
+  2024-solutions: [1]
+
+render:
+  dpi: 170
+  trim_padding: 12
+
+geometry:                                   # PDF points; running titles are left out by the prompt
+  margins: {left: 20, right: 20, top: 14, bottom: 14}
+
+figures:
+  padding: 4
+  max_page_fraction: 0.75
+  min_image_only_height: 20
+  grow_gap: 5                               # labels missed by the detector
+  grow_max: 14
+  cluster:
+    gap: 10
+    min_size: 16
+    min_items: 5
+    min_long: 60
+    min_image_side: 16
+    label_margin: 8
+    label_max_width: 45
+    ignore_text_regex: '^[\s.…]+$'
+  caption_regex: '^\s*(?:Figure|Fig\.)\s*(\d+)\b.*$'
+  marker:
+    regex: '^$'
+
+# Lines of text that stay above or below a figure: pixels to cut off [top, bottom] of the cut PNG.
+trim_figures: {}
+
+llm:
+  api_key_env: OPENAI_API_KEY
+  model_env: OPENAI_MODEL
+  model: gpt-5.5
+  reasoning_effort: low                     # transcription needs no long reasoning
+  image_detail: high
+  max_completion_tokens: 16000
+  workers: 12
+
+prompts:
+  ocr_system: |
+    You transcribe typeset pages of the European Girls' Mathematical Olympiad (mathematics) into
+    Markdown with LaTeX formulas. Answer with the Markdown only, no code fences, no comments.
+
+  # one page with the problems of a day, {language} = English, Latvian, Lithuanian
+  ocr_paper: |
+    The image shows the {language} problem paper of one day ({file}).{boxed_note}
+    Transcribe the problem statements faithfully and completely in {language}. Keep every letter with its diacritics
+    exactly as the word is spelled in {language}; do not translate, correct or shorten anything.
+    Each problem starts with its number (Problem 4. / 4. uzdevums. / 4 uždavinys.): write
+    "# 4" on its own line, then the statement as a new paragraph. Leave out logos, the name and date of
+    the contest, "Language: ...", the time allowed, points and everything else that is not a problem statement.
+    {text_rules}
+  ocr_page: |
+    The image shows page {page} of {file} (problems with solutions).{boxed_note} Transcribe the WHOLE page faithfully and
+    completely, in reading order, without running headers, page numbers and titles of the document or the day.
+    Do not correct, shorten or add any mathematics.
+
+    Structure:
+    * A new problem starts with its number ("Problem 3.", "P3.", "Solutions to Problem 3", or just "3. ..." in
+      large type): write "# 3" on its own line, then the statement (if printed) as a new paragraph.
+    * The author or country of the problem ("Proposed by ...", "(Netherlands)", "Problem 1 (SVK)"): write
+      [[SOURCE Netherlands]] on its own line (names and countries as printed, without "Proposed by").
+    * Headings of solutions ("Solution.", "Solution 1.", "Solution A.", "Second solution", "Alternative solution",
+      "Solution 2 (submitter).", "Solution by ..."): write "## Solution 2 (submitter)" on its own line, as
+      printed, then the text that follows it as a new paragraph. Only real headings count.
+    * "Comment.", "Comment 2.", "Remark.", "Common notes ..." and similar headings that start a
+      paragraph: "### Remark" on its own line, then the text as a new paragraph.
+    * The word "Answer." / "Answer:" at the start of a paragraph: "**Answer:** ...".
+    * Other run-in headings (Lemma, Claim, Step, Case, Part, A Variant, ...) stay in the text: **Lemma 1.**;
+      *Proof.* in italics. Keep other italics as *...*.
+    * If the page begins in the middle of a paragraph, just start with that text; if it ends in
+      the middle of a sentence, stop there.
+    {text_rules}
+  text_rules: |
+    * Join the lines of a paragraph into one line; no hyphens from line breaks. Paragraphs are
+      separated by empty lines. Omit the end-of-proof squares. Footnotes: put the text in
+      parentheses where the footnote mark stands.
+    * Lists: "* " bullets, or (a), (b), (i), (ii) as printed.
+
+    Formulas:
+    * Every formula and every single variable or number used mathematically in $...$; displayed
+      formulas as a separate paragraph $$...$$. Several aligned lines: one $$\begin{aligned}
+      ... \end{aligned}$$.
+    * Equation numbers such as (1) become \tag{1} at the end of the display; after
+      \end{aligned} there can be only one \tag; if several lines are numbered, write separate displays.
+    * No macros that MathJax does not know. Use \geqslant / \leqslant when slanted signs are
+      printed, \mathbb, \mathcal, \operatorname, \frac, \binom, \lfloor, \angle, \triangle, \overline.
+    * Real tables become Markdown tables; number grids may be \begin{array}.
+
+    Figures: where a drawing stands, write on its own line {fig_rule}
+    Do not transcribe the labels inside drawings; keep a caption ("Figure 1") as a separate line.
+  boxed_note: |
+    The second image is the same page with numbered red boxes around candidate figures
+    (the boxes are not part of the page).
+  fig_rule_boxed: |
+    [[FIG n]] with the number n of its red box, or [[FIG n+m]] if one drawing is split into several
+    boxes. Ignore boxes that are not drawings (tables, parts of formulas). If a drawing has no box,
+    or its box covers it only partly or includes paragraphs of text, write [[FIG x0,y0,x1,y1]] instead:
+    its bounding box in coordinates 0..1000 of the image width and height.
+  fig_rule_plain: |
+    [[FIG x0,y0,x1,y1]], its bounding box in coordinates 0..1000 of the image width and height
+    (most pages have no drawings).
