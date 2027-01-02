@@ -82,6 +82,7 @@ problembase/LV.SOL/**/work/*
 problembase/LV.NOL/**/work/*
 problembase/LV.VOL/**/work/*
 problembase/LV.AMO/**/work/*
+problembase/WW.IMO/**/work/*
 sources/LV.AMO2.ARCHIVE/AMO2026_atrisinajumi.pdf
 
 sources/skolas_olimpiade/*.md
@@ -92,4 +93,5 @@ sources/skolas_olimpiade/*.md
 !sources/skolas_olimpiade/visas_klases/*
 
 sources/NEW_PROBLEMS/*
+sources/WW.IMOSHL.ARCHIVE/*.pdf
 

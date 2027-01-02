@@ -101,7 +101,7 @@ $A_{j}$ with $j \neq 1, i+1$, and the numbers $i+1$ and -1 .
 For $i=l+2$, we sum the numbers from some $l-1$ sets $A_{j}$ with $j \neq 1, l+1$, 
 and the numbers $l+1$ and 1 .
 
-It remains to a give a construction for odd $k=2 l+1$ with $l \geqslant 1$ 
+It remains to give a construction for odd $k=2 l+1$ with $l \geqslant 1$ 
 (since $k \geqslant 2$ ). To that end, we modify the construction for $k=2 l$ 
 by adding 0 to the previous set.
 
@@ -677,7 +677,7 @@ $$\frac{1}{p-1}$$
 Since we assumed $p \notin S, 1 /(p-1)$ is never an integer. This is a contradiction.
 
 Define $g:[0,1) \rightarrow \mathbb{Z}$ by $g(\alpha)=m$ for any integer $m$ 
-that satisfies the conclusion of Lemma 1. Note that $f(z) \neq p z$ if and and only if
+that satisfies the conclusion of Lemma 1. Note that $f(z) \neq p z$ if and only if
 
 $$g(\{z\})+\lfloor z\rfloor \neq p(\{z\}+\lfloor z\rfloor)$$
 
@@ -985,7 +985,7 @@ The best possible value of $c_{1}$ is constrained by $n=1$:
 in this case, $f(1)=2$, which means that $c_{1}>2 \cdot 3^{-1 / 6} \approx 1.66537$.
 
 With a careful analysis one can show that the best possible value of $c_{2}$ is 
-$\frac{236567}{4930} 3^{1 / 3} \approx$ 69.20662$.
+$\frac{236567}{4930} 3^{1 / 3} \approx 69.20662$.
 
 
 
@@ -1033,7 +1033,7 @@ $$(\{-1\},\{+1,+1\},\{-1,-1\},\{+1,+1\}, \ldots,\{+1,+1\},\{-1,-1\},\{+1\})$$
 
 each admissible subsequence $a_{t_{i}}$ has $-506 \leqslant \sum_{i} a_{t_{i}} \leqslant 506$. 
 We say that the terms inside each curly bracket is a block. In total, 
-there are $1012$ blocks - $506$ of them hold $+1$s, and $506 of them hold $-1$s. 
+there are $1012$ blocks - $506$ of them hold $+1$s, and $506$ of them hold $-1$s. 
 (The two blocks at each end hold $1$ number each, each other block holds $2$.)
 
 Suppose an admissible subsequence includes terms from $k$ blocks holding 
@@ -1261,7 +1261,7 @@ child has by $c_{i}$. A step of this process consists of reducing some $c_{i}$ b
 and increasing $c_{i-1}, c_{i+1}$ by $1$. (Indices are considered 
 $(\bmod n)$.) Because $(i-1)-2 i+(i+1)=0$, the quantity 
 $\sum_{i=1}^{n} i c_{i}(\bmod n)$ will be invariant under this process. 
-Hence a necessary condition for the children to end up with an uniform 
+Hence a necessary condition for the children to end up with a uniform 
 distribution of coins is that
 
 $$\sum_{i=1}^{n} i c_{i}=\frac{n(n+1)}{2} \quad(\bmod n)$$
@@ -1289,13 +1289,13 @@ We prove the lemma by induction on $k$. For $k=0$, this is just the operation
 of the problem. If $k=1$, have the child with $b$ coins pass coins, 
 then both of their neighbors pass coins, then the child with $b$ coins 
 pass coins again. For $k \geqslant 2$, first, have the child with $b$ 
-coins pass coins, then have both their neigbors send coins, giving the state
+coins pass coins, then have both their neighbors send coins, giving the state
 
 $$a, \overbrace{1, \ldots, 1}^{k-2}, 2,0, b, 0,2, \overbrace{1, \ldots, 1}^{k-2 \text { ones }}, c.$$
 
 Now set aside the children with $a, b$ and $c$ coins, and have each child with 2 coins give them to their neighbors until there are no such children remaining. This results in the state
 
-$$a+1,0, \overbrace{1, \ldots, 1}^{k-2}, b, \overbrace{1, \ldots, 1}^{\text {ones }}, 0, c+1.$$
+$$a+1,0, \overbrace{1, \ldots, 1}^{k-2}, b, \overbrace{1, \ldots, 1}^{k-2 \text { ones }}, 0, c+1.$$
 
 By the induction hypothesis, we can have the child with $b$ coins may pass a 
 coin to each of the children with 0 coins, proving the lemma.
@@ -1321,7 +1321,7 @@ The children in the rightmost string of ones need make no further moves,
 so consider only the leftmost string. If $\alpha<\beta$, have the child 
 with $2$ coins long-pass coins to the child with $0$ coins to its left 
 and some child with $1$ coin to its right, reaching a new state of the 
-form $\overbrace{}^{\alpha \text { ones }} \beta$ ones
+form
 
 $$0, \overbrace{1, \ldots, 1}^{\alpha \text { ones }}, 2, \overbrace{1, \ldots, 1}^{\beta \text { ones }}, M-2$$ 
 
@@ -1338,7 +1338,7 @@ $$0, \overbrace{1, \ldots, 1}^{x \text { ones }}, 2, \overbrace{1, \ldots, 1}^{y
 Now, consider only the substring between the two children with $0$ coins, 
 which has the form 
 
-$$0, \overbrace{1, \ldots, 1}^{x \text { ones }}, 2, \overbrace{1, \ldots, 1,0}^{y \text { ones }}, 0.$$ 
+$$0, \overbrace{1, \ldots, 1}^{x \text { ones }}, 2, \overbrace{1, \ldots, 1}^{y \text { ones }}, 0.$$ 
 
 Repeatedly have the child in this substring with $2$ coins long-pass to the 
 closest child with 0 coins and some other child. If the other child has $1$ coin, 
@@ -1388,7 +1388,7 @@ which translates to the invariant described in solution $1$.
 # <lo-sample/> WW.IMOSHL.2022.C5
 
 Let $m,n \geqslant 2$ be integers, let $X$ be a set with $n$ elements, and let 
-$X_1,X_2,\ldots,X_m$ be pairwise distinct non-empty, not necessary disjoint subset of $X$. 
+$X_1,X_2,\ldots,X_m$ be pairwise distinct non-empty, not necessary disjoint subsets of $X$. 
 A function $f \colon X \to \{1,2,\ldots,n+1\}$ is called nice if there exists an index $k$ such that 
 
 $$\sum_{x \in X_k} f(x)>\sum_{x \in X_i} f(x) \quad \text{for all } i \ne k.$$
@@ -1676,10 +1676,10 @@ $a_{j} \equiv \frac{a_{i}}{2}\left(\bmod 2^{t}\right)$ for all $j \neq i$.
 *Proof of Claim:* Since the configuration is good, there must exist 
 $i \in[k]$ such that $a_{i}$ is even. Moreover, by assumption, if we split 
 the pile with $a_{i}$ pebbles into two equal halves, the resulting 
-configuration will not be good. By part (ii) of Lemma 2,the only way this 
+configuration will not be good. By part (ii) of Lemma 2, the only way this 
 can happen is that $\frac{a_{i}}{2}$ and $a_{j}$ for all $j \neq i$ are odd. 
 To prove the second assertion, we proceed by induction on $t$, 
-ith the case $t=1$ already being established. If $t \geqslant 2$, 
+with the case $t=1$ already being established. If $t \geqslant 2$, 
 then split the pile with $a_{i}$ pebbles into two equal halves and move 
 one half to the pile with $a_{j}$ pebbles. Since $\frac{a_{i}}{2}$ 
 and $a_{j}$ are both odd, $a_{j}+\frac{a_{i}}{2}$ is even, 
@@ -2075,7 +2075,7 @@ then $f\left(x_{1}, y_{1}\right)>f\left(x_{2}, y_{2}\right)$.
 
 *Proof:* If both $x_{1} \geqslant x_{2}$ and $y_{1} \geqslant y_{2}$ this is clear.
 
-Suppose $x_{1} \geqslant x_{2}$ and $y_{1}<y_{2}$. Then $\frac{x_{1}-x_{2}}{y_{2}-y_{1}}>\alpha$ is a grade. This gives $f\left(x_{1}, y_{1}\right)>f\left(x_{2}, y_{2}\right)$. Suppose $x_{1}<x_{2}$ and $y_{1} \geqslant y_{2}$. Then $\frac{x_{2}-x_{1}}{u_{1}-u_{2}}<\alpha$ is not a grade. This gives $f\left(x_{2}, y_{2}\right)<f\left(x_{1}, y_{1}\right)$.
+Suppose $x_{1} \geqslant x_{2}$ and $y_{1}<y_{2}$. Then $\frac{x_{1}-x_{2}}{y_{2}-y_{1}}>\alpha$ is a grade. This gives $f\left(x_{1}, y_{1}\right)>f\left(x_{2}, y_{2}\right)$. Suppose $x_{1}<x_{2}$ and $y_{1} \geqslant y_{2}$. Then $\frac{x_{2}-x_{1}}{y_{1}-y_{2}}<\alpha$ is not a grade. This gives $f\left(x_{2}, y_{2}\right)<f\left(x_{1}, y_{1}\right)$.
 
 From those observations we get the following claim.
 
@@ -2511,10 +2511,10 @@ so $D$ lies on line $ZO$ that is tangent to circle $AXY$.
 # <lo-sample/> WW.IMOSHL.2022.G5
 
 Let $ABC$ be a triangle and $\ell_1,\ell_2$ be two parallel lines. 
-Let $\ell_i$ intersects line $BC,CA,AB$ at $X_i,Y_i,Z_i$, respectively. 
-Let $\Delta_i$ be the triangle formed by the line passed through $X_i$ and 
-perpendicular to $BC$, the line passed through $Y_i$ and perpendicular to $CA$, 
-and the line passed through $Z_i$ and perpendicular to $AB$. 
+Let $\ell_i$ intersect line $BC,CA,AB$ at $X_i,Y_i,Z_i$, respectively. 
+Let $\Delta_i$ be the triangle formed by the line passing through $X_i$ and 
+perpendicular to $BC$, the line passing through $Y_i$ and perpendicular to $CA$, 
+and the line passing through $Z_i$ and perpendicular to $AB$. 
 Prove that the circumcircles of $\Delta_1$ and $\Delta_2$ are tangent.
 
 <small>
@@ -3136,7 +3136,7 @@ If $2 p_{m-1}=p_{l}+p_{k}$, then $p_{m-1}<p_{k}$, so $k=m$ and
 $$2 p_{m-1}=p_{l}+p_{m-1}+2 \Rightarrow p_{m-1}=p_{l}+2=p_{m-2}+2$$
 
 Either way, $p_{m-2}>2$ and 3 divides one of $p_{m-2}, p_{m-1}=p_{m-2}+2$ and 
-$p_{m}=p_{m-2}+4$. This implies $sp_{m-2}=3$ and thus $p_{m}=7$, giving $7 \leqslant n<11$.
+$p_{m}=p_{m-2}+4$. This implies $p_{m-2}=3$ and thus $p_{m}=7$, giving $7 \leqslant n<11$.
 
 Finally, a quick computation shows that $7! \mid \prod_{p<q \leqslant 7}(p+q)$ 
 but $8!\nmid \prod_{p<q \leqslant 7}(p+q)$, so neither does $9!$ and $10!$.
@@ -3584,7 +3584,7 @@ b. If such $p$ and $q$ exist, then $\{p, q\}$ is itself special.
 
 We present two proofs of the claim.
 
-*Proof 1:* We are interested in integers $1 \leqslant x<r$ satsfying
+*Proof 1:* We are interested in integers $1 \leqslant x<r$ satisfying
 
 $$\begin{equation*}
 x^{2}+x+k \equiv 0 \quad(\bmod r) \tag{1}

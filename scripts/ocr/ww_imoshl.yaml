@@ -1,0 +1,141 @@
+# IMO shortlists (sources/WW.IMOSHL.ARCHIVE/IMO-<YYYY>-shortlist.pdf, one PDF per year with the
+# problems and their solutions). Used by ww_imoshl_ocr.py - see there for the stages.
+file_name: 'IMO-{nn}-shortlist.pdf'
+year_offset: 0                              # {nn} is the full year here
+problem_id_prefix: 'WW.IMOSHL.{year}'       # IDs: WW.IMOSHL.2007.A1
+output_dir: '{math}/problembase/WW.IMO/ww-imoshl-{year}'
+output_md: content_en.md
+kinds: [all]
+
+# First page of the part with solutions. The pages before it (title, contributing countries,
+# contents, and the list of bare statements in some years) repeat what follows, so they are skipped.
+first_page:
+  {2006: 8, 2007: 8, 2008: 8, 2009: 14, 2010: 8, 2011: 13, 2012: 8, 2013: 8, 2014: 11, 2015: 9,
+   2016: 14, 2017: 14, 2018: 11, 2019: 12, 2020: 14, 2021: 13, 2022: 11, 2023: 13, 2024: 13, 2025: 12}
+# Pages after the last solution (organisers, sponsors, a photo of the committee).
+skip_pages: {2009: [90], 2014: [87], 2015: [83], 2017: [96], 2018: [72], 2019: [106], 2020: [90],
+             2022: [75], 2023: [99], 2024: [115], 2025: [100, 101]}
+min_page_chars: 60                          # emptier pages without drawings are skipped
+
+render:
+  dpi: 170
+  trim_padding: 12
+
+# Lengths are PDF points.
+geometry:
+  margins: {left: 30, right: 30, top: 14, bottom: 14}
+  header:                                   # running titles and page numbers
+    zone: 64
+    regex: '(?i)^\s*(\d{1,3}\s*$|[ACGN]\d\s*$|.{0,40}IMO\s+\d{4}|.*shortlist|.*solutions\s*$|.*\d(st|nd|rd|th)\s*.\s*\d+(st|nd|rd|th)|.*UK, |.*Norway|.*Japan|.*Russia|.*Cluj)'
+    padding: 2
+  footer:
+    zone: 45
+    regex: '^\s*\d{1,3}\s*$'
+    padding: 2
+
+figures:
+  padding: 4
+  max_page_fraction: 0.75
+  min_image_only_height: 20
+  grow_gap: 5                               # labels missed by the detector
+  grow_max: 14
+  cluster:
+    gap: 10
+    min_size: 16
+    min_items: 5
+    min_long: 60
+    min_image_side: 16
+    label_margin: 8
+    label_max_width: 45
+    ignore_text_regex: '^[\s.…]+$'
+  caption_regex: '^\s*(?:Figure|Fig\.)\s*(\d+)\b.*$'
+  marker:
+    regex: '^$'
+
+# The printed answer is for the first solution only (the next one solves another variant).
+answer_once: [2010.N1, 2021.N8]
+
+# Lines of text that stay above or below a figure: pixels to cut off [top, bottom] of the cut PNG.
+trim_figures:
+  2007.G7B: [36, 0]
+  2010.G7A: [38, 30]
+  2014.G7F: [0, 34]
+  2017.G5A: [40, 32]
+  2017.G5B: [72, 0]
+  2017.G6F: [66, 0]
+  2018.G5B: [130, 0]
+  2018.G6E: [34, 0]
+  2018.G7A: [205, 0]
+  2019.G2A: [68, 0]
+  2019.G5F: [68, 0]
+  2019.G6A: [278, 0]
+  2019.G6C: [66, 0]
+  2021.G2A: [34, 0]
+  2021.G4A: [101, 0]
+  2021.G4B: [70, 0]
+  2021.G7A: [68, 0]
+  2021.G7C: [36, 0]
+  2021.G7F: [34, 0]
+  2025.G3A: [103, 0]
+
+llm:
+  api_key_env: OPENAI_API_KEY
+  model_env: OPENAI_MODEL
+  model: gpt-5.5
+  reasoning_effort: low                     # transcription needs no long reasoning
+  image_detail: high
+  max_completion_tokens: 16000
+  workers: 12
+
+prompts:
+  ocr_system: |
+    You transcribe typeset pages of the IMO Shortlist (mathematics) into Markdown with LaTeX
+    formulas. Answer with the Markdown only, no code fences, no comments.
+  ocr_page: |
+    The image shows page {page} of {file}.{boxed_note} Transcribe the WHOLE page faithfully and completely,
+    in reading order, without running headers, page numbers and section titles ("Algebra", ...).
+    Do not correct, shorten or add any mathematics.
+
+    Structure:
+    * A new problem starts with its bold label (A1., C3., G7., N2. ...). Write "# A1" on its own
+      line, then the statement as a separate paragraph.
+    * The proposing country printed in parentheses after the statement: write
+      [[SOURCE Austria]] on its own line (not in the text).
+    * Headings "Solution.", "Solution 1.", "First solution", "Solution A." etc.: write
+      "## Solution 1" on its own line (label as printed, or just "## Solution" without a number),
+      then the text that follows it as a new paragraph. Only real headings count.
+    * "Comment.", "Comment 2.", "Remark.", "Common remarks" and similar bold/italic headings that
+      start a paragraph: "### Comment 2" on its own line, then the text as a new paragraph.
+    * The bold word "Answer." / "Answer:" starts a paragraph "**Answer:** ...".
+    * Other run-in headings (Lemma, Claim, Step, Case, Part, ...) stay in the text: **Lemma 1.**;
+      *Proof.* in italics. Keep other italics as *...*.
+    * If the page begins in the middle of a paragraph, just start with that text; if it ends in
+      the middle of a sentence, stop there.
+    * Join the lines of a paragraph into one line; no hyphens from line breaks. Paragraphs are
+      separated by empty lines. Omit the end-of-proof squares. Footnotes: put the text in
+      parentheses where the footnote mark stands.
+    * Lists: "* " bullets, or (a), (b), (i), (ii) as printed.
+
+    Formulas:
+    * Every formula and every single variable or number used mathematically in $...$; displayed
+      formulas as a separate paragraph $$...$$. Several aligned lines: one $$\begin{aligned}
+      ... \end{aligned}$$.
+    * Equation numbers such as (1) become \tag{1} at the end of the display; after
+      \end{aligned} there can be only one \tag; if several lines are numbered, write separate displays.
+    * No macros that MathJax does not know. Use \geqslant / \leqslant when slanted signs are
+      printed, \mathbb, \mathcal, \operatorname, \frac, \binom, \lfloor, \angle, \triangle, \overline.
+    * Real tables become Markdown tables; number grids may be \begin{array}.
+
+    Figures: where a drawing stands, write on its own line {fig_rule}
+    Do not transcribe the labels inside drawings; keep a caption ("Figure 1") as a separate line.
+  boxed_note: |
+    The second image is the same page with numbered red boxes around candidate figures
+    (the boxes are not part of the page).
+  fig_rule_boxed: |
+    [[FIG n]] with the number n of its red box, or [[FIG n+m]] if one drawing is split into several
+    boxes. Ignore boxes that are not drawings (tables, parts of formulas). If a drawing has no box,
+    or its box covers it only partly or includes paragraphs of text, write [[FIG x0,y0,x1,y1]] instead:
+    its bounding box in coordinates 0..1000 of the image width and height.
+  fig_rule_plain: |
+    [[FIG x0,y0,x1,y1]], its bounding box in coordinates 0..1000 of the image width and height
+    (most pages have no drawings).

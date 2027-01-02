@@ -1,0 +1,574 @@
+# Question type (a label of skos-questionTypes.csv) and answer of every shortlist problem.
+# Read by ww_imoshl_ocr.py. Domain and source are found automatically. Problems with QTY_Prove* have no answer.
+# Problems with parts **(A)**, **(B)** have a type for each part.
+
+WW.IMOSHL.2006.A1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.A2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.A3: {type: QTY_Prove}
+WW.IMOSHL.2006.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.A5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.A6: {type: QTY_FindOptimal, answer: '$M=\frac{9\sqrt2}{32}$'}
+WW.IMOSHL.2006.C1: {type: {A: QTY_Prove, B: QTY_Prove}}
+WW.IMOSHL.2006.C2: {type: QTY_FindOptimal, answer: '$1003$'}
+WW.IMOSHL.2006.C3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.C4: {type: QTY_Prove}
+WW.IMOSHL.2006.C5: {type: QTY_FindAll, answer: 'All pairs $(n,k)$ such that $2^t\mid n$, where $t$ is the integer with $2^{t-1}<k+1\leq 2^t$.'}
+WW.IMOSHL.2006.C6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.C7: {type: QTY_FindValue, answer: '$A-B=V-1$, where $V$ is the number of vertices of the polyhedron.'}
+WW.IMOSHL.2006.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.G5: {type: QTY_FindValue, answer: '$\angle BEA_1=\angle AEB_1=90^\circ$'}
+WW.IMOSHL.2006.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.G7: {type: QTY_FindValue, answer: 'The triangle is similar to $ABC$ in ratio $\frac14$.'}
+WW.IMOSHL.2006.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.G9: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.G10: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.N1: {type: QTY_FindAll, answer: '$(0,2)$, $(0,-2)$, $(4,23)$, $(4,-23)$'}
+WW.IMOSHL.2006.N2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.N3: {type: {A: QTY_Prove, B: QTY_Prove}}
+WW.IMOSHL.2006.N4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2006.N5: {type: QTY_FindAll, answer: 'There are no integer solutions.'}
+WW.IMOSHL.2006.N6: {type: QTY_FindAll, answer: 'The local champions are the numbers $\pm(ax-by)$ with $0<x<b$ and $x+y=\left\lfloor\frac{a+b}{2}\right\rfloor$; their number is $b-1$ if both $a$ and $b$ are odd, and $2(b-1)$ otherwise.'}
+WW.IMOSHL.2006.N7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.A1: {type: {A: QTY_ProveUniversal, B: QTY_ProveExistence}}
+WW.IMOSHL.2007.A2: {type: QTY_FindAll, answer: '$1,\,2,\,\ldots,\,2008$.'}
+WW.IMOSHL.2007.A3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.A4: {type: QTY_FindAll, answer: '$f(x)=2x$.'}
+WW.IMOSHL.2007.A5: {type: QTY_Prove}
+WW.IMOSHL.2007.A6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.A7: {type: QTY_FindOptimal, answer: '$3n$ planes.'}
+WW.IMOSHL.2007.C1: {type: QTY_FindAll, answer: 'The only such sequence is given by $a_{u+vn}=0$ if $u+v\leq n$ and $a_{u+vn}=1$ if $u+v\geq n+1$, for all $1\leq u\leq n$ and $0\leq v\leq n$.'}
+WW.IMOSHL.2007.C2: {type: QTY_Prove}
+WW.IMOSHL.2007.C3: {type: QTY_FindAll, answer: '$n=69$ and $n=84$.'}
+WW.IMOSHL.2007.C4: {type: QTY_Prove}
+WW.IMOSHL.2007.C5: {type: QTY_Prove}
+WW.IMOSHL.2007.C6: {type: QTY_Prove}
+WW.IMOSHL.2007.C7: {type: QTY_ProveExistence}
+WW.IMOSHL.2007.C8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.G6: {type: QTY_FindOptimal, answer: '$k=1$.'}
+WW.IMOSHL.2007.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.N1: {type: QTY_FindAll, answer: '$(2,4)$.'}
+WW.IMOSHL.2007.N2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.N3: {type: QTY_Prove}
+WW.IMOSHL.2007.N4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.N5: {type: QTY_FindAll, answer: '$f(n)=n$.'}
+WW.IMOSHL.2007.N6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2007.N7: {type: QTY_Prove}
+WW.IMOSHL.2008.A1: {type: QTY_FindAll, answer: '$f(x)=x$ and $f(x)=\frac1x$'}
+WW.IMOSHL.2008.A2: {type: {A: QTY_ProveUniversal, B: QTY_Prove}}
+WW.IMOSHL.2008.A3: {type: {A: QTY_DecideExistence, B: QTY_DecideExistence}, answer: '**(A)** No; **(B)** Yes.'}
+WW.IMOSHL.2008.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.A5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.A6: {type: QTY_Prove}
+WW.IMOSHL.2008.A7: {type: QTY_FindAll, answer: 'Equality holds if and only if $a=c$ and $b=d$.'}
+WW.IMOSHL.2008.C1: {type: QTY_FindOptimal, answer: '$n=6$'}
+WW.IMOSHL.2008.C2: {type: QTY_FindValue, answer: '$1$ for $n=1$, $2$ for $n=2$, and $3\cdot 2^{n-2}$ for $n\geq 3$.'}
+WW.IMOSHL.2008.C3: {type: QTY_FindOptimal, answer: '$k=180180$'}
+WW.IMOSHL.2008.C4: {type: QTY_FindValue, answer: '$\frac NM=2^{k-n}$'}
+WW.IMOSHL.2008.C5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.C6: {type: QTY_Prove}
+WW.IMOSHL.2008.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.N1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.N2: {type: QTY_Prove}
+WW.IMOSHL.2008.N3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.N4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2008.N5: {type: QTY_FindAll, answer: 'The only such function is $f(1)=1$, $f(n)=p_1^{p_1^{a_1}-1}p_2^{p_2^{a_2}-1}\cdots p_k^{p_k^{a_k}-1}$, where $n=p_1^{a_1}p_2^{a_2}\cdots p_k^{a_k}$ is the prime factorization of $n>1$.'}
+WW.IMOSHL.2008.N6: {type: QTY_Prove}
+WW.IMOSHL.2009.A1: {type: QTY_FindOptimal, answer: '$k=1$'}
+WW.IMOSHL.2009.A2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.A3: {type: QTY_FindAll, answer: '$f(x)=x$'}
+WW.IMOSHL.2009.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.A5: {type: QTY_Prove}
+WW.IMOSHL.2009.A6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.A7: {type: QTY_FindAll, answer: '$f(x)=x$ and $f(x)=-x$'}
+WW.IMOSHL.2009.C1: {type: {A: QTY_DecideUniversal, B: QTY_DecideWinner}, answer: '**(A)** Yes; **(B)** No (the non-starting player always wins).'}
+WW.IMOSHL.2009.C2: {type: QTY_FindOptimal, answer: '$N(n)=\left\lfloor\frac{2n}{3}\right\rfloor+1$'}
+WW.IMOSHL.2009.C3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.C4: {type: QTY_FindOptimal, answer: '$(m+1)2^{m+2}$'}
+WW.IMOSHL.2009.C5: {type: QTY_DecideWinner, answer: 'No.'}
+WW.IMOSHL.2009.C6: {type: QTY_FindOptimal, answer: '$998^2-4=4\cdot(499^2-1)=996000$'}
+WW.IMOSHL.2009.C7: {type: QTY_Prove}
+WW.IMOSHL.2009.C8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.G1: {type: QTY_FindAll, answer: '$\angle BAC=60^\circ$ or $\angle BAC=90^\circ$ are possible values and the only possible values.'}
+WW.IMOSHL.2009.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.G5: {type: QTY_Prove}
+WW.IMOSHL.2009.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.N1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.N2: {type: {A: QTY_ProveExistence, B: QTY_ProveUniversal}}
+WW.IMOSHL.2009.N3: {type: QTY_Prove}
+WW.IMOSHL.2009.N4: {type: QTY_FindAll, answer: '$n=1,2,3,4$'}
+WW.IMOSHL.2009.N5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.N6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2009.N7: {type: QTY_Prove}
+WW.IMOSHL.2010.A1: {type: QTY_FindAll, answer: '$f(x)=\operatorname{const}=C$, where $C=0$ or $1\leq C<2$.'}
+WW.IMOSHL.2010.A2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.A3: {type: QTY_FindOptimal, answer: '$\dfrac{25}{2}$.'}
+WW.IMOSHL.2010.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.A5: {type: QTY_FindAll, answer: 'The only such function is $f(x)=\frac{1}{x}$.'}
+WW.IMOSHL.2010.A6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.A7: {type: QTY_Prove}
+WW.IMOSHL.2010.A8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.C1: {type: QTY_DecideExistence, answer: 'Yes, such an example exists.'}
+WW.IMOSHL.2010.C2: {type: QTY_FindOptimal, answer: '$M=2^{N-2}+1$'}
+WW.IMOSHL.2010.C3: {type: QTY_FindValue, answer: 'There are two such arrangements.'}
+WW.IMOSHL.2010.C4: {type: QTY_DecideExistence, answer: 'Yes (in both variants of the problem).'}
+WW.IMOSHL.2010.C5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.C6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.C7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2010.N1: {type: QTY_FindOptimal, answer: '$n=39$ (for Problem N1′: $n=48$).'}
+WW.IMOSHL.2010.N2: {type: QTY_FindAll, answer: '$(6,3)$, $(9,3)$, $(9,5)$, $(54,5)$.'}
+WW.IMOSHL.2010.N3: {type: QTY_FindOptimal, answer: 'The smallest $n$ is $5$.'}
+WW.IMOSHL.2010.N4: {type: {A: QTY_ConstructExample, B: QTY_ProveUniversal}, answer: '**(A)** For example, $(a,b)=(1,-51^2)$.'}
+WW.IMOSHL.2010.N5: {type: QTY_FindAll, answer: 'All functions of the form $f(n)=n+c$, where $c\in\mathbb{N}\cup\{0\}$.'}
+WW.IMOSHL.2010.N6: {type: QTY_Prove}
+WW.IMOSHL.2011.A1: {type: QTY_FindAll, answer: 'The sets of the form $\{d,5d,7d,11d\}$ and $\{d,11d,19d,29d\}$, where $d$ is any positive integer (then $p_A=4$).'}
+WW.IMOSHL.2011.A2: {type: QTY_FindAll, answer: 'The only sequence that satisfies the condition is $(x_1,\ldots,x_{2011})=(1,k,\ldots,k)\quad\text{with }k=2+3+\cdots+2011=2023065.$'}
+WW.IMOSHL.2011.A3: {type: QTY_FindAll, answer: 'Either both $f$ and $g$ vanish identically, or there exists a real number $C$ such that $f(x)=x^2+C$ and $g(x)=x$ for all real numbers $x$.'}
+WW.IMOSHL.2011.A4: {type: QTY_FindAll, answer: 'The only pair $(f,g)$ of functions that satisfies the equation is given by $f(n)=n$ and $g(n)=1$ for all $n$.'}
+WW.IMOSHL.2011.A5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.A6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.A7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.C1: {type: QTY_FindValue, answer: 'The number $f(n)$ of ways of placing the $n$ weights is equal to the product of all odd positive integers less than or equal to $2n-1$, i.e. $f(n)=(2n-1)!!=1\cdot 3\cdot 5\cdot\ldots\cdot(2n-1)$.'}
+WW.IMOSHL.2011.C2: {type: QTY_Prove}
+WW.IMOSHL.2011.C3: {type: QTY_Prove}
+WW.IMOSHL.2011.C4: {type: QTY_FindOptimal, answer: 'The greatest such number $k$ is $3$.'}
+WW.IMOSHL.2011.C5: {type: QTY_FindOptimal, answer: 'The latest possible moment for the last ant to fall off is $\frac{3m}{2}-1$.'}
+WW.IMOSHL.2011.C6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.C7: {type: QTY_FindOptimal, answer: '$2011^2-\bigl((52^2-35^2)\cdot 39-17^2\bigr)=4044121-57392=3986729$.'}
+WW.IMOSHL.2011.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.N1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.N2: {type: QTY_Prove}
+WW.IMOSHL.2011.N3: {type: QTY_FindAll, answer: 'All functions $f$ of the form $f(x)=\varepsilon x^d+c$, where $\varepsilon$ is in $\{1,-1\}$, the integer $d$ is a positive divisor of $n$, and $c$ is an integer.'}
+WW.IMOSHL.2011.N4: {type: QTY_FindAll, answer: '$a=1$, $3$, or $5$.'}
+WW.IMOSHL.2011.N5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.N6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.N7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2011.N8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.A1: {type: QTY_FindAll, answer: '$f(x)=0$; $f(x)=kx^2$; $f(x)=0$ for even $x$ and $f(x)=k$ for odd $x$; $f(x)=0$ for $x\equiv 0\pmod 4$, $f(x)=k$ for odd $x$ and $f(x)=4k$ for $x\equiv 2\pmod 4$ (where $k$ is any nonzero integer).'}
+WW.IMOSHL.2012.A2: {type: {A: QTY_DecideExistence, B: QTY_DecideExistence}, answer: '**(A)** Yes; **(B)** No.'}
+WW.IMOSHL.2012.A3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.A4: {type: QTY_Prove}
+WW.IMOSHL.2012.A5: {type: QTY_FindAll, answer: '$f(x)=x-1$'}
+WW.IMOSHL.2012.A6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.A7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.C1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.C2: {type: QTY_FindOptimal, answer: '$\left\lfloor\frac{2n-1}{5}\right\rfloor$'}
+WW.IMOSHL.2012.C3: {type: QTY_FindOptimal, answer: '$\frac{4\cdot 999^4}{27}=148\cdot 999^3$'}
+WW.IMOSHL.2012.C4: {type: QTY_FindOptimal, answer: '$N=4022$'}
+WW.IMOSHL.2012.C5: {type: QTY_Prove}
+WW.IMOSHL.2012.C6: {type: {A: QTY_ProveExistence, B: QTY_Prove}}
+WW.IMOSHL.2012.C7: {type: QTY_Prove}
+WW.IMOSHL.2012.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.N1: {type: QTY_FindAll, answer: 'All pairs $m,n$ with $\gcd(m,n)=1$.'}
+WW.IMOSHL.2012.N2: {type: QTY_FindAll, answer: '$(2,251,252)$'}
+WW.IMOSHL.2012.N3: {type: QTY_FindAll, answer: 'All prime numbers.'}
+WW.IMOSHL.2012.N4: {type: {A: QTY_ProveExistence, B: QTY_DecideExistence}, answer: '**(B)** No, $a=2$ is not friendly.'}
+WW.IMOSHL.2012.N5: {type: QTY_FindAll, answer: '$f(x)=ax^m$, where $a$ and $m$ are nonnegative integers.'}
+WW.IMOSHL.2012.N6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2012.N7: {type: QTY_FindAll, answer: 'All $n$ with $n\equiv 1\pmod 4$ or $n\equiv 2\pmod 4$.'}
+WW.IMOSHL.2012.N8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.A1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.A2: {type: QTY_Prove}
+WW.IMOSHL.2013.A3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.A5: {type: QTY_FindAll, answer: '$f(n)=n+1$ for all $n$; or $f(n)=n+1$ for even $n$, $f(n)=n+5$ for $n\equiv 1\pmod 4$ and $f(n)=n-3$ for $n\equiv 3\pmod 4$.'}
+WW.IMOSHL.2013.A6: {type: QTY_FindAll, answer: '$P(x)=tx$ for any real number $t$.'}
+WW.IMOSHL.2013.C1: {type: QTY_FindOptimal, answer: '$k=2n-1$.'}
+WW.IMOSHL.2013.C2: {type: QTY_FindOptimal, answer: '$k=2013$.'}
+WW.IMOSHL.2013.C3: {type: QTY_Prove}
+WW.IMOSHL.2013.C4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.C5: {type: QTY_Prove}
+WW.IMOSHL.2013.C6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.C7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.C8: {type: QTY_DecideWinner, answer: 'No. Such a strategy for player $A$ does not exist.'}
+WW.IMOSHL.2013.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.N1: {type: QTY_FindAll, answer: '$f(n)=n$.'}
+WW.IMOSHL.2013.N2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.N3: {type: QTY_Prove}
+WW.IMOSHL.2013.N4: {type: QTY_DecideExistence, answer: 'No.'}
+WW.IMOSHL.2013.N5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2013.N6: {type: QTY_FindAll, answer: 'There are three kinds of such functions, which are: all constant functions, the floor function, and the ceiling function.'}
+WW.IMOSHL.2013.N7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.A1: {type: QTY_Prove}
+WW.IMOSHL.2014.A2: {type: QTY_Prove}
+WW.IMOSHL.2014.A3: {type: QTY_FindOptimal, answer: '$c=2$.'}
+WW.IMOSHL.2014.A4: {type: QTY_FindAll, answer: 'There is only one such function, namely $n\longmapsto 2n+1007$.'}
+WW.IMOSHL.2014.A5: {type: QTY_FindAll, answer: 'The set of possible values of $P(0)$ is $(-\infty,0)\cup\{1\}$.'}
+WW.IMOSHL.2014.A6: {type: QTY_FindAll, answer: '$f(n)=n+1$ for all $n$; or, for some $a\geqslant 1$, $f(n)=n+1$ for $n>-a$ and $f(n)=-n+1$ for $n\leqslant -a$; or $f(n)=n+1$ for $n>0$, $f(0)=0$ and $f(n)=-n+1$ for $n<0$.'}
+WW.IMOSHL.2014.C1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.C2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.C3: {type: QTY_FindOptimal, answer: '$\lfloor\sqrt{n-1}\rfloor$.'}
+WW.IMOSHL.2014.C4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.C5: {type: QTY_Prove}
+WW.IMOSHL.2014.C6: {type: QTY_FindValue, answer: '$100$.'}
+WW.IMOSHL.2014.C7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.C8: {type: QTY_FindAll, answer: 'All the moves except for taking the empty card.'}
+WW.IMOSHL.2014.C9: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.G2: {type: QTY_Prove}
+WW.IMOSHL.2014.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.N1: {type: QTY_FindOptimal, answer: '$(n-2)2^n+1$.'}
+WW.IMOSHL.2014.N2: {type: QTY_FindAll, answer: 'Either $(x,y)=(1,1)$ or $\{x,y\}=\{m^3+m^2-2m-1,m^3+2m^2-m-1\}$ for some positive integer $m\geqslant 2$.'}
+WW.IMOSHL.2014.N3: {type: QTY_Prove}
+WW.IMOSHL.2014.N4: {type: QTY_Prove}
+WW.IMOSHL.2014.N5: {type: QTY_FindAll, answer: '$(p,x,y)\in\{(3,2,5),(3,5,2)\}\cup\{(2,n,2^k-n)\mid 0<n<2^k\}$.'}
+WW.IMOSHL.2014.N6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2014.N7: {type: QTY_Prove}
+WW.IMOSHL.2014.N8: {type: QTY_Prove}
+WW.IMOSHL.2015.A1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.A2: {type: QTY_FindAll, answer: 'There are two such functions, namely the constant function $x\mapsto-1$ and the successor function $x\mapsto x+1$.'}
+WW.IMOSHL.2015.A3: {type: QTY_FindOptimal, answer: '$n(n-1)$.'}
+WW.IMOSHL.2015.A4: {type: QTY_FindAll, answer: 'There are two such functions, namely the identity function and $x\mapsto 2-x$.'}
+WW.IMOSHL.2015.A5: {type: QTY_FindAll, answer: '$f(md+i)=2kmd+\ell_i d$ for $m\in\mathbb{Z}$ and $i=0,1,\ldots,d-1$, where $d$ is an odd positive integer, $k$ is an integer and $\ell_0,\ell_1,\ldots,\ell_{d-1}$ are odd integers.'}
+WW.IMOSHL.2015.A6: {type: {A: QTY_ProveExistence, B: QTY_ProveUniversal}}
+WW.IMOSHL.2015.C1: {type: QTY_Prove}
+WW.IMOSHL.2015.C2: {type: {A: QTY_ProveUniversal, B: QTY_FindAll}, answer: '**(B)** All odd integers $n\geqslant 3$.'}
+WW.IMOSHL.2015.C3: {type: QTY_FindOptimal, answer: '$3024$.'}
+WW.IMOSHL.2015.C4: {type: QTY_DecideWinner, answer: 'The game ends in a draw when $n=1,2,4,6$; otherwise $B$ wins.'}
+WW.IMOSHL.2015.C5: {type: QTY_Prove}
+WW.IMOSHL.2015.C6: {type: QTY_Prove}
+WW.IMOSHL.2015.C7: {type: QTY_Prove}
+WW.IMOSHL.2015.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.G4: {type: QTY_FindAll, answer: '$\sqrt{2}$.'}
+WW.IMOSHL.2015.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.N1: {type: QTY_FindAll, answer: 'All integers $M\geqslant 2$.'}
+WW.IMOSHL.2015.N2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.N3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2015.N4: {type: QTY_Prove}
+WW.IMOSHL.2015.N5: {type: QTY_FindAll, answer: 'There are sixteen such triples, namely $(2,2,2)$, the three permutations of $(2,2,3)$, and the six permutations of each of $(2,6,11)$ and $(3,5,7)$.'}
+WW.IMOSHL.2015.N6: {type: QTY_Prove}
+WW.IMOSHL.2015.N7: {type: QTY_FindAll, answer: '$k\geqslant 2$.'}
+WW.IMOSHL.2015.N8: {type: QTY_FindAll, answer: '$f(x)=ax+b$, where $b$ is an arbitrary integer, and $a$ is an arbitrary positive integer with $\Upsilon(a)=0$.'}
+WW.IMOSHL.2016.A1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.A2: {type: QTY_FindOptimal, answer: 'The smallest $C$ is $\frac12$.'}
+WW.IMOSHL.2016.A3: {type: QTY_FindAll, answer: '$n$ can be any odd integer greater than or equal to $3$.'}
+WW.IMOSHL.2016.A4: {type: QTY_FindAll, answer: '$f(x)=\frac{1}{x}$ for any $x\in\mathbb{R}^+$.'}
+WW.IMOSHL.2016.A5: {type: {A: QTY_ProveUniversal, B: QTY_Prove}}
+WW.IMOSHL.2016.A6: {type: QTY_FindOptimal, answer: '$2016$.'}
+WW.IMOSHL.2016.A7: {type: QTY_FindAll, answer: '$f(x)=-1$ and $f(x)=x-1$'}
+WW.IMOSHL.2016.A8: {type: QTY_FindOptimal, answer: 'The largest $a$ is $\frac49$.'}
+WW.IMOSHL.2016.C1: {type: QTY_FindOptimal, answer: 'The minimum number of guesses is $2$ if $n=2k$ and $1$ if $n\ne 2k$.'}
+WW.IMOSHL.2016.C2: {type: QTY_FindAll, answer: '$1$.'}
+WW.IMOSHL.2016.C3: {type: QTY_Prove}
+WW.IMOSHL.2016.C4: {type: QTY_FindAll, answer: '$n$ can be any multiple of $9$.'}
+WW.IMOSHL.2016.C5: {type: QTY_FindOptimal, answer: '$n-2$ if $n$ is even and $n-3$ if $n$ is odd.'}
+WW.IMOSHL.2016.C6: {type: QTY_Prove}
+WW.IMOSHL.2016.C7: {type: {A: QTY_ProveExistence, B: QTY_ProveUniversal}}
+WW.IMOSHL.2016.C8: {type: QTY_FindOptimal, answer: '$2n$.'}
+WW.IMOSHL.2016.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.G3: {type: QTY_ProveExistence}
+WW.IMOSHL.2016.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.G7: {type: {A: QTY_ProveUniversal, B: QTY_ProveUniversal}}
+WW.IMOSHL.2016.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.N1: {type: QTY_FindAll, answer: '$P(x)=c$, where $1\leqslant c\leqslant 9$ is an integer; or $P(x)=x$.'}
+WW.IMOSHL.2016.N2: {type: QTY_FindAll, answer: 'All composite numbers together with $2$.'}
+WW.IMOSHL.2016.N3: {type: QTY_FindOptimal, answer: '$6$.'}
+WW.IMOSHL.2016.N4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.N5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.N6: {type: QTY_FindAll, answer: '$f(n)=n^2$ for any $n\in\mathbb N$.'}
+WW.IMOSHL.2016.N7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2016.N8: {type: QTY_FindAll, answer: '$P(x)=a(rx+s)^d$ where $a,r,s$ are integers with $a\neq 0$, $r\geqslant 1$ and $(r,s)=1$.'}
+WW.IMOSHL.2017.A1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.A2: {type: QTY_FindAll, answer: '$-2,0,2$.'}
+WW.IMOSHL.2017.A3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.A4: {type: QTY_Prove}
+WW.IMOSHL.2017.A5: {type: QTY_FindOptimal, answer: '$K=-(n-1)/2$.'}
+WW.IMOSHL.2017.A6: {type: QTY_FindAll, answer: 'There are $3$ solutions: $x\mapsto 0 \qquad\text{or}\qquad x\mapsto x-1 \qquad\text{or}\qquad x\mapsto 1-x \qquad (x\in\mathbb{R}).$'}
+WW.IMOSHL.2017.A7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.A8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.C1: {type: QTY_Prove}
+WW.IMOSHL.2017.C2: {type: QTY_Prove}
+WW.IMOSHL.2017.C3: {type: QTY_FindOptimal, answer: '$2\sum_{j=0}^{8}\binom{n}{j}-1$.'}
+WW.IMOSHL.2017.C4: {type: QTY_Prove}
+WW.IMOSHL.2017.C5: {type: QTY_DecideWinner, answer: 'There is no such strategy for the hunter. The rabbit “wins”.'}
+WW.IMOSHL.2017.C6: {type: QTY_FindOptimal, answer: 'The maximal number is $\frac{n(n+1)(2n+1)}{6}$.'}
+WW.IMOSHL.2017.C7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.C8: {type: QTY_FindValue, answer: '$n^2+1$.'}
+WW.IMOSHL.2017.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2017.G8: {type: QTY_FindAll, answer: 'If there were $n$ circles, there would always be exactly $3(n-1)$ segments; so the only possible answer is $3\cdot 2017-3=6048$.'}
+WW.IMOSHL.2017.N1: {type: QTY_FindAll, answer: 'All positive multiples of $3$.'}
+WW.IMOSHL.2017.N2: {type: QTY_ProveExistence}
+WW.IMOSHL.2017.N3: {type: QTY_FindAll, answer: 'These integers are exactly the prime numbers.'}
+WW.IMOSHL.2017.N4: {type: QTY_FindOptimal, answer: '$807$.'}
+WW.IMOSHL.2017.N5: {type: QTY_FindAll, answer: 'The only such pair is $(3,2)$.'}
+WW.IMOSHL.2017.N6: {type: QTY_FindOptimal, answer: '$n=3$.'}
+WW.IMOSHL.2017.N7: {type: QTY_Prove}
+WW.IMOSHL.2017.N8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.A1: {type: QTY_FindAll, answer: '$f(x)=1$ for all $x\in\mathbb{Q}_{>0}$.'}
+WW.IMOSHL.2018.A2: {type: QTY_FindAll, answer: '$n$ can be any multiple of $3$.'}
+WW.IMOSHL.2018.A3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.A4: {type: QTY_FindOptimal, answer: 'The maximal value is $\frac{2016}{2017^2}$.'}
+WW.IMOSHL.2018.A5: {type: QTY_FindAll, answer: '$f(x)=C_1x+\dfrac{C_2}{x}$ with arbitrary constants $C_1$ and $C_2$.'}
+WW.IMOSHL.2018.A6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.A7: {type: QTY_FindOptimal, answer: '$\dfrac{8}{\sqrt[3]{7}}$, reached when $(a,b,c,d)$ is a cyclic permutation of $(1,49,1,49)$.'}
+WW.IMOSHL.2018.C1: {type: QTY_ProveExistence}
+WW.IMOSHL.2018.C2: {type: QTY_FindOptimal, answer: '$K=20^2/4=100$. In case of a $4N \times 4M$ board, the answer is $K=4NM$.'}
+WW.IMOSHL.2018.C3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.C4: {type: QTY_DecideExistence, answer: 'No, it is not possible.'}
+WW.IMOSHL.2018.C5: {type: QTY_FindOptimal, answer: 'The required minimum is $k(4k^2+k-1)/2$.'}
+WW.IMOSHL.2018.C6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.C7: {type: QTY_Prove}
+WW.IMOSHL.2018.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.G3: {type: QTY_FindAll, answer: '$t\in(0,4]$.'}
+WW.IMOSHL.2018.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.N1: {type: QTY_FindAll, answer: 'All pairs $(n,k)$ such that $n\nmid k$ and $k\nmid n$.'}
+WW.IMOSHL.2018.N2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2018.N3: {type: QTY_Prove}
+WW.IMOSHL.2018.N4: {type: QTY_Prove}
+WW.IMOSHL.2018.N5: {type: QTY_DecideExistence, answer: 'No.'}
+WW.IMOSHL.2018.N6: {type: QTY_Prove}
+WW.IMOSHL.2018.N7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.A1: {type: QTY_FindAll, answer: 'The solutions are $f(n)=0$ and $f(n)=2n+K$ for any constant $K\in\mathbb{Z}$.'}
+WW.IMOSHL.2019.A2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.A3: {type: QTY_Prove}
+WW.IMOSHL.2019.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.A5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.A6: {type: QTY_Prove}
+WW.IMOSHL.2019.A7: {type: {A: QTY_ProveExistence, B: QTY_ProveUniversal}}
+WW.IMOSHL.2019.C1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.C2: {type: QTY_Prove}
+WW.IMOSHL.2019.C3: {type: QTY_FindValue, answer: 'The average is $\frac14 n(n+1)$.'}
+WW.IMOSHL.2019.C4: {type: QTY_FindAll, answer: 'The only possible value of $k$ is $k=n+1$, no matter what shape the labyrinth is.'}
+WW.IMOSHL.2019.C5: {type: QTY_Prove}
+WW.IMOSHL.2019.C6: {type: QTY_Prove}
+WW.IMOSHL.2019.C7: {type: QTY_FindOptimal, answer: '$n=960$. In general, if there are $N>1$ boxes, the answer is $n=\left\lfloor\frac N2+1\right\rfloor\left\lceil\frac N2+1\right\rceil-1$.'}
+WW.IMOSHL.2019.C8: {type: QTY_Prove}
+WW.IMOSHL.2019.C9: {type: QTY_FindOptimal, answer: 'The maximum possible size of $\mathcal F$ is $2^k$.'}
+WW.IMOSHL.2019.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.G8: {type: QTY_Prove}
+WW.IMOSHL.2019.N1: {type: QTY_FindAll, answer: 'The only such pairs are $(1,1)$ and $(3,2)$.'}
+WW.IMOSHL.2019.N2: {type: QTY_FindAll, answer: 'The solutions are $(1,2,3)$ and its permutations.'}
+WW.IMOSHL.2019.N3: {type: QTY_FindAll, answer: 'The set $\mathbb{Z}$ of all integers is the only such rootiful set.'}
+WW.IMOSHL.2019.N4: {type: QTY_FindAll, answer: 'The functions satisfying $(*)$ are exactly the functions $f(a)=ka$ for some constant $k\in\mathbb{Z}_{>0}$ (irrespective of the value of $C$).'}
+WW.IMOSHL.2019.N5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2019.N6: {type: QTY_Prove}
+WW.IMOSHL.2019.N7: {type: QTY_Prove}
+WW.IMOSHL.2019.N8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.A1: {type: QTY_FindOptimal, answer: '$a_n=b_N=\frac N2$ (for both versions).'}
+WW.IMOSHL.2020.A2: {type: QTY_FindOptimal, answer: '$n=4$.'}
+WW.IMOSHL.2020.A3: {type: QTY_FindOptimal, answer: 'The smallest possible value is $8$.'}
+WW.IMOSHL.2020.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.A5: {type: QTY_DecideExistence, answer: 'No, she cannot.'}
+WW.IMOSHL.2020.A6: {type: QTY_FindAll, answer: 'Either $f(x)=0$ for all $x\in\mathbb Z$, or $f(x)=x+1$ for all $x\in\mathbb Z$.'}
+WW.IMOSHL.2020.A7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.A8: {type: QTY_FindAll, answer: '$f(x)=x+1$.'}
+WW.IMOSHL.2020.C1: {type: QTY_FindValue, answer: 'The number of such permutations is $F_{n+1}$, where $F_k$ is the $k^{\text{th}}$ Fibonacci number: $F_1=F_2=1$, $F_{n+1}=F_n+F_{n-1}$.'}
+WW.IMOSHL.2020.C2: {type: QTY_Prove}
+WW.IMOSHL.2020.C3: {type: QTY_FindOptimal, answer: '$k=n^2-n+1$.'}
+WW.IMOSHL.2020.C4: {type: QTY_FindOptimal, answer: '$\lceil n/2\rceil+1$.'}
+WW.IMOSHL.2020.C5: {type: QTY_Prove}
+WW.IMOSHL.2020.C6: {type: QTY_Prove}
+WW.IMOSHL.2020.C7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.C8: {type: QTY_FindValue, answer: '$7$.'}
+WW.IMOSHL.2020.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2020.G9: {type: QTY_Prove}
+WW.IMOSHL.2020.N1: {type: QTY_ProveExistence}
+WW.IMOSHL.2020.N2: {type: QTY_Prove}
+WW.IMOSHL.2020.N3: {type: QTY_DecideExistence, answer: 'No such sequence exists.'}
+WW.IMOSHL.2020.N4: {type: {A: QTY_DecideExistence, B: QTY_DecideExistence}, answer: '**(A)** Yes; **(B)** Yes.'}
+WW.IMOSHL.2020.N5: {type: QTY_FindAll, answer: 'The sought functions are those of the form $f(n)=c\cdot\nu_p(n)$, where $p$ is some prime, $c$ is a nonnegative integer, and $\nu_p(n)$ denotes the exponent of $p$ in the prime decomposition of $n$.'}
+WW.IMOSHL.2020.N6: {type: QTY_DecideExistence, answer: 'No, such constant does not exist.'}
+WW.IMOSHL.2020.N7: {type: QTY_Prove}
+WW.IMOSHL.2021.A1: {type: QTY_Prove}
+WW.IMOSHL.2021.A2: {type: QTY_FindAll, answer: 'All integers $n$ for which $n+1$ is a prime.'}
+WW.IMOSHL.2021.A3: {type: QTY_FindOptimal, answer: 'The minimum of such sums is $\lfloor\log_2 n\rfloor+1$; so if $2^k\leqslant n<2^{k+1}$, the minimum is $k+1$.'}
+WW.IMOSHL.2021.A4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.A5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.A6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.A7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.A8: {type: QTY_FindAll, answer: '$f(x)=\alpha x+\beta$ or $f(x)=\alpha x^3+\beta$ where $\alpha\in\{-1,0,1\}$ and $\beta\in\mathbb{R}$.'}
+WW.IMOSHL.2021.C1: {type: QTY_Prove}
+WW.IMOSHL.2021.C2: {type: QTY_FindOptimal, answer: '$n^2-n-1$'}
+WW.IMOSHL.2021.C3: {type: QTY_Prove}
+WW.IMOSHL.2021.C4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.C5: {type: QTY_Prove}
+WW.IMOSHL.2021.C6: {type: QTY_DecideWinner, answer: 'Yes, there exists a colouring that yields a winning strategy for the hunter.'}
+WW.IMOSHL.2021.C7: {type: {A: QTY_ProveExistence, B: QTY_ProveUniversal}}
+WW.IMOSHL.2021.C8: {type: QTY_FindOptimal, answer: 'The largest such integer is $N=100!/2^{50}$.'}
+WW.IMOSHL.2021.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.G3: {type: QTY_FindOptimal, answer: 'The largest possible sum of areas is $\Sigma(n):=\frac13n^2(2n+1)(2n-1)$.'}
+WW.IMOSHL.2021.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.G6: {type: QTY_FindAll, answer: 'All odd $n \geqslant 3$.'}
+WW.IMOSHL.2021.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2021.N1: {type: QTY_FindAll, answer: 'The only integer with that property is $n=2$.'}
+WW.IMOSHL.2021.N2: {type: QTY_Prove}
+WW.IMOSHL.2021.N3: {type: QTY_FindAll, answer: '$n=1$ and $n=3$.'}
+WW.IMOSHL.2021.N4: {type: QTY_FindAll, answer: 'All $r=(b+1)/b$ with $b=1,\ldots,1010$.'}
+WW.IMOSHL.2021.N5: {type: QTY_Prove}
+WW.IMOSHL.2021.N6: {type: QTY_FindAll, answer: 'All odd integers and all powers of $2$.'}
+WW.IMOSHL.2021.N7: {type: QTY_Prove}
+WW.IMOSHL.2021.N8: {type: QTY_FindAll, answer: 'All powers of $2$ and all primes.'}
+WW.IMOSHL.2023.A1: {type: QTY_FindOptimal, answer: 'The answer is $D=50$.'}
+WW.IMOSHL.2023.A2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.A3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.A4: {type: QTY_FindAll, answer: 'All functions $f(x)=\frac{c}{x}$ for some $c>0$.'}
+WW.IMOSHL.2023.A5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.A6: {type: QTY_FindAll, answer: 'The sequence $(a_n)$ must be an arithmetic progression consisting of positive integers with common difference $d \geqslant 0$, and $P(x)=(x+d)\cdots(x+kd)$.'}
+WW.IMOSHL.2023.A7: {type: QTY_ProveExistence}
+WW.IMOSHL.2023.C1: {type: QTY_FindAll, answer: 'The answer is all pairs $(m,n)$ satisfying $3 \mid mn$.'}
+WW.IMOSHL.2023.C2: {type: QTY_FindOptimal, answer: 'The answer is $L=2^{2024}-1$.'}
+WW.IMOSHL.2023.C3: {type: QTY_FindOptimal, answer: 'The maximum value is $k=1+\lfloor\log_2 n\rfloor$.'}
+WW.IMOSHL.2023.C4: {type: QTY_FindOptimal, answer: 'The minimum number of pieces is $2n-1$.'}
+WW.IMOSHL.2023.C5: {type: QTY_Prove}
+WW.IMOSHL.2023.C6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.C7: {type: QTY_FindOptimal, answer: 'The largest $k$ is $k=\lfloor\log_2 n\rfloor$.'}
+WW.IMOSHL.2023.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.N1: {type: QTY_FindAll, answer: '$n=p^r$ is a prime power for some $r\geqslant 2$.'}
+WW.IMOSHL.2023.N2: {type: QTY_FindAll, answer: '$(a,p)=(1,3),\ (2,3),\ (6,3),\ (9,3)$ are all the possible solutions.'}
+WW.IMOSHL.2023.N3: {type: QTY_Prove}
+WW.IMOSHL.2023.N4: {type: QTY_FindOptimal, answer: 'The smallest common difference is $n!$.'}
+WW.IMOSHL.2023.N5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.N6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2023.N7: {type: QTY_FindAll, answer: 'The possible values are the positive integers that are not square-free.'}
+WW.IMOSHL.2023.N8: {type: QTY_FindAll, answer: 'The only function satisfying the condition is $f(n)=n+1$ for all $n\in\mathbb{Z}_{>0}$.'}
+WW.IMOSHL.2024.A1: {type: QTY_FindAll, answer: 'All even integers satisfy the condition of the problem and no other real number $\alpha$ does so.'}
+WW.IMOSHL.2024.A2: {type: QTY_FindOptimal, answer: 'The minimum value is $\frac{n(n+1)}{2}$.'}
+WW.IMOSHL.2024.A3: {type: QTY_DecideUniversal, answer: 'The answer is “yes”: there is always such an $n$.'}
+WW.IMOSHL.2024.A4: {type: QTY_FindAll, answer: '$S$ can be any subset of size $1$ or $2$.'}
+WW.IMOSHL.2024.A5: {type: QTY_FindAll, answer: '$c,-c,c,-c,\ldots$ with $c\in\left[-\frac12,\frac12\right]$, and $d,d,d,d,\ldots$ with any real number $d$.'}
+WW.IMOSHL.2024.A6: {type: QTY_Prove}
+WW.IMOSHL.2024.A7: {type: QTY_FindOptimal, answer: '$2$ is the maximum number of elements.'}
+WW.IMOSHL.2024.A8: {type: QTY_FindAll, answer: 'The only such sequences are $a_n=n+C$, where $C$ is a nonnegative integer.'}
+WW.IMOSHL.2024.C1: {type: QTY_FindOptimal, answer: 'The maximum possible sum is $\frac{n(n-1)}{2}$.'}
+WW.IMOSHL.2024.C2: {type: QTY_FindAll, answer: 'The even cool numbers are $n=2^k$ where $k$ is a positive integer.'}
+WW.IMOSHL.2024.C3: {type: QTY_FindOptimal, answer: 'The minimum number of exchanges is $\frac{n(n-1)}{2}$.'}
+WW.IMOSHL.2024.C4: {type: QTY_FindOptimal, answer: 'The answer is $n=3$.'}
+WW.IMOSHL.2024.C5: {type: QTY_FindAll, answer: 'The answer is that Geoff wins when $N$ is of the form $2^n$ for $n$ odd or of the form $t2^n$ for $n$ even and $t>1$ odd.'}
+WW.IMOSHL.2024.C6: {type: QTY_FindOptimal, answer: 'The minimum value of $T$ is $4n$.'}
+WW.IMOSHL.2024.C7: {type: QTY_Prove}
+WW.IMOSHL.2024.C8: {type: QTY_FindAll, answer: 'The answer is $n = 2^k$ where $k$ is a nonnegative integer.'}
+WW.IMOSHL.2024.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.G7: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.G8: {type: QTY_ProveUniversal}
+WW.IMOSHL.2024.N1: {type: QTY_FindAll, answer: '$n\in\{1,2,4,12\}$.'}
+WW.IMOSHL.2024.N2: {type: QTY_FindAll, answer: 'The possible sets are $\mathcal{S}=\{t\}$ and $\mathcal{S}=\{t,3t\}$ for any positive integer $t$.'}
+WW.IMOSHL.2024.N3: {type: QTY_FindAll, answer: 'The only such sequences are the constant sequences (which clearly work).'}
+WW.IMOSHL.2024.N4: {type: QTY_FindAll, answer: 'The only solution is $(a,b)=(1,1)$.'}
+WW.IMOSHL.2024.N5: {type: QTY_Prove}
+WW.IMOSHL.2024.N6: {type: QTY_FindAll, answer: 'The set of such $n$ is any $n>2$.'}
+WW.IMOSHL.2024.N7: {type: QTY_FindAll, answer: 'All numbers with the same set of prime factors as $n$.'}
+WW.IMOSHL.2025.A1: {type: QTY_FindAll, answer: 'The only pair $(a,b)$ for which quadratic solitaire can be played forever is $(1,-2)$.'}
+WW.IMOSHL.2025.A2: {type: QTY_FindOptimal, answer: 'The smallest possible sunshine cost of such a sequence is $75$.'}
+WW.IMOSHL.2025.A3: {type: QTY_DecideWinner, answer: 'Joey has a winning strategy for $\lambda<\frac{1}{\sqrt2}$ and Coral for $\lambda>\frac{1}{\sqrt2}$; for $\lambda=\frac{1}{\sqrt2}$ neither player has one.'}
+WW.IMOSHL.2025.A4: {type: QTY_Prove}
+WW.IMOSHL.2025.A5: {type: QTY_FindAll, answer: 'The only $n$ for which the polynomial can be factored is $n=3$.'}
+WW.IMOSHL.2025.A6: {type: QTY_FindAll, answer: 'The only sequences satisfying the conditions of the problem are of the form $a_n=n+c$ for an integer $c\geqslant 0$.'}
+WW.IMOSHL.2025.A7: {type: QTY_Prove}
+WW.IMOSHL.2025.A8: {type: QTY_DecideWinner, answer: 'No, Tim cannot ensure that the game is never stopped.'}
+WW.IMOSHL.2025.C1: {type: QTY_FindAll, answer: 'For any value of $n$, the only possible values of $k$ are $0,1$ and $3$.'}
+WW.IMOSHL.2025.C2: {type: QTY_FindAll, answer: 'There is exactly one overgrazed paddock if and only if $n=3\cdot 2^s$ for some nonnegative integer $s$.'}
+WW.IMOSHL.2025.C3: {type: QTY_FindOptimal, answer: 'The smallest such positive integer is $N=2$.'}
+WW.IMOSHL.2025.C4: {type: QTY_FindOptimal, answer: 'The maximum number of lollies that Bluey can place is $3995$.'}
+WW.IMOSHL.2025.C5: {type: {A: QTY_ProveUniversal, B: QTY_ProveExistence}}
+WW.IMOSHL.2025.C6: {type: QTY_Prove}
+WW.IMOSHL.2025.C7: {type: QTY_FindOptimal, answer: 'The minimum number of quokkalaterals is $1011$.'}
+WW.IMOSHL.2025.C8: {type: QTY_FindOptimal, answer: 'We need to place at least $2025+2\times 45-3=2112$ rectangles.'}
+WW.IMOSHL.2025.G1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2025.G2: {type: QTY_ProveUniversal}
+WW.IMOSHL.2025.G3: {type: QTY_ProveUniversal}
+WW.IMOSHL.2025.G4: {type: QTY_ProveUniversal}
+WW.IMOSHL.2025.G5: {type: QTY_ProveUniversal}
+WW.IMOSHL.2025.G6: {type: QTY_ProveUniversal}
+WW.IMOSHL.2025.G7: {type: QTY_Prove}
+WW.IMOSHL.2025.N1: {type: QTY_ProveUniversal}
+WW.IMOSHL.2025.N2: {type: QTY_FindOptimal, answer: 'The maximum number of leaves is $\frac{n^2+3n-2}{2}$.'}
+WW.IMOSHL.2025.N3: {type: QTY_FindAll, answer: 'The initial term $a_1$ can be any positive integer of the form $a_1=12^M\cdot 6N$, where $M$ and $N$ are nonnegative integers such that $\gcd(N,10)=1$.'}
+WW.IMOSHL.2025.N4: {type: QTY_FindAll, answer: 'The only such function is $f(n)=-n$.'}
+WW.IMOSHL.2025.N5: {type: QTY_FindOptimal, answer: 'The smallest possible value of $a_{2025}$ is $3\cdot 2^{2025/3}=3\cdot 2^{675}$.'}
+WW.IMOSHL.2025.N6: {type: {A: QTY_Prove, B: QTY_ProveExistence}}
+WW.IMOSHL.2025.N7: {type: QTY_FindOptimal, answer: 'The smallest such constant is $c=4$.'}
+WW.IMOSHL.2025.N8: {type: QTY_Prove}
